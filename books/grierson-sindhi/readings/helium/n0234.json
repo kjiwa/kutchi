@@ -1,0 +1,161 @@
+{
+ "leaf": 234,
+ "model": "openrouter:google/gemini-helium",
+ "reasoning": "low",
+ "printed_page": "214",
+ "entries": [
+  {
+   "headword": "Hekᵘ",
+   "pos": "",
+   "gloss": "1. One",
+   "uncertain": false
+  },
+  {
+   "headword": "Bba",
+   "pos": "",
+   "gloss": "2. Two",
+   "uncertain": false
+  },
+  {
+   "headword": "Ṭē (ṭrē)",
+   "pos": "",
+   "gloss": "3. Three",
+   "uncertain": false
+  },
+  {
+   "headword": "Chārᵉ",
+   "pos": "",
+   "gloss": "4. Four",
+   "uncertain": false
+  },
+  {
+   "headword": "Panjᵃ",
+   "pos": "",
+   "gloss": "5. Five",
+   "uncertain": false
+  },
+  {
+   "headword": "Chha",
+   "pos": "",
+   "gloss": "6. Six",
+   "uncertain": false
+  },
+  {
+   "headword": "Satᵃ",
+   "pos": "",
+   "gloss": "7. Seven",
+   "uncertain": false
+  },
+  {
+   "headword": "Aṭhᵃ",
+   "pos": "",
+   "gloss": "8. Eight",
+   "uncertain": false
+  },
+  {
+   "headword": "Nawᵃ",
+   "pos": "",
+   "gloss": "9. Nine",
+   "uncertain": false
+  },
+  {
+   "headword": "Ḍḍahᵃ",
+   "pos": "",
+   "gloss": "10. Ten",
+   "uncertain": false
+  },
+  {
+   "headword": "Vihᵃ",
+   "pos": "",
+   "gloss": "11. Twenty",
+   "uncertain": false
+  },
+  {
+   "headword": "Panjāhᵃ",
+   "pos": "",
+   "gloss": "12. Fifty",
+   "uncertain": false
+  },
+  {
+   "headword": "Sau",
+   "pos": "",
+   "gloss": "13. Hundred",
+   "uncertain": false
+  },
+  {
+   "headword": "Āū̃",
+   "pos": "",
+   "gloss": "14. I",
+   "uncertain": false
+  },
+  {
+   "headword": "Mū̃hẽ-jō",
+   "pos": "",
+   "gloss": "15. Of me",
+   "uncertain": false
+  },
+  {
+   "headword": "Mū̃hẽ-jō",
+   "pos": "",
+   "gloss": "16. Mine",
+   "uncertain": false
+  },
+  {
+   "headword": "Asī̃",
+   "pos": "",
+   "gloss": "17. We",
+   "uncertain": false
+  },
+  {
+   "headword": "Asā̃-jō",
+   "pos": "",
+   "gloss": "18. Of us",
+   "uncertain": false
+  },
+  {
+   "headword": "Asā̃-jō",
+   "pos": "",
+   "gloss": "19. Our",
+   "uncertain": false
+  },
+  {
+   "headword": "Tū̃",
+   "pos": "",
+   "gloss": "20. Thou",
+   "uncertain": false
+  },
+  {
+   "headword": "Tū̃hẽ-jō",
+   "pos": "",
+   "gloss": "21. Of thee",
+   "uncertain": false
+  },
+  {
+   "headword": "Tū̃hẽ-jō",
+   "pos": "",
+   "gloss": "22. Thine",
+   "uncertain": false
+  },
+  {
+   "headword": "Tavhī̃",
+   "pos": "",
+   "gloss": "23. You",
+   "uncertain": false
+  },
+  {
+   "headword": "Tavhā̃-jō",
+   "pos": "",
+   "gloss": "24. Of you",
+   "uncertain": false
+  },
+  {
+   "headword": "Tavhā̃-jō",
+   "pos": "",
+   "gloss": "25. Your",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 1977,
+ "output_tokens": 1700,
+ "cost_usd": 0.0157155
+}

@@ -1,0 +1,173 @@
+{
+ "leaf": 486,
+ "model": "openrouter:google/gemini-helium",
+ "reasoning": "low",
+ "printed_page": "464",
+ "entries": [
+  {
+   "headword": "Wahu",
+   "pos": "",
+   "gloss": "53. Wife",
+   "uncertain": false
+  },
+  {
+   "headword": "Chhōkᵃrũ",
+   "pos": "",
+   "gloss": "54. Child",
+   "uncertain": false
+  },
+  {
+   "headword": "Dikᵃrō, chhōkᵃrō",
+   "pos": "",
+   "gloss": "55. Son",
+   "uncertain": false
+  },
+  {
+   "headword": "Dikᵃri, chhōḍi",
+   "pos": "",
+   "gloss": "56. Daughter",
+   "uncertain": false
+  },
+  {
+   "headword": "Gulām",
+   "pos": "",
+   "gloss": "57. Slave",
+   "uncertain": false
+  },
+  {
+   "headword": "Khēḍut",
+   "pos": "",
+   "gloss": "58. Cultivator",
+   "uncertain": false
+  },
+  {
+   "headword": "Bhar-wāḍ",
+   "pos": "",
+   "gloss": "59. Shepherd",
+   "uncertain": false
+  },
+  {
+   "headword": "Īśwar",
+   "pos": "",
+   "gloss": "60. God",
+   "uncertain": false
+  },
+  {
+   "headword": "Bhūt, sētān",
+   "pos": "",
+   "gloss": "61. Devil",
+   "uncertain": false
+  },
+  {
+   "headword": "Sūraj",
+   "pos": "",
+   "gloss": "62. Sun",
+   "uncertain": false
+  },
+  {
+   "headword": "Chandarᵃmā",
+   "pos": "",
+   "gloss": "63. Moon",
+   "uncertain": false
+  },
+  {
+   "headword": "Tārō",
+   "pos": "",
+   "gloss": "64. Star",
+   "uncertain": false
+  },
+  {
+   "headword": "Dēwᵃtā",
+   "pos": "",
+   "gloss": "65. Fire",
+   "uncertain": false
+  },
+  {
+   "headword": "Pāṇi",
+   "pos": "",
+   "gloss": "66. Water",
+   "uncertain": false
+  },
+  {
+   "headword": "Ghar",
+   "pos": "",
+   "gloss": "67. House",
+   "uncertain": false
+  },
+  {
+   "headword": "Ghōḍō",
+   "pos": "",
+   "gloss": "68. Horse",
+   "uncertain": false
+  },
+  {
+   "headword": "Gāy",
+   "pos": "",
+   "gloss": "69. Cow",
+   "uncertain": false
+  },
+  {
+   "headword": "Kutᵃrō",
+   "pos": "",
+   "gloss": "70. Dog",
+   "uncertain": false
+  },
+  {
+   "headword": "Bilāḍi",
+   "pos": "",
+   "gloss": "71. Cat",
+   "uncertain": false
+  },
+  {
+   "headword": "Kukᵃḍō",
+   "pos": "",
+   "gloss": "72. Cock",
+   "uncertain": false
+  },
+  {
+   "headword": "Batak",
+   "pos": "",
+   "gloss": "73. Duck",
+   "uncertain": false
+  },
+  {
+   "headword": "Gadhēḍũ",
+   "pos": "",
+   "gloss": "74. Ass",
+   "uncertain": false
+  },
+  {
+   "headword": "Ũṭ",
+   "pos": "",
+   "gloss": "75. Camel",
+   "uncertain": false
+  },
+  {
+   "headword": "Paṅkhi, pakshi",
+   "pos": "",
+   "gloss": "76. Bird",
+   "uncertain": false
+  },
+  {
+   "headword": "Jā",
+   "pos": "",
+   "gloss": "77. Go",
+   "uncertain": false
+  },
+  {
+   "headword": "Khā",
+   "pos": "",
+   "gloss": "78. Eat",
+   "uncertain": false
+  },
+  {
+   "headword": "Bes",
+   "pos": "",
+   "gloss": "79. Sit",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 1977,
+ "output_tokens": 1979,
+ "cost_usd": 0.017808
+}

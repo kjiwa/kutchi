@@ -1,0 +1,680 @@
+{
+ "leaf": 250,
+ "printed_page": "230",
+ "printed_pages": {
+  "sonnet": "230",
+  "helium": "230",
+  "flash": "230"
+ },
+ "entries": [
+  {
+   "status": "agreed",
+   "headword": "Tavhĩ viau",
+   "pos": "",
+   "gloss": "215. You went",
+   "variants": {
+    "sonnet": {
+     "headword": "Tavhĩ viau",
+     "pos": "",
+     "gloss": "215. You went",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "Tavhĩ viau",
+     "pos": "",
+     "gloss": "215. You went",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Tavhī viau",
+     "pos": "",
+     "gloss": "215. You went",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Uhē viō",
+   "pos": "",
+   "gloss": "216. They went",
+   "variants": {
+    "sonnet": {
+     "headword": "Uhē viō",
+     "pos": "",
+     "gloss": "216. They went",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Uhē viō",
+     "pos": "",
+     "gloss": "216. They went",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Uhē viō",
+     "pos": "",
+     "gloss": "216. They went",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Wañᵘ",
+   "pos": "",
+   "gloss": "217. Go",
+   "variants": {
+    "sonnet": {
+     "headword": "Wañᵘ",
+     "pos": "",
+     "gloss": "217. Go",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Wañᵘ",
+     "pos": "",
+     "gloss": "217. Go",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Wañᵘ",
+     "pos": "",
+     "gloss": "217. Go",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Vēndō, vēndaṛᵘ",
+   "pos": "",
+   "gloss": "218. Going",
+   "variants": {
+    "sonnet": {
+     "headword": "Vēndō, vēndaṛᵘ",
+     "pos": "",
+     "gloss": "218. Going",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Vēndō, vēndaṛᵘ",
+     "pos": "",
+     "gloss": "218. Going",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Vēndō, vēndaṛᵘ",
+     "pos": "",
+     "gloss": "218. Going",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Viō, vialᵘ",
+   "pos": "",
+   "gloss": "219. Gone",
+   "variants": {
+    "sonnet": {
+     "headword": "Viō, vialᵘ",
+     "pos": "",
+     "gloss": "219. Gone",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Viō, vialᵘ",
+     "pos": "",
+     "gloss": "219. Gone",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Viō, vialᵘ",
+     "pos": "",
+     "gloss": "219. Gone",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "Tũhᵉ̃-jō nālō chhā āhē ?",
+     "pos": "",
+     "gloss": "220. What is your name ?",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Tũhẽ-jō nālō chhā āhē ?",
+     "pos": "",
+     "gloss": "220. What is your name ?",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Tū̃hẽ-jō nālō chhā āhē ?",
+     "pos": "",
+     "gloss": "220. What is your name ?",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "Hiᵘ ghōṛō kētiriᵃ ‘umirᵉ-jō āhē ?",
+     "pos": "",
+     "gloss": "221. How old is this horse ?",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Hiᵘ ghōṛō kētiriᵃ ‘umirᵃ-jō āhē ?",
+     "pos": "",
+     "gloss": "221. How old is this horse ?",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Hīᵘ ghōṛō kētirī ᵘumirᵉ-jō āhē ?",
+     "pos": "",
+     "gloss": "221. How old is this horse ?",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Kashmīrᵘ hetā̃ kētirō parē āhē ?",
+   "pos": "",
+   "gloss": "222. How far is it from here to Kashmir ?",
+   "variants": {
+    "sonnet": {
+     "headword": "Kashmīrᵘ hetā̃ kētirō parē āhē ?",
+     "pos": "",
+     "gloss": "222. How far is it from here to Kashmir ?",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Kashmīrᵘ hetã̄ kētirō parē āhē ?",
+     "pos": "",
+     "gloss": "222. How far is it from here to Kashmir ?",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Kashmīrᵘ hetā̃ kētirō parē āhē ?",
+     "pos": "",
+     "gloss": "222. How far is it from here to Kashmir ?",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "Tũhᵉ̃-jē piᵘ-jē gharᵃ-mē̃ kētirā puṭᵃ āhinᵉ ?",
+     "pos": "",
+     "gloss": "223. How many sons are there in your father's house ?",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Tũhẽ-jō piᵘ-jō gharᵃ-mẽ̄ kētirā puṭᵃ āhinᵉ ?",
+     "pos": "",
+     "gloss": "223. How many sons are there in your father's house ?",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Tū̃hẽ-jē piu-jē gharᵃ-mẽ kētirā puṭᵃ āhinᵉ ?",
+     "pos": "",
+     "gloss": "223. How many sons are there in your father's house ?",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Ajjᵘ mũ pandhᵘ ghaṇō kayō āhē.",
+   "pos": "",
+   "gloss": "224. I have walked a long way to-day",
+   "variants": {
+    "sonnet": {
+     "headword": "Ajjᵘ mũ pandhᵘ ghaṇō kayō āhē.",
+     "pos": "",
+     "gloss": "224. I have walked a long way to-day",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Ajjᵘ mũ pandhᵘ ghaṇō kayō āhē.",
+     "pos": "",
+     "gloss": "224. I have walked a long way to-day",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Ajjᵘ mũ pandhᵘ ghaṇō kayō āhē.",
+     "pos": "",
+     "gloss": "224. I have walked a long way to-day",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "Mũhᵉ̃-jē chāchē-jō puṭᵘ hunᵃ-jē bhēṇᵃ-sā̃ pariṇiō āhē.",
+     "pos": "",
+     "gloss": "225. The son of my uncle is married to his sister",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Mũhẽ-jō chāchē-jō puṭᵘ hunᵃ-jē bhēṇᵃ-sã̄ pariṇiō āhē.",
+     "pos": "",
+     "gloss": "225. The son of my uncle is married to his sister",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Mū̃hẽ-jō chāchē-jō puṭᵘ hunᵃ-jē bhēṇᵃ-sā̃ parīṇiō āhē.",
+     "pos": "",
+     "gloss": "225. The son of my uncle is married to his sister",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "Hunᵃ gharᵃ-mē̃ achhē ghōṛē-jī zīnᵃ āhē.",
+     "pos": "",
+     "gloss": "226. In the house is the saddle of the white horse",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Hunᵃ gharᵃ-mẽ̄ achhē ghōṛē-jī zīnᵃ āhē.",
+     "pos": "",
+     "gloss": "226. In the house is the saddle of the white horse",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Hunᵃ gharᵃ-mẽ achhē ghōṛē-jī zīnᵃ āhē.",
+     "pos": "",
+     "gloss": "226. In the house is the saddle of the white horse",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Zīnᵃ hunᵃ-jē puṭhiᵃ-tē rakhᵘ.",
+   "pos": "",
+   "gloss": "227. Put the saddle upon his back",
+   "variants": {
+    "sonnet": {
+     "headword": "Zīnᵃ hunᵃ-jē puṭhiᵃ-tē rakhᵘ.",
+     "pos": "",
+     "gloss": "227. Put the saddle upon his back",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Zīnᵃ hunᵃ-jē puṭhiᵃ-tē rakhᵘ.",
+     "pos": "",
+     "gloss": "227. Put the saddle upon his back",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Zīnᵃ hunᵃ-jē puṭhiᵃ-tē rakhᵘ.",
+     "pos": "",
+     "gloss": "227. Put the saddle upon his back",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Mũ hunᵃ-jē puṭᵃ-khē ghaṇā chābukᵃ haṇiā āhinᵉ.",
+   "pos": "",
+   "gloss": "228. I have beaten his son with many stripes",
+   "variants": {
+    "sonnet": {
+     "headword": "Mũ hunᵃ-jē puṭᵃ-khē ghaṇā chābukᵃ haṇiā āhinᵉ.",
+     "pos": "",
+     "gloss": "228. I have beaten his son with many stripes",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Mũ hunᵃ-jē puṭᵃ-khē ghaṇā chābukᵃ haṇiā āhinᵉ.",
+     "pos": "",
+     "gloss": "228. I have beaten his son with many stripes",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Mū̃ hunᵃ-jē puṭᵃ-khē ghaṇā chābukᵃ haṇiā āhinᵉ.",
+     "pos": "",
+     "gloss": "228. I have beaten his son with many stripes",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Hū mālᵃ-khē ṭakiriᵃ-jē chōṭiᵃ-tē piō chārē.",
+   "pos": "",
+   "gloss": "229. He is grazing cattle on the top of the hill",
+   "variants": {
+    "sonnet": {
+     "headword": "Hū mālᵃ-khē ṭakiriᵃ-jē chōṭiᵃ-tē piō chārē.",
+     "pos": "",
+     "gloss": "229. He is grazing cattle on the top of the hill",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Hū mālᵃ-khē ṭakiriᵃ-jē chōṭiᵃ-tē piō chārē.",
+     "pos": "",
+     "gloss": "229. He is grazing cattle on the top of the hill",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Hū mālᵃ-khē takirīᵃ-jē chōṭiᵃ-tē piō chārē.",
+     "pos": "",
+     "gloss": "229. He is grazing cattle on the top of the hill",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Hū hunᵃ waṇᵃ-hēṭhᵉ ghōṛē-tē chaṛhiō vēṭhō āhē.",
+   "pos": "",
+   "gloss": "230. He is sitting on a horse under that tree",
+   "variants": {
+    "sonnet": {
+     "headword": "Hū hunᵃ waṇᵃ-hēṭhᵉ ghōṛē-tē chaṛhiō vēṭhō āhē.",
+     "pos": "",
+     "gloss": "230. He is sitting on a horse under that tree",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Hū hunᵃ waṇᵃ-hēṭhᵉ ghōṛē-tē chaṛhiō vēṭhō āhē.",
+     "pos": "",
+     "gloss": "230. He is sitting on a horse under that tree",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Hū hunᵃ vaṇᵃ-hēṭhē ghōṛē-tē chaṛhiō vēṭhō āhē.",
+     "pos": "",
+     "gloss": "230. He is sitting on a horse under that tree",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Hunᵃ-jō bhāᵘ hunᵃ-jiᵃ bhēṇᵃ-khā̃ ḍighō āhē.",
+   "pos": "",
+   "gloss": "231. His brother is taller than his sister",
+   "variants": {
+    "sonnet": {
+     "headword": "Hunᵃ-jō bhāᵘ hunᵃ-jiᵃ bhēṇᵃ-khā̃ ḍighō āhē.",
+     "pos": "",
+     "gloss": "231. His brother is taller than his sister",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Hunᵃ-jō bhāᵘ hunᵃ-jīᵃ bhēṇᵃ-khã̄ ḍighō āhē.",
+     "pos": "",
+     "gloss": "231. His brother is taller than his sister",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Hunᵃ-jō bhāᵘ hunᵃ-jiᵃ bhēṇᵃ-khā̃ ḍighō āhē.",
+     "pos": "",
+     "gloss": "231. His brother is taller than his sister",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Hunᵃ-jī qīmatᵃ adhāī rupayā āhē.",
+   "pos": "",
+   "gloss": "232. The price of that is two rupees and a half",
+   "variants": {
+    "sonnet": {
+     "headword": "Hunᵃ-jī qīmatᵃ adhāī rupayā āhē.",
+     "pos": "",
+     "gloss": "232. The price of that is two rupees and a half",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Hunᵃ-jī qīmatᵃ aḍhāī rupayā āhē.",
+     "pos": "",
+     "gloss": "232. The price of that is two rupees and a half",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Hunᵃ-jī qīmatᵃ adhāī rupayā āhē.",
+     "pos": "",
+     "gloss": "232. The price of that is two rupees and a half",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "Mũhᵉ̃-jō piᵘ hunᵃ nanḍhē gharᵃ-mē̃ rahē thō.",
+     "pos": "",
+     "gloss": "233. My father lives in that small house",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Mũhẽ-jō piᵘ hunᵃ nanḍhē gharᵃ-mẽ̄ rahē thō.",
+     "pos": "",
+     "gloss": "233. My father lives in that small house",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Mū̃hẽ-jō pīᵘ hunᵃ nanḍhē gharᵃ-mē rahō thō.",
+     "pos": "",
+     "gloss": "233. My father lives in that small house",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Hiᵘ rupayō hunᵃ-khē ḍḍē",
+   "pos": "",
+   "gloss": "234. Give this rupee to him",
+   "variants": {
+    "sonnet": {
+     "headword": "Hiᵘ rupayō hunᵃ-khē ḍḍē",
+     "pos": "",
+     "gloss": "234. Give this rupee to him",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Hiᵘ rupayō hunᵃ-khē ḍḍē",
+     "pos": "",
+     "gloss": "234. Give this rupee to him",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Hīᵘ rupayō hunᵃ-khē ḍēḍē",
+     "pos": "",
+     "gloss": "234. Give this rupee to him",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Uhē rupayā hunᵃ-khā̃ waṭhᵘ.",
+   "pos": "",
+   "gloss": "235. Take those rupees from him",
+   "variants": {
+    "sonnet": {
+     "headword": "Uhē rupayā hunᵃ-khā̃ waṭhᵘ.",
+     "pos": "",
+     "gloss": "235. Take those rupees from him",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Uhē rupayā hunᵃ-khã̄ waṭhᵘ.",
+     "pos": "",
+     "gloss": "235. Take those rupees from him",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Uhē rupayā hunᵃ-khā̃ waṭhᵘ.",
+     "pos": "",
+     "gloss": "235. Take those rupees from him",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "Hunᵃ-khē khūbᵉ mārᵃ ḍḍē. aᵉ̃ nōṛiunᵉ-sā̃ karē bbadhīsᵉ.",
+     "pos": "",
+     "gloss": "236. Beat him well and bind him with ropes",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "Hunᵃ-khē khūbᵉ mārᵃ ḍḍē. aᵉ̃ nōṛiunᵉ-sã̄ karē bbadhīsᵉ.",
+     "pos": "",
+     "gloss": "236. Beat him well and bind him with ropes",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Hunᵃ-khē khūbᵉ mārᵃ ḍēē, aẽ nōṛīunᵉ-sā̃ karē bbadhīẽ.",
+     "pos": "",
+     "gloss": "236. Beat him well and bind him with ropes",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Khuhᵃ-mā̃ pāṇī chhikē kaḍhᵘ.",
+   "pos": "",
+   "gloss": "237. Draw water from the well",
+   "variants": {
+    "sonnet": {
+     "headword": "Khuhᵃ-mā̃ pāṇī chhikē kaḍhᵘ.",
+     "pos": "",
+     "gloss": "237. Draw water from the well",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Khuhᵃ-mã̄ pāṇī chhikē kaḍhᵘ.",
+     "pos": "",
+     "gloss": "237. Draw water from the well",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Khuhᵃ-mā̃ pāṇī chhikē kaḍhᵘ.",
+     "pos": "",
+     "gloss": "237. Draw water from the well",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "Mũhᵉ̃-jē aggiā̃ halᵘ",
+     "pos": "",
+     "gloss": "238. Walk before me",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Mũhẽ-jē aggiã̄ halᵘ",
+     "pos": "",
+     "gloss": "238. Walk before me",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Mū̃hẽ-jē aggiā̃ halᵘ",
+     "pos": "",
+     "gloss": "238. Walk before me",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "Kãhᵉ̃-jō chhōkarᵘ tũhᵉ̃-jē puṭhiā̃ achē thō ?",
+     "pos": "",
+     "gloss": "239. Whose boy comes behind you ?",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Kãhẽ-jō chhōkarᵘ tũhẽ-jē puṭhiã̄ achē thō ?",
+     "pos": "",
+     "gloss": "239. Whose boy comes behind you ?",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Kãhẽ-jō chhōkarᵘ tū̃hẽ-jē puṭhiā̃ achē thō ?",
+     "pos": "",
+     "gloss": "239. Whose boy comes behind you ?",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "Tō hū kãhᵉ̃-khā̃ ggidhō ?",
+     "pos": "",
+     "gloss": "240. From whom did you buy that ?",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Tō hū kãhẽ-khã̄ ggidhō ?",
+     "pos": "",
+     "gloss": "240. From whom did you buy that ?",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Tō hū kãhẽ-khā̃ ggidhō ?",
+     "pos": "",
+     "gloss": "240. From whom did you buy that ?",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "Ggōṭhᵃ-jē hekiṛē haṭāiᵃ-khā̃.",
+     "pos": "",
+     "gloss": "241. From a shopkeeper of the village",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Ggōṭhᵃ-jē hekirē haṭāī-khã̄.",
+     "pos": "",
+     "gloss": "241. From a shopkeeper of the village",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Ggōṭhᵃ-jē hekiṛē haṭāīᵃ-khā̃.",
+     "pos": "",
+     "gloss": "241. From a shopkeeper of the village",
+     "uncertain": false
+    }
+   }
+  }
+ ]
+}

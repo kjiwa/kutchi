@@ -1,0 +1,173 @@
+{
+ "leaf": 240,
+ "model": "openrouter:anthropic/claude-sonnet-5.6",
+ "reasoning": null,
+ "printed_page": "220",
+ "entries": [
+  {
+   "headword": "Achᵘ",
+   "pos": "",
+   "gloss": "80. Come",
+   "uncertain": false
+  },
+  {
+   "headword": "Mārᵉ",
+   "pos": "",
+   "gloss": "81. Beat",
+   "uncertain": false
+  },
+  {
+   "headword": "Behᵘ",
+   "pos": "",
+   "gloss": "82. Stand",
+   "uncertain": false
+  },
+  {
+   "headword": "Marᵘ",
+   "pos": "",
+   "gloss": "83. Die",
+   "uncertain": false
+  },
+  {
+   "headword": "Ḍḍē (root ḍḍi)",
+   "pos": "",
+   "gloss": "84. Give",
+   "uncertain": false
+  },
+  {
+   "headword": "Ḍōrᵘ",
+   "pos": "",
+   "gloss": "85. Run",
+   "uncertain": false
+  },
+  {
+   "headword": "Mathē",
+   "pos": "",
+   "gloss": "86. Up",
+   "uncertain": false
+  },
+  {
+   "headword": "Vējhō",
+   "pos": "",
+   "gloss": "87. Near",
+   "uncertain": false
+  },
+  {
+   "headword": "Hēṭhᵉ",
+   "pos": "",
+   "gloss": "88. Down",
+   "uncertain": false
+  },
+  {
+   "headword": "Parē",
+   "pos": "",
+   "gloss": "89. Far",
+   "uncertain": false
+  },
+  {
+   "headword": "Aggiā̃",
+   "pos": "",
+   "gloss": "90. Before",
+   "uncertain": false
+  },
+  {
+   "headword": "Puṭhiā̃",
+   "pos": "",
+   "gloss": "91. Behind",
+   "uncertain": false
+  },
+  {
+   "headword": "Kērᵘ",
+   "pos": "",
+   "gloss": "92. Who",
+   "uncertain": false
+  },
+  {
+   "headword": "Kahiṛō, chhā",
+   "pos": "",
+   "gloss": "93. What",
+   "uncertain": false
+  },
+  {
+   "headword": "Chhā-kaṇᵉ",
+   "pos": "",
+   "gloss": "94. Why",
+   "uncertain": false
+  },
+  {
+   "headword": "Aᵉ̄",
+   "pos": "",
+   "gloss": "95. And",
+   "uncertain": true
+  },
+  {
+   "headword": "Parᵃ",
+   "pos": "",
+   "gloss": "96. But",
+   "uncertain": false
+  },
+  {
+   "headword": "Jē-kaḍḍhī̃",
+   "pos": "",
+   "gloss": "97. If",
+   "uncertain": true
+  },
+  {
+   "headword": "Hāō",
+   "pos": "",
+   "gloss": "98. Yes",
+   "uncertain": false
+  },
+  {
+   "headword": "Na",
+   "pos": "",
+   "gloss": "99. No",
+   "uncertain": false
+  },
+  {
+   "headword": "Afsōsᵘ, hāᵉ",
+   "pos": "",
+   "gloss": "100. Alas",
+   "uncertain": false
+  },
+  {
+   "headword": "Piᵘ",
+   "pos": "",
+   "gloss": "101. A father",
+   "uncertain": false
+  },
+  {
+   "headword": "Piᵘ-jō",
+   "pos": "",
+   "gloss": "102. Of a father",
+   "uncertain": false
+  },
+  {
+   "headword": "Piᵘ-khē",
+   "pos": "",
+   "gloss": "103. To a father",
+   "uncertain": false
+  },
+  {
+   "headword": "Piᵘ-khā̃",
+   "pos": "",
+   "gloss": "104. From a father",
+   "uncertain": false
+  },
+  {
+   "headword": "Bba piurᵃ",
+   "pos": "",
+   "gloss": "105. Two fathers",
+   "uncertain": false
+  },
+  {
+   "headword": "Piurᵃ",
+   "pos": "",
+   "gloss": "106. Fathers",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 6052,
+ "output_tokens": 1524,
+ "cost_usd": 0.027344
+}

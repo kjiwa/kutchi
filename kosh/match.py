@@ -26,7 +26,8 @@ COMMON = set(
 STEM = 4
 
 Held = namedtuple("Held", "book entry meaning")
-Cell = namedtuple("Cell", "number english text status leaf")
+# One cell of a column; `entry` is the id of the book's own entry, where the cell is one.
+Cell = namedtuple("Cell", "number english text status leaf entry", defaults=(None,))
 
 
 def key(form):
@@ -117,5 +118,5 @@ def kutchi(sindhi):
     for each in column(books.book("grierson").directory):
         number = facing.get((each.leaf, gloss_key(each.gloss)))
         if number:
-            found[number] = Cell(number, each.gloss, each.headword, each.status, each.leaf)
+            found[number] = Cell(number, each.gloss, each.headword, each.status, each.leaf, each.id)
     return found

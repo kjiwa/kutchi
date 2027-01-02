@@ -1,0 +1,695 @@
+{
+ "leaf": 244,
+ "printed_page": "224",
+ "printed_pages": {
+  "sonnet": "224",
+  "helium": "224",
+  "flash": "224"
+ },
+ "entries": [
+  {
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "Sabhinī-khã chaṅō",
+     "pos": "",
+     "gloss": "134. Best",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "Sabhinī-khā̃ chaṅō",
+     "pos": "",
+     "gloss": "134. Best",
+     "uncertain": true
+    },
+    "flash": {
+     "headword": "Sabhinī-khā̃ chaṅō",
+     "pos": "",
+     "gloss": "134. Best",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "Utāhõ",
+     "pos": "",
+     "gloss": "135. High",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Utāhō̃",
+     "pos": "",
+     "gloss": "135. High",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Utā̃hõ",
+     "pos": "",
+     "gloss": "135. High",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "(Hunᵃ-khã) utāhõ",
+     "pos": "",
+     "gloss": "136. Higher",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "(Hunᵃ-khā̃) utāhō̃",
+     "pos": "",
+     "gloss": "136. Higher",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "(Hunᵃ-khā̃) utā̃hõ",
+     "pos": "",
+     "gloss": "136. Higher",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "Sabhinī-khã utāhõ",
+     "pos": "",
+     "gloss": "137. Highest",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Sabhinī-khā̃ utāhō̃",
+     "pos": "",
+     "gloss": "137. Highest",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Sabhinī-khā̃ utā̃hõ",
+     "pos": "",
+     "gloss": "137. Highest",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Ghōṛō",
+   "pos": "",
+   "gloss": "138. A horse",
+   "variants": {
+    "sonnet": {
+     "headword": "Ghōṛō",
+     "pos": "",
+     "gloss": "138. A horse",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Ghōṛō",
+     "pos": "",
+     "gloss": "138. A horse",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Ghōṛō",
+     "pos": "",
+     "gloss": "138. A horse",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Ghōṛī",
+   "pos": "",
+   "gloss": "139. A mare",
+   "variants": {
+    "sonnet": {
+     "headword": "Ghōṛī",
+     "pos": "",
+     "gloss": "139. A mare",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Ghōṛī",
+     "pos": "",
+     "gloss": "139. A mare",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Ghōṛī",
+     "pos": "",
+     "gloss": "139. A mare",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Ghōṛā",
+   "pos": "",
+   "gloss": "140. Horses",
+   "variants": {
+    "sonnet": {
+     "headword": "Ghōṛā",
+     "pos": "",
+     "gloss": "140. Horses",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Ghōṛā",
+     "pos": "",
+     "gloss": "140. Horses",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Ghōṛā",
+     "pos": "",
+     "gloss": "140. Horses",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Ghōṛiū̃",
+   "pos": "",
+   "gloss": "141. Mares",
+   "variants": {
+    "sonnet": {
+     "headword": "Ghōṛiū̃",
+     "pos": "",
+     "gloss": "141. Mares",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Ghōṛiū̃",
+     "pos": "",
+     "gloss": "141. Mares",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Ghōṛiũ",
+     "pos": "",
+     "gloss": "141. Mares",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Ḍḍāndᵘ",
+   "pos": "",
+   "gloss": "142. A bull",
+   "variants": {
+    "sonnet": {
+     "headword": "Ḍḍāndᵘ",
+     "pos": "",
+     "gloss": "142. A bull",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Ḍḍāndᵘ",
+     "pos": "",
+     "gloss": "142. A bull",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Ḍā̃ndᵘ",
+     "pos": "",
+     "gloss": "142. A bull",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "Ggãū̃",
+     "pos": "",
+     "gloss": "143. A cow",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "Ggā̃ū̃",
+     "pos": "",
+     "gloss": "143. A cow",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Ggāũ",
+     "pos": "",
+     "gloss": "143. A cow",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Ḍḍāndᵃ",
+   "pos": "",
+   "gloss": "144. Bulls",
+   "variants": {
+    "sonnet": {
+     "headword": "Ḍḍāndᵃ",
+     "pos": "",
+     "gloss": "144. Bulls",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Ḍḍāndᵃ",
+     "pos": "",
+     "gloss": "144. Bulls",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Ḍā̃ndᵃ",
+     "pos": "",
+     "gloss": "144. Bulls",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "Ggãū̃",
+     "pos": "",
+     "gloss": "145. Cows",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "Ggā̃ū̃",
+     "pos": "",
+     "gloss": "145. Cows",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Ggāũ",
+     "pos": "",
+     "gloss": "145. Cows",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Kutō",
+   "pos": "",
+   "gloss": "146. A dog",
+   "variants": {
+    "sonnet": {
+     "headword": "Kutō",
+     "pos": "",
+     "gloss": "146. A dog",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Kutō",
+     "pos": "",
+     "gloss": "146. A dog",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Kutō",
+     "pos": "",
+     "gloss": "146. A dog",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Kutī",
+   "pos": "",
+   "gloss": "147. A bitch",
+   "variants": {
+    "sonnet": {
+     "headword": "Kutī",
+     "pos": "",
+     "gloss": "147. A bitch",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Kutī",
+     "pos": "",
+     "gloss": "147. A bitch",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Kutī",
+     "pos": "",
+     "gloss": "147. A bitch",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Kutā",
+   "pos": "",
+   "gloss": "148. Dogs",
+   "variants": {
+    "sonnet": {
+     "headword": "Kutā",
+     "pos": "",
+     "gloss": "148. Dogs",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Kutā",
+     "pos": "",
+     "gloss": "148. Dogs",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Kutā",
+     "pos": "",
+     "gloss": "148. Dogs",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Kutiū̃",
+   "pos": "",
+   "gloss": "149. Bitches",
+   "variants": {
+    "sonnet": {
+     "headword": "Kutiū̃",
+     "pos": "",
+     "gloss": "149. Bitches",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Kutiū̃",
+     "pos": "",
+     "gloss": "149. Bitches",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Kutiũ",
+     "pos": "",
+     "gloss": "149. Bitches",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Bbakarᵘ",
+   "pos": "",
+   "gloss": "150. A he goat",
+   "variants": {
+    "sonnet": {
+     "headword": "Bbakarᵘ",
+     "pos": "",
+     "gloss": "150. A he goat",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Bbakarᵘ",
+     "pos": "",
+     "gloss": "150. A he goat",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Bbakarᵘ",
+     "pos": "",
+     "gloss": "150. A he goat",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Bbakirᵉ",
+   "pos": "",
+   "gloss": "151. A female goat",
+   "variants": {
+    "sonnet": {
+     "headword": "Bbakirᵉ",
+     "pos": "",
+     "gloss": "151. A female goat",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Bbakirᵉ",
+     "pos": "",
+     "gloss": "151. A female goat",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Bbakirᵉ",
+     "pos": "",
+     "gloss": "151. A female goat",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Bbakarᵃ, (fem.) bbakiriū̃",
+   "pos": "",
+   "gloss": "152. Goats",
+   "variants": {
+    "sonnet": {
+     "headword": "Bbakarᵃ, (fem.) bbakiriū̃",
+     "pos": "",
+     "gloss": "152. Goats",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Bbakarᵃ, (fem.) bbakiriū̃",
+     "pos": "",
+     "gloss": "152. Goats",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Bbakarᵃ, (fem.) bbakiriũ",
+     "pos": "",
+     "gloss": "152. Goats",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Haraṇᵘ",
+   "pos": "",
+   "gloss": "153. A male deer",
+   "variants": {
+    "sonnet": {
+     "headword": "Haraṇᵘ",
+     "pos": "",
+     "gloss": "153. A male deer",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Haraṇᵘ",
+     "pos": "",
+     "gloss": "153. A male deer",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Haranᵘ",
+     "pos": "",
+     "gloss": "153. A male deer",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Hariṇī",
+   "pos": "",
+   "gloss": "154. A female deer",
+   "variants": {
+    "sonnet": {
+     "headword": "Hariṇī",
+     "pos": "",
+     "gloss": "154. A female deer",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Hariṇī",
+     "pos": "",
+     "gloss": "154. A female deer",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Hariṇī",
+     "pos": "",
+     "gloss": "154. A female deer",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Haraṇᵃ, (fem.) hariṇiū̃",
+   "pos": "",
+   "gloss": "155. Deer",
+   "variants": {
+    "sonnet": {
+     "headword": "Haraṇᵃ, (fem.) hariṇiū̃",
+     "pos": "",
+     "gloss": "155. Deer",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Haraṇᵃ, (fem.) hariṇiū̃",
+     "pos": "",
+     "gloss": "155. Deer",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Haranᵃ, (fem.) hariṇiũ",
+     "pos": "",
+     "gloss": "155. Deer",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Āū̃ āhiyā̃",
+   "pos": "",
+   "gloss": "156. I am",
+   "variants": {
+    "sonnet": {
+     "headword": "Āū̃ āhiyā̃",
+     "pos": "",
+     "gloss": "156. I am",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Āū̃ āhiyā̃",
+     "pos": "",
+     "gloss": "156. I am",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Āũ āhiyā̃",
+     "pos": "",
+     "gloss": "156. I am",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Tū̃ āhī̃",
+   "pos": "",
+   "gloss": "157. Thou art",
+   "variants": {
+    "sonnet": {
+     "headword": "Tū̃ āhī̃",
+     "pos": "",
+     "gloss": "157. Thou art",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Tū̃ āhī̃",
+     "pos": "",
+     "gloss": "157. Thou art",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Tū̃ āhī",
+     "pos": "",
+     "gloss": "157. Thou art",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Hū āhē",
+   "pos": "",
+   "gloss": "158. He is",
+   "variants": {
+    "sonnet": {
+     "headword": "Hū āhē",
+     "pos": "",
+     "gloss": "158. He is",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "Hū āhō",
+     "pos": "",
+     "gloss": "158. He is",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Hū āhē",
+     "pos": "",
+     "gloss": "158. He is",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Asī̃ āhiyū̃",
+   "pos": "",
+   "gloss": "159. We are",
+   "variants": {
+    "sonnet": {
+     "headword": "Asī̃ āhiyū̃",
+     "pos": "",
+     "gloss": "159. We are",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Asī̃ āhiyū̃",
+     "pos": "",
+     "gloss": "159. We are",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Asī̃ āhiyū̃",
+     "pos": "",
+     "gloss": "159. We are",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Tavhī̃ āhiyō",
+   "pos": "",
+   "gloss": "160. You are",
+   "variants": {
+    "sonnet": {
+     "headword": "Tavhī̃ āhiyō",
+     "pos": "",
+     "gloss": "160. You are",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Tavhī̃ āhiyō",
+     "pos": "",
+     "gloss": "160. You are",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Tavhī̃ āhiyō",
+     "pos": "",
+     "gloss": "160. You are",
+     "uncertain": false
+    }
+   }
+  }
+ ]
+}

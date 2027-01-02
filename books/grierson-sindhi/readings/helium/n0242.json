@@ -1,0 +1,173 @@
+{
+ "leaf": 242,
+ "model": "openrouter:google/gemini-helium",
+ "reasoning": "low",
+ "printed_page": "222",
+ "entries": [
+  {
+   "headword": "Piunᵉ-jō",
+   "pos": "",
+   "gloss": "107. Of fathers",
+   "uncertain": false
+  },
+  {
+   "headword": "Piunᵉ-khē",
+   "pos": "",
+   "gloss": "108. To fathers",
+   "uncertain": false
+  },
+  {
+   "headword": "Piunᵉ-khā̃",
+   "pos": "",
+   "gloss": "109. From fathers",
+   "uncertain": false
+  },
+  {
+   "headword": "Dhiᵘ",
+   "pos": "",
+   "gloss": "110. A daughter",
+   "uncertain": false
+  },
+  {
+   "headword": "Dhiᵘ-jō",
+   "pos": "",
+   "gloss": "111. Of a daughter",
+   "uncertain": false
+  },
+  {
+   "headword": "Dhiᵘ-khē",
+   "pos": "",
+   "gloss": "112. To a daughter",
+   "uncertain": false
+  },
+  {
+   "headword": "Dhiᵘ-khā̃",
+   "pos": "",
+   "gloss": "113. From a daughter",
+   "uncertain": false
+  },
+  {
+   "headword": "Bba dhiarū̃",
+   "pos": "",
+   "gloss": "114. Two daughters",
+   "uncertain": false
+  },
+  {
+   "headword": "Dhiarū̃",
+   "pos": "",
+   "gloss": "115. Daughters",
+   "uncertain": false
+  },
+  {
+   "headword": "Dhiarunᵉ-jō",
+   "pos": "",
+   "gloss": "116. Of daughters",
+   "uncertain": false
+  },
+  {
+   "headword": "Dhiarunᵉ-khē",
+   "pos": "",
+   "gloss": "117. To daughters",
+   "uncertain": false
+  },
+  {
+   "headword": "Dhiarunᵉ-khā̃",
+   "pos": "",
+   "gloss": "118. From daughters",
+   "uncertain": false
+  },
+  {
+   "headword": "Chaṅō māṇhū",
+   "pos": "",
+   "gloss": "119. A good man",
+   "uncertain": false
+  },
+  {
+   "headword": "Chaṅē māṇhuᵃ-jō",
+   "pos": "",
+   "gloss": "120. Of a good man",
+   "uncertain": false
+  },
+  {
+   "headword": "Chaṅē māṇhuᵃ-khē",
+   "pos": "",
+   "gloss": "121. To a good man",
+   "uncertain": false
+  },
+  {
+   "headword": "Chaṅē māṇhuᵃ-khā̃",
+   "pos": "",
+   "gloss": "122. From a good man",
+   "uncertain": false
+  },
+  {
+   "headword": "Bba chaṅā māṇhū",
+   "pos": "",
+   "gloss": "123. Two good men",
+   "uncertain": false
+  },
+  {
+   "headword": "Chaṅā māṇhū",
+   "pos": "",
+   "gloss": "124. Good men",
+   "uncertain": false
+  },
+  {
+   "headword": "Chaṅanᵉ māṇhunᵉ-jō",
+   "pos": "",
+   "gloss": "125. Of good men",
+   "uncertain": false
+  },
+  {
+   "headword": "Chaṅanᵉ māṇhunᵉ-khē",
+   "pos": "",
+   "gloss": "126. To good men",
+   "uncertain": false
+  },
+  {
+   "headword": "Chaṅanᵉ māṇhunᵉ-khā̃",
+   "pos": "",
+   "gloss": "127. From good men",
+   "uncertain": false
+  },
+  {
+   "headword": "Chaṅī zālᵃ",
+   "pos": "",
+   "gloss": "128. A good woman",
+   "uncertain": false
+  },
+  {
+   "headword": "Buchhiṛō chhōkarᵘ",
+   "pos": "",
+   "gloss": "129. A bad boy",
+   "uncertain": false
+  },
+  {
+   "headword": "Chaṅiū̃ zālū̃",
+   "pos": "",
+   "gloss": "130. Good women",
+   "uncertain": false
+  },
+  {
+   "headword": "Buchhiṛī chhōkarᵉ",
+   "pos": "",
+   "gloss": "131. A bad girl",
+   "uncertain": false
+  },
+  {
+   "headword": "Chaṅō",
+   "pos": "",
+   "gloss": "132. Good",
+   "uncertain": false
+  },
+  {
+   "headword": "(Hunᵃ-khā̃) chaṅō",
+   "pos": "",
+   "gloss": "133. Better",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 1977,
+ "output_tokens": 2320,
+ "cost_usd": 0.0203655
+}

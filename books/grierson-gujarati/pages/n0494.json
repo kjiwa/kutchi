@@ -1,0 +1,657 @@
+{
+ "leaf": 494,
+ "printed_page": "472",
+ "printed_pages": {
+  "sonnet": "472",
+  "helium": "472",
+  "flash": "472"
+ },
+ "entries": [
+  {
+   "status": "agreed",
+   "headword": "Tēō chhe",
+   "pos": "",
+   "gloss": "161. They are",
+   "variants": {
+    "sonnet": {
+     "headword": "Tēō chhe",
+     "pos": "",
+     "gloss": "161. They are",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Tēō chhe",
+     "pos": "",
+     "gloss": "161. They are",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Tēō chhe",
+     "pos": "",
+     "gloss": "161. They are",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Hũ hatō",
+   "pos": "",
+   "gloss": "162. I was",
+   "variants": {
+    "sonnet": {
+     "headword": "Hũ hatō",
+     "pos": "",
+     "gloss": "162. I was",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Hũ hatō",
+     "pos": "",
+     "gloss": "162. I was",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Hũ hatō",
+     "pos": "",
+     "gloss": "162. I was",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Tũ hatō",
+   "pos": "",
+   "gloss": "163. Thou wast",
+   "variants": {
+    "sonnet": {
+     "headword": "Tũ hatō",
+     "pos": "",
+     "gloss": "163. Thou wast",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Tũ hatō",
+     "pos": "",
+     "gloss": "163. Thou wast",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Tũ hatō",
+     "pos": "",
+     "gloss": "163. Thou wast",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Tē hatō",
+   "pos": "",
+   "gloss": "164. He was",
+   "variants": {
+    "sonnet": {
+     "headword": "Tē hatō",
+     "pos": "",
+     "gloss": "164. He was",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Tē hatō",
+     "pos": "",
+     "gloss": "164. He was",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Tē hatō",
+     "pos": "",
+     "gloss": "164. He was",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Amē hatā",
+   "pos": "",
+   "gloss": "165. We were",
+   "variants": {
+    "sonnet": {
+     "headword": "Amē hatā",
+     "pos": "",
+     "gloss": "165. We were",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Amē hatā",
+     "pos": "",
+     "gloss": "165. We were",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Amē hatā",
+     "pos": "",
+     "gloss": "165. We were",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Tamē hatā",
+   "pos": "",
+   "gloss": "166. You were",
+   "variants": {
+    "sonnet": {
+     "headword": "Tamē hatā",
+     "pos": "",
+     "gloss": "166. You were",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Tamē hatā",
+     "pos": "",
+     "gloss": "166. You were",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Tamē hatā",
+     "pos": "",
+     "gloss": "166. You were",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "Tēō hata",
+     "pos": "",
+     "gloss": "167. They were",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "Tēō hatā",
+     "pos": "",
+     "gloss": "167. They were",
+     "uncertain": true
+    },
+    "flash": {
+     "headword": "Tēō hatā",
+     "pos": "",
+     "gloss": "167. They were",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "Hô, thā",
+     "pos": "",
+     "gloss": "168. Be",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "Hō, thā",
+     "pos": "",
+     "gloss": "168. Be",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Hō, thā",
+     "pos": "",
+     "gloss": "168. Be",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "Hôwũ, thawũ",
+     "pos": "",
+     "gloss": "169. To be",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Hōwũ, thawũ",
+     "pos": "",
+     "gloss": "169. To be",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Hōwũ, thawũ",
+     "pos": "",
+     "gloss": "169. To be",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "Hôtō, thatō",
+     "pos": "",
+     "gloss": "170. Being",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Hōtō, thatō",
+     "pos": "",
+     "gloss": "170. Being",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Hōtō, thatō",
+     "pos": "",
+     "gloss": "170. Being",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "Hôīnē, thaīnē",
+     "pos": "",
+     "gloss": "171. Having been",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Hōīnē, thaīnē",
+     "pos": "",
+     "gloss": "171. Having been",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Hōīnē, thaīnē",
+     "pos": "",
+     "gloss": "171. Having been",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "Hũ hôũ",
+     "pos": "",
+     "gloss": "172. I may be",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Hũ hōũ",
+     "pos": "",
+     "gloss": "172. I may be",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Hũ hõũ",
+     "pos": "",
+     "gloss": "172. I may be",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "Hũ hôīś, haīś",
+     "pos": "",
+     "gloss": "173. I shall be",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Hũ hōīś, haīś",
+     "pos": "",
+     "gloss": "173. I shall be",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Hũ hōīś, haīś",
+     "pos": "",
+     "gloss": "173. I shall be",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Mār",
+   "pos": "",
+   "gloss": "175. Beat",
+   "variants": {
+    "sonnet": {
+     "headword": "Mār",
+     "pos": "",
+     "gloss": "175. Beat",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Mār",
+     "pos": "",
+     "gloss": "175. Beat",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Mār",
+     "pos": "",
+     "gloss": "175. Beat",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Mārᵃwũ",
+   "pos": "",
+   "gloss": "176. To beat",
+   "variants": {
+    "sonnet": {
+     "headword": "Mārᵃwũ",
+     "pos": "",
+     "gloss": "176. To beat",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Mārᵃwũ",
+     "pos": "",
+     "gloss": "176. To beat",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Mārªwũ",
+     "pos": "",
+     "gloss": "176. To beat",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Mārᵃtō",
+   "pos": "",
+   "gloss": "177. Beating",
+   "variants": {
+    "sonnet": {
+     "headword": "Mārᵃtō",
+     "pos": "",
+     "gloss": "177. Beating",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Mārᵃtō",
+     "pos": "",
+     "gloss": "177. Beating",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Mārᵃtō",
+     "pos": "",
+     "gloss": "177. Beating",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Mārīnē",
+   "pos": "",
+   "gloss": "178. Having beaten",
+   "variants": {
+    "sonnet": {
+     "headword": "Mārīnē",
+     "pos": "",
+     "gloss": "178. Having beaten",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Mārīnē",
+     "pos": "",
+     "gloss": "178. Having beaten",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Mārīnē",
+     "pos": "",
+     "gloss": "178. Having beaten",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Hũ mārũ",
+   "pos": "",
+   "gloss": "179. I beat",
+   "variants": {
+    "sonnet": {
+     "headword": "Hũ mārũ",
+     "pos": "",
+     "gloss": "179. I beat",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Hũ mārũ",
+     "pos": "",
+     "gloss": "179. I beat",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Hũ mārũ",
+     "pos": "",
+     "gloss": "179. I beat",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Tũ mārē",
+   "pos": "",
+   "gloss": "180. Thou beatest",
+   "variants": {
+    "sonnet": {
+     "headword": "Tũ mārē",
+     "pos": "",
+     "gloss": "180. Thou beatest",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Tũ mārē",
+     "pos": "",
+     "gloss": "180. Thou beatest",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Tũ mārē",
+     "pos": "",
+     "gloss": "180. Thou beatest",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Tē mārē",
+   "pos": "",
+   "gloss": "181. He beats",
+   "variants": {
+    "sonnet": {
+     "headword": "Tē mārē",
+     "pos": "",
+     "gloss": "181. He beats",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Tē mārē",
+     "pos": "",
+     "gloss": "181. He beats",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Tē mārē",
+     "pos": "",
+     "gloss": "181. He beats",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "Amē māriē",
+     "pos": "",
+     "gloss": "182. We beat",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Amē mārīē",
+     "pos": "",
+     "gloss": "182. We beat",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Amē māviē",
+     "pos": "",
+     "gloss": "182. We beat",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Tamē mārō",
+   "pos": "",
+   "gloss": "183. You beat",
+   "variants": {
+    "sonnet": {
+     "headword": "Tamē mārō",
+     "pos": "",
+     "gloss": "183. You beat",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Tamē mārō",
+     "pos": "",
+     "gloss": "183. You beat",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Tamē mārō",
+     "pos": "",
+     "gloss": "183. You beat",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Tēō mārē",
+   "pos": "",
+   "gloss": "184. They beat",
+   "variants": {
+    "sonnet": {
+     "headword": "Tēō mārē",
+     "pos": "",
+     "gloss": "184. They beat",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Tēō mārē",
+     "pos": "",
+     "gloss": "184. They beat",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Tēō mārē",
+     "pos": "",
+     "gloss": "184. They beat",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "Mē̃ māryō",
+     "pos": "",
+     "gloss": "185. I beat (Past Tense)",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Mẽ māryō",
+     "pos": "",
+     "gloss": "185. I beat (Past Tense)",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Mẽ māryō",
+     "pos": "",
+     "gloss": "185. I beat (Past Tense)",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "Tē̃ māryō",
+     "pos": "",
+     "gloss": "186. Thou beatest (Past Tense)",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Tẽ māryō",
+     "pos": "",
+     "gloss": "186. Thou beatest (Past Tense)",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Tẽ māryō",
+     "pos": "",
+     "gloss": "186. Thou beatest (Past Tense)",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Tēṇē māryō",
+   "pos": "",
+   "gloss": "187. He beat (Past Tense)",
+   "variants": {
+    "sonnet": {
+     "headword": "Tēṇē māryō",
+     "pos": "",
+     "gloss": "187. He beat (Past Tense)",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Tēṇē māryō",
+     "pos": "",
+     "gloss": "187. He beat (Past Tense)",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Tēnē māryō",
+     "pos": "",
+     "gloss": "187. He beat (Past Tense)",
+     "uncertain": false
+    }
+   }
+  }
+ ]
+}

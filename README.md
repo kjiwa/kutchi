@@ -14,6 +14,8 @@ English is machine-made. Nobody who reads Gujarati has checked it or the reading
   - `books/grierson/`: the Kachchhi column of the word list in George Abraham Grierson's *Linguistic Survey of India*,
     Volume VIII, Part I (1919), the right-hand pages of leaves 235 to 251, scaled down. Its words are in Latin letters
     and its meanings in English, so it has no `english.json`.
+  - `books/grierson-sindhi/` and `books/grierson-gujarati/`: the Standard Sindhi and Standard Gujarati columns
+    beside it. Each has a `columns.toml` in place of `about.toml`: the word list reads it, and the site does not.
   - `books/jobanputra/`: the word pairs of Narayanji Tulsidas Jobanputra's grammar, *Kachchhi Bhashani Lipi ane
     Vyakaran* (1922), leaves 27 to 35, with page images.
   - `books/ranchhodji/`: Parbhudas Ranchhodji's *Kachchhi Shabdavali* (1886), leaves 7 to 68, without page images.
@@ -94,7 +96,7 @@ definition has no English.
 ## Lexicon
 
 Entries of two books are one word where a spelling and a word of meaning agree, in English or in Gujarati. A word's
-support is the books that give it.
+support is the books that give it in Kutchi; a column beside a book adds what it says and no support.
 
 ```sh
 uv run python -m kosh.lexicon build out --published

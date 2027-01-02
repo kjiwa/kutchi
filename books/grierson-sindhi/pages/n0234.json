@@ -1,0 +1,657 @@
+{
+ "leaf": 234,
+ "printed_page": "214",
+ "printed_pages": {
+  "sonnet": "214",
+  "helium": "214",
+  "flash": "214"
+ },
+ "entries": [
+  {
+   "status": "agreed",
+   "headword": "Hekᵘ",
+   "pos": "",
+   "gloss": "1. One",
+   "variants": {
+    "sonnet": {
+     "headword": "Hekᵘ",
+     "pos": "",
+     "gloss": "1. One",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Hekᵘ",
+     "pos": "",
+     "gloss": "1. One",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Hekᵘ",
+     "pos": "",
+     "gloss": "1. One",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Bba",
+   "pos": "",
+   "gloss": "2. Two",
+   "variants": {
+    "sonnet": {
+     "headword": "Bba",
+     "pos": "",
+     "gloss": "2. Two",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Bba",
+     "pos": "",
+     "gloss": "2. Two",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Bba",
+     "pos": "",
+     "gloss": "2. Two",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Ṭē(ṭrē)",
+   "pos": "",
+   "gloss": "3. Three",
+   "variants": {
+    "sonnet": {
+     "headword": "Ṭē(ṭrē)",
+     "pos": "",
+     "gloss": "3. Three",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Ṭē (ṭrē)",
+     "pos": "",
+     "gloss": "3. Three",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Ṭē(trē)",
+     "pos": "",
+     "gloss": "3. Three",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Chārᵉ",
+   "pos": "",
+   "gloss": "4. Four",
+   "variants": {
+    "sonnet": {
+     "headword": "Chārᵉ",
+     "pos": "",
+     "gloss": "4. Four",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Chārᵉ",
+     "pos": "",
+     "gloss": "4. Four",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Chārᵉ",
+     "pos": "",
+     "gloss": "4. Four",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Panjᵃ",
+   "pos": "",
+   "gloss": "5. Five",
+   "variants": {
+    "sonnet": {
+     "headword": "Panjᵃ",
+     "pos": "",
+     "gloss": "5. Five",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Panjᵃ",
+     "pos": "",
+     "gloss": "5. Five",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Panja",
+     "pos": "",
+     "gloss": "5. Five",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Chha",
+   "pos": "",
+   "gloss": "6. Six",
+   "variants": {
+    "sonnet": {
+     "headword": "Chha",
+     "pos": "",
+     "gloss": "6. Six",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Chha",
+     "pos": "",
+     "gloss": "6. Six",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Chha",
+     "pos": "",
+     "gloss": "6. Six",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Satᵃ",
+   "pos": "",
+   "gloss": "7. Seven",
+   "variants": {
+    "sonnet": {
+     "headword": "Satᵃ",
+     "pos": "",
+     "gloss": "7. Seven",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Satᵃ",
+     "pos": "",
+     "gloss": "7. Seven",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Satᵃ",
+     "pos": "",
+     "gloss": "7. Seven",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Aṭhᵃ",
+   "pos": "",
+   "gloss": "8. Eight",
+   "variants": {
+    "sonnet": {
+     "headword": "Aṭhᵃ",
+     "pos": "",
+     "gloss": "8. Eight",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Aṭhᵃ",
+     "pos": "",
+     "gloss": "8. Eight",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Aṭhᵃ",
+     "pos": "",
+     "gloss": "8. Eight",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Nawᵃ",
+   "pos": "",
+   "gloss": "9. Nine",
+   "variants": {
+    "sonnet": {
+     "headword": "Nawᵃ",
+     "pos": "",
+     "gloss": "9. Nine",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Nawᵃ",
+     "pos": "",
+     "gloss": "9. Nine",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Nawᵃ",
+     "pos": "",
+     "gloss": "9. Nine",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Ḍḍahᵃ",
+   "pos": "",
+   "gloss": "10. Ten",
+   "variants": {
+    "sonnet": {
+     "headword": "Ḍḍahᵃ",
+     "pos": "",
+     "gloss": "10. Ten",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Ḍḍahᵃ",
+     "pos": "",
+     "gloss": "10. Ten",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Ḍḍahᵃ",
+     "pos": "",
+     "gloss": "10. Ten",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Vīhᵃ",
+   "pos": "",
+   "gloss": "11. Twenty",
+   "variants": {
+    "sonnet": {
+     "headword": "Vīhᵃ",
+     "pos": "",
+     "gloss": "11. Twenty",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Vihᵃ",
+     "pos": "",
+     "gloss": "11. Twenty",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Vīhᵃ",
+     "pos": "",
+     "gloss": "11. Twenty",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Panjāhᵃ",
+   "pos": "",
+   "gloss": "12. Fifty",
+   "variants": {
+    "sonnet": {
+     "headword": "Panjāhᵃ",
+     "pos": "",
+     "gloss": "12. Fifty",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Panjāhᵃ",
+     "pos": "",
+     "gloss": "12. Fifty",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Panjāhᵉ",
+     "pos": "",
+     "gloss": "12. Fifty",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Sau",
+   "pos": "",
+   "gloss": "13. Hundred",
+   "variants": {
+    "sonnet": {
+     "headword": "Sau",
+     "pos": "",
+     "gloss": "13. Hundred",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Sau",
+     "pos": "",
+     "gloss": "13. Hundred",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Sau",
+     "pos": "",
+     "gloss": "13. Hundred",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "disputed",
+   "variants": {
+    "sonnet": null,
+    "helium": null,
+    "flash": {
+     "headword": "Ãũ",
+     "pos": "",
+     "gloss": "14. I",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Āū̃",
+   "pos": "",
+   "gloss": "14. I",
+   "variants": {
+    "sonnet": {
+     "headword": "Āū̃",
+     "pos": "",
+     "gloss": "14. I",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "Āū̃",
+     "pos": "",
+     "gloss": "14. I",
+     "uncertain": false
+    },
+    "flash": null
+   }
+  },
+  {
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "Mũhᵉ̃-jō",
+     "pos": "",
+     "gloss": "15. Of me",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "Mū̃hẽ-jō",
+     "pos": "",
+     "gloss": "15. Of me",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Mũhᆅ-jō",
+     "pos": "",
+     "gloss": "15. Of me",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "Mũhᵉ̃-jō",
+     "pos": "",
+     "gloss": "16. Mine",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "Mū̃hẽ-jō",
+     "pos": "",
+     "gloss": "16. Mine",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Mũhᆅ-jō",
+     "pos": "",
+     "gloss": "16. Mine",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Asī̃",
+   "pos": "",
+   "gloss": "17. We",
+   "variants": {
+    "sonnet": {
+     "headword": "Asī̃",
+     "pos": "",
+     "gloss": "17. We",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Asī̃",
+     "pos": "",
+     "gloss": "17. We",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Asĩ",
+     "pos": "",
+     "gloss": "17. We",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Asā̃-jō",
+   "pos": "",
+   "gloss": "18. Of us",
+   "variants": {
+    "sonnet": {
+     "headword": "Asā̃-jō",
+     "pos": "",
+     "gloss": "18. Of us",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Asā̃-jō",
+     "pos": "",
+     "gloss": "18. Of us",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Asā̃-jō",
+     "pos": "",
+     "gloss": "18. Of us",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Asā̃-jō",
+   "pos": "",
+   "gloss": "19. Our",
+   "variants": {
+    "sonnet": {
+     "headword": "Asā̃-jō",
+     "pos": "",
+     "gloss": "19. Our",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Asā̃-jō",
+     "pos": "",
+     "gloss": "19. Our",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Asā̃-jō",
+     "pos": "",
+     "gloss": "19. Our",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Tū̃",
+   "pos": "",
+   "gloss": "20. Thou",
+   "variants": {
+    "sonnet": {
+     "headword": "Tū̃",
+     "pos": "",
+     "gloss": "20. Thou",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "Tū̃",
+     "pos": "",
+     "gloss": "20. Thou",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Tũ",
+     "pos": "",
+     "gloss": "20. Thou",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "Tũhᵉ̃-jō",
+     "pos": "",
+     "gloss": "21. Of thee",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "Tū̃hẽ-jō",
+     "pos": "",
+     "gloss": "21. Of thee",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Tᚙhᆅ-jō",
+     "pos": "",
+     "gloss": "21. Of thee",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "Tũhᵉ̃-jō",
+     "pos": "",
+     "gloss": "22. Thine",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "Tū̃hẽ-jō",
+     "pos": "",
+     "gloss": "22. Thine",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Tᚙhᆅ-jō",
+     "pos": "",
+     "gloss": "22. Thine",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Tavhī̃",
+   "pos": "",
+   "gloss": "23. You",
+   "variants": {
+    "sonnet": {
+     "headword": "Tavhī̃",
+     "pos": "",
+     "gloss": "23. You",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Tavhī̃",
+     "pos": "",
+     "gloss": "23. You",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Tavhĩ",
+     "pos": "",
+     "gloss": "23. You",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Tavhā̃-jō",
+   "pos": "",
+   "gloss": "24. Of you",
+   "variants": {
+    "sonnet": {
+     "headword": "Tavhā̃-jō",
+     "pos": "",
+     "gloss": "24. Of you",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Tavhā̃-jō",
+     "pos": "",
+     "gloss": "24. Of you",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Tavhā̃-jō",
+     "pos": "",
+     "gloss": "24. Of you",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Tavhā̃-jō",
+   "pos": "",
+   "gloss": "25. Your",
+   "variants": {
+    "sonnet": {
+     "headword": "Tavhā̃-jō",
+     "pos": "",
+     "gloss": "25. Your",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Tavhā̃-jō",
+     "pos": "",
+     "gloss": "25. Your",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Tavhā̃-jō",
+     "pos": "",
+     "gloss": "25. Your",
+     "uncertain": false
+    }
+   }
+  }
+ ]
+}

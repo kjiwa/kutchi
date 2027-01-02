@@ -1,0 +1,173 @@
+{
+ "leaf": 250,
+ "model": "openrouter:anthropic/claude-sonnet-5.6",
+ "reasoning": null,
+ "printed_page": "230",
+ "entries": [
+  {
+   "headword": "Tavhĩ viau",
+   "pos": "",
+   "gloss": "215. You went",
+   "uncertain": true
+  },
+  {
+   "headword": "Uhē viō",
+   "pos": "",
+   "gloss": "216. They went",
+   "uncertain": false
+  },
+  {
+   "headword": "Wañᵘ",
+   "pos": "",
+   "gloss": "217. Go",
+   "uncertain": false
+  },
+  {
+   "headword": "Vēndō, vēndaṛᵘ",
+   "pos": "",
+   "gloss": "218. Going",
+   "uncertain": false
+  },
+  {
+   "headword": "Viō, vialᵘ",
+   "pos": "",
+   "gloss": "219. Gone",
+   "uncertain": false
+  },
+  {
+   "headword": "Tũhᵉ̃-jō nālō chhā āhē ?",
+   "pos": "",
+   "gloss": "220. What is your name ?",
+   "uncertain": false
+  },
+  {
+   "headword": "Hiᵘ ghōṛō kētiriᵃ ‘umirᵉ-jō āhē ?",
+   "pos": "",
+   "gloss": "221. How old is this horse ?",
+   "uncertain": false
+  },
+  {
+   "headword": "Kashmīrᵘ hetā̃ kētirō parē āhē ?",
+   "pos": "",
+   "gloss": "222. How far is it from here to Kashmir ?",
+   "uncertain": false
+  },
+  {
+   "headword": "Tũhᵉ̃-jē piᵘ-jē gharᵃ-mē̃ kētirā puṭᵃ āhinᵉ ?",
+   "pos": "",
+   "gloss": "223. How many sons are there in your father's house ?",
+   "uncertain": false
+  },
+  {
+   "headword": "Ajjᵘ mũ pandhᵘ ghaṇō kayō āhē.",
+   "pos": "",
+   "gloss": "224. I have walked a long way to-day",
+   "uncertain": false
+  },
+  {
+   "headword": "Mũhᵉ̃-jē chāchē-jō puṭᵘ hunᵃ-jē bhēṇᵃ-sā̃ pariṇiō āhē.",
+   "pos": "",
+   "gloss": "225. The son of my uncle is married to his sister",
+   "uncertain": false
+  },
+  {
+   "headword": "Hunᵃ gharᵃ-mē̃ achhē ghōṛē-jī zīnᵃ āhē.",
+   "pos": "",
+   "gloss": "226. In the house is the saddle of the white horse",
+   "uncertain": false
+  },
+  {
+   "headword": "Zīnᵃ hunᵃ-jē puṭhiᵃ-tē rakhᵘ.",
+   "pos": "",
+   "gloss": "227. Put the saddle upon his back",
+   "uncertain": false
+  },
+  {
+   "headword": "Mũ hunᵃ-jē puṭᵃ-khē ghaṇā chābukᵃ haṇiā āhinᵉ.",
+   "pos": "",
+   "gloss": "228. I have beaten his son with many stripes",
+   "uncertain": false
+  },
+  {
+   "headword": "Hū mālᵃ-khē ṭakiriᵃ-jē chōṭiᵃ-tē piō chārē.",
+   "pos": "",
+   "gloss": "229. He is grazing cattle on the top of the hill",
+   "uncertain": false
+  },
+  {
+   "headword": "Hū hunᵃ waṇᵃ-hēṭhᵉ ghōṛē-tē chaṛhiō vēṭhō āhē.",
+   "pos": "",
+   "gloss": "230. He is sitting on a horse under that tree",
+   "uncertain": false
+  },
+  {
+   "headword": "Hunᵃ-jō bhāᵘ hunᵃ-jiᵃ bhēṇᵃ-khā̃ ḍighō āhē.",
+   "pos": "",
+   "gloss": "231. His brother is taller than his sister",
+   "uncertain": false
+  },
+  {
+   "headword": "Hunᵃ-jī qīmatᵃ adhāī rupayā āhē.",
+   "pos": "",
+   "gloss": "232. The price of that is two rupees and a half",
+   "uncertain": false
+  },
+  {
+   "headword": "Mũhᵉ̃-jō piᵘ hunᵃ nanḍhē gharᵃ-mē̃ rahē thō.",
+   "pos": "",
+   "gloss": "233. My father lives in that small house",
+   "uncertain": false
+  },
+  {
+   "headword": "Hiᵘ rupayō hunᵃ-khē ḍḍē",
+   "pos": "",
+   "gloss": "234. Give this rupee to him",
+   "uncertain": false
+  },
+  {
+   "headword": "Uhē rupayā hunᵃ-khā̃ waṭhᵘ.",
+   "pos": "",
+   "gloss": "235. Take those rupees from him",
+   "uncertain": false
+  },
+  {
+   "headword": "Hunᵃ-khē khūbᵉ mārᵃ ḍḍē. aᵉ̃ nōṛiunᵉ-sā̃ karē bbadhīsᵉ.",
+   "pos": "",
+   "gloss": "236. Beat him well and bind him with ropes",
+   "uncertain": true
+  },
+  {
+   "headword": "Khuhᵃ-mā̃ pāṇī chhikē kaḍhᵘ.",
+   "pos": "",
+   "gloss": "237. Draw water from the well",
+   "uncertain": false
+  },
+  {
+   "headword": "Mũhᵉ̃-jē aggiā̃ halᵘ",
+   "pos": "",
+   "gloss": "238. Walk before me",
+   "uncertain": false
+  },
+  {
+   "headword": "Kãhᵉ̃-jō chhōkarᵘ tũhᵉ̃-jē puṭhiā̃ achē thō ?",
+   "pos": "",
+   "gloss": "239. Whose boy comes behind you ?",
+   "uncertain": false
+  },
+  {
+   "headword": "Tō hū kãhᵉ̃-khā̃ ggidhō ?",
+   "pos": "",
+   "gloss": "240. From whom did you buy that ?",
+   "uncertain": false
+  },
+  {
+   "headword": "Ggōṭhᵃ-jē hekiṛē haṭāiᵃ-khā̃.",
+   "pos": "",
+   "gloss": "241. From a shopkeeper of the village",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 6052,
+ "output_tokens": 3272,
+ "cost_usd": 0.044824
+}

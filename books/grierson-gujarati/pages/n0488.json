@@ -1,0 +1,710 @@
+{
+ "leaf": 488,
+ "printed_page": "466",
+ "printed_pages": {
+  "sonnet": "466",
+  "helium": "466",
+  "flash": "466"
+ },
+ "entries": [
+  {
+   "status": "agreed",
+   "headword": "Āw",
+   "pos": "",
+   "gloss": "80. Come",
+   "variants": {
+    "sonnet": {
+     "headword": "Āw",
+     "pos": "",
+     "gloss": "80. Come",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Āw",
+     "pos": "",
+     "gloss": "80. Come",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Āw",
+     "pos": "",
+     "gloss": "80. Come",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Mār",
+   "pos": "",
+   "gloss": "81. Beat",
+   "variants": {
+    "sonnet": {
+     "headword": "Mār",
+     "pos": "",
+     "gloss": "81. Beat",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Mār",
+     "pos": "",
+     "gloss": "81. Beat",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Mār",
+     "pos": "",
+     "gloss": "81. Beat",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Ūbhō thā",
+   "pos": "",
+   "gloss": "82. Stand",
+   "variants": {
+    "sonnet": {
+     "headword": "Ūbhō thā",
+     "pos": "",
+     "gloss": "82. Stand",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Ūbhō thā",
+     "pos": "",
+     "gloss": "82. Stand",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Ūbhō thā",
+     "pos": "",
+     "gloss": "82. Stand",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Mar",
+   "pos": "",
+   "gloss": "83. Die",
+   "variants": {
+    "sonnet": {
+     "headword": "Mar",
+     "pos": "",
+     "gloss": "83. Die",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Mar",
+     "pos": "",
+     "gloss": "83. Die",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Mar",
+     "pos": "",
+     "gloss": "83. Die",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Āp",
+   "pos": "",
+   "gloss": "84. Give",
+   "variants": {
+    "sonnet": {
+     "headword": "Āp",
+     "pos": "",
+     "gloss": "84. Give",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Āp",
+     "pos": "",
+     "gloss": "84. Give",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Āp",
+     "pos": "",
+     "gloss": "84. Give",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Dōḍ",
+   "pos": "",
+   "gloss": "85. Run",
+   "variants": {
+    "sonnet": {
+     "headword": "Dōḍ",
+     "pos": "",
+     "gloss": "85. Run",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Dōḍ",
+     "pos": "",
+     "gloss": "85. Run",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Dōḍ",
+     "pos": "",
+     "gloss": "85. Run",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Upar",
+   "pos": "",
+   "gloss": "86. Up",
+   "variants": {
+    "sonnet": {
+     "headword": "Upar",
+     "pos": "",
+     "gloss": "86. Up",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Upar",
+     "pos": "",
+     "gloss": "86. Up",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Upar",
+     "pos": "",
+     "gloss": "86. Up",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Pāsē",
+   "pos": "",
+   "gloss": "87. Near",
+   "variants": {
+    "sonnet": {
+     "headword": "Pāsē",
+     "pos": "",
+     "gloss": "87. Near",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Pāsē",
+     "pos": "",
+     "gloss": "87. Near",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Pāsē",
+     "pos": "",
+     "gloss": "87. Near",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Nīchē",
+   "pos": "",
+   "gloss": "88. Down",
+   "variants": {
+    "sonnet": {
+     "headword": "Nīchē",
+     "pos": "",
+     "gloss": "88. Down",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Nīchē",
+     "pos": "",
+     "gloss": "88. Down",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Nīchē",
+     "pos": "",
+     "gloss": "88. Down",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Dūr, chhēṭē",
+   "pos": "",
+   "gloss": "89. Far",
+   "variants": {
+    "sonnet": {
+     "headword": "Dūr, chhēṭē",
+     "pos": "",
+     "gloss": "89. Far",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Dūr, chhēṭē",
+     "pos": "",
+     "gloss": "89. Far",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Dūr, chhēṭē",
+     "pos": "",
+     "gloss": "89. Far",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Āgaḷ",
+   "pos": "",
+   "gloss": "90. Before",
+   "variants": {
+    "sonnet": {
+     "headword": "Āgaḷ",
+     "pos": "",
+     "gloss": "90. Before",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Āgaḷ",
+     "pos": "",
+     "gloss": "90. Before",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Āgaḷ",
+     "pos": "",
+     "gloss": "90. Before",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Pāchhaḷ",
+   "pos": "",
+   "gloss": "91. Behind",
+   "variants": {
+    "sonnet": {
+     "headword": "Pāchhaḷ",
+     "pos": "",
+     "gloss": "91. Behind",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Pāchhaḷ",
+     "pos": "",
+     "gloss": "91. Behind",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Pāchhaḷ",
+     "pos": "",
+     "gloss": "91. Behind",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "Kôṇ",
+     "pos": "",
+     "gloss": "92. Who",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Kōṇ",
+     "pos": "",
+     "gloss": "92. Who",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Kōṇ",
+     "pos": "",
+     "gloss": "92. Who",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Śũ",
+   "pos": "",
+   "gloss": "93. What",
+   "variants": {
+    "sonnet": {
+     "headword": "Śũ",
+     "pos": "",
+     "gloss": "93. What",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Śũ",
+     "pos": "",
+     "gloss": "93. What",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Śũ",
+     "pos": "",
+     "gloss": "93. What",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Śā māṭē",
+   "pos": "",
+   "gloss": "94. Why",
+   "variants": {
+    "sonnet": {
+     "headword": "Śā māṭē",
+     "pos": "",
+     "gloss": "94. Why",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Śā māṭē",
+     "pos": "",
+     "gloss": "94. Why",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Śā māṭē",
+     "pos": "",
+     "gloss": "94. Why",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Anē",
+   "pos": "",
+   "gloss": "95. And",
+   "variants": {
+    "sonnet": {
+     "headword": "Anē",
+     "pos": "",
+     "gloss": "95. And",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "Anē",
+     "pos": "",
+     "gloss": "95. And",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Anē",
+     "pos": "",
+     "gloss": "95. And",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Paṇ",
+   "pos": "",
+   "gloss": "96. But",
+   "variants": {
+    "sonnet": {
+     "headword": "Paṇ",
+     "pos": "",
+     "gloss": "96. But",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Paṇ",
+     "pos": "",
+     "gloss": "96. But",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Paṇ",
+     "pos": "",
+     "gloss": "96. But",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Jō",
+   "pos": "",
+   "gloss": "97. If",
+   "variants": {
+    "sonnet": {
+     "headword": "Jō",
+     "pos": "",
+     "gloss": "97. If",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Jō",
+     "pos": "",
+     "gloss": "97. If",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Jō",
+     "pos": "",
+     "gloss": "97. If",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Hā",
+   "pos": "",
+   "gloss": "98. Yes",
+   "variants": {
+    "sonnet": {
+     "headword": "Hā",
+     "pos": "",
+     "gloss": "98. Yes",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Hā",
+     "pos": "",
+     "gloss": "98. Yes",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Hā",
+     "pos": "",
+     "gloss": "98. Yes",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Nā",
+   "pos": "",
+   "gloss": "99. No",
+   "variants": {
+    "sonnet": {
+     "headword": "Nā",
+     "pos": "",
+     "gloss": "99. No",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Nā",
+     "pos": "",
+     "gloss": "99. No",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Nā",
+     "pos": "",
+     "gloss": "99. No",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Arē",
+   "pos": "",
+   "gloss": "100. Alas",
+   "variants": {
+    "sonnet": {
+     "headword": "Arē",
+     "pos": "",
+     "gloss": "100. Alas",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Arē",
+     "pos": "",
+     "gloss": "100. Alas",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Arē",
+     "pos": "",
+     "gloss": "100. Alas",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Bāp",
+   "pos": "",
+   "gloss": "101. A father",
+   "variants": {
+    "sonnet": {
+     "headword": "Bāp",
+     "pos": "",
+     "gloss": "101. A father",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Bāp",
+     "pos": "",
+     "gloss": "101. A father",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Bāp",
+     "pos": "",
+     "gloss": "101. A father",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Bāpnō",
+   "pos": "",
+   "gloss": "102. Of a father",
+   "variants": {
+    "sonnet": {
+     "headword": "Bāpnō",
+     "pos": "",
+     "gloss": "102. Of a father",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Bāpnō",
+     "pos": "",
+     "gloss": "102. Of a father",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Bāpnō",
+     "pos": "",
+     "gloss": "102. Of a father",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Bāpnē",
+   "pos": "",
+   "gloss": "103. To a father",
+   "variants": {
+    "sonnet": {
+     "headword": "Bāpnē",
+     "pos": "",
+     "gloss": "103. To a father",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Bāpnē",
+     "pos": "",
+     "gloss": "103. To a father",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Bāpnē",
+     "pos": "",
+     "gloss": "103. To a father",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Bāp-thī",
+   "pos": "",
+   "gloss": "104. From a father",
+   "variants": {
+    "sonnet": {
+     "headword": "Bāp-thī",
+     "pos": "",
+     "gloss": "104. From a father",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Bāp-thī",
+     "pos": "",
+     "gloss": "104. From a father",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Bāp-thī",
+     "pos": "",
+     "gloss": "104. From a father",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Be bāp",
+   "pos": "",
+   "gloss": "105. Two fathers",
+   "variants": {
+    "sonnet": {
+     "headword": "Be bāp",
+     "pos": "",
+     "gloss": "105. Two fathers",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Be bāp",
+     "pos": "",
+     "gloss": "105. Two fathers",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Bē bāp",
+     "pos": "",
+     "gloss": "105. Two fathers",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Bāp(ō)",
+   "pos": "",
+   "gloss": "106. Fathers",
+   "variants": {
+    "sonnet": {
+     "headword": "Bāp(ō)",
+     "pos": "",
+     "gloss": "106. Fathers",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Bāp(ō)",
+     "pos": "",
+     "gloss": "106. Fathers",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Bāp(ō)",
+     "pos": "",
+     "gloss": "106. Fathers",
+     "uncertain": false
+    }
+   }
+  }
+ ]
+}

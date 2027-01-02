@@ -16,11 +16,11 @@ from itertools import combinations
 from pathlib import Path
 
 from kosh import wordtypes
-from kosh.books import BOOKS, ROOT
+from kosh.books import BOOKS, COLUMNS, ROOT
 from kosh.english import meanings
 from kosh.entries import entries
 from kosh.latin import GUJARATI, headword_spelling
-from kosh.match import GUJARATI_WORD, apart, gloss_words, headwords, key, meaning_words
+from kosh.match import GUJARATI_WORD, apart, gloss_words, headwords, key, kutchi, meaning_words, numbered
 
 # The word ids and the rulings kept by hand. Rulings that name a book that may not be published are kept with it.
 LEXICON = ROOT / "lexicon"
@@ -35,9 +35,11 @@ Claim = namedtuple("Claim", "book entry status pos forms keys senses")
 Word = namedtuple("Word", "id claims")
 
 # Punctuation, and the words for "or" and "that is", between the forms of a headword.
-BETWEEN_FORMS = re.compile(r"[:,;]|(?<!\S)(?:અથવા|યાને)(?!\S)")
+BETWEEN_FORMS = re.compile(r"[:,;]|(?<!\S)(?:or|અથવા|યાને)(?!\S)")
 ASIDES = re.compile(r"\([^()]*\)|\[[^\[\]]*\]")
 BETWEEN_MEANINGS = re.compile("[,;.]")
+# A headword of more forms than this lists different words, as the numbers from one to ten, and is joined to none.
+MOST_FORMS = 5
 
 
 def ref(claim):
@@ -93,11 +95,39 @@ def claims(books):
     return found
 
 
+def column_claims(columns, all_claims):
+    """A claim for each cell of the columns beside Grierson's Kutchi one, paired by number with the claim of the row it
+    faces. Kutchi carries no numbers and faces Sindhi, so the Sindhi column numbers it."""
+    beside = [column for column in columns if column.of == "grierson"]
+    sindhi = next((column for column in beside if column.language == "sd"), None)
+    if not sindhi:
+        return [], []
+    rows = {number: cell.entry for number, cell in kutchi(numbered(sindhi.directory)).items()}
+    number_of = {ref(each): number for number, each in enumerate(all_claims)}
+    found, pairs = [], []
+    for column in beside:
+        for number, cell in sorted(numbered(column.directory).items()):
+            parent = number_of.get((column.of, rows.get(number)))
+            if parent is None:
+                continue
+            forms = tuple(Form(column.language, script(each), each, "printed") for each in forms_of(ASIDES.sub("", cell.text)))
+            pairs.append((parent, len(all_claims) + len(found)))
+            found.append(Claim(column.key, number, cell.status, "", forms, frozenset(), frozenset()))
+    return found, pairs
+
+
+def support(all_claims):
+    """The books that give a word in Kutchi."""
+    return {each.book for each in all_claims if each.keys}
+
+
 def links(all_claims):
     """Pairs of claims from two books with a spelling and a word of meaning in common. Entries of one book are homonyms
     until a ruling or another book's entry says otherwise."""
     spelled = defaultdict(list)
     for number, each in enumerate(all_claims):
+        if sum(form.language == "kfr" for form in each.forms) > MOST_FORMS:
+            continue
         for found in each.keys:
             spelled[found].append(number)
     pairs = set()
@@ -137,7 +167,7 @@ def words(all_claims, pairs, rulings=()):
 
 def bridged(group):
     """Whether a word holds two entries of one book, which another book's entry has joined."""
-    return len({each.book for each in group}) < len(group)
+    return len(support(group)) < sum(bool(each.keys) for each in group)
 
 
 def identified(groups, recorded, published):
@@ -196,15 +226,20 @@ def unheld(rulings, all_claims):
     return sorted({entry for first, second, _ in rulings for entry in (first, second)} - held)
 
 
-def lexicon(books, published_only=False):
-    """The books the word list is read from, its words, and the joins refused."""
+def lexicon(books, published_only=False, columns=COLUMNS):
+    """The sources the word list is read from, its words, and the joins refused."""
     chosen = [book for book in books if book.publish] if published_only else list(books)
+    keys = {book.key for book in chosen}
+    beside = [column for column in columns if column.of in keys and (column.publish or not published_only)]
     rulings = read_rulings([LEXICON] if published_only else [LEXICON, PRIVATE_LEXICON])
     found = claims(chosen)
+    faced, facing = column_claims(beside, found)
+    pairs = links(found) + facing
+    found += faced
     if missing := unheld(rulings, found):
         raise SystemExit(f"rulings name entries that no book has: {missing}")
-    groups, refused = words(found, links(found), rulings)
-    return chosen, identified(groups, recorded_ids(), {book.key for book in books if book.publish}), refused
+    groups, refused = words(found, pairs, rulings)
+    return chosen + beside, identified(groups, recorded_ids(), {book.key for book in books if book.publish}), refused
 
 
 def closeness(word, language):
@@ -331,8 +366,8 @@ def main():
         return
     write(found, books, args.out)
     report_joins(found, refused)
-    shared = sum(len({each.book for each in word.claims}) > 1 for word in found)
-    print(f"{len(found)} words from {len(books)} books; {shared} in two or more")
+    shared = sum(len(support(word.claims)) > 1 for word in found)
+    print(f"{len(found)} words from {len(books)} sources; {shared} in two or more books")
 
 
 if __name__ == "__main__":

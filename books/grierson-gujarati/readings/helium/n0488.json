@@ -1,0 +1,173 @@
+{
+ "leaf": 488,
+ "model": "openrouter:google/gemini-helium",
+ "reasoning": "low",
+ "printed_page": "466",
+ "entries": [
+  {
+   "headword": "Āw",
+   "pos": "",
+   "gloss": "80. Come",
+   "uncertain": false
+  },
+  {
+   "headword": "Mār",
+   "pos": "",
+   "gloss": "81. Beat",
+   "uncertain": false
+  },
+  {
+   "headword": "Ūbhō thā",
+   "pos": "",
+   "gloss": "82. Stand",
+   "uncertain": false
+  },
+  {
+   "headword": "Mar",
+   "pos": "",
+   "gloss": "83. Die",
+   "uncertain": false
+  },
+  {
+   "headword": "Āp",
+   "pos": "",
+   "gloss": "84. Give",
+   "uncertain": false
+  },
+  {
+   "headword": "Dōḍ",
+   "pos": "",
+   "gloss": "85. Run",
+   "uncertain": false
+  },
+  {
+   "headword": "Upar",
+   "pos": "",
+   "gloss": "86. Up",
+   "uncertain": false
+  },
+  {
+   "headword": "Pāsē",
+   "pos": "",
+   "gloss": "87. Near",
+   "uncertain": false
+  },
+  {
+   "headword": "Nīchē",
+   "pos": "",
+   "gloss": "88. Down",
+   "uncertain": false
+  },
+  {
+   "headword": "Dūr, chhēṭē",
+   "pos": "",
+   "gloss": "89. Far",
+   "uncertain": false
+  },
+  {
+   "headword": "Āgaḷ",
+   "pos": "",
+   "gloss": "90. Before",
+   "uncertain": false
+  },
+  {
+   "headword": "Pāchhaḷ",
+   "pos": "",
+   "gloss": "91. Behind",
+   "uncertain": false
+  },
+  {
+   "headword": "Kōṇ",
+   "pos": "",
+   "gloss": "92. Who",
+   "uncertain": false
+  },
+  {
+   "headword": "Śũ",
+   "pos": "",
+   "gloss": "93. What",
+   "uncertain": false
+  },
+  {
+   "headword": "Śā māṭē",
+   "pos": "",
+   "gloss": "94. Why",
+   "uncertain": false
+  },
+  {
+   "headword": "Anē",
+   "pos": "",
+   "gloss": "95. And",
+   "uncertain": false
+  },
+  {
+   "headword": "Paṇ",
+   "pos": "",
+   "gloss": "96. But",
+   "uncertain": false
+  },
+  {
+   "headword": "Jō",
+   "pos": "",
+   "gloss": "97. If",
+   "uncertain": false
+  },
+  {
+   "headword": "Hā",
+   "pos": "",
+   "gloss": "98. Yes",
+   "uncertain": false
+  },
+  {
+   "headword": "Nā",
+   "pos": "",
+   "gloss": "99. No",
+   "uncertain": false
+  },
+  {
+   "headword": "Arē",
+   "pos": "",
+   "gloss": "100. Alas",
+   "uncertain": false
+  },
+  {
+   "headword": "Bāp",
+   "pos": "",
+   "gloss": "101. A father",
+   "uncertain": false
+  },
+  {
+   "headword": "Bāpnō",
+   "pos": "",
+   "gloss": "102. Of a father",
+   "uncertain": false
+  },
+  {
+   "headword": "Bāpnē",
+   "pos": "",
+   "gloss": "103. To a father",
+   "uncertain": false
+  },
+  {
+   "headword": "Bāp-thī",
+   "pos": "",
+   "gloss": "104. From a father",
+   "uncertain": false
+  },
+  {
+   "headword": "Be bāp",
+   "pos": "",
+   "gloss": "105. Two fathers",
+   "uncertain": false
+  },
+  {
+   "headword": "Bāp(ō)",
+   "pos": "",
+   "gloss": "106. Fathers",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 1977,
+ "output_tokens": 1499,
+ "cost_usd": 0.014208
+}

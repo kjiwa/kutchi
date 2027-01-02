@@ -1,0 +1,173 @@
+{
+ "leaf": 484,
+ "model": "openrouter:anthropic/claude-sonnet-5.6",
+ "reasoning": null,
+ "printed_page": "462",
+ "entries": [
+  {
+   "headword": "Tē",
+   "pos": "",
+   "gloss": "26. He",
+   "uncertain": false
+  },
+  {
+   "headword": "Tēnō",
+   "pos": "",
+   "gloss": "27. Of him",
+   "uncertain": false
+  },
+  {
+   "headword": "Tēnō",
+   "pos": "",
+   "gloss": "28. His",
+   "uncertain": false
+  },
+  {
+   "headword": "Tēō",
+   "pos": "",
+   "gloss": "29. They",
+   "uncertain": false
+  },
+  {
+   "headword": "Tēōnō, temnō",
+   "pos": "",
+   "gloss": "30. Of them",
+   "uncertain": false
+  },
+  {
+   "headword": "Tēōnō, temnō",
+   "pos": "",
+   "gloss": "31. Their",
+   "uncertain": false
+  },
+  {
+   "headword": "Hāth",
+   "pos": "",
+   "gloss": "32. Hand",
+   "uncertain": false
+  },
+  {
+   "headword": "Pag",
+   "pos": "",
+   "gloss": "33. Foot",
+   "uncertain": false
+  },
+  {
+   "headword": "Nāk",
+   "pos": "",
+   "gloss": "34. Nose",
+   "uncertain": false
+  },
+  {
+   "headword": "Ā̃kh",
+   "pos": "",
+   "gloss": "35. Eye",
+   "uncertain": false
+  },
+  {
+   "headword": "Mō̃",
+   "pos": "",
+   "gloss": "36. Mouth",
+   "uncertain": false
+  },
+  {
+   "headword": "Dā̃t",
+   "pos": "",
+   "gloss": "37. Tooth",
+   "uncertain": false
+  },
+  {
+   "headword": "Kān",
+   "pos": "",
+   "gloss": "38. Ear",
+   "uncertain": false
+  },
+  {
+   "headword": "Wāḷ",
+   "pos": "",
+   "gloss": "39. Hair",
+   "uncertain": false
+  },
+  {
+   "headword": "Māthũ",
+   "pos": "",
+   "gloss": "40. Head",
+   "uncertain": false
+  },
+  {
+   "headword": "Jībh",
+   "pos": "",
+   "gloss": "41. Tongue",
+   "uncertain": false
+  },
+  {
+   "headword": "Pēṭ",
+   "pos": "",
+   "gloss": "42. Belly",
+   "uncertain": false
+  },
+  {
+   "headword": "Wā̃sō",
+   "pos": "",
+   "gloss": "43. Back",
+   "uncertain": false
+  },
+  {
+   "headword": "Lōḍhũ",
+   "pos": "",
+   "gloss": "44. Iron",
+   "uncertain": false
+  },
+  {
+   "headword": "Sōnũ",
+   "pos": "",
+   "gloss": "45. Gold",
+   "uncertain": false
+  },
+  {
+   "headword": "Rūpũ",
+   "pos": "",
+   "gloss": "46. Silver",
+   "uncertain": false
+  },
+  {
+   "headword": "Bāp",
+   "pos": "",
+   "gloss": "47. Father",
+   "uncertain": false
+  },
+  {
+   "headword": "Mā",
+   "pos": "",
+   "gloss": "48. Mother",
+   "uncertain": false
+  },
+  {
+   "headword": "Bhāī",
+   "pos": "",
+   "gloss": "49. Brother",
+   "uncertain": false
+  },
+  {
+   "headword": "Ben, bahen",
+   "pos": "",
+   "gloss": "50. Sister",
+   "uncertain": false
+  },
+  {
+   "headword": "Māṇas, bhāyᵃḍō",
+   "pos": "",
+   "gloss": "51. Man",
+   "uncertain": false
+  },
+  {
+   "headword": "Bāyᵃḍī",
+   "pos": "",
+   "gloss": "52. Woman",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 6004,
+ "output_tokens": 1204,
+ "cost_usd": 0.024048
+}

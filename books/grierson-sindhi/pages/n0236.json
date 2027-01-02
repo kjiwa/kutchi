@@ -1,0 +1,713 @@
+{
+ "leaf": 236,
+ "printed_page": "216",
+ "printed_pages": {
+  "sonnet": "216",
+  "helium": "216",
+  "flash": "216"
+ },
+ "entries": [
+  {
+   "status": "agreed",
+   "headword": "Hū, uhō",
+   "pos": "",
+   "gloss": "26. He",
+   "variants": {
+    "sonnet": {
+     "headword": "Hū, uhō",
+     "pos": "",
+     "gloss": "26. He",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Hū, uhō",
+     "pos": "",
+     "gloss": "26. He",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Hū, uhō",
+     "pos": "",
+     "gloss": "26. He",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Hunᵃ-jō, unhē-jō",
+   "pos": "",
+   "gloss": "27. Of him",
+   "variants": {
+    "sonnet": {
+     "headword": "Hunᵃ-jō, unhē-jō",
+     "pos": "",
+     "gloss": "27. Of him",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Hunᵃ-jō, unhē-jō",
+     "pos": "",
+     "gloss": "27. Of him",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Hunᵃ-jō, unhē-jō",
+     "pos": "",
+     "gloss": "27. Of him",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Hunᵃ-jō, unhē-jō",
+   "pos": "",
+   "gloss": "28. His",
+   "variants": {
+    "sonnet": {
+     "headword": "Hunᵃ-jō, unhē-jō",
+     "pos": "",
+     "gloss": "28. His",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Hunᵃ-jō, unhē-jō",
+     "pos": "",
+     "gloss": "28. His",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Hunᵃ-jō, unhē-jō",
+     "pos": "",
+     "gloss": "28. His",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Hū, uhē",
+   "pos": "",
+   "gloss": "29. They",
+   "variants": {
+    "sonnet": {
+     "headword": "Hū, uhē",
+     "pos": "",
+     "gloss": "29. They",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Hū, uhē",
+     "pos": "",
+     "gloss": "29. They",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Hū, uhē",
+     "pos": "",
+     "gloss": "29. They",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Hunᵉ-jō, unhanᵉ-jō",
+   "pos": "",
+   "gloss": "30. Of them",
+   "variants": {
+    "sonnet": {
+     "headword": "Hunᵉ-jō, unhanᵉ-jō",
+     "pos": "",
+     "gloss": "30. Of them",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Hunᵉ-jō, unhanᵉ-jō",
+     "pos": "",
+     "gloss": "30. Of them",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Hunᵉ-jō, unhanᵉ-jō",
+     "pos": "",
+     "gloss": "30. Of them",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Hunᵉ-jō, unhanᵉ-jō",
+   "pos": "",
+   "gloss": "31. Their",
+   "variants": {
+    "sonnet": {
+     "headword": "Hunᵉ-jō, unhanᵉ-jō",
+     "pos": "",
+     "gloss": "31. Their",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Hunᵉ-jō, unhanᵉ-jō",
+     "pos": "",
+     "gloss": "31. Their",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Hunᵉ-jō, unhanᵉ-jō",
+     "pos": "",
+     "gloss": "31. Their",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Hathᵘ",
+   "pos": "",
+   "gloss": "32. Hand",
+   "variants": {
+    "sonnet": {
+     "headword": "Hathᵘ",
+     "pos": "",
+     "gloss": "32. Hand",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Hathᵘ",
+     "pos": "",
+     "gloss": "32. Hand",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Hathᵘ",
+     "pos": "",
+     "gloss": "32. Hand",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Pērᵘ",
+   "pos": "",
+   "gloss": "33. Foot",
+   "variants": {
+    "sonnet": {
+     "headword": "Pērᵘ",
+     "pos": "",
+     "gloss": "33. Foot",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Pērᵘ",
+     "pos": "",
+     "gloss": "33. Foot",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Pērᵘ",
+     "pos": "",
+     "gloss": "33. Foot",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Nakᵘ",
+   "pos": "",
+   "gloss": "34. Nose",
+   "variants": {
+    "sonnet": {
+     "headword": "Nakᵘ",
+     "pos": "",
+     "gloss": "34. Nose",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Nakᵘ",
+     "pos": "",
+     "gloss": "34. Nose",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Nakᵘ",
+     "pos": "",
+     "gloss": "34. Nose",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Akhᵉ",
+   "pos": "",
+   "gloss": "35. Eye",
+   "variants": {
+    "sonnet": {
+     "headword": "Akhᵉ",
+     "pos": "",
+     "gloss": "35. Eye",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Akhᵉ",
+     "pos": "",
+     "gloss": "35. Eye",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Akhⁱ",
+     "pos": "",
+     "gloss": "35. Eye",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Wātᵘ",
+   "pos": "",
+   "gloss": "36. Mouth",
+   "variants": {
+    "sonnet": {
+     "headword": "Wātᵘ",
+     "pos": "",
+     "gloss": "36. Mouth",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Wātᵘ",
+     "pos": "",
+     "gloss": "36. Mouth",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Wātᵘ",
+     "pos": "",
+     "gloss": "36. Mouth",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Ḍḍandᵘ",
+   "pos": "",
+   "gloss": "37. Tooth",
+   "variants": {
+    "sonnet": {
+     "headword": "Ḍḍandᵘ",
+     "pos": "",
+     "gloss": "37. Tooth",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Ḍḍandᵘ",
+     "pos": "",
+     "gloss": "37. Tooth",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Ḍandᵘ",
+     "pos": "",
+     "gloss": "37. Tooth",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Kanᵘ",
+   "pos": "",
+   "gloss": "38. Ear",
+   "variants": {
+    "sonnet": {
+     "headword": "Kanᵘ",
+     "pos": "",
+     "gloss": "38. Ear",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Kanᵘ",
+     "pos": "",
+     "gloss": "38. Ear",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Kanᵘ",
+     "pos": "",
+     "gloss": "38. Ear",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Wārᵘ",
+   "pos": "",
+   "gloss": "39. Hair",
+   "variants": {
+    "sonnet": {
+     "headword": "Wārᵘ",
+     "pos": "",
+     "gloss": "39. Hair",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Wārᵘ",
+     "pos": "",
+     "gloss": "39. Hair",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Wārᵘ",
+     "pos": "",
+     "gloss": "39. Hair",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Mathᵃ",
+   "pos": "",
+   "gloss": "40. Head",
+   "variants": {
+    "sonnet": {
+     "headword": "Mathᵃ",
+     "pos": "",
+     "gloss": "40. Head",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Mathᵃ",
+     "pos": "",
+     "gloss": "40. Head",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Mathō",
+     "pos": "",
+     "gloss": "40. Head",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Jjibhᵃ",
+   "pos": "",
+   "gloss": "41. Tongue",
+   "variants": {
+    "sonnet": {
+     "headword": "Jjibhᵃ",
+     "pos": "",
+     "gloss": "41. Tongue",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Jjibhᵃ",
+     "pos": "",
+     "gloss": "41. Tongue",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Jjibhᵃ",
+     "pos": "",
+     "gloss": "41. Tongue",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Pēṭᵘ",
+   "pos": "",
+   "gloss": "42. Belly",
+   "variants": {
+    "sonnet": {
+     "headword": "Pēṭᵘ",
+     "pos": "",
+     "gloss": "42. Belly",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Pēṭᵘ",
+     "pos": "",
+     "gloss": "42. Belly",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Pēṭᵘ",
+     "pos": "",
+     "gloss": "42. Belly",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Puṭhᵉ, puṭhī",
+   "pos": "",
+   "gloss": "43. Back",
+   "variants": {
+    "sonnet": {
+     "headword": "Puṭhᵉ, puṭhī",
+     "pos": "",
+     "gloss": "43. Back",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Puṭhᵉ, puṭhī",
+     "pos": "",
+     "gloss": "43. Back",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Puṭhᵉ, puṭhī",
+     "pos": "",
+     "gloss": "43. Back",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Lōhᵘ",
+   "pos": "",
+   "gloss": "44. Iron",
+   "variants": {
+    "sonnet": {
+     "headword": "Lōhᵘ",
+     "pos": "",
+     "gloss": "44. Iron",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Lōhᵘ",
+     "pos": "",
+     "gloss": "44. Iron",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Lōhᵘ",
+     "pos": "",
+     "gloss": "44. Iron",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Sōnᵘ",
+   "pos": "",
+   "gloss": "45. Gold",
+   "variants": {
+    "sonnet": {
+     "headword": "Sōnᵘ",
+     "pos": "",
+     "gloss": "45. Gold",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Sōnᵘ",
+     "pos": "",
+     "gloss": "45. Gold",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Sōnᵘ",
+     "pos": "",
+     "gloss": "45. Gold",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Rupō",
+   "pos": "",
+   "gloss": "46. Silver",
+   "variants": {
+    "sonnet": {
+     "headword": "Rupō",
+     "pos": "",
+     "gloss": "46. Silver",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Rupō",
+     "pos": "",
+     "gloss": "46. Silver",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Rupō",
+     "pos": "",
+     "gloss": "46. Silver",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Piᵘ",
+   "pos": "",
+   "gloss": "47. Father",
+   "variants": {
+    "sonnet": {
+     "headword": "Piᵘ",
+     "pos": "",
+     "gloss": "47. Father",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Piᵘ",
+     "pos": "",
+     "gloss": "47. Father",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Pīᵘ",
+     "pos": "",
+     "gloss": "47. Father",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Māᵘ",
+   "pos": "",
+   "gloss": "48. Mother",
+   "variants": {
+    "sonnet": {
+     "headword": "Māᵘ",
+     "pos": "",
+     "gloss": "48. Mother",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Māᵘ",
+     "pos": "",
+     "gloss": "48. Mother",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Māᵘ",
+     "pos": "",
+     "gloss": "48. Mother",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Bhāᵘ",
+   "pos": "",
+   "gloss": "49. Brother",
+   "variants": {
+    "sonnet": {
+     "headword": "Bhāᵘ",
+     "pos": "",
+     "gloss": "49. Brother",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Bhāᵘ",
+     "pos": "",
+     "gloss": "49. Brother",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Bhāᵘ",
+     "pos": "",
+     "gloss": "49. Brother",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Bhēṇᵃ",
+   "pos": "",
+   "gloss": "50. Sister",
+   "variants": {
+    "sonnet": {
+     "headword": "Bhēṇᵃ",
+     "pos": "",
+     "gloss": "50. Sister",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Bhēṇᵃ",
+     "pos": "",
+     "gloss": "50. Sister",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Bhēṇᵃ",
+     "pos": "",
+     "gloss": "50. Sister",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Mardᵘ",
+   "pos": "",
+   "gloss": "51. Man",
+   "variants": {
+    "sonnet": {
+     "headword": "Mardᵘ",
+     "pos": "",
+     "gloss": "51. Man",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Mardᵘ",
+     "pos": "",
+     "gloss": "51. Man",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Mardᵘ",
+     "pos": "",
+     "gloss": "51. Man",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Zālᵃ",
+   "pos": "",
+   "gloss": "52. Woman",
+   "variants": {
+    "sonnet": {
+     "headword": "Zālᵃ",
+     "pos": "",
+     "gloss": "52. Woman",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Zālᵃ",
+     "pos": "",
+     "gloss": "52. Woman",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Zālᵃ",
+     "pos": "",
+     "gloss": "52. Woman",
+     "uncertain": false
+    }
+   }
+  }
+ ]
+}

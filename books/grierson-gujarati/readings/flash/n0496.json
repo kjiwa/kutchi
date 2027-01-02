@@ -1,0 +1,167 @@
+{
+ "leaf": 496,
+ "model": "openrouter:google/gemini-3.8-flash",
+ "reasoning": "low",
+ "printed_page": "474",
+ "entries": [
+  {
+   "headword": "Amē māryō",
+   "pos": "",
+   "gloss": "188. We beat (Past Tense)",
+   "uncertain": false
+  },
+  {
+   "headword": "Tamē māryō",
+   "pos": "",
+   "gloss": "189. You beat (Past Tense)",
+   "uncertain": false
+  },
+  {
+   "headword": "Tēōē māryō",
+   "pos": "",
+   "gloss": "190. They beat (Past Tense)",
+   "uncertain": false
+  },
+  {
+   "headword": "Hũ mārũ-chhũ",
+   "pos": "",
+   "gloss": "191. I am beating",
+   "uncertain": false
+  },
+  {
+   "headword": "Hũ mārᵃtō-hatō",
+   "pos": "",
+   "gloss": "192. I was beating",
+   "uncertain": false
+  },
+  {
+   "headword": "Mē̃ māryō-hatō",
+   "pos": "",
+   "gloss": "193. I had beaten",
+   "uncertain": false
+  },
+  {
+   "headword": "Hũ mārũ",
+   "pos": "",
+   "gloss": "194. I may beat",
+   "uncertain": false
+  },
+  {
+   "headword": "Hũ māriś",
+   "pos": "",
+   "gloss": "195. I shall beat",
+   "uncertain": false
+  },
+  {
+   "headword": "Tũ mārᵃśē",
+   "pos": "",
+   "gloss": "196. Thou wilt beat",
+   "uncertain": false
+  },
+  {
+   "headword": "Tē mārᵃśē",
+   "pos": "",
+   "gloss": "197. He will beat",
+   "uncertain": false
+  },
+  {
+   "headword": "Amē māriśũ",
+   "pos": "",
+   "gloss": "198. We shall beat",
+   "uncertain": false
+  },
+  {
+   "headword": "Tamē mārᵃśō",
+   "pos": "",
+   "gloss": "199. You will beat",
+   "uncertain": false
+  },
+  {
+   "headword": "Tēō mārᵃśē",
+   "pos": "",
+   "gloss": "200. They will beat",
+   "uncertain": false
+  },
+  {
+   "headword": "Hũ marāũ, manē mārᵃwāmā̃ āvyō-chhe",
+   "pos": "",
+   "gloss": "202. I am beaten",
+   "uncertain": false
+  },
+  {
+   "headword": "Hũ marāyō, manē mārᵃwāmā̃ āvyō-hatō",
+   "pos": "",
+   "gloss": "203. I was beaten",
+   "uncertain": false
+  },
+  {
+   "headword": "Hũ marāiś, manē mārᵃwāmā̃ āwᵃśē",
+   "pos": "",
+   "gloss": "204. I shall be beaten",
+   "uncertain": false
+  },
+  {
+   "headword": "Hũ jaũ",
+   "pos": "",
+   "gloss": "205. I go",
+   "uncertain": false
+  },
+  {
+   "headword": "Tũ jāy",
+   "pos": "",
+   "gloss": "206. Thou goest",
+   "uncertain": false
+  },
+  {
+   "headword": "Tē jāy",
+   "pos": "",
+   "gloss": "207. He goes",
+   "uncertain": false
+  },
+  {
+   "headword": "Amē jaīē",
+   "pos": "",
+   "gloss": "208. We go",
+   "uncertain": false
+  },
+  {
+   "headword": "Tamē jāō",
+   "pos": "",
+   "gloss": "209. You go",
+   "uncertain": false
+  },
+  {
+   "headword": "Tēō jāy",
+   "pos": "",
+   "gloss": "210. They go",
+   "uncertain": false
+  },
+  {
+   "headword": "Hũ gayō",
+   "pos": "",
+   "gloss": "211. I went",
+   "uncertain": false
+  },
+  {
+   "headword": "Tũ gayō",
+   "pos": "",
+   "gloss": "212. Thou wentest",
+   "uncertain": false
+  },
+  {
+   "headword": "Tē gayō",
+   "pos": "",
+   "gloss": "213. He went",
+   "uncertain": false
+  },
+  {
+   "headword": "Amē gayā",
+   "pos": "",
+   "gloss": "214. We went",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 1833,
+ "output_tokens": 1261,
+ "cost_usd": 0.012207
+}
