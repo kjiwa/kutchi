@@ -1,0 +1,167 @@
+{
+ "leaf": 246,
+ "model": "openrouter:anthropic/claude-sonnet-5.6",
+ "reasoning": null,
+ "printed_page": "226",
+ "entries": [
+  {
+   "headword": "Uhō āhinᵉ",
+   "pos": "",
+   "gloss": "161. They are",
+   "uncertain": false
+  },
+  {
+   "headword": "Āũ hōsᵉ",
+   "pos": "",
+   "gloss": "162. I was",
+   "uncertain": false
+  },
+  {
+   "headword": "Tū̃ huẽ",
+   "pos": "",
+   "gloss": "163. Thou wast",
+   "uncertain": false
+  },
+  {
+   "headword": "Hū hō",
+   "pos": "",
+   "gloss": "164. He was",
+   "uncertain": false
+  },
+  {
+   "headword": "Asī̃ huāsū̃",
+   "pos": "",
+   "gloss": "165. We were",
+   "uncertain": false
+  },
+  {
+   "headword": "Tavhī̃ huau",
+   "pos": "",
+   "gloss": "166. You were",
+   "uncertain": false
+  },
+  {
+   "headword": "Uhē huā",
+   "pos": "",
+   "gloss": "167. They were",
+   "uncertain": false
+  },
+  {
+   "headword": "Hujᵘ; thīᵘ",
+   "pos": "",
+   "gloss": "168. Be",
+   "uncertain": false
+  },
+  {
+   "headword": "Hujaṇᵘ; thiaṇᵘ",
+   "pos": "",
+   "gloss": "169. To be",
+   "uncertain": false
+  },
+  {
+   "headword": "Hūndō, hūndaṛᵘ; thīndō, thīndaṛᵘ.",
+   "pos": "",
+   "gloss": "170. Being",
+   "uncertain": false
+  },
+  {
+   "headword": "Hōī, hujī",
+   "pos": "",
+   "gloss": "171. Having been",
+   "uncertain": false
+  },
+  {
+   "headword": "Āũ hujā̃",
+   "pos": "",
+   "gloss": "172. I may be",
+   "uncertain": false
+  },
+  {
+   "headword": "Āũ hūndusᵉ",
+   "pos": "",
+   "gloss": "173. I shall be",
+   "uncertain": false
+  },
+  {
+   "headword": "Mārᵉ",
+   "pos": "",
+   "gloss": "175. Beat",
+   "uncertain": false
+  },
+  {
+   "headword": "Māraṇᵘ",
+   "pos": "",
+   "gloss": "176. To beat",
+   "uncertain": false
+  },
+  {
+   "headword": "Mārīndō, mārīndaṛᵘ",
+   "pos": "",
+   "gloss": "177. Beating",
+   "uncertain": false
+  },
+  {
+   "headword": "Mārē",
+   "pos": "",
+   "gloss": "178. Having beaten",
+   "uncertain": false
+  },
+  {
+   "headword": "Āũ māryā̃ thō",
+   "pos": "",
+   "gloss": "179. I beat",
+   "uncertain": false
+  },
+  {
+   "headword": "Tū̃ mārī̃ thō",
+   "pos": "",
+   "gloss": "180. Thou beatest",
+   "uncertain": false
+  },
+  {
+   "headword": "Hū mārē thō",
+   "pos": "",
+   "gloss": "181. He beats",
+   "uncertain": false
+  },
+  {
+   "headword": "Asī̃ māryū̃ thā",
+   "pos": "",
+   "gloss": "182. We beat",
+   "uncertain": false
+  },
+  {
+   "headword": "Tavhī̃ māryō thā",
+   "pos": "",
+   "gloss": "183. You beat",
+   "uncertain": false
+  },
+  {
+   "headword": "Uhō marinᵉ thā",
+   "pos": "",
+   "gloss": "184. They beat",
+   "uncertain": false
+  },
+  {
+   "headword": "Mū̃ māriō",
+   "pos": "",
+   "gloss": "185. I beat (Past Tense)",
+   "uncertain": false
+  },
+  {
+   "headword": "Tō māriō",
+   "pos": "",
+   "gloss": "186. Thou beatest (Past Tense)",
+   "uncertain": false
+  },
+  {
+   "headword": "Hunᵃ māriō",
+   "pos": "",
+   "gloss": "187. He beat (Past Tense)",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 6052,
+ "output_tokens": 1687,
+ "cost_usd": 0.028974
+}

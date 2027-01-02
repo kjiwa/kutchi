@@ -15,6 +15,8 @@ NOT_MEANING = set(
     "a an and are be for from he her him his in is it may of on one or she some that the their them they this to "
     "was who will with you as at by not imp obl kind type".split()
 )
+# The short vowels Grierson raises above the line, which are hardly said.
+RAISED = re.compile("[\u1d43\u1d49\u2071\u1d58]")
 # Dotted r, the flap, is written with the letter for the retroflex d in Gujarati script.
 FLAP = ("r\u0323", "d\u0323")
 GUJARATI_WORD = re.compile(r"[\u0a80-\u0aff]+")
@@ -26,13 +28,15 @@ COMMON = set(
 STEM = 4
 
 Held = namedtuple("Held", "book entry meaning")
-Cell = namedtuple("Cell", "number english text status leaf")
+# One cell of a column; `entry` is the id of the book's own entry, where the cell is one.
+Cell = namedtuple("Cell", "number english text status leaf entry", defaults=(None,))
 
 
-def key(form):
-    """A spelling in which a Latin source's phonemic letters and a book's script can be compared."""
-    text = unicodedata.normalize("NFD", ASIDE.sub("", form).lower()).replace(*FLAP)
-    if not GUJARATI.search(text):
+def key(form, phonemic=True):
+    """A spelling in which a Latin source's letters and a book's script can be compared. In phonemic letters, as
+    Rohra's are, c is ch and ch is chh; Grierson writes ch and chh as they are said."""
+    text = unicodedata.normalize("NFD", RAISED.sub("", ASIDE.sub("", form)).lower()).replace(*FLAP)
+    if phonemic and not GUJARATI.search(text):
         text = re.sub(r"c(h?)", lambda found: "chh" if found.group(1) else "ch", text)
     return re.sub(r"[\s\-~?!.]", "", comparable(unicodedata.normalize("NFC", text)))
 
@@ -117,5 +121,5 @@ def kutchi(sindhi):
     for each in column(books.book("grierson").directory):
         number = facing.get((each.leaf, gloss_key(each.gloss)))
         if number:
-            found[number] = Cell(number, each.gloss, each.headword, each.status, each.leaf)
+            found[number] = Cell(number, each.gloss, each.headword, each.status, each.leaf, each.id)
     return found

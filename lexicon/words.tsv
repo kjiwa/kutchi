@@ -2,9 +2,6 @@ word_id	book	entry
 1	grierson	1
 1	ranchhodji	1180
 2	grierson	2
-2	grierson	3
-2	jobanputra	178
-2	ranchhodji	529
 2	ranchhodji	766
 3	grierson	4
 4	grierson	5
@@ -1782,3 +1779,6 @@ word_id	book	entry
 1680	ranchhodji	1204
 1681	ranchhodji	1205
 1682	ranchhodji	1206
+1683	grierson	3
+1683	ranchhodji	529
+1684	jobanputra	178

@@ -1,0 +1,161 @@
+{
+ "leaf": 482,
+ "model": "openrouter:google/gemini-3.8-flash",
+ "reasoning": "low",
+ "printed_page": "460",
+ "entries": [
+  {
+   "headword": "Ēk",
+   "pos": "",
+   "gloss": "1. One",
+   "uncertain": false
+  },
+  {
+   "headword": "Bē",
+   "pos": "",
+   "gloss": "2. Two",
+   "uncertain": false
+  },
+  {
+   "headword": "Traṇ",
+   "pos": "",
+   "gloss": "3. Three",
+   "uncertain": false
+  },
+  {
+   "headword": "Chār",
+   "pos": "",
+   "gloss": "4. Four",
+   "uncertain": false
+  },
+  {
+   "headword": "Pā̃ch",
+   "pos": "",
+   "gloss": "5. Five",
+   "uncertain": false
+  },
+  {
+   "headword": "Chha",
+   "pos": "",
+   "gloss": "6. Six",
+   "uncertain": false
+  },
+  {
+   "headword": "Sāt",
+   "pos": "",
+   "gloss": "7. Seven",
+   "uncertain": false
+  },
+  {
+   "headword": "Āṭh",
+   "pos": "",
+   "gloss": "8. Eight",
+   "uncertain": false
+  },
+  {
+   "headword": "Naw",
+   "pos": "",
+   "gloss": "9. Nine",
+   "uncertain": false
+  },
+  {
+   "headword": "Das",
+   "pos": "",
+   "gloss": "10. Ten",
+   "uncertain": false
+  },
+  {
+   "headword": "Vīs",
+   "pos": "",
+   "gloss": "11. Twenty",
+   "uncertain": false
+  },
+  {
+   "headword": "Pachās",
+   "pos": "",
+   "gloss": "12. Fifty",
+   "uncertain": false
+  },
+  {
+   "headword": "Sō",
+   "pos": "",
+   "gloss": "13. Hundred",
+   "uncertain": false
+  },
+  {
+   "headword": "Hũ",
+   "pos": "",
+   "gloss": "14. I",
+   "uncertain": false
+  },
+  {
+   "headword": "Mārō",
+   "pos": "",
+   "gloss": "15. Of me",
+   "uncertain": false
+  },
+  {
+   "headword": "Mārō",
+   "pos": "",
+   "gloss": "16. Mine",
+   "uncertain": false
+  },
+  {
+   "headword": "Amē",
+   "pos": "",
+   "gloss": "17. We",
+   "uncertain": false
+  },
+  {
+   "headword": "Amārō",
+   "pos": "",
+   "gloss": "18. Of us",
+   "uncertain": false
+  },
+  {
+   "headword": "Amārō",
+   "pos": "",
+   "gloss": "19. Our",
+   "uncertain": false
+  },
+  {
+   "headword": "Tũ",
+   "pos": "",
+   "gloss": "20. Thou",
+   "uncertain": false
+  },
+  {
+   "headword": "Tārō",
+   "pos": "",
+   "gloss": "21. Of thee",
+   "uncertain": false
+  },
+  {
+   "headword": "Tārō",
+   "pos": "",
+   "gloss": "22. Thine",
+   "uncertain": false
+  },
+  {
+   "headword": "Tamē",
+   "pos": "",
+   "gloss": "23. You",
+   "uncertain": false
+  },
+  {
+   "headword": "Tamārō",
+   "pos": "",
+   "gloss": "24. Of you",
+   "uncertain": false
+  },
+  {
+   "headword": "Tamārō",
+   "pos": "",
+   "gloss": "25. Your",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 1833,
+ "output_tokens": 1006,
+ "cost_usd": 0.0102945
+}

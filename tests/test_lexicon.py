@@ -42,6 +42,11 @@ class LexiconTest(unittest.TestCase):
         groups, _ = grouped([self.first, self.second])
         self.assertEqual(groups, [[("first", 1), ("second", 1)], [("first", 2)]])
 
+    def test_a_headword_that_lists_many_words_joins_none(self):
+        listed = book(self.root, "list", [(1, "પે, બ, ત્રે, ચાર, પંજ, છ", "બાપ.", "father")])
+        groups, _ = grouped([self.first, listed])
+        self.assertIn([("list", 1)], groups)
+
     def test_a_ruling_keeps_two_entries_apart(self):
         groups, refused = grouped([self.first, self.second], [(("first", 1), ("second", 1), "apart")])
         self.assertEqual(len(groups), 3)
@@ -60,6 +65,15 @@ class LexiconTest(unittest.TestCase):
         marks = {"ન. પૂ": "", "સ્ત્રી": ""}
         self.assertEqual(lexicon.equivalents("માતા, ન. અમૃત", marks), ["માતા", "અમૃત"])
         self.assertEqual(lexicon.equivalents("બૈરી, સ્ત્રી.", marks), ["બૈરી", "સ્ત્રી"])
+
+    def test_an_ending_by_itself_is_no_form(self):
+        self.assertEqual(lexicon.forms_of("Pē-thī, -nū̃"), ["Pē-thī"])
+        self.assertEqual(lexicon.forms_of("-nū̃"), ["-nū̃"])
+
+    def test_brackets_in_a_cell_give_each_form_printed(self):
+        self.assertEqual(lexicon.cell_forms("Bāp(ō)nō"), ["Bāpnō", "Bāpōnō"])
+        self.assertEqual(lexicon.cell_forms("Ṭē(ṭrē)"), ["Ṭē", "ṭrē"])
+        self.assertEqual(lexicon.cell_forms("Bbakarᵃ, (fem.) bbakiriū̃"), ["Bbakarᵃ", "bbakiriū̃"])
 
     def test_headwords_joined_by_or_are_two_forms(self):
         self.assertEqual(lexicon.forms_of("ગનુ અથવા ગનો"), ["ગનુ", "ગનો"])
@@ -97,6 +111,21 @@ class LexiconTest(unittest.TestCase):
             written.append({path.name: path.read_bytes() for path in (self.root / name).iterdir()})
         self.assertEqual(written[0], written[1])
         self.assertNotIn(b"hidden", b"".join(written[1].values()))
+
+
+class ColumnTest(unittest.TestCase):
+    def setUp(self):
+        self.sources, self.found, _ = lexicon.lexicon(BOOKS, published_only=True)
+
+    def test_grierson_rows_take_the_cells_beside_them(self):
+        nose = [word for word in lexicon.find(self.found, "Nose") if any(each.book == "grierson" for each in word.claims)]
+        languages = {form.language for word in nose for each in word.claims for form in each.forms}
+        self.assertEqual(languages, {"kfr", "gu", "sd", "en"})
+        self.assertIn("columns", {source.role for source in self.sources})
+
+    def test_a_column_adds_no_support(self):
+        for word in self.found:
+            self.assertFalse({"grierson-sindhi", "grierson-gujarati"} & lexicon.support(word.claims))
 
 
 class IdTest(unittest.TestCase):

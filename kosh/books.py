@@ -19,6 +19,10 @@ Book = namedtuple(
 )
 
 
+# A column beside a book's own on its pages. What it gives stands with that book's words; it makes none.
+Column = namedtuple("Column", "key directory of language author title year rights publish role dialect")
+
+
 def load(path):
     about = tomllib.loads(path.read_text(encoding="utf-8"))
     repeats = {int(leaf): earlier for leaf, earlier in about.pop("repeats").items()}
@@ -34,5 +38,15 @@ BOOKS = tuple(load(path) for path in sorted(FOUND, key=lambda path: path.parent.
 PUBLISHED = tuple(book for book in BOOKS if book.publish)
 
 
+def load_column(path):
+    about = tomllib.loads(path.read_text(encoding="utf-8"))
+    parent = book(about["of"])
+    held = {"author": parent.author, "role": "columns", "dialect": ""}
+    return Column(key=path.parent.name, directory=path.parent, **held, **about)
+
+
 def book(key):
     return {each.key: each for each in BOOKS}[key]
+
+
+COLUMNS = tuple(load_column(path) for directory in DIRECTORIES for path in sorted(directory.glob("*/columns.toml")))

@@ -1,0 +1,173 @@
+{
+ "leaf": 492,
+ "model": "openrouter:anthropic/claude-sonnet-5.6",
+ "reasoning": null,
+ "printed_page": "470",
+ "entries": [
+  {
+   "headword": "Sau-thī sārō",
+   "pos": "",
+   "gloss": "134. Best",
+   "uncertain": false
+  },
+  {
+   "headword": "Uchō",
+   "pos": "",
+   "gloss": "135. High",
+   "uncertain": true
+  },
+  {
+   "headword": "-thī ũchō",
+   "pos": "",
+   "gloss": "136. Higher",
+   "uncertain": false
+  },
+  {
+   "headword": "Sau-thī ũchō",
+   "pos": "",
+   "gloss": "137. Highest",
+   "uncertain": false
+  },
+  {
+   "headword": "Ghōḍō",
+   "pos": "",
+   "gloss": "138. A horse",
+   "uncertain": false
+  },
+  {
+   "headword": "Ghōḍī",
+   "pos": "",
+   "gloss": "139. A mare",
+   "uncertain": false
+  },
+  {
+   "headword": "Ghōḍā(ō)",
+   "pos": "",
+   "gloss": "140. Horses",
+   "uncertain": false
+  },
+  {
+   "headword": "Ghōḍīō",
+   "pos": "",
+   "gloss": "141. Mares",
+   "uncertain": false
+  },
+  {
+   "headword": "Gōdhō",
+   "pos": "",
+   "gloss": "142. A bull",
+   "uncertain": false
+  },
+  {
+   "headword": "Gāy",
+   "pos": "",
+   "gloss": "143. A cow",
+   "uncertain": false
+  },
+  {
+   "headword": "Gōdhā(ō)",
+   "pos": "",
+   "gloss": "144. Bulls",
+   "uncertain": false
+  },
+  {
+   "headword": "Gāyō",
+   "pos": "",
+   "gloss": "145. Cows",
+   "uncertain": false
+  },
+  {
+   "headword": "Kutᵃrō",
+   "pos": "",
+   "gloss": "146. A dog",
+   "uncertain": false
+  },
+  {
+   "headword": "Kutᵃrī",
+   "pos": "",
+   "gloss": "147. A bitch",
+   "uncertain": false
+  },
+  {
+   "headword": "Kutᵃrā(ō)",
+   "pos": "",
+   "gloss": "148. Dogs",
+   "uncertain": false
+  },
+  {
+   "headword": "Kutᵃrīō",
+   "pos": "",
+   "gloss": "149. Bitches",
+   "uncertain": false
+  },
+  {
+   "headword": "Bakᵃrō",
+   "pos": "",
+   "gloss": "150. A he goat",
+   "uncertain": false
+  },
+  {
+   "headword": "Bakᵃrī",
+   "pos": "",
+   "gloss": "151. A female goat",
+   "uncertain": false
+  },
+  {
+   "headword": "Bakᵃrāō",
+   "pos": "",
+   "gloss": "152. Goats",
+   "uncertain": false
+  },
+  {
+   "headword": "Haraṇ",
+   "pos": "",
+   "gloss": "153. A male deer",
+   "uncertain": false
+  },
+  {
+   "headword": "Harᵃṇī",
+   "pos": "",
+   "gloss": "154. A female deer",
+   "uncertain": false
+  },
+  {
+   "headword": "Haraṇ",
+   "pos": "",
+   "gloss": "155. Deer",
+   "uncertain": false
+  },
+  {
+   "headword": "Hũ chhũ",
+   "pos": "",
+   "gloss": "156. I am",
+   "uncertain": false
+  },
+  {
+   "headword": "Tũ chhe",
+   "pos": "",
+   "gloss": "157. Thou art",
+   "uncertain": false
+  },
+  {
+   "headword": "Tē chhe",
+   "pos": "",
+   "gloss": "158. He is",
+   "uncertain": false
+  },
+  {
+   "headword": "Amē chhaīē",
+   "pos": "",
+   "gloss": "159. We are",
+   "uncertain": false
+  },
+  {
+   "headword": "Tamē chhō",
+   "pos": "",
+   "gloss": "160. You are",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 6004,
+ "output_tokens": 1335,
+ "cost_usd": 0.025358
+}

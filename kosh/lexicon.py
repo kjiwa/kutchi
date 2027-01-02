@@ -16,11 +16,11 @@ from itertools import combinations
 from pathlib import Path
 
 from kosh import wordtypes
-from kosh.books import BOOKS, ROOT
+from kosh.books import BOOKS, COLUMNS, ROOT
 from kosh.english import meanings
 from kosh.entries import entries
 from kosh.latin import GUJARATI, headword_spelling
-from kosh.match import GUJARATI_WORD, apart, gloss_words, headwords, key, meaning_words
+from kosh.match import GUJARATI_WORD, apart, gloss_words, headwords, key, kutchi, meaning_words, numbered
 
 # The word ids and the rulings kept by hand. Rulings that name a book that may not be published are kept with it.
 LEXICON = ROOT / "lexicon"
@@ -35,9 +35,14 @@ Claim = namedtuple("Claim", "book entry status pos forms keys senses")
 Word = namedtuple("Word", "id claims")
 
 # Punctuation, and the words for "or" and "that is", between the forms of a headword.
-BETWEEN_FORMS = re.compile(r"[:,;]|(?<!\S)(?:અથવા|યાને)(?!\S)")
+BETWEEN_FORMS = re.compile(r"[:,;]|(?<!\S)(?:or|અથવા|યાને)(?!\S)")
 ASIDES = re.compile(r"\([^()]*\)|\[[^\[\]]*\]")
 BETWEEN_MEANINGS = re.compile("[,;.]")
+# A letter in brackets on a word, and a longer run of letters there.
+ENDING = re.compile(r"(?<=\S)\((\w)\)")
+ADDED_WORD = re.compile(r"(?<=\S)\(([^()\s.]{2,})\)")
+# A headword of more forms than this lists different words, as the numbers from one to ten, and is joined to none.
+MOST_FORMS = 5
 
 
 def ref(claim):
@@ -45,9 +50,22 @@ def ref(claim):
 
 
 def forms_of(headword):
-    """The forms a headword gives."""
-    parts = (part.strip(" .") for part in BETWEEN_FORMS.split(headword))
-    return [part for part in parts if part]
+    """The forms a headword gives. An ending printed by itself, as -thī, is not one where a word stands with it."""
+    parts = [part for part in (part.strip(" .") for part in BETWEEN_FORMS.split(headword)) if part]
+    return [part for part in parts if not part.startswith("-")] or parts
+
+
+def cell_forms(text):
+    """The forms a column's cell gives: a letter in brackets on a word is one it may end in, more letters there are
+    another word, and a remark in brackets apart from a word is left out."""
+    text = ADDED_WORD.sub(r", \1", text)
+    both = (ENDING.sub("", text), ENDING.sub(r"\1", text))
+    return list(dict.fromkeys(form for each in both for form in forms_of(ASIDES.sub("", each))))
+
+
+def spelled(form):
+    """The key of a form. No book of the word list yet writes phonemic letters."""
+    return key(form, phonemic=False)
 
 
 def without_marks(definition, word_types):
@@ -78,7 +96,7 @@ def claim(book, entry, english):
     forms += [Form("gu", "Gujr", each, "printed") for each in equivalents(gujarati, book.word_types)]
     if meaning:
         forms.append(Form("en", "Latn", meaning, "printed" if book.in_english else "meaning"))
-    keys = {key(form) for headword in headwords(entry) for form in forms_of(headword)} - {""}
+    keys = {spelled(form) for headword in headwords(entry) for form in forms_of(headword)} - {""}
     pos = wordtypes.word_type(book, entry.pos) if entry.pos else ()
     kinds = ", ".join(english_kind for _, english_kind in pos if english_kind)
     senses = meaning_words(meaning) | gloss_words(gujarati)
@@ -93,11 +111,39 @@ def claims(books):
     return found
 
 
+def column_claims(columns, all_claims):
+    """A claim for each cell of the columns beside Grierson's Kutchi one, paired by number with the claim of the row it
+    faces. Kutchi carries no numbers and faces Sindhi, so the Sindhi column numbers it."""
+    beside = [column for column in columns if column.of == "grierson"]
+    sindhi = next((column for column in beside if column.language == "sd"), None)
+    if not sindhi:
+        return [], []
+    rows = {number: cell.entry for number, cell in kutchi(numbered(sindhi.directory)).items()}
+    number_of = {ref(each): number for number, each in enumerate(all_claims)}
+    found, pairs = [], []
+    for column in beside:
+        for number, cell in sorted(numbered(column.directory).items()):
+            parent = number_of.get((column.of, rows.get(number)))
+            if parent is None:
+                continue
+            forms = tuple(Form(column.language, script(each), each, "printed") for each in cell_forms(cell.text))
+            pairs.append((parent, len(all_claims) + len(found)))
+            found.append(Claim(column.key, number, cell.status, "", forms, frozenset(), frozenset()))
+    return found, pairs
+
+
+def support(all_claims):
+    """The books that give a word in Kutchi."""
+    return {each.book for each in all_claims if each.keys}
+
+
 def links(all_claims):
     """Pairs of claims from two books with a spelling and a word of meaning in common. Entries of one book are homonyms
     until a ruling or another book's entry says otherwise."""
     spelled = defaultdict(list)
     for number, each in enumerate(all_claims):
+        if sum(form.language == "kfr" for form in each.forms) > MOST_FORMS:
+            continue
         for found in each.keys:
             spelled[found].append(number)
     pairs = set()
@@ -137,7 +183,7 @@ def words(all_claims, pairs, rulings=()):
 
 def bridged(group):
     """Whether a word holds two entries of one book, which another book's entry has joined."""
-    return len({each.book for each in group}) < len(group)
+    return len(support(group)) < sum(bool(each.keys) for each in group)
 
 
 def identified(groups, recorded, published):
@@ -196,21 +242,26 @@ def unheld(rulings, all_claims):
     return sorted({entry for first, second, _ in rulings for entry in (first, second)} - held)
 
 
-def lexicon(books, published_only=False):
-    """The books the word list is read from, its words, and the joins refused."""
+def lexicon(books, published_only=False, columns=COLUMNS):
+    """The sources the word list is read from, its words, and the joins refused."""
     chosen = [book for book in books if book.publish] if published_only else list(books)
+    keys = {book.key for book in chosen}
+    beside = [column for column in columns if column.of in keys and (column.publish or not published_only)]
     rulings = read_rulings([LEXICON] if published_only else [LEXICON, PRIVATE_LEXICON])
     found = claims(chosen)
+    faced, facing = column_claims(beside, found)
+    pairs = links(found) + facing
+    found += faced
     if missing := unheld(rulings, found):
         raise SystemExit(f"rulings name entries that no book has: {missing}")
-    groups, refused = words(found, links(found), rulings)
-    return chosen, identified(groups, recorded_ids(), {book.key for book in books if book.publish}), refused
+    groups, refused = words(found, pairs, rulings)
+    return chosen + beside, identified(groups, recorded_ids(), {book.key for book in books if book.publish}), refused
 
 
 def closeness(word, language):
     """How unlike the word's nearest printed forms in Kutchi and in a language are, from 0 for the same spelling."""
     printed = [form for each in word.claims for form in each.forms if form.basis == "printed"]
-    kutchi, other = ({key(form.text) for form in printed if form.language == each} - {""} for each in ("kfr", language))
+    kutchi, other = ({spelled(form.text) for form in printed if form.language == each} - {""} for each in ("kfr", language))
     return round(min(apart(a, b) for a in kutchi for b in other), 3) if kutchi and other else ""
 
 
@@ -257,11 +308,11 @@ def gives(form, wanted, senses):
     """Whether a form is what was asked for: by its spelling, or in English by its words."""
     if form.language == "en":
         return bool(senses) and senses <= meaning_words(form.text)
-    return key(form.text) == wanted
+    return spelled(form.text) == wanted
 
 
 def find(found, query):
-    wanted, senses = key(query), meaning_words(query)
+    wanted, senses = spelled(query), meaning_words(query)
     return [word for word in found if wanted and any(gives(form, wanted, senses) for each in word.claims for form in each.forms)]
 
 
@@ -331,8 +382,8 @@ def main():
         return
     write(found, books, args.out)
     report_joins(found, refused)
-    shared = sum(len({each.book for each in word.claims}) > 1 for word in found)
-    print(f"{len(found)} words from {len(books)} books; {shared} in two or more")
+    shared = sum(len(support(word.claims)) > 1 for word in found)
+    print(f"{len(found)} words from {len(books)} sources; {shared} in two or more books")
 
 
 if __name__ == "__main__":

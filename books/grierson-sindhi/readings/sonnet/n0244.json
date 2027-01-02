@@ -1,0 +1,173 @@
+{
+ "leaf": 244,
+ "model": "openrouter:anthropic/claude-sonnet-5.6",
+ "reasoning": null,
+ "printed_page": "224",
+ "entries": [
+  {
+   "headword": "Sabhinī-khã chaṅō",
+   "pos": "",
+   "gloss": "134. Best",
+   "uncertain": true
+  },
+  {
+   "headword": "Utāhõ",
+   "pos": "",
+   "gloss": "135. High",
+   "uncertain": false
+  },
+  {
+   "headword": "(Hunᵃ-khã) utāhõ",
+   "pos": "",
+   "gloss": "136. Higher",
+   "uncertain": false
+  },
+  {
+   "headword": "Sabhinī-khã utāhõ",
+   "pos": "",
+   "gloss": "137. Highest",
+   "uncertain": false
+  },
+  {
+   "headword": "Ghōṛō",
+   "pos": "",
+   "gloss": "138. A horse",
+   "uncertain": false
+  },
+  {
+   "headword": "Ghōṛī",
+   "pos": "",
+   "gloss": "139. A mare",
+   "uncertain": false
+  },
+  {
+   "headword": "Ghōṛā",
+   "pos": "",
+   "gloss": "140. Horses",
+   "uncertain": false
+  },
+  {
+   "headword": "Ghōṛiū̃",
+   "pos": "",
+   "gloss": "141. Mares",
+   "uncertain": false
+  },
+  {
+   "headword": "Ḍḍāndᵘ",
+   "pos": "",
+   "gloss": "142. A bull",
+   "uncertain": false
+  },
+  {
+   "headword": "Ggãū̃",
+   "pos": "",
+   "gloss": "143. A cow",
+   "uncertain": true
+  },
+  {
+   "headword": "Ḍḍāndᵃ",
+   "pos": "",
+   "gloss": "144. Bulls",
+   "uncertain": false
+  },
+  {
+   "headword": "Ggãū̃",
+   "pos": "",
+   "gloss": "145. Cows",
+   "uncertain": true
+  },
+  {
+   "headword": "Kutō",
+   "pos": "",
+   "gloss": "146. A dog",
+   "uncertain": false
+  },
+  {
+   "headword": "Kutī",
+   "pos": "",
+   "gloss": "147. A bitch",
+   "uncertain": false
+  },
+  {
+   "headword": "Kutā",
+   "pos": "",
+   "gloss": "148. Dogs",
+   "uncertain": false
+  },
+  {
+   "headword": "Kutiū̃",
+   "pos": "",
+   "gloss": "149. Bitches",
+   "uncertain": false
+  },
+  {
+   "headword": "Bbakarᵘ",
+   "pos": "",
+   "gloss": "150. A he goat",
+   "uncertain": false
+  },
+  {
+   "headword": "Bbakirᵉ",
+   "pos": "",
+   "gloss": "151. A female goat",
+   "uncertain": false
+  },
+  {
+   "headword": "Bbakarᵃ, (fem.) bbakiriū̃",
+   "pos": "",
+   "gloss": "152. Goats",
+   "uncertain": false
+  },
+  {
+   "headword": "Haraṇᵘ",
+   "pos": "",
+   "gloss": "153. A male deer",
+   "uncertain": false
+  },
+  {
+   "headword": "Hariṇī",
+   "pos": "",
+   "gloss": "154. A female deer",
+   "uncertain": false
+  },
+  {
+   "headword": "Haraṇᵃ, (fem.) hariṇiū̃",
+   "pos": "",
+   "gloss": "155. Deer",
+   "uncertain": false
+  },
+  {
+   "headword": "Āū̃ āhiyā̃",
+   "pos": "",
+   "gloss": "156. I am",
+   "uncertain": false
+  },
+  {
+   "headword": "Tū̃ āhī̃",
+   "pos": "",
+   "gloss": "157. Thou art",
+   "uncertain": false
+  },
+  {
+   "headword": "Hū āhē",
+   "pos": "",
+   "gloss": "158. He is",
+   "uncertain": true
+  },
+  {
+   "headword": "Asī̃ āhiyū̃",
+   "pos": "",
+   "gloss": "159. We are",
+   "uncertain": false
+  },
+  {
+   "headword": "Tavhī̃ āhiyō",
+   "pos": "",
+   "gloss": "160. You are",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 6052,
+ "output_tokens": 1765,
+ "cost_usd": 0.029754
+}

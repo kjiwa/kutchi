@@ -1,0 +1,701 @@
+{
+ "leaf": 238,
+ "printed_page": "218",
+ "printed_pages": {
+  "sonnet": "218",
+  "helium": "218",
+  "flash": "218"
+ },
+ "entries": [
+  {
+   "status": "agreed",
+   "headword": "Jōᵉ",
+   "pos": "",
+   "gloss": "53. Wife",
+   "variants": {
+    "sonnet": {
+     "headword": "Jōᵉ",
+     "pos": "",
+     "gloss": "53. Wife",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Jōᵉ",
+     "pos": "",
+     "gloss": "53. Wife",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Jōᵉ",
+     "pos": "",
+     "gloss": "53. Wife",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Bbārᵘ",
+   "pos": "",
+   "gloss": "54. Child",
+   "variants": {
+    "sonnet": {
+     "headword": "Bbārᵘ",
+     "pos": "",
+     "gloss": "54. Child",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Bbārᵘ",
+     "pos": "",
+     "gloss": "54. Child",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Bhārᵘ",
+     "pos": "",
+     "gloss": "54. Child",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Puṭᵘ",
+   "pos": "",
+   "gloss": "55. Son",
+   "variants": {
+    "sonnet": {
+     "headword": "Puṭᵘ",
+     "pos": "",
+     "gloss": "55. Son",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Puṭᵘ",
+     "pos": "",
+     "gloss": "55. Son",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Puṭᵘ",
+     "pos": "",
+     "gloss": "55. Son",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Dhiᵘ",
+   "pos": "",
+   "gloss": "56. Daughter",
+   "variants": {
+    "sonnet": {
+     "headword": "Dhiᵘ",
+     "pos": "",
+     "gloss": "56. Daughter",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Dhiᵘ",
+     "pos": "",
+     "gloss": "56. Daughter",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Dhīᵘ",
+     "pos": "",
+     "gloss": "56. Daughter",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "Bbānhō̃",
+     "pos": "",
+     "gloss": "57. Slave",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Bbānhõ",
+     "pos": "",
+     "gloss": "57. Slave",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Bhānhō̃",
+     "pos": "",
+     "gloss": "57. Slave",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Kuṛimī",
+   "pos": "",
+   "gloss": "58. Cultivator",
+   "variants": {
+    "sonnet": {
+     "headword": "Kuṛimī",
+     "pos": "",
+     "gloss": "58. Cultivator",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Kuṛimī",
+     "pos": "",
+     "gloss": "58. Cultivator",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Kuṛimī",
+     "pos": "",
+     "gloss": "58. Cultivator",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Rēḍhārᵘ",
+   "pos": "",
+   "gloss": "59. Shepherd",
+   "variants": {
+    "sonnet": {
+     "headword": "Rēḍhārᵘ",
+     "pos": "",
+     "gloss": "59. Shepherd",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Rēḍhārᵘ",
+     "pos": "",
+     "gloss": "59. Shepherd",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Rēḍhārᵘ",
+     "pos": "",
+     "gloss": "59. Shepherd",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "K͟hudā, Bhaggawānᵘ",
+     "pos": "",
+     "gloss": "60. God",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "K̲h̲udā, Bhaggawānᵘ",
+     "pos": "",
+     "gloss": "60. God",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Khudā, Bhaggawānᵘ",
+     "pos": "",
+     "gloss": "60. God",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "Shait̤ānᵘ",
+     "pos": "",
+     "gloss": "61. Devil",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "Shaitānᵘ",
+     "pos": "",
+     "gloss": "61. Devil",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Shaiṭānᵘ",
+     "pos": "",
+     "gloss": "61. Devil",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Sijᵘ",
+   "pos": "",
+   "gloss": "62. Sun",
+   "variants": {
+    "sonnet": {
+     "headword": "Sijᵘ",
+     "pos": "",
+     "gloss": "62. Sun",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Sijᵘ",
+     "pos": "",
+     "gloss": "62. Sun",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Sijᵘ",
+     "pos": "",
+     "gloss": "62. Sun",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Chanḍᵘ",
+   "pos": "",
+   "gloss": "63. Moon",
+   "variants": {
+    "sonnet": {
+     "headword": "Chanḍᵘ",
+     "pos": "",
+     "gloss": "63. Moon",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Chanḍᵘ",
+     "pos": "",
+     "gloss": "63. Moon",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Chandᵘ",
+     "pos": "",
+     "gloss": "63. Moon",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Tārō",
+   "pos": "",
+   "gloss": "64. Star",
+   "variants": {
+    "sonnet": {
+     "headword": "Tārō",
+     "pos": "",
+     "gloss": "64. Star",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Tārō",
+     "pos": "",
+     "gloss": "64. Star",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Tārō",
+     "pos": "",
+     "gloss": "64. Star",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Bāhᵉ",
+   "pos": "",
+   "gloss": "65. Fire",
+   "variants": {
+    "sonnet": {
+     "headword": "Bāhᵉ",
+     "pos": "",
+     "gloss": "65. Fire",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Bāhᵉ",
+     "pos": "",
+     "gloss": "65. Fire",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Bāhᵉ",
+     "pos": "",
+     "gloss": "65. Fire",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Pāṇī",
+   "pos": "",
+   "gloss": "66. Water",
+   "variants": {
+    "sonnet": {
+     "headword": "Pāṇī",
+     "pos": "",
+     "gloss": "66. Water",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Pāṇī",
+     "pos": "",
+     "gloss": "66. Water",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Pāṇī",
+     "pos": "",
+     "gloss": "66. Water",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Gharᵘ",
+   "pos": "",
+   "gloss": "67. House",
+   "variants": {
+    "sonnet": {
+     "headword": "Gharᵘ",
+     "pos": "",
+     "gloss": "67. House",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Gharᵘ",
+     "pos": "",
+     "gloss": "67. House",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Gharᵘ",
+     "pos": "",
+     "gloss": "67. House",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Ghōṛō",
+   "pos": "",
+   "gloss": "68. Horse",
+   "variants": {
+    "sonnet": {
+     "headword": "Ghōṛō",
+     "pos": "",
+     "gloss": "68. Horse",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Ghōṛō",
+     "pos": "",
+     "gloss": "68. Horse",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Ghōṛō",
+     "pos": "",
+     "gloss": "68. Horse",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "Ggãū̃",
+     "pos": "",
+     "gloss": "69. Cow",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "Ggãũ",
+     "pos": "",
+     "gloss": "69. Cow",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Ggāũ",
+     "pos": "",
+     "gloss": "69. Cow",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Kutō",
+   "pos": "",
+   "gloss": "70. Dog",
+   "variants": {
+    "sonnet": {
+     "headword": "Kutō",
+     "pos": "",
+     "gloss": "70. Dog",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Kutō",
+     "pos": "",
+     "gloss": "70. Dog",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Kutō",
+     "pos": "",
+     "gloss": "70. Dog",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Bbilī",
+   "pos": "",
+   "gloss": "71. Cat",
+   "variants": {
+    "sonnet": {
+     "headword": "Bbilī",
+     "pos": "",
+     "gloss": "71. Cat",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Bbilī",
+     "pos": "",
+     "gloss": "71. Cat",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Bbilī",
+     "pos": "",
+     "gloss": "71. Cat",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Kukuṛᵘ",
+   "pos": "",
+   "gloss": "72. Cock",
+   "variants": {
+    "sonnet": {
+     "headword": "Kukuṛᵘ",
+     "pos": "",
+     "gloss": "72. Cock",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Kukuṛᵘ",
+     "pos": "",
+     "gloss": "72. Cock",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Kukuṛᵘ",
+     "pos": "",
+     "gloss": "72. Cock",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Badakᵃ",
+   "pos": "",
+   "gloss": "73. Duck",
+   "variants": {
+    "sonnet": {
+     "headword": "Badakᵃ",
+     "pos": "",
+     "gloss": "73. Duck",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Badakᵃ",
+     "pos": "",
+     "gloss": "73. Duck",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Badakᵃ",
+     "pos": "",
+     "gloss": "73. Duck",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Gaḍḍahᵘ",
+   "pos": "",
+   "gloss": "74. Ass",
+   "variants": {
+    "sonnet": {
+     "headword": "Gaḍḍahᵘ",
+     "pos": "",
+     "gloss": "74. Ass",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Gaḍḍahᵘ",
+     "pos": "",
+     "gloss": "74. Ass",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Gaḍḍahᵘ",
+     "pos": "",
+     "gloss": "74. Ass",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Uṭhᵘ",
+   "pos": "",
+   "gloss": "75. Camel",
+   "variants": {
+    "sonnet": {
+     "headword": "Uṭhᵘ",
+     "pos": "",
+     "gloss": "75. Camel",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Uṭhᵘ",
+     "pos": "",
+     "gloss": "75. Camel",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Uṭhᵘ",
+     "pos": "",
+     "gloss": "75. Camel",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Pakhī",
+   "pos": "",
+   "gloss": "76. Bird",
+   "variants": {
+    "sonnet": {
+     "headword": "Pakhī",
+     "pos": "",
+     "gloss": "76. Bird",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Pakhī",
+     "pos": "",
+     "gloss": "76. Bird",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Pakhī",
+     "pos": "",
+     "gloss": "76. Bird",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Wañᵘ",
+   "pos": "",
+   "gloss": "77. Go (2nd sg. impve.)",
+   "variants": {
+    "sonnet": {
+     "headword": "Wañᵘ",
+     "pos": "",
+     "gloss": "77. Go (2nd sg. impve.)",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Wañᵘ",
+     "pos": "",
+     "gloss": "77. Go (2nd sg. impve.)",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Wañᵘ",
+     "pos": "",
+     "gloss": "77. Go (2nd sg. impve.)",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Khāᵘ",
+   "pos": "",
+   "gloss": "78. Eat",
+   "variants": {
+    "sonnet": {
+     "headword": "Khāᵘ",
+     "pos": "",
+     "gloss": "78. Eat",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Khāᵘ",
+     "pos": "",
+     "gloss": "78. Eat",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Khāᵘ",
+     "pos": "",
+     "gloss": "78. Eat",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Vēhᵘ",
+   "pos": "",
+   "gloss": "79. Sit",
+   "variants": {
+    "sonnet": {
+     "headword": "Vēhᵘ",
+     "pos": "",
+     "gloss": "79. Sit",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Vēhᵘ",
+     "pos": "",
+     "gloss": "79. Sit",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Vēhᵘ",
+     "pos": "",
+     "gloss": "79. Sit",
+     "uncertain": false
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,173 @@
+{
+ "leaf": 490,
+ "model": "openrouter:google/gemini-3.8-flash",
+ "reasoning": "low",
+ "printed_page": "468",
+ "entries": [
+  {
+   "headword": "Bāp(ō)nō",
+   "pos": "",
+   "gloss": "107. Of fathers",
+   "uncertain": false
+  },
+  {
+   "headword": "Bāp(ō)nē",
+   "pos": "",
+   "gloss": "108. To fathers",
+   "uncertain": false
+  },
+  {
+   "headword": "Bāp(ō)-thī",
+   "pos": "",
+   "gloss": "109. From fathers",
+   "uncertain": false
+  },
+  {
+   "headword": "Chhōḍī",
+   "pos": "",
+   "gloss": "110. A daughter",
+   "uncertain": false
+  },
+  {
+   "headword": "Chhōḍīnō",
+   "pos": "",
+   "gloss": "111. Of a daughter",
+   "uncertain": false
+  },
+  {
+   "headword": "Chhōḍīnē",
+   "pos": "",
+   "gloss": "112. To a daughter",
+   "uncertain": false
+  },
+  {
+   "headword": "Chhōḍī-thī",
+   "pos": "",
+   "gloss": "113. From a daughter",
+   "uncertain": false
+  },
+  {
+   "headword": "Bē chhō",
+   "pos": "",
+   "gloss": "114. Two daughters",
+   "uncertain": false
+  },
+  {
+   "headword": "Chhōḍīō",
+   "pos": "",
+   "gloss": "115. Daughters",
+   "uncertain": false
+  },
+  {
+   "headword": "Chhōḍīōnō",
+   "pos": "",
+   "gloss": "116. Of daughters",
+   "uncertain": false
+  },
+  {
+   "headword": "Chhōḍīōnē",
+   "pos": "",
+   "gloss": "117. To daughters",
+   "uncertain": false
+  },
+  {
+   "headword": "Chhōḍīō-thī",
+   "pos": "",
+   "gloss": "118. From daughters",
+   "uncertain": false
+  },
+  {
+   "headword": "Sārō māṇas",
+   "pos": "",
+   "gloss": "119. A good man",
+   "uncertain": false
+  },
+  {
+   "headword": "Sārā māṇasnō",
+   "pos": "",
+   "gloss": "120. Of a good man",
+   "uncertain": false
+  },
+  {
+   "headword": "Sārā māṇasnē",
+   "pos": "",
+   "gloss": "121. To a good man",
+   "uncertain": false
+  },
+  {
+   "headword": "Sārā māṇas-thī",
+   "pos": "",
+   "gloss": "122. From a good man",
+   "uncertain": false
+  },
+  {
+   "headword": "Bē sārā māṇas",
+   "pos": "",
+   "gloss": "123. Two good men",
+   "uncertain": false
+  },
+  {
+   "headword": "Sārā māṇas",
+   "pos": "",
+   "gloss": "124. Good men",
+   "uncertain": false
+  },
+  {
+   "headword": "Sārā māṇas(ō)nō",
+   "pos": "",
+   "gloss": "125. Of good men",
+   "uncertain": false
+  },
+  {
+   "headword": "Sārā māṇas(ō)nē",
+   "pos": "",
+   "gloss": "126. To good men",
+   "uncertain": false
+  },
+  {
+   "headword": "Sārā māṇas(ō)-thī",
+   "pos": "",
+   "gloss": "127. From good men",
+   "uncertain": false
+  },
+  {
+   "headword": "Sārī bāyᵃḍī",
+   "pos": "",
+   "gloss": "128. A good woman",
+   "uncertain": false
+  },
+  {
+   "headword": "Naṭhārō chhōkᵃrō",
+   "pos": "",
+   "gloss": "129. A bad boy",
+   "uncertain": false
+  },
+  {
+   "headword": "Sārī bāyᵃḍīō",
+   "pos": "",
+   "gloss": "130. Good women",
+   "uncertain": false
+  },
+  {
+   "headword": "Naṭhārī chhōḍī",
+   "pos": "",
+   "gloss": "131. A bad girl",
+   "uncertain": false
+  },
+  {
+   "headword": "Sārō",
+   "pos": "",
+   "gloss": "132. Good",
+   "uncertain": false
+  },
+  {
+   "headword": "-thī sārō (better than)",
+   "pos": "",
+   "gloss": "133. Better",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 1833,
+ "output_tokens": 1299,
+ "cost_usd": 0.012492
+}

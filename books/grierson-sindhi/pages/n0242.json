@@ -1,0 +1,704 @@
+{
+ "leaf": 242,
+ "printed_page": "222",
+ "printed_pages": {
+  "sonnet": "222",
+  "helium": "222",
+  "flash": "222"
+ },
+ "entries": [
+  {
+   "status": "agreed",
+   "headword": "Piunᵉ-jō",
+   "pos": "",
+   "gloss": "107. Of fathers",
+   "variants": {
+    "sonnet": {
+     "headword": "Piunᵉ-jō",
+     "pos": "",
+     "gloss": "107. Of fathers",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Piunᵉ-jō",
+     "pos": "",
+     "gloss": "107. Of fathers",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Piunᵉ-jō",
+     "pos": "",
+     "gloss": "107. Of fathers",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Piunᵉ-khē",
+   "pos": "",
+   "gloss": "108. To fathers",
+   "variants": {
+    "sonnet": {
+     "headword": "Piunᵉ-khē",
+     "pos": "",
+     "gloss": "108. To fathers",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Piunᵉ-khē",
+     "pos": "",
+     "gloss": "108. To fathers",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Piunᵉ-khē",
+     "pos": "",
+     "gloss": "108. To fathers",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "Piunᵉ-khã",
+     "pos": "",
+     "gloss": "109. From fathers",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Piunᵉ-khā̃",
+     "pos": "",
+     "gloss": "109. From fathers",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Piunᵉ-khā̃",
+     "pos": "",
+     "gloss": "109. From fathers",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Dhiᵘ",
+   "pos": "",
+   "gloss": "110. A daughter",
+   "variants": {
+    "sonnet": {
+     "headword": "Dhiᵘ",
+     "pos": "",
+     "gloss": "110. A daughter",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Dhiᵘ",
+     "pos": "",
+     "gloss": "110. A daughter",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Dhīᵘ",
+     "pos": "",
+     "gloss": "110. A daughter",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Dhiᵘ-jō",
+   "pos": "",
+   "gloss": "111. Of a daughter",
+   "variants": {
+    "sonnet": {
+     "headword": "Dhiᵘ-jō",
+     "pos": "",
+     "gloss": "111. Of a daughter",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Dhiᵘ-jō",
+     "pos": "",
+     "gloss": "111. Of a daughter",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Dhīᵘ-jō",
+     "pos": "",
+     "gloss": "111. Of a daughter",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Dhiᵘ-khē",
+   "pos": "",
+   "gloss": "112. To a daughter",
+   "variants": {
+    "sonnet": {
+     "headword": "Dhiᵘ-khē",
+     "pos": "",
+     "gloss": "112. To a daughter",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Dhiᵘ-khē",
+     "pos": "",
+     "gloss": "112. To a daughter",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Dhīᵘ-khē",
+     "pos": "",
+     "gloss": "112. To a daughter",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Dhiᵘ-khā̃",
+   "pos": "",
+   "gloss": "113. From a daughter",
+   "variants": {
+    "sonnet": {
+     "headword": "Dhiᵘ-khā̃",
+     "pos": "",
+     "gloss": "113. From a daughter",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Dhiᵘ-khā̃",
+     "pos": "",
+     "gloss": "113. From a daughter",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Dhīᵘ-khā̃",
+     "pos": "",
+     "gloss": "113. From a daughter",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Bba dhiarū̃",
+   "pos": "",
+   "gloss": "114. Two daughters",
+   "variants": {
+    "sonnet": {
+     "headword": "Bba dhiarū̃",
+     "pos": "",
+     "gloss": "114. Two daughters",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Bba dhiarū̃",
+     "pos": "",
+     "gloss": "114. Two daughters",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Bba dhiarũ",
+     "pos": "",
+     "gloss": "114. Two daughters",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Dhiarū̃",
+   "pos": "",
+   "gloss": "115. Daughters",
+   "variants": {
+    "sonnet": {
+     "headword": "Dhiarū̃",
+     "pos": "",
+     "gloss": "115. Daughters",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Dhiarū̃",
+     "pos": "",
+     "gloss": "115. Daughters",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Dhiarũ",
+     "pos": "",
+     "gloss": "115. Daughters",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Dhiarunᵉ-jō",
+   "pos": "",
+   "gloss": "116. Of daughters",
+   "variants": {
+    "sonnet": {
+     "headword": "Dhiarunᵉ-jō",
+     "pos": "",
+     "gloss": "116. Of daughters",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Dhiarunᵉ-jō",
+     "pos": "",
+     "gloss": "116. Of daughters",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Dhiarunᵉ-jō",
+     "pos": "",
+     "gloss": "116. Of daughters",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Dhiarunᵉ-khē",
+   "pos": "",
+   "gloss": "117. To daughters",
+   "variants": {
+    "sonnet": {
+     "headword": "Dhiarunᵉ-khē",
+     "pos": "",
+     "gloss": "117. To daughters",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Dhiarunᵉ-khē",
+     "pos": "",
+     "gloss": "117. To daughters",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Dhiarunᵉ-khē",
+     "pos": "",
+     "gloss": "117. To daughters",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "Dhiarunᵉ-khã",
+     "pos": "",
+     "gloss": "118. From daughters",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Dhiarunᵉ-khā̃",
+     "pos": "",
+     "gloss": "118. From daughters",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Dhiarunᵉ-khā̃",
+     "pos": "",
+     "gloss": "118. From daughters",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Chaṅō māṇhū",
+   "pos": "",
+   "gloss": "119. A good man",
+   "variants": {
+    "sonnet": {
+     "headword": "Chaṅō māṇhū",
+     "pos": "",
+     "gloss": "119. A good man",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Chaṅō māṇhū",
+     "pos": "",
+     "gloss": "119. A good man",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Chañō māṇhū",
+     "pos": "",
+     "gloss": "119. A good man",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Chaṅē māṇhuᵃ-jō",
+   "pos": "",
+   "gloss": "120. Of a good man",
+   "variants": {
+    "sonnet": {
+     "headword": "Chaṅē māṇhuᵃ-jō",
+     "pos": "",
+     "gloss": "120. Of a good man",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Chaṅē māṇhuᵃ-jō",
+     "pos": "",
+     "gloss": "120. Of a good man",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Chañē māṇhuᵃ-jō",
+     "pos": "",
+     "gloss": "120. Of a good man",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Chaṅē māṇhuᵃ-khē",
+   "pos": "",
+   "gloss": "121. To a good man",
+   "variants": {
+    "sonnet": {
+     "headword": "Chaṅē māṇhuᵃ-khē",
+     "pos": "",
+     "gloss": "121. To a good man",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Chaṅē māṇhuᵃ-khē",
+     "pos": "",
+     "gloss": "121. To a good man",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Chañē māṇhuᵃ-khē",
+     "pos": "",
+     "gloss": "121. To a good man",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Chaṅē māṇhuᵃ-khā̃",
+   "pos": "",
+   "gloss": "122. From a good man",
+   "variants": {
+    "sonnet": {
+     "headword": "Chaṅē māṇhuᵃ-khā̃",
+     "pos": "",
+     "gloss": "122. From a good man",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "Chaṅē māṇhuᵃ-khā̃",
+     "pos": "",
+     "gloss": "122. From a good man",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Chañē māṇhuᵃ-khā̃",
+     "pos": "",
+     "gloss": "122. From a good man",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Bba chaṅā māṇhū",
+   "pos": "",
+   "gloss": "123. Two good men",
+   "variants": {
+    "sonnet": {
+     "headword": "Bba chaṅā māṇhū",
+     "pos": "",
+     "gloss": "123. Two good men",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Bba chaṅā māṇhū",
+     "pos": "",
+     "gloss": "123. Two good men",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Bba chañā māṇhū",
+     "pos": "",
+     "gloss": "123. Two good men",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Chaṅā māṇhū",
+   "pos": "",
+   "gloss": "124. Good men",
+   "variants": {
+    "sonnet": {
+     "headword": "Chaṅā māṇhū",
+     "pos": "",
+     "gloss": "124. Good men",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Chaṅā māṇhū",
+     "pos": "",
+     "gloss": "124. Good men",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Chañā māṇhū",
+     "pos": "",
+     "gloss": "124. Good men",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Chaṅanᵉ māṇhunᵉ-jō",
+   "pos": "",
+   "gloss": "125. Of good men",
+   "variants": {
+    "sonnet": {
+     "headword": "Chaṅanᵉ māṇhunᵉ-jō",
+     "pos": "",
+     "gloss": "125. Of good men",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Chaṅanᵉ māṇhunᵉ-jō",
+     "pos": "",
+     "gloss": "125. Of good men",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Chañanᵉ māṇhunᵉ-jō",
+     "pos": "",
+     "gloss": "125. Of good men",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Chaṅanᵉ māṇhunᵉ-khē",
+   "pos": "",
+   "gloss": "126. To good men",
+   "variants": {
+    "sonnet": {
+     "headword": "Chaṅanᵉ māṇhunᵉ-khē",
+     "pos": "",
+     "gloss": "126. To good men",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Chaṅanᵉ māṇhunᵉ-khē",
+     "pos": "",
+     "gloss": "126. To good men",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Chañanᵉ māṇhunᵉ-khē",
+     "pos": "",
+     "gloss": "126. To good men",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "Chaṅanᵉ māṇhunᵉ-khā",
+     "pos": "",
+     "gloss": "127. From good men",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "Chaṅanᵉ māṇhunᵉ-khā̃",
+     "pos": "",
+     "gloss": "127. From good men",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Chañanᵉ māṇhunᵉ-khā",
+     "pos": "",
+     "gloss": "127. From good men",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Chaṅī zālᵃ",
+   "pos": "",
+   "gloss": "128. A good woman",
+   "variants": {
+    "sonnet": {
+     "headword": "Chaṅī zālᵃ",
+     "pos": "",
+     "gloss": "128. A good woman",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Chaṅī zālᵃ",
+     "pos": "",
+     "gloss": "128. A good woman",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Chañī zālᵃ",
+     "pos": "",
+     "gloss": "128. A good woman",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Buchhiṛō chhōkarᵘ",
+   "pos": "",
+   "gloss": "129. A bad boy",
+   "variants": {
+    "sonnet": {
+     "headword": "Buchhiṛō chhōkarᵘ",
+     "pos": "",
+     "gloss": "129. A bad boy",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Buchhiṛō chhōkarᵘ",
+     "pos": "",
+     "gloss": "129. A bad boy",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Buchhiṛō chhôkarᵘ",
+     "pos": "",
+     "gloss": "129. A bad boy",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Chaṅiū̃ zālū̃",
+   "pos": "",
+   "gloss": "130. Good women",
+   "variants": {
+    "sonnet": {
+     "headword": "Chaṅiū̃ zālū̃",
+     "pos": "",
+     "gloss": "130. Good women",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Chaṅiū̃ zālū̃",
+     "pos": "",
+     "gloss": "130. Good women",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Chañiũ zālũ",
+     "pos": "",
+     "gloss": "130. Good women",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Buchhiṛī chhōkarᵉ",
+   "pos": "",
+   "gloss": "131. A bad girl",
+   "variants": {
+    "sonnet": {
+     "headword": "Buchhiṛī chhōkarᵉ",
+     "pos": "",
+     "gloss": "131. A bad girl",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Buchhiṛī chhōkarᵉ",
+     "pos": "",
+     "gloss": "131. A bad girl",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Buchhiṛī chhôkarᵉ",
+     "pos": "",
+     "gloss": "131. A bad girl",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Chaṅō",
+   "pos": "",
+   "gloss": "132. Good",
+   "variants": {
+    "sonnet": {
+     "headword": "Chaṅō",
+     "pos": "",
+     "gloss": "132. Good",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Chaṅō",
+     "pos": "",
+     "gloss": "132. Good",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Chañō",
+     "pos": "",
+     "gloss": "132. Good",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "(Hunᵃ-khā̃) chaṅō",
+   "pos": "",
+   "gloss": "133. Better",
+   "variants": {
+    "sonnet": {
+     "headword": "(Hunᵃ-khā̃) chaṅō",
+     "pos": "",
+     "gloss": "133. Better",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "(Hunᵃ-khā̃) chaṅō",
+     "pos": "",
+     "gloss": "133. Better",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "(Hunᵃ-khā̃) chañō",
+     "pos": "",
+     "gloss": "133. Better",
+     "uncertain": false
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,167 @@
+{
+ "leaf": 494,
+ "model": "openrouter:anthropic/claude-sonnet-5.6",
+ "reasoning": null,
+ "printed_page": "472",
+ "entries": [
+  {
+   "headword": "Tēō chhe",
+   "pos": "",
+   "gloss": "161. They are",
+   "uncertain": false
+  },
+  {
+   "headword": "Hũ hatō",
+   "pos": "",
+   "gloss": "162. I was",
+   "uncertain": false
+  },
+  {
+   "headword": "Tũ hatō",
+   "pos": "",
+   "gloss": "163. Thou wast",
+   "uncertain": false
+  },
+  {
+   "headword": "Tē hatō",
+   "pos": "",
+   "gloss": "164. He was",
+   "uncertain": false
+  },
+  {
+   "headword": "Amē hatā",
+   "pos": "",
+   "gloss": "165. We were",
+   "uncertain": false
+  },
+  {
+   "headword": "Tamē hatā",
+   "pos": "",
+   "gloss": "166. You were",
+   "uncertain": false
+  },
+  {
+   "headword": "Tēō hata",
+   "pos": "",
+   "gloss": "167. They were",
+   "uncertain": true
+  },
+  {
+   "headword": "Hô, thā",
+   "pos": "",
+   "gloss": "168. Be",
+   "uncertain": true
+  },
+  {
+   "headword": "Hôwũ, thawũ",
+   "pos": "",
+   "gloss": "169. To be",
+   "uncertain": false
+  },
+  {
+   "headword": "Hôtō, thatō",
+   "pos": "",
+   "gloss": "170. Being",
+   "uncertain": false
+  },
+  {
+   "headword": "Hôīnē, thaīnē",
+   "pos": "",
+   "gloss": "171. Having been",
+   "uncertain": false
+  },
+  {
+   "headword": "Hũ hôũ",
+   "pos": "",
+   "gloss": "172. I may be",
+   "uncertain": false
+  },
+  {
+   "headword": "Hũ hôīś, haīś",
+   "pos": "",
+   "gloss": "173. I shall be",
+   "uncertain": false
+  },
+  {
+   "headword": "Mār",
+   "pos": "",
+   "gloss": "175. Beat",
+   "uncertain": false
+  },
+  {
+   "headword": "Mārᵃwũ",
+   "pos": "",
+   "gloss": "176. To beat",
+   "uncertain": false
+  },
+  {
+   "headword": "Mārᵃtō",
+   "pos": "",
+   "gloss": "177. Beating",
+   "uncertain": false
+  },
+  {
+   "headword": "Mārīnē",
+   "pos": "",
+   "gloss": "178. Having beaten",
+   "uncertain": false
+  },
+  {
+   "headword": "Hũ mārũ",
+   "pos": "",
+   "gloss": "179. I beat",
+   "uncertain": false
+  },
+  {
+   "headword": "Tũ mārē",
+   "pos": "",
+   "gloss": "180. Thou beatest",
+   "uncertain": false
+  },
+  {
+   "headword": "Tē mārē",
+   "pos": "",
+   "gloss": "181. He beats",
+   "uncertain": false
+  },
+  {
+   "headword": "Amē māriē",
+   "pos": "",
+   "gloss": "182. We beat",
+   "uncertain": false
+  },
+  {
+   "headword": "Tamē mārō",
+   "pos": "",
+   "gloss": "183. You beat",
+   "uncertain": false
+  },
+  {
+   "headword": "Tēō mārē",
+   "pos": "",
+   "gloss": "184. They beat",
+   "uncertain": false
+  },
+  {
+   "headword": "Mē̃ māryō",
+   "pos": "",
+   "gloss": "185. I beat (Past Tense)",
+   "uncertain": false
+  },
+  {
+   "headword": "Tē̃ māryō",
+   "pos": "",
+   "gloss": "186. Thou beatest (Past Tense)",
+   "uncertain": false
+  },
+  {
+   "headword": "Tēṇē māryō",
+   "pos": "",
+   "gloss": "187. He beat (Past Tense)",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 6004,
+ "output_tokens": 1325,
+ "cost_usd": 0.025258
+}

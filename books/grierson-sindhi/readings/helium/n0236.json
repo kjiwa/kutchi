@@ -1,0 +1,173 @@
+{
+ "leaf": 236,
+ "model": "openrouter:google/gemini-helium",
+ "reasoning": "low",
+ "printed_page": "216",
+ "entries": [
+  {
+   "headword": "Hū, uhō",
+   "pos": "",
+   "gloss": "26. He",
+   "uncertain": false
+  },
+  {
+   "headword": "Hunᵃ-jō, unhē-jō",
+   "pos": "",
+   "gloss": "27. Of him",
+   "uncertain": false
+  },
+  {
+   "headword": "Hunᵃ-jō, unhē-jō",
+   "pos": "",
+   "gloss": "28. His",
+   "uncertain": false
+  },
+  {
+   "headword": "Hū, uhē",
+   "pos": "",
+   "gloss": "29. They",
+   "uncertain": false
+  },
+  {
+   "headword": "Hunᵉ-jō, unhanᵉ-jō",
+   "pos": "",
+   "gloss": "30. Of them",
+   "uncertain": false
+  },
+  {
+   "headword": "Hunᵉ-jō, unhanᵉ-jō",
+   "pos": "",
+   "gloss": "31. Their",
+   "uncertain": false
+  },
+  {
+   "headword": "Hathᵘ",
+   "pos": "",
+   "gloss": "32. Hand",
+   "uncertain": false
+  },
+  {
+   "headword": "Pērᵘ",
+   "pos": "",
+   "gloss": "33. Foot",
+   "uncertain": false
+  },
+  {
+   "headword": "Nakᵘ",
+   "pos": "",
+   "gloss": "34. Nose",
+   "uncertain": false
+  },
+  {
+   "headword": "Akhᵉ",
+   "pos": "",
+   "gloss": "35. Eye",
+   "uncertain": false
+  },
+  {
+   "headword": "Wātᵘ",
+   "pos": "",
+   "gloss": "36. Mouth",
+   "uncertain": false
+  },
+  {
+   "headword": "Ḍḍandᵘ",
+   "pos": "",
+   "gloss": "37. Tooth",
+   "uncertain": false
+  },
+  {
+   "headword": "Kanᵘ",
+   "pos": "",
+   "gloss": "38. Ear",
+   "uncertain": false
+  },
+  {
+   "headword": "Wārᵘ",
+   "pos": "",
+   "gloss": "39. Hair",
+   "uncertain": false
+  },
+  {
+   "headword": "Mathᵃ",
+   "pos": "",
+   "gloss": "40. Head",
+   "uncertain": false
+  },
+  {
+   "headword": "Jjibhᵃ",
+   "pos": "",
+   "gloss": "41. Tongue",
+   "uncertain": false
+  },
+  {
+   "headword": "Pēṭᵘ",
+   "pos": "",
+   "gloss": "42. Belly",
+   "uncertain": false
+  },
+  {
+   "headword": "Puṭhᵉ, puṭhī",
+   "pos": "",
+   "gloss": "43. Back",
+   "uncertain": false
+  },
+  {
+   "headword": "Lōhᵘ",
+   "pos": "",
+   "gloss": "44. Iron",
+   "uncertain": false
+  },
+  {
+   "headword": "Sōnᵘ",
+   "pos": "",
+   "gloss": "45. Gold",
+   "uncertain": false
+  },
+  {
+   "headword": "Rupō",
+   "pos": "",
+   "gloss": "46. Silver",
+   "uncertain": false
+  },
+  {
+   "headword": "Piᵘ",
+   "pos": "",
+   "gloss": "47. Father",
+   "uncertain": false
+  },
+  {
+   "headword": "Māᵘ",
+   "pos": "",
+   "gloss": "48. Mother",
+   "uncertain": false
+  },
+  {
+   "headword": "Bhāᵘ",
+   "pos": "",
+   "gloss": "49. Brother",
+   "uncertain": false
+  },
+  {
+   "headword": "Bhēṇᵃ",
+   "pos": "",
+   "gloss": "50. Sister",
+   "uncertain": false
+  },
+  {
+   "headword": "Mardᵘ",
+   "pos": "",
+   "gloss": "51. Man",
+   "uncertain": false
+  },
+  {
+   "headword": "Zālᵃ",
+   "pos": "",
+   "gloss": "52. Woman",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 1977,
+ "output_tokens": 1704,
+ "cost_usd": 0.0157455
+}

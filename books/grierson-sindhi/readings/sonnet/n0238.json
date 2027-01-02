@@ -1,0 +1,173 @@
+{
+ "leaf": 238,
+ "model": "openrouter:anthropic/claude-sonnet-5.6",
+ "reasoning": null,
+ "printed_page": "218",
+ "entries": [
+  {
+   "headword": "Jōᵉ",
+   "pos": "",
+   "gloss": "53. Wife",
+   "uncertain": false
+  },
+  {
+   "headword": "Bbārᵘ",
+   "pos": "",
+   "gloss": "54. Child",
+   "uncertain": false
+  },
+  {
+   "headword": "Puṭᵘ",
+   "pos": "",
+   "gloss": "55. Son",
+   "uncertain": false
+  },
+  {
+   "headword": "Dhiᵘ",
+   "pos": "",
+   "gloss": "56. Daughter",
+   "uncertain": false
+  },
+  {
+   "headword": "Bbānhō̃",
+   "pos": "",
+   "gloss": "57. Slave",
+   "uncertain": false
+  },
+  {
+   "headword": "Kuṛimī",
+   "pos": "",
+   "gloss": "58. Cultivator",
+   "uncertain": false
+  },
+  {
+   "headword": "Rēḍhārᵘ",
+   "pos": "",
+   "gloss": "59. Shepherd",
+   "uncertain": false
+  },
+  {
+   "headword": "K͟hudā, Bhaggawānᵘ",
+   "pos": "",
+   "gloss": "60. God",
+   "uncertain": false
+  },
+  {
+   "headword": "Shait̤ānᵘ",
+   "pos": "",
+   "gloss": "61. Devil",
+   "uncertain": true
+  },
+  {
+   "headword": "Sijᵘ",
+   "pos": "",
+   "gloss": "62. Sun",
+   "uncertain": false
+  },
+  {
+   "headword": "Chanḍᵘ",
+   "pos": "",
+   "gloss": "63. Moon",
+   "uncertain": false
+  },
+  {
+   "headword": "Tārō",
+   "pos": "",
+   "gloss": "64. Star",
+   "uncertain": false
+  },
+  {
+   "headword": "Bāhᵉ",
+   "pos": "",
+   "gloss": "65. Fire",
+   "uncertain": false
+  },
+  {
+   "headword": "Pāṇī",
+   "pos": "",
+   "gloss": "66. Water",
+   "uncertain": false
+  },
+  {
+   "headword": "Gharᵘ",
+   "pos": "",
+   "gloss": "67. House",
+   "uncertain": false
+  },
+  {
+   "headword": "Ghōṛō",
+   "pos": "",
+   "gloss": "68. Horse",
+   "uncertain": false
+  },
+  {
+   "headword": "Ggãū̃",
+   "pos": "",
+   "gloss": "69. Cow",
+   "uncertain": true
+  },
+  {
+   "headword": "Kutō",
+   "pos": "",
+   "gloss": "70. Dog",
+   "uncertain": false
+  },
+  {
+   "headword": "Bbilī",
+   "pos": "",
+   "gloss": "71. Cat",
+   "uncertain": false
+  },
+  {
+   "headword": "Kukuṛᵘ",
+   "pos": "",
+   "gloss": "72. Cock",
+   "uncertain": false
+  },
+  {
+   "headword": "Badakᵃ",
+   "pos": "",
+   "gloss": "73. Duck",
+   "uncertain": false
+  },
+  {
+   "headword": "Gaḍḍahᵘ",
+   "pos": "",
+   "gloss": "74. Ass",
+   "uncertain": false
+  },
+  {
+   "headword": "Uṭhᵘ",
+   "pos": "",
+   "gloss": "75. Camel",
+   "uncertain": false
+  },
+  {
+   "headword": "Pakhī",
+   "pos": "",
+   "gloss": "76. Bird",
+   "uncertain": false
+  },
+  {
+   "headword": "Wañᵘ",
+   "pos": "",
+   "gloss": "77. Go (2nd sg. impve.)",
+   "uncertain": false
+  },
+  {
+   "headword": "Khāᵘ",
+   "pos": "",
+   "gloss": "78. Eat",
+   "uncertain": false
+  },
+  {
+   "headword": "Vēhᵘ",
+   "pos": "",
+   "gloss": "79. Sit",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 6052,
+ "output_tokens": 1795,
+ "cost_usd": 0.030054
+}

@@ -1,0 +1,710 @@
+{
+ "leaf": 490,
+ "printed_page": "468",
+ "printed_pages": {
+  "sonnet": "468",
+  "helium": "468",
+  "flash": "468"
+ },
+ "entries": [
+  {
+   "status": "agreed",
+   "headword": "Bāp(ō)nō",
+   "pos": "",
+   "gloss": "107. Of fathers",
+   "variants": {
+    "sonnet": {
+     "headword": "Bāp(ō)nō",
+     "pos": "",
+     "gloss": "107. Of fathers",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Bāp(ō)nō",
+     "pos": "",
+     "gloss": "107. Of fathers",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Bāp(ō)nō",
+     "pos": "",
+     "gloss": "107. Of fathers",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Bāp(ō)nē",
+   "pos": "",
+   "gloss": "108. To fathers",
+   "variants": {
+    "sonnet": {
+     "headword": "Bāp(ō)nē",
+     "pos": "",
+     "gloss": "108. To fathers",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Bāp(ō)nē",
+     "pos": "",
+     "gloss": "108. To fathers",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Bāp(ō)nē",
+     "pos": "",
+     "gloss": "108. To fathers",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Bāp(ō)-thī",
+   "pos": "",
+   "gloss": "109. From fathers",
+   "variants": {
+    "sonnet": {
+     "headword": "Bāp(ō)-thī",
+     "pos": "",
+     "gloss": "109. From fathers",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Bāp(ō)-thī",
+     "pos": "",
+     "gloss": "109. From fathers",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Bāp(ō)-thī",
+     "pos": "",
+     "gloss": "109. From fathers",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Chhōḍī",
+   "pos": "",
+   "gloss": "110. A daughter",
+   "variants": {
+    "sonnet": {
+     "headword": "Chhōḍī",
+     "pos": "",
+     "gloss": "110. A daughter",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Chhōḍī",
+     "pos": "",
+     "gloss": "110. A daughter",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Chhōḍī",
+     "pos": "",
+     "gloss": "110. A daughter",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Chhōḍīnō",
+   "pos": "",
+   "gloss": "111. Of a daughter",
+   "variants": {
+    "sonnet": {
+     "headword": "Chhōḍīnō",
+     "pos": "",
+     "gloss": "111. Of a daughter",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Chhōḍīnō",
+     "pos": "",
+     "gloss": "111. Of a daughter",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Chhōḍīnō",
+     "pos": "",
+     "gloss": "111. Of a daughter",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Chhōḍīnē",
+   "pos": "",
+   "gloss": "112. To a daughter",
+   "variants": {
+    "sonnet": {
+     "headword": "Chhōḍīnē",
+     "pos": "",
+     "gloss": "112. To a daughter",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Chhōḍīnē",
+     "pos": "",
+     "gloss": "112. To a daughter",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Chhōḍīnē",
+     "pos": "",
+     "gloss": "112. To a daughter",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Chhōḍī-thī",
+   "pos": "",
+   "gloss": "113. From a daughter",
+   "variants": {
+    "sonnet": {
+     "headword": "Chhōḍī-thī",
+     "pos": "",
+     "gloss": "113. From a daughter",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Chhōḍī-thī",
+     "pos": "",
+     "gloss": "113. From a daughter",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Chhōḍī-thī",
+     "pos": "",
+     "gloss": "113. From a daughter",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Be chhō",
+   "pos": "",
+   "gloss": "114. Two daughters",
+   "variants": {
+    "sonnet": {
+     "headword": "Be chhō",
+     "pos": "",
+     "gloss": "114. Two daughters",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Be chhō",
+     "pos": "",
+     "gloss": "114. Two daughters",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Bē chhō",
+     "pos": "",
+     "gloss": "114. Two daughters",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Chhōḍīō",
+   "pos": "",
+   "gloss": "115. Daughters",
+   "variants": {
+    "sonnet": {
+     "headword": "Chhōḍīō",
+     "pos": "",
+     "gloss": "115. Daughters",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Chhōḍīō",
+     "pos": "",
+     "gloss": "115. Daughters",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Chhōḍīō",
+     "pos": "",
+     "gloss": "115. Daughters",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Chhōḍīōnō",
+   "pos": "",
+   "gloss": "116. Of daughters",
+   "variants": {
+    "sonnet": {
+     "headword": "Chhōḍīōnō",
+     "pos": "",
+     "gloss": "116. Of daughters",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Chhōḍīōnō",
+     "pos": "",
+     "gloss": "116. Of daughters",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Chhōḍīōnō",
+     "pos": "",
+     "gloss": "116. Of daughters",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Chhōḍīōnē",
+   "pos": "",
+   "gloss": "117. To daughters",
+   "variants": {
+    "sonnet": {
+     "headword": "Chhōḍīōnē",
+     "pos": "",
+     "gloss": "117. To daughters",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Chhōḍīōnē",
+     "pos": "",
+     "gloss": "117. To daughters",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Chhōḍīōnē",
+     "pos": "",
+     "gloss": "117. To daughters",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Chhōḍīō-thī",
+   "pos": "",
+   "gloss": "118. From daughters",
+   "variants": {
+    "sonnet": {
+     "headword": "Chhōḍīō-thī",
+     "pos": "",
+     "gloss": "118. From daughters",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Chhōḍīō-thī",
+     "pos": "",
+     "gloss": "118. From daughters",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Chhōḍīō-thī",
+     "pos": "",
+     "gloss": "118. From daughters",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Sārō māṇas",
+   "pos": "",
+   "gloss": "119. A good man",
+   "variants": {
+    "sonnet": {
+     "headword": "Sārō māṇas",
+     "pos": "",
+     "gloss": "119. A good man",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Sārō māṇas",
+     "pos": "",
+     "gloss": "119. A good man",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Sārō māṇas",
+     "pos": "",
+     "gloss": "119. A good man",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Sārā māṇasnō",
+   "pos": "",
+   "gloss": "120. Of a good man",
+   "variants": {
+    "sonnet": {
+     "headword": "Sārā māṇasnō",
+     "pos": "",
+     "gloss": "120. Of a good man",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Sārā māṇasnō",
+     "pos": "",
+     "gloss": "120. Of a good man",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Sārā māṇasnō",
+     "pos": "",
+     "gloss": "120. Of a good man",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Sārā māṇasnē",
+   "pos": "",
+   "gloss": "121. To a good man",
+   "variants": {
+    "sonnet": {
+     "headword": "Sārā māṇasnē",
+     "pos": "",
+     "gloss": "121. To a good man",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Sārā māṇasnē",
+     "pos": "",
+     "gloss": "121. To a good man",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Sārā māṇasnē",
+     "pos": "",
+     "gloss": "121. To a good man",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Sārā māṇas-thī",
+   "pos": "",
+   "gloss": "122. From a good man",
+   "variants": {
+    "sonnet": {
+     "headword": "Sārā māṇas-thī",
+     "pos": "",
+     "gloss": "122. From a good man",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Sārā māṇas-thī",
+     "pos": "",
+     "gloss": "122. From a good man",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Sārā māṇas-thī",
+     "pos": "",
+     "gloss": "122. From a good man",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Be sārā māṇas",
+   "pos": "",
+   "gloss": "123. Two good men",
+   "variants": {
+    "sonnet": {
+     "headword": "Be sārā māṇas",
+     "pos": "",
+     "gloss": "123. Two good men",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Be sārā māṇas",
+     "pos": "",
+     "gloss": "123. Two good men",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Bē sārā māṇas",
+     "pos": "",
+     "gloss": "123. Two good men",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Sārā māṇas",
+   "pos": "",
+   "gloss": "124. Good men",
+   "variants": {
+    "sonnet": {
+     "headword": "Sārā māṇas",
+     "pos": "",
+     "gloss": "124. Good men",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Sārā māṇas",
+     "pos": "",
+     "gloss": "124. Good men",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Sārā māṇas",
+     "pos": "",
+     "gloss": "124. Good men",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Sārā māṇas(ō)nō",
+   "pos": "",
+   "gloss": "125. Of good men",
+   "variants": {
+    "sonnet": {
+     "headword": "Sārā māṇas(ō)nō",
+     "pos": "",
+     "gloss": "125. Of good men",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Sārā māṇas(ō)nō",
+     "pos": "",
+     "gloss": "125. Of good men",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Sārā māṇas(ō)nō",
+     "pos": "",
+     "gloss": "125. Of good men",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Sārā māṇas(ō)nē",
+   "pos": "",
+   "gloss": "126. To good men",
+   "variants": {
+    "sonnet": {
+     "headword": "Sārā māṇas(ō)nē",
+     "pos": "",
+     "gloss": "126. To good men",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Sārā māṇas(ō)nē",
+     "pos": "",
+     "gloss": "126. To good men",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Sārā māṇas(ō)nē",
+     "pos": "",
+     "gloss": "126. To good men",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Sārā māṇas(ō)-thī",
+   "pos": "",
+   "gloss": "127. From good men",
+   "variants": {
+    "sonnet": {
+     "headword": "Sārā māṇas(ō)-thī",
+     "pos": "",
+     "gloss": "127. From good men",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Sārā māṇas(ō)-thī",
+     "pos": "",
+     "gloss": "127. From good men",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Sārā māṇas(ō)-thī",
+     "pos": "",
+     "gloss": "127. From good men",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "Sārī bāyᵃḍi",
+     "pos": "",
+     "gloss": "128. A good woman",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Sārī bāyᵃḍī",
+     "pos": "",
+     "gloss": "128. A good woman",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Sārī bāyᵃḍī",
+     "pos": "",
+     "gloss": "128. A good woman",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Naṭhārō chhōkᵃrō",
+   "pos": "",
+   "gloss": "129. A bad boy",
+   "variants": {
+    "sonnet": {
+     "headword": "Naṭhārō chhōkᵃrō",
+     "pos": "",
+     "gloss": "129. A bad boy",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Naṭhārō chhōkᵃrō",
+     "pos": "",
+     "gloss": "129. A bad boy",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Naṭhārō chhōkᵃrō",
+     "pos": "",
+     "gloss": "129. A bad boy",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Sārī bāyᵃḍīō",
+   "pos": "",
+   "gloss": "130. Good women",
+   "variants": {
+    "sonnet": {
+     "headword": "Sārī bāyᵃḍīō",
+     "pos": "",
+     "gloss": "130. Good women",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Sārī bāyᵃḍīō",
+     "pos": "",
+     "gloss": "130. Good women",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Sārī bāyᵃḍīō",
+     "pos": "",
+     "gloss": "130. Good women",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Naṭhārī chhōḍī",
+   "pos": "",
+   "gloss": "131. A bad girl",
+   "variants": {
+    "sonnet": {
+     "headword": "Naṭhārī chhōḍī",
+     "pos": "",
+     "gloss": "131. A bad girl",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Naṭhārī chhōḍī",
+     "pos": "",
+     "gloss": "131. A bad girl",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Naṭhārī chhōḍī",
+     "pos": "",
+     "gloss": "131. A bad girl",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "Sārō",
+   "pos": "",
+   "gloss": "132. Good",
+   "variants": {
+    "sonnet": {
+     "headword": "Sārō",
+     "pos": "",
+     "gloss": "132. Good",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "Sārō",
+     "pos": "",
+     "gloss": "132. Good",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "Sārō",
+     "pos": "",
+     "gloss": "132. Good",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "status": "agreed",
+   "headword": "-thī sārō (better than)",
+   "pos": "",
+   "gloss": "133. Better",
+   "variants": {
+    "sonnet": {
+     "headword": "-thī sārō (better than)",
+     "pos": "",
+     "gloss": "133. Better",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "-thī sārō (better than)",
+     "pos": "",
+     "gloss": "133. Better",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "-thī sārō (better than)",
+     "pos": "",
+     "gloss": "133. Better",
+     "uncertain": false
+    }
+   }
+  }
+ ]
+}

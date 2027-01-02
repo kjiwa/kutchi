@@ -22,6 +22,14 @@ class KeyTest(unittest.TestCase):
             with self.subTest(latin):
                 self.assertEqual(key(latin), key(script))
 
+    def test_ch_is_read_as_its_source_writes_it(self):
+        self.assertEqual(key("Chhōkrō", phonemic=False), key("છોકરો"))
+        self.assertEqual(key("Chār", phonemic=False), key("ચાર"))
+        self.assertEqual(key("cɔk"), key("ચૉક"))
+
+    def test_a_raised_vowel_is_not_compared(self):
+        self.assertEqual(key("Gharᵘ", phonemic=False), key("Ghar", phonemic=False))
+
     def test_remarks_are_not_part_of_the_word(self):
         self.assertEqual(key("Uja (-y)"), key("uja"))
 
