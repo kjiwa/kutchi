@@ -1,0 +1,143 @@
+{
+ "leaf": 20,
+ "model": "openrouter:google/gemini-3.8-flash",
+ "reasoning": "low",
+ "printed_page": "૧૪",
+ "entries": [
+  {
+   "headword": "ગજણ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ગર્જના. [વરસાદ ગાજે તે]",
+   "uncertain": false
+  },
+  {
+   "headword": "ગજણુ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ગરજણ. [એક મોટી ચાંચવાળું પક્ષી]",
+   "uncertain": false
+  },
+  {
+   "headword": "ગટક",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ખારેકના ઠળિઓ. ગટકું ઠળિઓ.",
+   "uncertain": false
+  },
+  {
+   "headword": "ગટ્ટો",
+   "pos": "ના. પૂ.",
+   "gloss": "ઠળિઓ. ગટ્ટાગઠળિઓ.",
+   "uncertain": false
+  },
+  {
+   "headword": "ગડખી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ગોખલો. ગડખિયું ગોખલા [ગવાક્ષ ઉપરથી.]",
+   "uncertain": false
+  },
+  {
+   "headword": "ગડર",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "એળ, કીડો. ગડરૂ એળો, કીડા.",
+   "uncertain": false
+  },
+  {
+   "headword": "ગડલ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "નાની ગાડી. [છોકરાંને રમવાની]",
+   "uncertain": false
+  },
+  {
+   "headword": "ગડોડોં",
+   "pos": "ના. પૂ.",
+   "gloss": "ગધેડો ગડોડાં ગધેડા ગડોડી અથવા ગડું ગધેડી.",
+   "uncertain": false
+  },
+  {
+   "headword": "ગડ્ડો",
+   "pos": "ના. પૂ.",
+   "gloss": "ગાડું, ગડ્ડા ગાડાં.",
+   "uncertain": false
+  },
+  {
+   "headword": "ગત્રી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "કાતળી [શેરડીના સાંઠા વગેરેની કાતળી.]",
+   "uncertain": false
+  },
+  {
+   "headword": "ગન",
+   "pos": "ના. પૂ.",
+   "gloss": "હાથો. [કુહાડી, કોદાળી વગેરે હથિઆરોને લાકડાના હાથો હોય તે]",
+   "uncertain": false
+  },
+  {
+   "headword": "ગનુ અથવા ગનો",
+   "pos": "ના. પૂ.",
+   "gloss": "સાંઠો ગના સાંઠા [કનાઉપરથી]",
+   "uncertain": false
+  },
+  {
+   "headword": "ગભરૂ",
+   "pos": "ના. પૂ.",
+   "gloss": "બાળક, છોકરું.",
+   "uncertain": false
+  },
+  {
+   "headword": "ગરત",
+   "pos": "ના, પૂ.",
+   "gloss": "ઘી. [ઘૃત ઉપરથી]",
+   "uncertain": false
+  },
+  {
+   "headword": "ગરિચ્યો",
+   "pos": "ના. પૂ.",
+   "gloss": "ઘૂંટી.",
+   "uncertain": false
+  },
+  {
+   "headword": "ગલોલી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "બંદુકની ગોળી.",
+   "uncertain": false
+  },
+  {
+   "headword": "ગલ્લો",
+   "pos": "ના. પૂ.",
+   "gloss": "હડફો, ઇસ્કોતરો.",
+   "uncertain": false
+  },
+  {
+   "headword": "ગાગલો",
+   "pos": "ના. પૂ.",
+   "gloss": "કાગડો.",
+   "uncertain": false
+  },
+  {
+   "headword": "ગ્વાત્રી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ગુવારનો ચરો.",
+   "uncertain": false
+  },
+  {
+   "headword": "ગાભો",
+   "pos": "ના. પૂ.",
+   "gloss": "વાછડો. ગાભી વાછડી.",
+   "uncertain": false
+  },
+  {
+   "headword": "ગાભોડ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "વાછરૂંનાં ટોળાં.",
+   "uncertain": false
+  },
+  {
+   "headword": "ગારચ્યું",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ગાળો, ગાર ગાળ.",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 2151,
+ "output_tokens": 1183,
+ "cost_usd": 0.0060495
+}

@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block title %}Type and Colour{% endblock %}
+{% block styles %}<link rel="stylesheet" href="/fixture.css">{% endblock %}
+{% block main %}
+<h1 class="page-title">Type and Colour</h1>
+<section class="group">
+<h2 class="section-title">Two Voices</h2>
+<p>The book's own words are in the serif, in both scripts. Everything the site adds is in the sans.</p>
+<p class="headword"><span class="book" lang="kfr-Latn">{{ sample.plain }}</span> <span class="book" lang="kfr">{{ sample.script }}</span></p>
+<p class="exact">Letter for Letter: <span class="exact-spelling" lang="kfr-Latn">{{ sample.exact }}</span></p>
+<p class="printed book" lang="gu">{{ sample.definition }}</p>
+<p class="meaning">{{ sample.meaning }}</p>
+</section>
+<section class="group">
+<h2 class="section-title">The Scale</h2>
+{% for size in sizes %}
+<p class="specimen-line specimen-size-{{ size }}"><span class="book">{{ sample.plain }} <span lang="kfr">{{ sample.script }}</span></span> and the site's voice, size {{ size }}</p>
+{% endfor %}
+</section>
+<section class="group">
+<h2 class="section-title">Two Inks</h2>
+<p>Indigo is all type. Madder is only the line on what can be pressed: <a href="/fixture/">a link</a>, a button and the focus ring.</p>
+<p><button class="button">Search</button></p>
+<ul class="swatches">
+{% for role in roles %}
+<li class="swatch"><span class="swatch-colour swatch-{{ role }}"></span>{{ role }}</li>
+{% endfor %}
+</ul>
+<div class="specimen-wash">
+<p>Ink on the wash, <span class="specimen-muted">muted ink on the wash</span>, and <a href="/fixture/">a link on the wash</a>.</p>
+</div>
+</section>
+{% endblock %}

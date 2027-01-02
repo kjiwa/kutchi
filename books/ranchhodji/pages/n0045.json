@@ -1,0 +1,476 @@
+{
+ "leaf": 45,
+ "printed_page": "૩૯",
+ "printed_pages": {
+  "sonnet": "૩૯",
+  "helium": "૩૯",
+  "flash": "૩૯"
+ },
+ "entries": [
+  {
+   "id": 748,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "પંઝરો",
+     "pos": "ના. પૂ.",
+     "gloss": "પાંજરૂં, પંઝરા, પાંજરાં.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પંઝરો",
+     "pos": "ના. પૂ.",
+     "gloss": "પાંજરું, પંઝરા, પાંજરાં.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પંજરો",
+     "pos": "ના. પૂ.",
+     "gloss": "પાંજરૂં, પંજરા, પાંજરાં.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 749,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "પંઝા",
+     "pos": "વિ.",
+     "gloss": "પચ્ચાસ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પંઝા",
+     "pos": "વિ.",
+     "gloss": "પચાસ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પંઝા",
+     "pos": "વિ.",
+     "gloss": "૫યાસ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 750,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "પંઝોસણુ",
+     "pos": "ના. પૂ.",
+     "gloss": "પચુસણુ. જૈનના તેહેવારના દિવસ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પંઓસણ",
+     "pos": "ના. પૂ.",
+     "gloss": "પયુસણ. જૈનના તેહેવારના દિવસ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પંઝોસણ",
+     "pos": "ના. પૂ.",
+     "gloss": "પચ્યુસણ. જૈનના તેહેવારના દિવસ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 751,
+   "status": "agreed",
+   "headword": "પંધ",
+   "pos": "ના. પૂ.",
+   "gloss": "પંથ. પગે ચાંલવું.",
+   "variants": {
+    "sonnet": {
+     "headword": "પંધ",
+     "pos": "ના. પૂ.",
+     "gloss": "પંથ. પગે ચાંલવું.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પંધ",
+     "pos": "ના. પૂ.",
+     "gloss": "પંથ. પગે ચાંલવું.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પંઘ",
+     "pos": "ના. પૂ.",
+     "gloss": "પંથ. પગે ચાલવું.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 752,
+   "status": "agreed",
+   "headword": "પન્યો",
+   "pos": "ના. પૂ.",
+   "gloss": "ડાહયો. પન્યઈ, ડાહી.",
+   "variants": {
+    "sonnet": {
+     "headword": "પન્યો",
+     "pos": "ના. પૂ.",
+     "gloss": "ડાહયો. પન્યઈ, ડાહી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પન્યો",
+     "pos": "ના. પૂ.",
+     "gloss": "ડાહયો. પન્યઈ, ડાહી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પન્યો",
+     "pos": "ના. પૂ.",
+     "gloss": "ડાહ્યો. પન્યઈ, ડાહી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 753,
+   "status": "agreed",
+   "headword": "ફગાવ",
+   "pos": "ક્રિ.",
+   "gloss": "નાંખ [ગુજરાતમાં આ શબ્દનો અર્થ “ધાકર” એવો થાય છે પણ કચ્છમાં “નાખીજવું” એમ થાય છે] ફગાવિઆં, નાંખું. ફગાવિઆંતો,ફગાવીઆંતી,નાંખું છું.ફગાવો, ફગાવને, નાંખીરા.",
+   "variants": {
+    "sonnet": {
+     "headword": "ફગાવ",
+     "pos": "ક્રિ.",
+     "gloss": "નાંખ [ગુજરાતમાં આ શબ્દનો અર્થ “ધાકર” એવો થાય છે પણ કચ્છમાં “નાખીજવું” એમ થાય છે] ફગાવિઆં, નાંખું. ફગાવિઆંતો,ફગાવીઆંતી,નાંખું છું.ફગાવો, ફગાવને, નાંખીરા.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ફગાવ",
+     "pos": "ક્રિ.",
+     "gloss": "નાંખ [ગુજરાતમાં આ શબ્દનો અર્થ “ધાકર” એવો થાય છે પણ કચ્છમાં “નાખીજવું” એમ થાય છે] ફગાવિઆં, નાંખું. ફગાવિઆંતો, ફગાવીઆંતી, નાંખું છું. ફગાવો, ફગાવને, નાંખીરા.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ફંગાવ",
+     "pos": "ક્રિ.",
+     "gloss": "નાંખ [ગુજરાતમાં આ શબ્દનો અર્થ \"ધાકર\" એવો થાય છે પણ કચ્છમાં \"નાખીજવુ\" એમ થાય છે] ફગાવિવ્યાં, નાંખ્યું. ફગાવિવ્યાં તો, ફગાવીવ્યાંતી, નાંખું છું. ફગાવો, ફગાવને, નાંખીરા.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 754,
+   "status": "agreed",
+   "headword": "ફડો",
+   "pos": "ના. પૂ.",
+   "gloss": "ખજૂરીનું પાંદડું. ફડા, ખજૂરીનાં પાંદડાં.",
+   "variants": {
+    "sonnet": {
+     "headword": "ફડો",
+     "pos": "ના. પૂ.",
+     "gloss": "ખજૂરીનું પાંદડું. ફડા, ખજૂરીનાં પાંદડાં.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ફડો",
+     "pos": "ના. પૂ.",
+     "gloss": "ખજૂરીનું પાંદડું. ફડા, ખજૂરીનાં પાંદડાં.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ફંડો",
+     "pos": "ના. પૂ.",
+     "gloss": "ખજૂરીનું પાંદડું. ફંડા, ખજૂરીનાં પાંદડાં.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 755,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "ફણી",
+     "pos": "ના.સ્ત્રી.",
+     "gloss": "કાંચકી,વાળઓળવાના.ફણિયું,કાંચકિયો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ફણી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "કાંચકી, વાળ ઓળવાના. ફણિચું, કાંચકિયો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ફણી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "કાંયકી, વાળ ઓળવાની. ફણિયું, કાંચકિયો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 756,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "ફસ્યો",
+     "pos": "ક્રિ.",
+     "gloss": "રૂંટયો. ફીસંદો, રૂંટશે.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ફસ્યો",
+     "pos": "ક્રિ.",
+     "gloss": "ફૂંટયો. ફીસંદો, ફૂંટશે.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ફસ્યો",
+     "pos": "ક્રિ.",
+     "gloss": "રૂંટયો. ફીસંદો, રૂટશે.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 757,
+   "status": "agreed",
+   "headword": "ફાંટ.",
+   "pos": "ના સ્ત્રી.",
+   "gloss": "પોટકી, ગાંસડી. ફાંટું, પોટકીઓ.",
+   "variants": {
+    "sonnet": {
+     "headword": "ફાંટ.",
+     "pos": "ના સ્ત્રી.",
+     "gloss": "પોટકી, ગાંસડી. ફાંટું, પોટકીઓ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ફાંટ.",
+     "pos": "ના સ્ત્રી.",
+     "gloss": "પોટકી, ગાંસડી. ફાંટું, પોટકીઓ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ફાંટ.",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "પોટકી, ગાંસડી. ફાંટું, પોટકીઓ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 758,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "ફાડય",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ચીર્ય. ફાડયુ, ચીર્યો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ફાડ્ય",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ચીર્ય. ફાડ્યુ, ચીર્યો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ફાડય",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ચીર્ય. ફાડચુ, ચીર્યો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 759,
+   "status": "agreed",
+   "headword": "ફિટાવવું",
+   "pos": "ક્રિ.",
+   "gloss": "બગાડવું. ફિટાવિઆં,બગાડું.ફિટાવો, બગાડો.",
+   "variants": {
+    "sonnet": {
+     "headword": "ફિટાવવું",
+     "pos": "ક્રિ.",
+     "gloss": "બગાડવું. ફિટાવિઆં,બગાડું.ફિટાવો, બગાડો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ફિટાવવું",
+     "pos": "ક્રિ.",
+     "gloss": "બગાડવું. ફિટાવિઆં, બગાડું. ફિટાવો, બગાડો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ફિટાવવું",
+     "pos": "ક્રિ.",
+     "gloss": "બગાડવું. ફિટાવિવ્યાં, બગાડ્યું. ફિટાવો, બગાડો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 760,
+   "status": "agreed",
+   "headword": "ફિડો",
+   "pos": "વિ. પૂ.",
+   "gloss": "વાંકો, ત્રાંસો. ફિડી, વ ત્રાંશી.",
+   "variants": {
+    "sonnet": {
+     "headword": "ફિડો",
+     "pos": "વિ. પૂ.",
+     "gloss": "વાંકો, ત્રાંસો. ફિડી, વ ત્રાંશી.",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "ફિડો",
+     "pos": "વિ. પૂ.",
+     "gloss": "વાંકો, ત્રાંસો. ફિડી, વ ત્રાંશી.",
+     "uncertain": true
+    },
+    "flash": {
+     "headword": "ફિડો",
+     "pos": "વિ. પૂ.",
+     "gloss": "વાંકો, ત્રાંસો. ફિડી, વિ ત્રાંશી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 761,
+   "status": "agreed",
+   "headword": "ફુટિયું",
+   "pos": "ના. પૂ.",
+   "gloss": "કપાસ.",
+   "variants": {
+    "sonnet": {
+     "headword": "ફુટિયું",
+     "pos": "ના. પૂ.",
+     "gloss": "કપાસ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ફુટિયું",
+     "pos": "ના. પૂ.",
+     "gloss": "કપાસ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ફુટિયું",
+     "pos": "ના. પૂ.",
+     "gloss": "કપાસ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 762,
+   "status": "agreed",
+   "headword": "ફુલા",
+   "pos": "ના. પૂ.",
+   "gloss": "ધાણી. [અનાજ શેકવાથી ફૂલે તે.]",
+   "variants": {
+    "sonnet": {
+     "headword": "ફુલા",
+     "pos": "ના. પૂ.",
+     "gloss": "ધાણી. [અનાજ શેકવાથી ફૂલે તે.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ફુલા",
+     "pos": "ના. પૂ.",
+     "gloss": "ધાણી. [અનાજ શેકવાથી ફૂલે તે.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ફુલા",
+     "pos": "ના. પૂ.",
+     "gloss": "ધાણી. [અનાજ શેકવાથી ફૂલે તે.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 763,
+   "status": "agreed",
+   "headword": "ફોફીલો",
+   "pos": "ના. પૂ.",
+   "gloss": "ફોલ્લો. એને ફોફીડો પણ કહે છે.",
+   "variants": {
+    "sonnet": {
+     "headword": "ફોફીલો",
+     "pos": "ના. પૂ.",
+     "gloss": "ફોલ્લો. એને ફોફીડો પણ કહે છે.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ફોફીલો",
+     "pos": "ના. પૂ.",
+     "gloss": "ફોલ્લો. એને ફોફીડો પણ કહે છે.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ફોફીલો",
+     "pos": "ના. પૂ.",
+     "gloss": "ફોલ્લો. એને ફોફીડો પણ કહે છે.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 764,
+   "status": "agreed",
+   "headword": "ફોરાઈ",
+   "pos": "ક્રિ.",
+   "gloss": "લુંટાણી.",
+   "variants": {
+    "sonnet": {
+     "headword": "ફોરાઈ",
+     "pos": "ક્રિ.",
+     "gloss": "લુંટાણી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ફોરાઈ",
+     "pos": "ક્રિ.",
+     "gloss": "લુંટાણી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ફોરાઈ",
+     "pos": "ક્રિ.",
+     "gloss": "લૂંટાણી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 765,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "ફંગણુ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "બાંહ્ય, બાંવડું.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ફંગણ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "બાંહ્ય, બાંવડું.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ફંગણ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "બાંહ્ય, બાવડું.",
+     "uncertain": false
+    }
+   }
+  }
+ ]
+}

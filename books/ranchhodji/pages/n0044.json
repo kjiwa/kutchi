@@ -1,0 +1,554 @@
+{
+ "leaf": 44,
+ "printed_page": "૩૮",
+ "printed_pages": {
+  "sonnet": "૩૮",
+  "helium": "૩૮",
+  "flash": "૩૮"
+ },
+ "entries": [
+  {
+   "id": 727,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "પેણ્ય",
+     "pos": "ક્રિ.",
+     "gloss": "પરણ.પેણ્યો. પરણ્યો. પેયણી,પરણી. પેણને, [પરણીશ.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પેણય",
+     "pos": "ક્રિ.",
+     "gloss": "પરણ. પેણયો. પરણયો. પેયણી, પરણી. પેણને, [પરણીશ.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પેણણ",
+     "pos": "ક્રિ.",
+     "gloss": "પરણ. પેણ્યો, પરણ્યો. પેયણી, પરણી. પેણુને, [પરણિશ.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 728,
+   "status": "agreed",
+   "headword": "પેણી",
+   "pos": "ના. સ્ત્રી",
+   "gloss": "કડાયું, તવી.",
+   "variants": {
+    "sonnet": {
+     "headword": "પેણી",
+     "pos": "ના. સ્ત્રી",
+     "gloss": "કડાયું, તવી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પેણી",
+     "pos": "ના. સ્ત્રી",
+     "gloss": "કડાયું, તવી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પેણી",
+     "pos": "ના. સ્ત્રી",
+     "gloss": "કડાયું, તવી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 729,
+   "status": "agreed",
+   "headword": "પેએડ",
+   "pos": "ન. પૂ.",
+   "gloss": "નાનો અને કાંઇક પીળાશપર એરૂ (સાપ) થાયછે તે એને પડકું પણ કહેછે.",
+   "variants": {
+    "sonnet": {
+     "headword": "પેએડ",
+     "pos": "ન. પૂ.",
+     "gloss": "નાનો અને કાંઇક પીળાશપર એરૂ (સાપ) થાયછે તે એને પડકું પણ કહેછે.",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "પેએડ",
+     "pos": "ન. પૂ.",
+     "gloss": "નાનો અને કાંઇક પીળાશપર એર (સાપ) થાયછે તે એને પડકું પણ કહેછે.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પેએડ",
+     "pos": "ન. પૂ.",
+     "gloss": "નાનો અને કાંઇક પીળાશપર એરૂ (સાપ) થાય છે તે એને પડકું પણ કહે છે.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 730,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "પૈડી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "નિવેદ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પેડી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "નિવેદ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પેડી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "નિવેદ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 731,
+   "status": "agreed",
+   "headword": "પેનોત",
+   "pos": "ના. પૂ.",
+   "gloss": "વાઘરી, ભીખમાગનાર ભટકતી એક જાત.",
+   "variants": {
+    "sonnet": {
+     "headword": "પેનોત",
+     "pos": "ના. પૂ.",
+     "gloss": "વાઘરી, ભીખમાગનાર ભટકતી એક જાત.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પેનોત",
+     "pos": "ના. પૂ.",
+     "gloss": "વાઘરી, ભીખમાગનાર ભટકતી એક જાત.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પેનોજ",
+     "pos": "ના. પૂ.",
+     "gloss": "વાઘરી, ભીખમાગનાર ભટકતી એક જાત.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 732,
+   "status": "agreed",
+   "headword": "પેય",
+   "pos": "ક્રિ.",
+   "gloss": "પડે, પોને, પડીશ.",
+   "variants": {
+    "sonnet": {
+     "headword": "પેય",
+     "pos": "ક્રિ.",
+     "gloss": "પડે, પોને, પડીશ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પેય",
+     "pos": "ક્રિ.",
+     "gloss": "પડે, પોને, પડીશ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પેય",
+     "pos": "ક્રિ.",
+     "gloss": "પડે, પોને, પડીશ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 733,
+   "status": "agreed",
+   "headword": "પોં",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "બકરી, પોયું. બકરિઓ.",
+   "variants": {
+    "sonnet": {
+     "headword": "પોં",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "બકરી, પોયું. બકરિઓ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પોં",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "બકરી, પોયું. બકરિઓ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પૈં",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "બકરી, પૉયું, બકરિઓ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 734,
+   "status": "agreed",
+   "headword": "પો",
+   "pos": "ના.પૂ.",
+   "gloss": "પોદળો, [બહુવચનમાં પણ એમજ બોલાયછે]",
+   "variants": {
+    "sonnet": {
+     "headword": "પો",
+     "pos": "ના.પૂ.",
+     "gloss": "પોદળો, [બહુવચનમાં પણ એમજ બોલાયછે]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પો",
+     "pos": "ના. પૂ.",
+     "gloss": "પોદળો, [બહુવચનમાં પણ એમજ બોલાયછે.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પો",
+     "pos": "ના. પૂ.",
+     "gloss": "પાદડો, [બહુવચનમાં પણ એમજ બોલાય છે.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 735,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "પોઈ",
+     "pos": "ક્રિ.",
+     "gloss": "શેકી.પોયાંતો,પોયાંતી,શેકુંછું. પોયા, શેકું.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પોઈ",
+     "pos": "ક્રિ.",
+     "gloss": "રોકી. પોયાંતો, પોયાંતી, રોકું છું. પોયા, રોકું.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પોઇ",
+     "pos": "ક્રિ.",
+     "gloss": "શેકી. પોયાંતો, પોયાંતી, શેકું છું. પોયા, શેકું.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 736,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "પોખ",
+     "pos": "ક્રિ.",
+     "gloss": "વાવ્ય.પોખિયાં, વાવું. પોખો, વાવો.પોખ્યો, વાવ્યું. વાવ્યો. પોખિયાંતો, પોખિયાંતી, વાવુંછું. પોખને, વાવીશ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પોખુ",
+     "pos": "ક્રિ.",
+     "gloss": "વાવ્ય. પોખિયાં, વાવું. પોખો, વાવો. પોખ્યો, વાવ્યું. વાવ્યો. પોખિયાંતો, પોખિયાંતી, વાવું છું. પોખુને, વાવીશ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પોખ્ખ",
+     "pos": "ક્રિ.",
+     "gloss": "વાવ્ય. પોખ્ખિયાં, વાવું. પોખો, વાવો. પોખ્યો, વાવ્યું. વાવ્યો. પોખ્ખિયાંતો, પોખ્ખિયાંતી, વાવું છું. પોખ્ખને, વાવીશ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 737,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "પોખ્ય",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "વાવણી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પાખ્ય",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "વાવણી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પોખ્ખ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "વાવણી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 738,
+   "status": "agreed",
+   "headword": "પોચો",
+   "pos": "વિ. પૂ.",
+   "gloss": "પોલો. પોચા, પોલા. પોચી, પોલી.",
+   "variants": {
+    "sonnet": {
+     "headword": "પોચો",
+     "pos": "વિ. પૂ.",
+     "gloss": "પોલો. પોચા, પોલા. પોચી, પોલી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પોચો",
+     "pos": "વિ. પૂ.",
+     "gloss": "પોલો. પોચા, પોલા. પોચી, પોલી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પોચો",
+     "pos": "વિ. પૂ.",
+     "gloss": "પોલો. પોચા, પોલા. પોચી, પોલી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 739,
+   "status": "agreed",
+   "headword": "પોતમાડો",
+   "pos": "સ.અ.",
+   "gloss": "પોતાનીમેળે.[નારીજાતિમાંપોતમાડી.]",
+   "variants": {
+    "sonnet": {
+     "headword": "પોતમાડો",
+     "pos": "સ.અ.",
+     "gloss": "પોતાનીમેળે.[નારીજાતિમાંપોતમાડી.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પોતમાડો",
+     "pos": "સ. અ.",
+     "gloss": "પોતાનીમેળે. [નારીજાતિમાં પોતમાડી.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પોતમાડો",
+     "pos": "સ. અ.",
+     "gloss": "પોતાની મેળે. [નારીજાતિમાં પોતમાડી.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 740,
+   "status": "agreed",
+   "headword": "પોને",
+   "pos": "ક્રિ.",
+   "gloss": "પડીશ.",
+   "variants": {
+    "sonnet": {
+     "headword": "પોને",
+     "pos": "ક્રિ.",
+     "gloss": "પડીશ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પોને",
+     "pos": "ક્રિ.",
+     "gloss": "પડીશ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પોને",
+     "pos": "ક્રિ.",
+     "gloss": "પડીશ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 741,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "પોપૈયા",
+     "pos": "ના. પૂ.",
+     "gloss": "રેતીના પોપડા, ઢેફાં.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પોપિયા",
+     "pos": "ના. પૂ.",
+     "gloss": "રેતીના પોપડા, ઢેફાં.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પોપિયા",
+     "pos": "ના. પૂ.",
+     "gloss": "રેતીના પોપડા, ઢેફાં.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 742,
+   "status": "agreed",
+   "headword": "પોય",
+   "pos": "અ.",
+   "gloss": "પછી, પછીથી, પાછળથી.",
+   "variants": {
+    "sonnet": {
+     "headword": "પોય",
+     "pos": "અ.",
+     "gloss": "પછી, પછીથી, પાછળથી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પોય",
+     "pos": "અ.",
+     "gloss": "પછી, પછીથી, પાછળથી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પોય",
+     "pos": "અ.",
+     "gloss": "પછી, પછીથી, પાછળથી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 743,
+   "status": "agreed",
+   "headword": "પોયરો",
+   "pos": "ના. પૂ.",
+   "gloss": "મેહેનત, તસ્તી, તરખડય.",
+   "variants": {
+    "sonnet": {
+     "headword": "પોયરો",
+     "pos": "ના. પૂ.",
+     "gloss": "મેહેનત, તસ્તી, તરખડય.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પોયરો",
+     "pos": "ના. પૂ.",
+     "gloss": "મેહેનત, તસ્તી, તરખડય.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પોયરો",
+     "pos": "ના. પૂ.",
+     "gloss": "મેહેનત, તસ્તી, તરખડ્ય.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 744,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "પોલડો",
+     "pos": "ના. પૂ.",
+     "gloss": "લીંડું,લીંડોરો. પોલડા,લીડાં.પોલડી, લીંડી. પોલડીયું, લીંડિઓ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પોલડો",
+     "pos": "ના. પૂ.",
+     "gloss": "લીંડું, લીંડારો. પોલડા, લીંડાં. પોલડી, લીંડી. પોલડીયું, લીંડિઓ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પોલડો",
+     "pos": "ના. પૂ.",
+     "gloss": "લીંડું, લીંડોરો. પોલડા, લીંડાં. પોલડી, લીંડી. પોલડીયું, લીંડિઓ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 745,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "પ્રોલી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "સમશ્યા. પ્રોલિયું, સમશ્યાઓ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પ્રોલી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "સમસ્યા. પ્રોલિયું, સમસ્યાઓ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પ્રોલી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "સમસ્યા. પ્રોલિયું, સમસ્યાઓ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 746,
+   "status": "agreed",
+   "headword": "પોષાવડા",
+   "pos": "ના. પૂ.",
+   "gloss": "પલળીને ફુલેલા દાણા.",
+   "variants": {
+    "sonnet": {
+     "headword": "પોષાવડા",
+     "pos": "ના. પૂ.",
+     "gloss": "પલળીને ફુલેલા દાણા.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પોષાવડા",
+     "pos": "ના. પૂ.",
+     "gloss": "પલળીને ફુલેલા દાણા.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પોષાવડા",
+     "pos": "ના. પૂ.",
+     "gloss": "પલળીને ફુલેલા દાણા.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 747,
+   "status": "agreed",
+   "headword": "પંઝ",
+   "pos": "વિ.",
+   "gloss": "પાંચ.",
+   "variants": {
+    "sonnet": {
+     "headword": "પંઝ",
+     "pos": "વિ.",
+     "gloss": "પાંચ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પંઝ",
+     "pos": "વિ.",
+     "gloss": "પાંચ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પંજ",
+     "pos": "વિ.",
+     "gloss": "પાંચ.",
+     "uncertain": false
+    }
+   }
+  }
+ ]
+}

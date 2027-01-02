@@ -1,0 +1,105 @@
+/* The specimen page of the design fixture; no page of the site loads this. */
+.specimen-size-1 {
+  font-size: var(--size-1);
+}
+
+.specimen-size-2 {
+  font-size: var(--size-2);
+}
+
+.specimen-size-3 {
+  font-size: var(--size-3);
+}
+
+.specimen-size-4 {
+  font-size: var(--size-4);
+}
+
+.specimen-size-5 {
+  font-size: var(--size-5);
+}
+
+.specimen-size-6 {
+  font-size: var(--size-6);
+}
+
+.swatches {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+}
+
+.swatch {
+  display: grid;
+  font-size: var(--size-1);
+  gap: var(--space-1);
+}
+
+.swatch-colour {
+  block-size: var(--space-8);
+  border: var(--border) solid var(--color-rule);
+  inline-size: var(--space-8);
+}
+
+.swatch-canvas {
+  background: var(--color-canvas);
+}
+
+.swatch-wash {
+  background: var(--color-wash);
+}
+
+.swatch-ink {
+  background: var(--color-ink);
+}
+
+.swatch-ink-muted {
+  background: var(--color-ink-muted);
+}
+
+.swatch-rule {
+  background: var(--color-rule);
+}
+
+.swatch-line {
+  background: var(--color-line);
+}
+
+.specimen-wash {
+  background: var(--color-wash);
+  padding: var(--space-4);
+}
+
+.specimen-muted {
+  color: var(--color-ink-muted);
+}
+
+/* The card a shared link shows, over the whole window, which draw.mjs makes the card's size. */
+.card {
+  align-content: space-between;
+  background: var(--color-canvas);
+  border: calc(1.5 * var(--frame)) double var(--color-rule);
+  display: grid;
+  inset: 0;
+  justify-items: start;
+  padding: var(--space-6) var(--space-7);
+  position: fixed;
+  z-index: 1;
+}
+
+.card-name {
+  border-block-end: var(--line-pressed) solid var(--color-line);
+  font-size: var(--size-4);
+  font-weight: var(--weight-strong);
+}
+
+.card-word {
+  font-size: calc(1.5 * var(--size-6));
+  font-weight: var(--weight-strong);
+  line-height: var(--leading-headword);
+}
+
+.card-said {
+  color: var(--color-ink-muted);
+  font-size: var(--size-3);
+}

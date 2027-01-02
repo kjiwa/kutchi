@@ -1,0 +1,533 @@
+{
+ "leaf": 37,
+ "printed_page": "૩૧",
+ "printed_pages": {
+  "sonnet": "૩૨",
+  "helium": "૩૨",
+  "flash": "૩૧"
+ },
+ "entries": [
+  {
+   "id": 598,
+   "status": "agreed",
+   "headword": "નક્ક",
+   "pos": "ના. પૂ.",
+   "gloss": "નાક.",
+   "variants": {
+    "sonnet": {
+     "headword": "નક્ક",
+     "pos": "ના. પૂ.",
+     "gloss": "નાક.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "નક્ક",
+     "pos": "ના. પૂ.",
+     "gloss": "નાક.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "નક્ક",
+     "pos": "ના. પૂ.",
+     "gloss": "નાક.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 599,
+   "status": "agreed",
+   "headword": "નકારો",
+   "pos": "વિ. પૂ.",
+   "gloss": "નઠારો,નઠારૂં. નકારા નઠારા. નકારી. નઠારી.",
+   "variants": {
+    "sonnet": {
+     "headword": "નકારો",
+     "pos": "વિ. પૂ.",
+     "gloss": "નઠારો,નઠારૂં. નકારા નઠારા. નકારી. નઠારી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "નકારો",
+     "pos": "વિ. પૂ.",
+     "gloss": "નઠારો, નઠારું. નકારા નઠારા. નકારી. નઠારી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "નકારો",
+     "pos": "વિ. પૂ.",
+     "gloss": "નઠારો, નઠારૂં. નકારા નઠારા. નકારી. નઠારી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 600,
+   "status": "agreed",
+   "headword": "નડો",
+   "pos": "ના.પૂ.",
+   "gloss": "કોકડું.[સૂતરનું]નડાં કોકડાં.",
+   "variants": {
+    "sonnet": {
+     "headword": "નડો",
+     "pos": "ના.પૂ.",
+     "gloss": "કોકડું.[સૂતરનું]નડાં કોકડાં.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "નડો",
+     "pos": "ના. પૂ.",
+     "gloss": "કોકડું. [સૂતરનું] નડાં કોકડાં.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "નડો",
+     "pos": "ના.પૂ.",
+     "gloss": "કોકડું. [સૂતરનું] નડાં કોકડાં.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 601,
+   "status": "agreed",
+   "headword": "નતો, નતા, નતી",
+   "pos": "અ.",
+   "gloss": "નથી.",
+   "variants": {
+    "sonnet": {
+     "headword": "નતો, નતા, નતી",
+     "pos": "અ.",
+     "gloss": "નથી.",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "નતો, નતા, નતી",
+     "pos": "અ.",
+     "gloss": "નથી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "નતો, નતા, નતી",
+     "pos": "અ.",
+     "gloss": "નથી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 602,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "નરાનું",
+     "pos": "ના. પૂ.",
+     "gloss": "નરાળવો, વગરખાધેલો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "નરાનું",
+     "pos": "ના. પૂ.",
+     "gloss": "નરણવો, વગર ખાધેલો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "નરાનું",
+     "pos": "ના. પૂ.",
+     "gloss": "નરાળવો, વગરખાયેલો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 603,
+   "status": "agreed",
+   "headword": "નવાર",
+   "pos": "ના. પૂ.",
+   "gloss": "સૂતરની ખાટલામાં ભરવાની પાટી.",
+   "variants": {
+    "sonnet": {
+     "headword": "નવાર",
+     "pos": "ના. પૂ.",
+     "gloss": "સૂતરની ખાટલામાં ભરવાની પાટી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "નવાર",
+     "pos": "ના. પૂ.",
+     "gloss": "સૂતરની ખાટલામાં ભરવાની પાટી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "નવાર",
+     "pos": "ના. પૂ.",
+     "gloss": "સૂતરની ખાટલામાં ભરવાની પાટી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 604,
+   "status": "agreed",
+   "headword": "નાં, નાલો",
+   "pos": "ના. પૂ.",
+   "gloss": "નામ. નાલા નામો.",
+   "variants": {
+    "sonnet": {
+     "headword": "નાં, નાલો",
+     "pos": "ના. પૂ.",
+     "gloss": "નામ. નાલા નામો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "નાં, નાલો",
+     "pos": "ના. પૂ.",
+     "gloss": "નામ. નાલા નામો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "નાં, નાલો",
+     "pos": "ના. પૂ.",
+     "gloss": "નામ. નાલા નામો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 605,
+   "status": "agreed",
+   "headword": "નાંઈં",
+   "pos": "અ.",
+   "gloss": "નહીં.",
+   "variants": {
+    "sonnet": {
+     "headword": "નાંઈં",
+     "pos": "અ.",
+     "gloss": "નહીં.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "નાંઈ",
+     "pos": "અ.",
+     "gloss": "નહીં.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "નાંઈં",
+     "pos": "અ.",
+     "gloss": "નહીં.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 606,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "નાકો",
+     "pos": "ના.પૂ.",
+     "gloss": "દરવાજોં,નાકું,ઝાંપો. [બહુ વચનમાં નાકા]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "નાકો",
+     "pos": "ના. પૂ.",
+     "gloss": "દરવાજો, નાકું, ઝાંપો. [બહુ વચનમાં નાકા]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "નાકો",
+     "pos": "ના.પૂ.",
+     "gloss": "દરવાજો, નાકું, ઝાંપા. [બહુ વચનમાં નાકા]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 607,
+   "status": "agreed",
+   "headword": "નાઠી",
+   "pos": "ના. પૂ",
+   "gloss": "મેમાન, પરોણો, પરોણા.",
+   "variants": {
+    "sonnet": {
+     "headword": "નાઠી",
+     "pos": "ના. પૂ",
+     "gloss": "મેમાન, પરોણો, પરોણા.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "નાઠો",
+     "pos": "ના. પૂ",
+     "gloss": "મેમાન, પરોણો, પરોણા.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "નાઠી",
+     "pos": "ના. પૂ.",
+     "gloss": "મેમાન, પરોણો, પરોણા.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 608,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "નાઠીચ્યો",
+     "pos": "ના. પૂ.",
+     "gloss": "મીજબાની, મેમાની.",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "નાઠાણ્યો",
+     "pos": "ના. પૂ.",
+     "gloss": "મીજબાની, મેમાની.",
+     "uncertain": true
+    },
+    "flash": {
+     "headword": "નાઠાયો",
+     "pos": "ના. પૂ.",
+     "gloss": "મીજબાની, મેમાની.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 609,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "નાડૅઈ",
+     "pos": "ના. સ્ત્રી",
+     "gloss": "કોકડી. [સૂતરની]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "નાડ્ડઈ",
+     "pos": "ના. સ્ત્રી",
+     "gloss": "કોકડી. [સૂતરની]",
+     "uncertain": true
+    },
+    "flash": {
+     "headword": "નાડૅઈં",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "કોકડી. [સૂતરની]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 610,
+   "status": "agreed",
+   "headword": "નાનાણું",
+   "pos": "ના. પૂ.",
+   "gloss": "મોસાળ.",
+   "variants": {
+    "sonnet": {
+     "headword": "નાનાણું",
+     "pos": "ના. પૂ.",
+     "gloss": "મોસાળ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "નાનાણું",
+     "pos": "ના. પૂ.",
+     "gloss": "મોસાળ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "નાનાણું",
+     "pos": "ના. પૂ.",
+     "gloss": "મોસાળ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 611,
+   "status": "agreed",
+   "headword": "નાનો",
+   "pos": "ના. પૂ",
+   "gloss": "માનો બાપ. નાની માનીમા.",
+   "variants": {
+    "sonnet": {
+     "headword": "નાનો",
+     "pos": "ના. પૂ",
+     "gloss": "માનો બાપ. નાની માનીમા.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "નાનો",
+     "pos": "ના. પૂ.",
+     "gloss": "માનો બાપ. નાની માનીમા.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "નાનો",
+     "pos": "ના. પૂ.",
+     "gloss": "માનો બાપ. નાની માનીમા.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 612,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "ન્યાર",
+     "pos": "ક્રિ.",
+     "gloss": "જો. [નિહાળ ઉપરથી] ન્યારિયાંતો જોઊંછું ન્યારિયાં જોઊં. ન્યારો જુઓ. ન્યારો જોઈ. ન્યારયો જોયો. ન્યારે જોઈ. ન્યારને જોઈશ. ન્યાણુ જોવા.",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "ન્યાર",
+     "pos": "ક્રિ.",
+     "gloss": "જો. [નિહાળ ઉપરથી] ન્યારિયાંતો જોઉં છું ન્યારિયાં જોઉં. ન્યારો જુઓ. ન્યારો જોઈ. ન્યારયો જોયો. ન્યારે જોઈ. ન્યારને જોઈશ. ન્યાણ જોવા.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ન્યા૨",
+     "pos": "ક્રિ.",
+     "gloss": "જો. [નિહાળ ઉપરથી] ન્યારિઆંતો જોઊં છું ન્યારિઆં જોઊં. ન્યારો જુઓ. ન્યારો જોઈ. ન્યાર્યો જોયો. ન્યારે જોઈ. ન્યારને જોઈશ. ન્યાણ જોવા.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 613,
+   "status": "agreed",
+   "headword": "નાર",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "તોપ. (નાળ પરથી) નાર્યું તોપો.",
+   "variants": {
+    "sonnet": {
+     "headword": "નાર",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "તોપ. (નાળ પરથી) નાર્યું તોપો.",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "નાર",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "તોપ. (નાળ પરથી) નાર્યું તોપો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "નાર",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "તોપ. (નાળ પરથી) નાર્યું તોપો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 614,
+   "status": "agreed",
+   "headword": "નારીમહિનો",
+   "pos": "ના. પૂ.",
+   "gloss": "માગશર મહિનો.",
+   "variants": {
+    "sonnet": {
+     "headword": "નારીમહિનો",
+     "pos": "ના. પૂ.",
+     "gloss": "માગશર મહિનો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "નારીમહિનો",
+     "pos": "ના. પૂ.",
+     "gloss": "માગશર મહિનો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "નારીમહિનો",
+     "pos": "ના. પૂ.",
+     "gloss": "માગશર મહિનો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 615,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "નીંધરો",
+     "pos": "ના. પૂ.",
+     "gloss": "છોકરો. નીંધરા છોકરા. નીંધરી છોકરી. નીંધરીયુ છોકરીઓ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "નીંઘરો",
+     "pos": "ના. પૂ.",
+     "gloss": "છોકરો. નીંઘરા છોકરા. નીંઘરી છોકરી. નીંઘરીયું છોકરીઓ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "નીંધરો",
+     "pos": "ના. પૂ.",
+     "gloss": "છોકરો. નીંધરા છોકરા. નીંધરી છોકરી. નીંધરીયું છોકરીઓ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 616,
+   "status": "agreed",
+   "headword": "નિડિ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ગળું. નિડિયું ગળાં.",
+   "variants": {
+    "sonnet": {
+     "headword": "નિડિ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ગળું. નિડિયું ગળાં.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "નિડિ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ગળું. નિડિયું ગળાં.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "નિડિ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ગળું. નિડિયું ગળાં.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 617,
+   "status": "agreed",
+   "headword": "નિઢો",
+   "pos": "વિ. પૂ.",
+   "gloss": "નાનો. નિઢા નાના. નિઢિ નાની.",
+   "variants": {
+    "sonnet": {
+     "headword": "નિઢો",
+     "pos": "વિ. પૂ.",
+     "gloss": "નાનો. નિઢા નાના. નિઢિ નાની.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "નિઢો",
+     "pos": "વિ. પૂ.",
+     "gloss": "નાનો. નિઢા નાના. નિઢિ નાની.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "નિઢો",
+     "pos": "વિ. પૂ.",
+     "gloss": "નાનો. નિઢા નાના. નિઢિ નાની.",
+     "uncertain": false
+    }
+   }
+  }
+ ]
+}

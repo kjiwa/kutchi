@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% from "macros.html" import lookup, word %}
+{% block title %}{{ site_name }}: Kutchi Dictionary With English Meanings{% endblock %}
+{% block suffix %}{% endblock %}
+{% block scripts %}
+<script type="application/ld+json">{{ website|tojson }}</script>
+{% endblock %}
+{% block masthead %}{% endblock %}
+{% block main %}
+<h1 class="lookup-title"><label for="q">Look Up a Word</label></h1>
+{{ lookup("large", "") }}
+<p class="hint" id="lookup-hint">A Kutchi word in any spelling (vado, wado or <span class="book" lang="kfr">વડો</span>), or an English word.</p>
+<p class="try">Try
+{% for tried in tries %}
+<a class="try-word" href="/search/?q={{ tried.plain }}">{{ word(tried) }}</a>
+{% endfor %}
+</p>
+<div class="group">
+<p>A reference for Kutchi, a language of Kutch in western India whose name is also spelled {{ also_spelled }}. Its words come from printed books. Most give them in Gujarati script with meanings in Gujarati, and this site adds each word in Latin letters and its meaning in English.</p>
+<p>AI models read the books and translated the Gujarati meanings, and nobody who reads Gujarati has checked the result.</p>
+<p><a href="/about/#read">Transcription Method</a></p>
+</div>
+<section class="group" id="sources">
+<h2 class="section-title">Sources</h2>
+<ul class="rows">
+{% for source in sources %}
+<li><a class="row" href="{{ source.href }}">
+<span class="row-word book">{{ source.title }}</span>
+<span class="row-meaning">{{ source.title_english }}</span>
+<span class="row-source">{{ source.author }}, {{ source.place }}, {{ source.year }}. {{ source.entries }} entries.</span>
+</a></li>
+{% endfor %}
+</ul>
+</section>
+{% endblock %}

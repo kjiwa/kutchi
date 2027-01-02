@@ -1,0 +1,125 @@
+{
+ "leaf": 57,
+ "model": "openrouter:anthropic/claude-sonnet-5.6",
+ "reasoning": null,
+ "printed_page": "૫૨",
+ "entries": [
+  {
+   "headword": "લિંધો",
+   "pos": "ના. પૂ.",
+   "gloss": "લીંટો. લીધા, લીંટા.",
+   "uncertain": false
+  },
+  {
+   "headword": "લિભ",
+   "pos": "ક્રિ.",
+   "gloss": "લીંપ્ય, ગારકર.લિંભ્યો, લીંપ્યો. લિંભીઆં, લીંપું. લિભને, લીંપીશ.[બી પૂ. ૧ વચન.]",
+   "uncertain": false
+  },
+  {
+   "headword": "લુખ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "લૂ, તડકાથી ગરમ થએલો પવન.",
+   "uncertain": false
+  },
+  {
+   "headword": "લુછેતો",
+   "pos": "અ.",
+   "gloss": "ઉતાવળો થાયછે.",
+   "uncertain": false
+  },
+  {
+   "headword": "લેખ",
+   "pos": "ક્રિ",
+   "gloss": "ગણ્ય. લેખિયાંતો,ગણુંછું. લેખિયાં,ગણું.લેખો, ગણો. લેખી,ગણી. લેખને,ગણીશ.[બી.પુ.૧ વચન.]",
+   "uncertain": false
+  },
+  {
+   "headword": "લેટ",
+   "pos": "ક્રિ.",
+   "gloss": "આળોટ. લેટે, આળોટે. લેટિઆં, આળોટું. લટિ, યાંતો,આળોટુંછું.લેટયો,આળોટયો.લેટને,આળોટીશ. [બી.પૂ.૧વચન.] લેટંધો, આળોટીશ[પે.પૂ.૧વચન.]",
+   "uncertain": false
+  },
+  {
+   "headword": "લેસ",
+   "pos": "ના. પૂ.",
+   "gloss": "સળેખમ, સળેખમા. સ્લેશ્મા ઉપરથી.",
+   "uncertain": false
+  },
+  {
+   "headword": "લોડ અથવા લોડો",
+   "pos": "",
+   "gloss": "હીંચકો. લોડા, હીંચકા.",
+   "uncertain": false
+  },
+  {
+   "headword": "લોડો",
+   "pos": "ના. પૂ.",
+   "gloss": "લટકો.",
+   "uncertain": false
+  },
+  {
+   "headword": "લોડ અથવા લોર",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "કબ્બર, ઘોર.",
+   "uncertain": false
+  },
+  {
+   "headword": "લોણો",
+   "pos": "ના પૂ.",
+   "gloss": "લમણો. લોણા, લમણા.",
+   "uncertain": false
+  },
+  {
+   "headword": "લોસે",
+   "pos": "ક્રિ.",
+   "gloss": "ખીજે. લોસંદો, ખીજશે. લોઠો, ખીજ્યો. લોઠી. ખીજી. લોસિઆં, ખીજું.",
+   "uncertain": false
+  },
+  {
+   "headword": "લંભ",
+   "pos": "ના.પૂ.",
+   "gloss": "એકજાતનુંઘાસ, જેની સાવરણિઓ થાયછે તે.",
+   "uncertain": false
+  },
+  {
+   "headword": "વઈ",
+   "pos": "ક્રિ.",
+   "gloss": "ગઇ.",
+   "uncertain": false
+  },
+  {
+   "headword": "વઈ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "નામાની ચોપડી.",
+   "uncertain": false
+  },
+  {
+   "headword": "વઈ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "અવસ્થા, ‘‘વય’’ શબ્દ ઉપરથી.",
+   "uncertain": false
+  },
+  {
+   "headword": "વગ",
+   "pos": "ના. પૂ.",
+   "gloss": "બકરાનું ધણુ, ચાળક.",
+   "uncertain": false
+  },
+  {
+   "headword": "વચ્છ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "પાડી.",
+   "uncertain": false
+  },
+  {
+   "headword": "વચા",
+   "pos": "અ.",
+   "gloss": "વચમાં.",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 4086,
+ "output_tokens": 1477,
+ "cost_usd": 0.022942
+}

@@ -1,0 +1,353 @@
+{
+ "leaf": 68,
+ "printed_page": "૬૨",
+ "printed_pages": {
+  "sonnet": "૬૨",
+  "helium": "૬૨",
+  "flash": "૬૨"
+ },
+ "entries": [
+  {
+   "id": 1194,
+   "status": "agreed",
+   "headword": "હેંસુધેં",
+   "pos": "અ.",
+   "gloss": "આંહીંસુધી.",
+   "variants": {
+    "sonnet": {
+     "headword": "હેંસુધેં",
+     "pos": "અ.",
+     "gloss": "આંહીંસુધી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "હેંસુધેં",
+     "pos": "અ.",
+     "gloss": "આંહીં સુધી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "હેંસુધેં",
+     "pos": "અ.",
+     "gloss": "આંહીંસુધી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1195,
+   "status": "agreed",
+   "headword": "હેકાર",
+   "pos": "વિ.",
+   "gloss": "એકવાર.",
+   "variants": {
+    "sonnet": {
+     "headword": "હેકાર",
+     "pos": "વિ.",
+     "gloss": "એકવાર.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "હેકાર",
+     "pos": "વિ.",
+     "gloss": "એકવાર.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "હેકાર",
+     "pos": "વિ.",
+     "gloss": "એકવાર.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1196,
+   "status": "agreed",
+   "headword": "હેંડિયા",
+   "pos": "ના. પૂ.",
+   "gloss": "એરંડીઆ.",
+   "variants": {
+    "sonnet": {
+     "headword": "હેંડિયા",
+     "pos": "ના. પૂ.",
+     "gloss": "એરંડીઆ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "હેંડિયા",
+     "pos": "ના. પૂ.",
+     "gloss": "એરંડીઆ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "હેંડિયા",
+     "pos": "ના. પૂ.",
+     "gloss": "એરંડીઆ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1197,
+   "status": "agreed",
+   "headword": "હેડિયાં",
+   "pos": "અ.",
+   "gloss": "આંહીંયાં. હેડાં, આંહીં.",
+   "variants": {
+    "sonnet": {
+     "headword": "હેડિયાં",
+     "pos": "અ.",
+     "gloss": "આંહીંયાં. હેડાં, આંહીં.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "હેડિયાં",
+     "pos": "અ.",
+     "gloss": "આંહીંયાં. હેડાં, આંહીં.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "હેડિયાં",
+     "pos": "અ.",
+     "gloss": "આંહી યાં. હેડાં, આંહીં.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1198,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "હેણુ",
+     "pos": "ના. પૂ.",
+     "gloss": "હરણુ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "હેણુ",
+     "pos": "ના. પૂ.",
+     "gloss": "હરણ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "હેણ",
+     "pos": "ના. પૂ.",
+     "gloss": "હરણ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1199,
+   "status": "agreed",
+   "headword": "હેતરો",
+   "pos": "વિ. પૂ.",
+   "gloss": "એટલો. હેતરી, એટલી.",
+   "variants": {
+    "sonnet": {
+     "headword": "હેતરો",
+     "pos": "વિ. પૂ.",
+     "gloss": "એટલો. હેતરી, એટલી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "હેતરો",
+     "pos": "વિ. પૂ.",
+     "gloss": "એટલો. હેતરી, એટલી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "હેતરો",
+     "pos": "વિ. પૂ.",
+     "gloss": "એટલો. હેતરી, એટલી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1200,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "હેન્ડ",
+     "pos": "ના. પૂ.",
+     "gloss": "એરંડો, એરડો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "હેન્ડ",
+     "pos": "ના. પૂ.",
+     "gloss": "એરંડો, એરંડા.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "હેન્ડ",
+     "pos": "ના. પૂ.",
+     "gloss": "એરંડો, એરંડો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1201,
+   "status": "agreed",
+   "headword": "હેવર અથવા હેર",
+   "pos": "અ.",
+   "gloss": "હમણાં.",
+   "variants": {
+    "sonnet": {
+     "headword": "હેવર અથવા હેર",
+     "pos": "અ.",
+     "gloss": "હમણાં.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "હેવર અથવા હેર",
+     "pos": "અ.",
+     "gloss": "હમણાં.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "હેવર અથવા હેર",
+     "pos": "અ.",
+     "gloss": "હમણાં.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1202,
+   "status": "agreed",
+   "headword": "હોડછી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ધક્કો. હોડીછિયું, ધક્કા.",
+   "variants": {
+    "sonnet": {
+     "headword": "હોડછી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ધક્કો. હોડીછિયું, ધક્કા.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "હોડછી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ધક્કો. હોડીછિયું, ધક્કા.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "હોડછી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ધક્કો. હોડીછિયું, ધક્કા.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1203,
+   "status": "agreed",
+   "headword": "હોડો",
+   "pos": "વિ.",
+   "gloss": "આવો. હોડી, આવી.",
+   "variants": {
+    "sonnet": {
+     "headword": "હોડો",
+     "pos": "વિ.",
+     "gloss": "આવો. હોડી, આવી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "હોડો",
+     "pos": "વિ.",
+     "gloss": "આવો. હોડી, આવી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "હોડો",
+     "pos": "વિ.",
+     "gloss": "આવો. હોડી, આવી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1204,
+   "status": "agreed",
+   "headword": "હૈયા",
+   "pos": "અ.",
+   "gloss": "જલદી, તરત.",
+   "variants": {
+    "sonnet": {
+     "headword": "હૈયા",
+     "pos": "અ.",
+     "gloss": "જલદી, તરત.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "હૈયા",
+     "pos": "અ.",
+     "gloss": "જલદી, તરત.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "હૈય!",
+     "pos": "અ.",
+     "gloss": "જલદી, તરત.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1205,
+   "status": "agreed",
+   "headword": "હૈયો",
+   "pos": "અ.",
+   "gloss": "બસ. [હઊં.]",
+   "variants": {
+    "sonnet": {
+     "headword": "હૈયો",
+     "pos": "અ.",
+     "gloss": "બસ. [હઊં.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "હૈયો",
+     "pos": "અ.",
+     "gloss": "બસ. [હઊં.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "હૈયૉ",
+     "pos": "અ.",
+     "gloss": "બસ. [હઊં.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1206,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "હંજ",
+     "pos": "ના. પૂ.",
+     "gloss": "આગવણુ, ચૂલાની આગળ ફરતી પાળ કરીને રાખ કાઢવાની જગા કરી રાખેલી હોય તે.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "હંજ",
+     "pos": "ના. પૂ.",
+     "gloss": "આગવણ, ચૂલાની આગળ ફરતી પાળ કરીને રાખ કાઢવાની જગા કરી રાખેલી હોય તે.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "હંજ",
+     "pos": "ના. પૂ.",
+     "gloss": "આગવણ, ચૂલાની આગળ ફરતી પાળ કરીને રાખ કાઢવાની જગા કરી રાખેલી હોય તે.",
+     "uncertain": false
+    }
+   }
+  }
+ ]
+}

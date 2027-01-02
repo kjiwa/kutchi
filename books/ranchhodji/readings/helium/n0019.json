@@ -1,0 +1,113 @@
+{
+ "leaf": 19,
+ "model": "openrouter:google/gemini-helium",
+ "reasoning": "low",
+ "printed_page": "૧૩",
+ "entries": [
+  {
+   "headword": "ખુંચો",
+   "pos": "ના પૂ.",
+   "gloss": "ખીસ્સો, ગજવું ખુંચી, ખીસ્સી, [આ શબ્દને “ખુજો” પણ કહેછે]",
+   "uncertain": false
+  },
+  {
+   "headword": "ખુડકે",
+   "pos": "ક્રિ",
+   "gloss": "ખડખડે, ખુડકાટ ખડખડાટ.",
+   "uncertain": false
+  },
+  {
+   "headword": "ખુન્ઢી",
+   "pos": "ના. પૂ.",
+   "gloss": "ઠોઠ.",
+   "uncertain": false
+  },
+  {
+   "headword": "ખુરો",
+   "pos": "ના. પૂ.",
+   "gloss": "ભટ્ટી, [ચુનાની ભટ્ટી તથા લુહારનીને ખુરો કહેછે.]",
+   "uncertain": false
+  },
+  {
+   "headword": "ખેં",
+   "pos": "ક્રિ.",
+   "gloss": "ખા, ખિયાંતો, ખાઊછું ખિયાં, ખાઊ ખેંણ, ખાવા ખ્યો, ખાઓ [બી પૂ. ૧ વચનમાં ખેંને, ખાઇરા પે. પૂ. ૧ વચનમાં ખેંધોસ ખાઇરા",
+   "uncertain": false
+  },
+  {
+   "headword": "ખેટા",
+   "pos": "ના. પૂ.",
+   "gloss": "કબુલ કરીને ફરી જવું, અથવા મશ્કરી.",
+   "uncertain": false
+  },
+  {
+   "headword": "ખેતરપાળ",
+   "pos": "ના. પૂ.",
+   "gloss": "ક્ષેત્રપાળ [કાળો સાપ, અથવા તેનું રેહેઠાણ]",
+   "uncertain": false
+  },
+  {
+   "headword": "ખોખાયો",
+   "pos": "ના. પૂ.",
+   "gloss": "ખીસ્સો.",
+   "uncertain": false
+  },
+  {
+   "headword": "ખોટરી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ચોસલું, દડબું, ખીટરીયું ચોસલાં, દડબાં",
+   "uncertain": false
+  },
+  {
+   "headword": "ખોભરો",
+   "pos": "ના. પૂ.",
+   "gloss": "રોકાણ, વાર, ખોભરને, રોકાઇરા.",
+   "uncertain": false
+  },
+  {
+   "headword": "ખોંભાત્રી",
+   "pos": "ના. પૂ.",
+   "gloss": "રંગરેજ, કસુંબગર [કસુંબો રંગનાર.]",
+   "uncertain": false
+  },
+  {
+   "headword": "ખોંભી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ચુનડી કસુંબલ રંગની, ખોંભો અથવા ખોંભલો કસુંબા રંગનો પછેડા.",
+   "uncertain": false
+  },
+  {
+   "headword": "ખોરો",
+   "pos": "ના. પૂ.",
+   "gloss": "ઓળો.",
+   "uncertain": false
+  },
+  {
+   "headword": "ખંગ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ખાંસી, ઉધરસ.",
+   "uncertain": false
+  },
+  {
+   "headword": "ખંગારો",
+   "pos": "ના. પૂ.",
+   "gloss": "બળઓ.",
+   "uncertain": false
+  },
+  {
+   "headword": "ગચ",
+   "pos": "વિ. અ.",
+   "gloss": "બહુ. ગચકડી ઝાઝેરી, ઘણેરી.",
+   "uncertain": false
+  },
+  {
+   "headword": "ગચી",
+   "pos": "કૃ.",
+   "gloss": "ગરી. પેસી. ગચ્યો ગસ્યો.",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 2283,
+ "output_tokens": 2567,
+ "cost_usd": 0.022677
+}

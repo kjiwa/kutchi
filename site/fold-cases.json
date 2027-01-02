@@ -1,0 +1,60 @@
+{
+  "folds": [
+    ["wado", "vado"],
+    ["vāḍo", "vado"],
+    ["vaado", "vado"],
+    ["Vado", "vado"],
+    ["kaakaa", "kaka"],
+    ["phub", "fub"],
+    ["foob", "fub"],
+    ["nanee", "nani"]
+  ],
+  "index": {
+    "books": [
+      { "key": "jobanputra", "name": "Jobanputra, 1922" },
+      { "key": "ranchhodji", "name": "Ranchhodji, 1886" }
+    ],
+    "entries": [
+      [0, 7701, "વડો બાટો", "vado bato", "A large wooden chest"],
+      [0, 2, "ટમક", "tamak", [[null, "Empty boast, '"], ["ટમક મ વજા", "tamak ma vaja"], [null, "'"]]],
+      [0, 1134, "ટસ : ટસી : ટસ્કી", "tas : tasi : taski", "Starch, mould"],
+      [0, 1286, "ટાંસ : ટાંસી : ટાંસકી", "tans : tansi : tansaki", "A kind of reed, loophole, ring"],
+      [0, 4690, "", "", "Juggler, acrobat"],
+      [0, 5749, "ફુબ", "fub", "Copper pot"],
+      [0, 5936, "બાઉ", "bau", "Thirty-one"],
+      [0, 6098, "બૌ", "bau", "Mist; (as adj.) next, other"],
+      [0, 6130, "ભઉ", "bhau", [[null, "Short form of "], ["ભાઉ", "bhau"], [null, " ('friend')"]]],
+      [0, 6480, "ભેણ", "bhen", "Sister"],
+      [0, 7700, "વડો", "vado", "Big, large"],
+      [1, 161, "ટાંસી", "tansi", "Chaff, straw"],
+      [1, 8000, "ઘમો", "ghamo", "A vessel for water"],
+      [1, 8001, "પાણી", "pani", "Rain, water"],
+      [1, 8002, "છમટ", "chhamat", "To water; to sprinkle"],
+      [1, 8003, "જમલ", "jamal", "Water"],
+      [1, 8004, "નસણુ", "nasnu", [[null, "Seeing; water '"], ["નસણુ હેકડો", "nasnu hekdo"], [null, "'"]]]
+    ]
+  },
+  "searches": [
+    { "name": "w is v", "query": "wado", "exact": [7700, 7701], "close": [], "meaning": [] },
+    { "name": "a headword of one word before a word of a longer one", "query": "vado", "exact": [7700, 7701], "close": [] },
+    { "name": "an aspirate's h is close, not exact", "query": "bau", "exact": [5936, 6098], "close": [6130] },
+    { "name": "three letters allow no edit", "query": "fur", "exact": [], "close": [], "meaning": [] },
+    { "name": "a dropped nasal is close", "query": "tasi", "exact": [1134], "close": [1286, 161] },
+    { "name": "a form of three is exact", "query": "tas", "exact": [1134], "close": [1286] },
+    { "name": "the first of three forms", "query": "tans", "exact": [1286], "close": [161, 1134] },
+    { "name": "four letters allow no edit", "query": "vade", "exact": [], "close": [] },
+    { "name": "one edit from five letters", "query": "taske", "exact": [], "close": [1134] },
+    { "name": "one edit only up to seven letters", "query": "vadobit", "exact": [], "close": [] },
+    { "name": "two edits from eight letters", "query": "vadubatu", "exact": [], "close": [7701] },
+    { "name": "a headword that starts with the query before a later word that does", "query": "ba", "exact": [], "close": [5936, 6098, 7701] },
+    { "name": "a word of a meaning, not a part of one", "query": "other", "exact": [], "close": [], "meaning": [6098] },
+    { "name": "a meaning that is the word comes first, then one that lists it", "query": "water", "meaning": [8003, 8001, 8002, 8000, 8004] },
+    { "name": "a leading to or article is not asked of a meaning", "query": "to water", "meaning": [8003, 8001, 8002, 8000, 8004] },
+    { "name": "every word of the query", "query": "copper pot", "exact": [], "meaning": [5749] },
+    { "name": "an English stretch beside a quoted one", "query": "Empty boast", "meaning": [2] },
+    { "name": "a quoted stretch is not English", "query": "vaja", "exact": [], "close": [], "meaning": [] },
+    { "name": "script is compared with script", "query": "વડો", "exact": [7700, 7701], "close": [], "meaning": [] },
+    { "name": "script one edit off", "query": "ટાંસા", "exact": [], "close": [1286, 161], "meaning": [] },
+    { "name": "nothing to compare", "query": " - 12 ", "exact": [], "close": [], "meaning": [] }
+  ]
+}

@@ -1,0 +1,55 @@
+{% extends "base.html" %}
+{% from "macros.html" import letter %}
+{% block title %}{{ book.title }} by {{ book.author }}, {{ book.year }}{% endblock %}
+{% block main %}
+<h1 class="page-title book">{{ book.title }}</h1>
+<dl class="facts">
+<dt>Title in English</dt><dd>{{ book.title_english }}</dd>
+<dt>Author</dt><dd>{{ book.author }}</dd>
+<dt>Publisher</dt><dd>{{ book.publisher }}</dd>
+<dt>Place</dt><dd>{{ book.place }}</dd>
+<dt>Year</dt><dd>{{ book.year }}</dd>
+<dt>Rights</dt><dd>{{ book.rights }}</dd>
+<dt>Scan</dt><dd><a href="{{ book.source }}">{{ host }}</a></dd>
+</dl>
+<p>{{ count.entries }} entries. On {{ count.agreed }} of them ({{ count.share }}%), two AI models from different makers gave the same reading.</p>
+<section class="group">
+<h2 class="section-title">First Letters</h2>
+<ul class="index">
+{% for each in letters %}
+<li{% if not each.found %} class="index-wide"{% endif %}><a class="index-link" href="{{ each.href }}">{{ letter(each.found) }}</a></li>
+{% endfor %}
+</ul>
+</section>
+<section class="group">
+{% if book.page_images %}
+<h2 class="section-title">Printed Pages</h2>
+<p class="note">{{ pages|length }} scanned pages, each by its printed page number{% if unnumbered %}, and {% for each in unnumbered %}<a href="{{ each.href }}">{{ each.name }}</a>{{ ", " if not loop.last else "" }}{% endfor %}, which {{ "prints" if unnumbered|length == 1 else "print" }} no number{% endif %}.{% if absent %} Printed {{ "page" if absent|length == 1 else "pages" }} {{ absent|join(", ") }} {{ "is" if absent|length == 1 else "are" }} not in the scan.{% endif %}</p>
+<ul class="index">
+{% for each in pages %}
+<li><a class="index-link" href="{{ each.href }}">{{ each.name }}</a></li>
+{% endfor %}
+</ul>
+{% else %}
+<h2 class="section-title">Printed Pages</h2>
+<p>This site shows no page images of {{ book.cited_as }}'s book. The scan is at <a href="{{ book.source }}">{{ host }}</a>.</p>
+{% endif %}
+{% if book.scan_note %}
+<p>{{ book.scan_note }}</p>
+{% endif %}
+</section>
+{% if types %}
+<section class="group">
+<h2 class="section-title">Word Types</h2>
+<p class="note">{{ book.word_types_note }}</p>
+<table class="types">
+<thead><tr><th scope="col">Mark</th><th scope="col">Letter for Letter</th><th scope="col">English</th></tr></thead>
+<tbody>
+{% for type in types %}
+<tr><td><span class="book" lang="gu">{{ type.mark }}</span></td><td><span lang="gu-Latn">{{ type.exact }}</span></td><td>{{ type.english }}</td></tr>
+{% endfor %}
+</tbody>
+</table>
+</section>
+{% endif %}
+{% endblock %}

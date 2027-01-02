@@ -1,0 +1,554 @@
+{
+ "leaf": 56,
+ "printed_page": "૫૦",
+ "printed_pages": {
+  "sonnet": "૫૦",
+  "helium": "૫૦",
+  "flash": "૫૦"
+ },
+ "entries": [
+  {
+   "id": 958,
+   "status": "agreed",
+   "headword": "લડ",
+   "pos": "ક્રિ.",
+   "gloss": "ઉચાળો ભર.",
+   "variants": {
+    "sonnet": {
+     "headword": "લડ",
+     "pos": "ક્રિ.",
+     "gloss": "ઉચાળો ભર.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "લડ",
+     "pos": "ક્રિ.",
+     "gloss": "ઉચાળો ભર.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "લડ",
+     "pos": "ક્રિ.",
+     "gloss": "ઉંચાળો ભર.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 959,
+   "status": "agreed",
+   "headword": "લડો",
+   "pos": "ના. પૂ.",
+   "gloss": "ઉચાળો.",
+   "variants": {
+    "sonnet": {
+     "headword": "લડો",
+     "pos": "ના. પૂ.",
+     "gloss": "ઉચાળો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "લડો",
+     "pos": "ના. પૂ.",
+     "gloss": "ઉચાળો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "લડો",
+     "pos": "ના. પૂ.",
+     "gloss": "ઉંચાળો. ગોઠો",
+     "uncertain": true
+    }
+   }
+  },
+  {
+   "id": 960,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "લપ્પાડ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "લપડાક, ઠીંટ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "લપ્પાડ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "લપડાક, ઢીંટ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "લપ્પાડ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "લપડાક, ઢીંટ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 961,
+   "status": "agreed",
+   "headword": "લપ્પઈ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "લાપશી, [કચ્છમાં ગોળ, ખાંડના પાણી માં ચોખા રાંધેછે તેને “લપ્પઈ” કહેછે.",
+   "variants": {
+    "sonnet": {
+     "headword": "લપ્પઈ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "લાપશી, [કચ્છમાં ગોળ, ખાંડના પાણી માં ચોખા રાંધેછે તેને “લપ્પઈ” કહેછે.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "લપ્પઈ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "લાપશી, [કચ્છમાં ગોળ, ખાંડના પાણીમાં ચોખા રાંધેછે તેને “લપ્પઈ” કહેછે.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "લપ્પઈ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "લાપશી, [કચ્છમાં ગોળ, ખાંડના પાણી માં ચોખા રાંધેછે તેને “લપ્પઈ” કહેછે.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 962,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "લબ્બ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "લાળ, થુંક. (બહુવચનમાં લબ્બુ.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "લબ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "લાળ, થુંક. (બહુવચનમાં લબુ.]",
+     "uncertain": true
+    },
+    "flash": {
+     "headword": "લબ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "લાળ, થુંક. [બહુવચનમાં લબું.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 963,
+   "status": "agreed",
+   "headword": "લભે",
+   "pos": "ક્રિ.",
+   "gloss": "જડે, હાથ આવે. લભ્યો, જડયો, લભી, જડી. [લભાણી, હાથ આવી.",
+   "variants": {
+    "sonnet": {
+     "headword": "લભે",
+     "pos": "ક્રિ.",
+     "gloss": "જડે, હાથ આવે. લભ્યો, જડયો, લભી, જડી. [લભાણી, હાથ આવી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "લભે",
+     "pos": "ક્રિ.",
+     "gloss": "જડે, હાથ આવે. લભ્યો, જડ્યો, લભી, જડી. [લભાણી, હાથ આવી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "લભે",
+     "pos": "ક્રિ.",
+     "gloss": "જડે, હાથ આવે. લભ્યો, જડયો, લભી, જડી. [લભાણી, હાથ આવી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 964,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "લાંઘ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "કાછડી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "લાંધ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "કાછડી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "લાંધ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "કાછડી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 965,
+   "status": "agreed",
+   "headword": "લાંઠી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ઠેકડી, મશ્કરી.",
+   "variants": {
+    "sonnet": {
+     "headword": "લાંઠી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ઠેકડી, મશ્કરી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "લાંઠી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ઠેકડી, મશ્કરી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "લાંઠી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ઠેકડી, મશ્કરી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 966,
+   "status": "agreed",
+   "headword": "લાડી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ચીથરૂં, લાડિયું, ચીથરાં.",
+   "variants": {
+    "sonnet": {
+     "headword": "લાડી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ચીથરૂં, લાડિયું, ચીથરાં.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "લાડી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ચાથરૂં, લાડિયું, ચીથરાં.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "લાડી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ચીથરૂં, લાડિયું, ચીથરાં.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 967,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "લાડો",
+     "pos": "ના. પૂ.",
+     "gloss": "વર, લાડી, વહુ. [તરતમાં પરણેલ હોયછે તેને “ લાડો લાડી ” કહેછે.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "લાડો",
+     "pos": "ના. પૂ.",
+     "gloss": "વર, લાડી, વહુ. [તરતમાં પરણેલ હોયછે તેને “લાડા લાડી” કહેછે.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "લાડો",
+     "pos": "ના. પૂ.",
+     "gloss": "વર, લાડી, વહુ. [તરતમાં પરણેલ હોયછે તેને “લાડા લાડી” કહેછે.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 968,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "લાણુ અથવા લોણુ,",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "નજર, ચોટ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "લાણ અથવા લોણ,",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "નજર, ચોટ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "લાણ અથવા લોણ,",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "નજર, ચોટ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 969,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "લાણુ અથવા લાણી",
+     "pos": "ના.સ્ત્રી",
+     "gloss": "લાહાણું. [નાતમાં કોઇ પ્રસંગે કાંઈ વાસણ અથવા બીજી કાંઈ વસ્તુ ધરે ધરે આપવી તે.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "લાણ અથવા લાણી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "લાહાણું. [નાતમાં કોઇ પ્રસંગે કાંઈ વાસણ અથવા બીજી કાંઈ વસ્તુ ઘરે ઘરે આપવી તે.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "લાણ અથવા લાણી",
+     "pos": "ના. સ્ત્રી",
+     "gloss": "લાહાણું. [નાતમાં કોઇ પ્રસંગે કાંઈવાસણ અથવા બીજી કાંઈ વસ્તુ ઘરે ઘરે આપવીતે.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 970,
+   "status": "agreed",
+   "headword": "લાથો",
+   "pos": "ક્રિ.",
+   "gloss": "ઉતાર્યો. લાથા, ઉતાર્યા. લાથી, ઉતારી.",
+   "variants": {
+    "sonnet": {
+     "headword": "લાથો",
+     "pos": "ક્રિ.",
+     "gloss": "ઉતાર્યો. લાથા, ઉતાર્યા. લાથી, ઉતારી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "લાથો",
+     "pos": "ક્રિ.",
+     "gloss": "ઉતાર્યો. લાથા, ઉતાર્યા. લાથી, ઉતારી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "લાથો",
+     "pos": "ક્રિ.",
+     "gloss": "ઉતાર્યો. લાથા, ઉતાર્યા. લાથી, ઉતારી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 971,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "લાબ્બડચટો",
+     "pos": "ના.પુ.",
+     "gloss": "લબાડ, લાસડીઓ. [લંબાણુ કરનાર.]",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "લાખડચટો",
+     "pos": "ના. પુ.",
+     "gloss": "લબાડ, લાસડીઓ. [લંબાણ કરનાર.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "લાખ્ખડચટો",
+     "pos": "ના. પુ.",
+     "gloss": "લબાડ, લાસડીઓ. [લંબાણ કરનાર.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 972,
+   "status": "agreed",
+   "headword": "લાય",
+   "pos": "ક્રિ.",
+   "gloss": "ઉતાર. લાઈ, ઉતારી. લાયાંતો, ઉતારૂં છું. લાયાં,ઉતારૂં. લાયને,ઉતારીશ.[બી.પૂ. ૧ વચન લાયંદો,ઉતારીશ. પે. પૂ. ૧ વચન]",
+   "variants": {
+    "sonnet": {
+     "headword": "લાય",
+     "pos": "ક્રિ.",
+     "gloss": "ઉતાર. લાઈ, ઉતારી. લાયાંતો, ઉતારૂં છું. લાયાં,ઉતારૂં. લાયને,ઉતારીશ.[બી.પૂ. ૧ વચન લાયંદો,ઉતારીશ. પે. પૂ. ૧ વચન]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "લાય",
+     "pos": "ક્રિ.",
+     "gloss": "ઉતાર. લાઈ, ઉતારી. લાયાંતો, ઉતારૂં છું. લાયાં, ઉતારૂં. લાયને, ઉતારીશ.[બી.પૂ. ૧ વચન લાયંદો, ઉતારીશ. પે. પૂ. ૧ વચન]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "લાય",
+     "pos": "ક્રિ.",
+     "gloss": "ઉતાર. લાઇ, ઉતારી. લાયાં તો, ઉતારું છું. લાયાં, ઉતારૂં. લાયને, ઉતારીશ. [બી. પૂ. ૧ વચન લાયંદો, ઉતારીશ. પે. પૂ. ૧ વચન]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 973,
+   "status": "agreed",
+   "headword": "લાવરીગજર",
+   "pos": "ના. પૂ.",
+   "gloss": "સકરકંદ, સકરિઆં.",
+   "variants": {
+    "sonnet": {
+     "headword": "લાવરીગજર",
+     "pos": "ના. પૂ.",
+     "gloss": "સકરકંદ, સકરિઆં.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "લાવરીગજર",
+     "pos": "ના. પૂ.",
+     "gloss": "સકરકંદ, સકરિઆં.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "લાવરીગજર",
+     "pos": "ના. પૂ.",
+     "gloss": "સકરકંદ, સકરિઆં.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 974,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "લો",
+     "pos": "ના.સ્ત્રી.",
+     "gloss": "લીંટી. લિયો,લીંટો. લિયા,લીંટા. લિઆર, [આંકય. લીટા. દોર.]",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "લી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "લીંટી. લિયો, લીંટા. લિયા, લીંટા. લિયાર, [આંક્ય. લીટા. દોર.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "લી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "લીંટી. લિયો, લીંટો. લિયા, લીંટા. લિઆર, [આંક્ય. લીટા. દોર.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 975,
+   "status": "agreed",
+   "headword": "લિખ",
+   "pos": "અ.",
+   "gloss": "જરા.",
+   "variants": {
+    "sonnet": {
+     "headword": "લિખ",
+     "pos": "અ.",
+     "gloss": "જરા.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "લિખ",
+     "pos": "અ.",
+     "gloss": "જરા.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "લિખ",
+     "pos": "અ.",
+     "gloss": "જરા.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 976,
+   "status": "agreed",
+   "headword": "લિખીયો",
+   "pos": "ના. પૂ.",
+   "gloss": "લીખ આવે એવી દાંતની કાંચકી.",
+   "variants": {
+    "sonnet": {
+     "headword": "લિખીયો",
+     "pos": "ના. પૂ.",
+     "gloss": "લીખ આવે એવી દાંતની કાંચકી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "લિખીયો",
+     "pos": "ના. પૂ.",
+     "gloss": "લીખ આવે એવી દાંતની કાંચકી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "લિખીયો",
+     "pos": "ના. પૂ.",
+     "gloss": "લીખ આવે એવી દાંતની કાંચકી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 977,
+   "status": "agreed",
+   "headword": "લિયાર",
+   "pos": "ના.પૂ.",
+   "gloss": "ગુંદીનું ઝાડ. [ગુંદાને પણ“લીયાર”કહેછે.]",
+   "variants": {
+    "sonnet": {
+     "headword": "લિયાર",
+     "pos": "ના.પૂ.",
+     "gloss": "ગુંદીનું ઝાડ. [ગુંદાને પણ“લીયાર”કહેછે.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "લિયાર",
+     "pos": "ના. પૂ.",
+     "gloss": "ગુંદીનું ઝાડ.[ગુંદાને પણ “લીયાર” કહેછે.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "લિયાર",
+     "pos": "ના. પૂ.",
+     "gloss": "ગુંદીનું ઝાડ. [ગુંદાને પણ “લીયાર” કહેછે.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 978,
+   "status": "agreed",
+   "headword": "લીટો",
+   "pos": "ના, પૂ.",
+   "gloss": "શેડો. (નાકમાંથી લીટ નીકળેછે તે)",
+   "variants": {
+    "sonnet": {
+     "headword": "લીટો",
+     "pos": "ના, પૂ.",
+     "gloss": "શેડો. (નાકમાંથી લીટ નીકળેછે તે)",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "લીટો",
+     "pos": "ના, પૂ.",
+     "gloss": "શેડા: (નાકમાંથી લીટ નીકળે છે તે)",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "લીટો",
+     "pos": "ના, પૂ.",
+     "gloss": "શેડો: (નાકમાંથી લીટ નીકળેછે તે)",
+     "uncertain": false
+    }
+   }
+  }
+ ]
+}

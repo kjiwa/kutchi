@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% from "macros.html" import word %}
+{% block title %}{% if letter %}English Words Starting With {{ letter }}, in Kutchi{% else %}English Words in Kutchi{% endif %}{% endblock %}
+{% block main %}
+<h1 class="page-title">{% if letter %}English Words Starting With {{ letter }}{% else %}From English to Kutchi{% endif %}</h1>
+<p>{{ counted }} English words, each with the Kutchi words that mean it. The English of a Gujarati definition is a machine translation, not checked by a reader of Gujarati.{% if english_books %} The English of {% for each in english_books %}{{ each.cited_as }}'s{{ " and " if not loop.last else "" }}{% endfor %} words is the book's own.{% endif %} Only meanings of up to three words are listed here; search finds the rest.</p>
+<nav aria-label="First letter of the English word">
+<ul class="index">
+{% for each in letters %}
+<li><a class="index-link" href="{{ each.href }}"{% if each.name == letter %} aria-current="page"{% endif %}>{{ each.name }}</a></li>
+{% endfor %}
+</ul>
+</nav>
+{% if words %}
+<dl class="glosses">
+{% for each in words %}
+<div class="gloss">
+<dt class="gloss-word">{{ each.english }}</dt>
+<dd>
+<ul class="doors">
+{% for kutchi in each.kutchi %}
+<li><a class="door" href="{{ kutchi.href }}">{{ word(kutchi.word) }} <span class="gloss-source">{{ kutchi.source }}</span></a></li>
+{% endfor %}
+</ul>
+</dd>
+</div>
+{% endfor %}
+</dl>
+{% endif %}
+{% endblock %}

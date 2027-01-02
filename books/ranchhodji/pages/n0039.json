@@ -1,0 +1,437 @@
+{
+ "leaf": 39,
+ "printed_page": "૩૩",
+ "printed_pages": {
+  "sonnet": "૩૩",
+  "helium": "૩૩",
+  "flash": "૩૩"
+ },
+ "entries": [
+  {
+   "id": 637,
+   "status": "agreed",
+   "headword": "નેએડ",
+   "pos": "ના. પૂ.",
+   "gloss": "નાળ, પાણીની નીક પ્રવાહ.",
+   "variants": {
+    "sonnet": {
+     "headword": "નેએડ",
+     "pos": "ના. પૂ.",
+     "gloss": "નાળ, પાણીની નીક પ્રવાહ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "નેએડ",
+     "pos": "ના. પૂ.",
+     "gloss": "નાળ, પાણીની નીક પ્રવાહ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "નેએડ",
+     "pos": "ના. પૂ.",
+     "gloss": "નાળ, પાણીની નીંક પ્રવાહ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 638,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "નેઠુ",
+     "pos": "વિ.",
+     "gloss": "નક્કી, મજબુત.",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "નેઢુ",
+     "pos": "વિ.",
+     "gloss": "નક્કી, મજબુત.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "નેઢુ",
+     "pos": "વિ.",
+     "gloss": "નક્કી, મજબુત.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 639,
+   "status": "agreed",
+   "headword": "નેંણુ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "નેરણી [નખ ઉતારવાનું હથિયાર.]",
+   "variants": {
+    "sonnet": {
+     "headword": "નેંણુ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "નેરણી [નખ ઉતારવાનું હથિયાર.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "નેંણુ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "નેરણી [નખ ઉતારવાનું હથિયાર.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "નેંણુ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "નેરણી [નખ ઉતારવાનું હથિયાર.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 640,
+   "status": "agreed",
+   "headword": "નેસ",
+   "pos": "કૃ.",
+   "gloss": "આભડવા. જવાણ",
+   "variants": {
+    "sonnet": {
+     "headword": "નેસ",
+     "pos": "કૃ.",
+     "gloss": "આભડવા. જવાણ",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "નેસ",
+     "pos": "કૃ.",
+     "gloss": "આભડવા.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "નેસ",
+     "pos": "કૃ.",
+     "gloss": "આભડવા. જવાણ",
+     "uncertain": true
+    }
+   }
+  },
+  {
+   "id": 641,
+   "status": "agreed",
+   "headword": "નોં",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "વહુવારૂ [દિકરાની વહુ તે સાસુ સસરાની પણ વહુ કહેવાયછે તેને કચ્છમાં નોં કહેછે.]",
+   "variants": {
+    "sonnet": {
+     "headword": "નોં",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "વહુવારૂ [દિકરાની વહુ તે સાસુ સસરાની પણ વહુ કહેવાયછે તેને કચ્છમાં નોં કહેછે.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "નોં",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "વહુવારૂ [દિકરાની વહુ તે સાસુ સસરાની પણ વહુ કહેવાયછે તેને કચ્છમાં નોં કહેછે.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "નોં",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "વહુવારુ [દિકરાની વહુ તે સાસુ સસરાની પણ વહુ કહેવાયછે તેને કચ્છમાં નોં કહેછે.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 642,
+   "status": "agreed",
+   "headword": "નોં",
+   "pos": "ના. પૂ.",
+   "gloss": "નખ.",
+   "variants": {
+    "sonnet": {
+     "headword": "નોં",
+     "pos": "ના. પૂ.",
+     "gloss": "નખ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "નોં",
+     "pos": "ના. પૂ.",
+     "gloss": "નખ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "નોં",
+     "pos": "ના. પૂ.",
+     "gloss": "નખ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 643,
+   "status": "agreed",
+   "headword": "નોં",
+   "pos": "વિ.",
+   "gloss": "નવ, [સંખ્યા.]",
+   "variants": {
+    "sonnet": {
+     "headword": "નોં",
+     "pos": "વિ.",
+     "gloss": "નવ, [સંખ્યા.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "નોં",
+     "pos": "વિ.",
+     "gloss": "નવ, [સંખ્યા.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "નૌં",
+     "pos": "વિ.",
+     "gloss": "નવ, [સંખ્યા.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 644,
+   "status": "agreed",
+   "headword": "નોડી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "શીંદરી.",
+   "variants": {
+    "sonnet": {
+     "headword": "નોડી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "શીંદરી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "નોડી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "દોંદરી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "નોડી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "શીંદરી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 645,
+   "status": "agreed",
+   "headword": "નોલો",
+   "pos": "વિ. પૂ.",
+   "gloss": "નવો, [નવલા ઉપરથી] નોલા, નવા. નોલી, નવી. ] ગુજરાત, કાઠિયાવાડમાં ગીત વગેરે ગાવામાં નવો, નવા, નવીને, નવલો, નવલા, નવલી વગેરે બોલવાની છૂટછે.કવિતામાં પણ એવી છૂટછે.",
+   "variants": {
+    "sonnet": {
+     "headword": "નોલો",
+     "pos": "વિ. પૂ.",
+     "gloss": "નવો, [નવલા ઉપરથી] નોલા, નવા. નોલી, નવી. ] ગુજરાત, કાઠિયાવાડમાં ગીત વગેરે ગાવામાં નવો, નવા, નવીને, નવલો, નવલા, નવલી વગેરે બોલવાની છૂટછે.કવિતામાં પણ એવી છૂટછે.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "નોલો",
+     "pos": "વિ. પૂ.",
+     "gloss": "નવો, [નવલા ઉપરથી] નોલા, નવા. નોલી, નવી. ] ગુજરાત, કાઠિયાવાડમાં ગીત વગેરે ગાવામાં નવો, નવા, નવીને, નવલો, નવલા, નવલી વગેરે બોલવાની છૂટછે. કવિતામાં પણ એવી છૂટછે.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "નોલો",
+     "pos": "વિ. પૂ.",
+     "gloss": "નવો, [નવલા ઉપરથી] નોલા, નવા. નોલી, નવી. ] ગુજરાત, કાઠિયાવાડમાં ગીત વગેરે ગાવામાં નવો, નવા, નવીને, નવલો, નવલા, નવલી વગેરે બોલવાની છૂટછે. કવિતામાં પણ એવી છૂટછે.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 646,
+   "status": "agreed",
+   "headword": "પઈયો",
+   "pos": "ના. પૂ.",
+   "gloss": "પૂણી પઈયા, પુણીઓ. [રૂની]",
+   "variants": {
+    "sonnet": {
+     "headword": "પઈયો",
+     "pos": "ના. પૂ.",
+     "gloss": "પૂણી પઈયા, પુણીઓ. [રૂની]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પઇયો",
+     "pos": "ના. પૂ.",
+     "gloss": "પૂણી પઇયા, પુણીઓ. [રૂની]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પઈયો",
+     "pos": "ના. પૂ.",
+     "gloss": "પૂણી પઈયા, પુણીઓ. [રૂની]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 647,
+   "status": "agreed",
+   "headword": "પખ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "પાંખ. પખું, પાંખો.",
+   "variants": {
+    "sonnet": {
+     "headword": "પખ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "પાંખ. પખું, પાંખો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પખ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "પાંખ. પખું, પાંખો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પખ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "પાંખ. પખું, પાંખો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 648,
+   "status": "agreed",
+   "headword": "પખ",
+   "pos": "ના. પૂ.",
+   "gloss": "પિંછ, પિંછાં.",
+   "variants": {
+    "sonnet": {
+     "headword": "પખ",
+     "pos": "ના. પૂ.",
+     "gloss": "પિંછ, પિંછાં.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પખ",
+     "pos": "ના. પૂ.",
+     "gloss": "પિંછ, પિંછાં.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પખ",
+     "pos": "ના. પૂ.",
+     "gloss": "પિંછ, પિંછાં.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 649,
+   "status": "agreed",
+   "headword": "પખાર",
+   "pos": "ના. પૂ.",
+   "gloss": "જુલાબ, રેચ.",
+   "variants": {
+    "sonnet": {
+     "headword": "પખાર",
+     "pos": "ના. પૂ.",
+     "gloss": "જુલાબ, રેચ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પખાર",
+     "pos": "ના. પૂ.",
+     "gloss": "જુલાબ, રેચ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પખાર",
+     "pos": "ના. પૂ.",
+     "gloss": "જુલાબ, રેચ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 650,
+   "status": "agreed",
+   "headword": "પગર",
+   "pos": "ના. પૂ.",
+   "gloss": "પરસેવો, ધામ.",
+   "variants": {
+    "sonnet": {
+     "headword": "પગર",
+     "pos": "ના. પૂ.",
+     "gloss": "પરસેવો, ધામ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પગર",
+     "pos": "ના. પૂ.",
+     "gloss": "પરસેવો, ધામ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પગર",
+     "pos": "ના. પૂ.",
+     "gloss": "પરસેવો, ઘામ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 651,
+   "status": "agreed",
+   "headword": "પગર",
+   "pos": "ના. પૂ.",
+   "gloss": "ડુંડાની વલ્ય. [ડુંડામાંથી અનાજ કાઢવા માટે ભોંય ઉપર પાથરવામાં આવેછે તે]",
+   "variants": {
+    "sonnet": {
+     "headword": "પગર",
+     "pos": "ના. પૂ.",
+     "gloss": "ડુંડાની વલ્ય. [ડુંડામાંથી અનાજ કાઢવા માટે ભોંય ઉપર પાથરવામાં આવેછે તે]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પગર",
+     "pos": "ના. પૂ.",
+     "gloss": "ડુંડાની વલ્ય. [ડુંડામાંથી અનાજ કાઢવા માટે ભોંય ઉપર પાથરવામાં આવેછે તે]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પગર",
+     "pos": "ના. પૂ.",
+     "gloss": "કુંડાની વલ્ય. [કુંડામાંથી અનાજ કાઢવા માટે ભોંય ઉપર પાથરવામાં આવેછે તે]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 652,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "પખેડ",
+     "pos": "ક્રિ.",
+     "gloss": "પોલ્ય,છૂટા છૂટા કર, પાથરી દે. પખેડિયાંતો, પોળુંછું. પખડિયાં,ફોળું.પખેડો, પોહોળો, પાથરો. પખેડી, પાથરી.",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "પખેડ",
+     "pos": "ક્રિ.",
+     "gloss": "પોલ્ય, છૂટા છુટા કર, પાથરી દે. પખેડિયાં તો, પોળું છું. પખડિયાં, કોળું. પખેડો, પોહોળો, પાથરો. પખેડી, પાથરી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પખેડ",
+     "pos": "ક્રિ.",
+     "gloss": "પોહલ્ય, છૂટા છૂટા કર, પાથરી દે. પખેડિયાંતો, પોહળું છું. પખડિયાં, ફોહ્યું. પખેડો, પોહોળો, પાથરો. પખેડી, પાથરી.",
+     "uncertain": false
+    }
+   }
+  }
+ ]
+}

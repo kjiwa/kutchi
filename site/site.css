@@ -1,0 +1,567 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body,
+h1,
+h2,
+p,
+ul,
+ol,
+figure {
+  margin: 0;
+}
+
+ul,
+ol {
+  list-style: none;
+  padding: 0;
+}
+
+body {
+  background: var(--color-canvas);
+  color: var(--color-ink);
+  font: var(--weight-regular) var(--size-2) / var(--leading-site) var(--font-site);
+  font-synthesis: none;
+  overflow-wrap: anywhere;
+  padding-inline: var(--gutter);
+  text-size-adjust: 100%;
+}
+
+/* Madder is the line on what can be pressed, and is never type. */
+a {
+  color: inherit;
+  text-decoration-color: var(--color-line);
+  text-decoration-line: underline;
+  text-decoration-thickness: var(--line);
+  text-underline-offset: var(--space-1);
+}
+
+a:hover {
+  text-decoration-thickness: var(--line-pressed);
+}
+
+:focus-visible {
+  outline: var(--line) solid var(--color-line);
+  outline-offset: var(--line);
+}
+
+cite {
+  font-style: normal;
+}
+
+summary {
+  cursor: pointer;
+  padding-block: var(--space-3);
+  text-decoration-color: var(--color-line);
+  text-decoration-line: underline;
+  text-decoration-thickness: var(--line);
+  text-underline-offset: var(--space-1);
+}
+
+/* The book's own words, in either script. */
+.book {
+  font-family: var(--font-book);
+}
+
+.unseen {
+  block-size: var(--border);
+  clip-path: inset(50%);
+  inline-size: var(--border);
+  overflow: hidden;
+  position: absolute;
+  white-space: nowrap;
+}
+
+.skip {
+  background: var(--color-canvas);
+  inset-block-start: 0;
+  inset-inline-start: 0;
+  padding: var(--space-3) var(--space-4);
+  position: absolute;
+  transform: translateY(-100%);
+}
+
+.skip:focus {
+  transform: none;
+}
+
+.masthead,
+.page,
+.colophon {
+  margin-inline: auto;
+  max-inline-size: var(--measure);
+}
+
+.wide .masthead,
+.wide .page,
+.wide .colophon {
+  max-inline-size: var(--measure-wide);
+}
+
+.masthead {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 var(--space-5);
+  justify-content: space-between;
+  padding-block: var(--space-2);
+}
+
+.masthead-name {
+  font-size: var(--size-3);
+  font-weight: var(--weight-strong);
+  padding-block: var(--space-3);
+}
+
+.masthead-nav {
+  font-size: var(--size-1);
+}
+
+.page {
+  display: grid;
+  gap: var(--space-5);
+  grid-template-columns: minmax(0, 1fr);
+  padding-block: var(--space-5) var(--space-8);
+}
+
+.page:focus {
+  outline: none;
+}
+
+.page-title {
+  font-size: var(--size-5);
+  font-weight: var(--weight-strong);
+  line-height: var(--leading-headword);
+}
+
+.section-title {
+  font-size: var(--size-3);
+  font-weight: var(--weight-strong);
+}
+
+.note,
+.hint {
+  color: var(--color-ink-muted);
+  font-size: var(--size-1);
+}
+
+.group {
+  display: grid;
+  gap: var(--space-2);
+  grid-template-columns: minmax(0, 1fr);
+  margin-block-start: var(--space-4);
+}
+
+.button {
+  background: var(--color-canvas);
+  border: var(--line) solid var(--color-line);
+  border-radius: var(--radius);
+  color: inherit;
+  cursor: pointer;
+  flex: none;
+  font: inherit;
+  font-weight: var(--weight-strong);
+  min-block-size: var(--target);
+  min-inline-size: var(--target);
+  overflow-wrap: normal;
+  padding-inline: var(--space-4);
+}
+
+.button:hover {
+  background: var(--color-wash);
+}
+
+/* After a group's rows, no wider than its words. */
+.group > .button {
+  justify-self: start;
+}
+
+/* The search field: a word is typed into it, so it is in the book's voice. */
+.lookup {
+  display: flex;
+  gap: var(--space-2);
+  min-inline-size: 0;
+}
+
+/* The header's field takes a line of its own. */
+.lookup-small {
+  flex: 1 0 100%;
+}
+
+.lookup-title {
+  font-size: var(--size-5);
+  font-weight: var(--weight-strong);
+  line-height: var(--leading-headword);
+}
+
+/* Above results the same words are a label, not the page's opening. */
+.lookup-title-results {
+  font-size: var(--size-4);
+}
+
+.lookup-field {
+  appearance: none;
+  background: var(--color-wash);
+  border: 0;
+  border-block-end: var(--line) solid var(--color-line);
+  border-radius: 0;
+  color: inherit;
+  flex: 1 1 0;
+  font: inherit;
+  font-family: var(--font-book);
+  font-size: var(--size-3);
+  min-block-size: var(--target);
+  min-inline-size: 0;
+  padding: var(--space-1) var(--space-3);
+}
+
+.lookup-large .lookup-field {
+  font-size: var(--size-4);
+}
+
+/* Words to try, each as an entry shows it: the home page's own headwords. */
+.try {
+  align-items: baseline;
+  color: var(--color-ink-muted);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 var(--space-5);
+}
+
+.try-word {
+  color: var(--color-ink);
+  font-size: var(--size-4);
+  font-weight: var(--weight-strong);
+  line-height: var(--leading-book);
+  padding-block: var(--space-1);
+}
+
+.found {
+  font-size: var(--size-3);
+}
+
+.notice {
+  border-inline-start: var(--frame) solid var(--color-rule);
+  padding-inline-start: var(--space-4);
+}
+
+/* Guide words: what stands before and after, as at the head of a printed page. */
+.guide {
+  border-block-end: var(--border) solid var(--color-rule);
+  display: grid;
+  gap: 0 var(--space-4);
+  grid-template-areas:
+    "middle middle"
+    "before after";
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+}
+
+.guide-link {
+  padding-block: var(--space-3);
+}
+
+.guide-middle {
+  grid-area: middle;
+}
+
+.guide-before {
+  grid-area: before;
+}
+
+.guide-after {
+  grid-area: after;
+  justify-self: end;
+  text-align: end;
+}
+
+.guide-label {
+  color: var(--color-ink-muted);
+  font-size: var(--size-1);
+}
+
+.entry {
+  display: grid;
+  gap: var(--space-5);
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.entry-head {
+  display: grid;
+  gap: var(--space-1);
+  grid-template-columns: minmax(0, 1fr);
+}
+
+/* The one loud thing on a page. */
+.headword {
+  column-gap: var(--space-5);
+  display: flex;
+  flex-wrap: wrap;
+  font-size: var(--size-headword);
+  font-weight: var(--weight-strong);
+  line-height: var(--leading-headword);
+}
+
+.headword-unread {
+  color: var(--color-ink-muted);
+  font-size: var(--size-4);
+  font-weight: var(--weight-regular);
+}
+
+.exact {
+  color: var(--color-ink-muted);
+}
+
+.exact-spelling {
+  color: var(--color-ink);
+}
+
+.entry-text {
+  display: grid;
+  gap: var(--space-2);
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.kind {
+  color: var(--color-ink-muted);
+}
+
+.meaning {
+  font-size: var(--size-3);
+}
+
+.printed-label {
+  margin-block-start: var(--space-4);
+}
+
+.printed {
+  font-size: var(--size-3);
+  line-height: var(--leading-book);
+}
+
+.printed-plain {
+  color: var(--color-ink-muted);
+  font-size: var(--size-2);
+}
+
+.readings-list {
+  display: grid;
+  gap: var(--space-3);
+  margin-block-start: var(--space-3);
+}
+
+/* A hanging row: the word at the margin, what is said of it indented. */
+.rows {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  padding-block: var(--space-2);
+  padding-inline-start: var(--space-5);
+  text-decoration: none;
+}
+
+.row-word {
+  font-size: var(--size-3);
+  font-weight: var(--weight-strong);
+  line-height: var(--leading-book);
+  margin-inline-start: calc(-1 * var(--space-5));
+  text-decoration-color: var(--color-line);
+  text-decoration-line: underline;
+  text-decoration-thickness: var(--line);
+  text-underline-offset: var(--space-1);
+}
+
+.row:hover .row-word {
+  text-decoration-thickness: var(--line-pressed);
+}
+
+.row-source {
+  color: var(--color-ink-muted);
+  font-size: var(--size-1);
+}
+
+.waiting {
+  background: var(--color-wash);
+  margin-block-end: var(--space-1);
+  text-decoration: none;
+}
+
+.scan {
+  display: grid;
+  gap: var(--space-6);
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.scan-figure {
+  display: grid;
+  gap: var(--space-2);
+  grid-template-columns: minmax(0, 1fr);
+  justify-items: start;
+}
+
+.scan-image {
+  background: var(--color-wash);
+  block-size: auto;
+  border: var(--border) solid var(--color-rule);
+  inline-size: auto;
+  max-inline-size: 100%;
+}
+
+.scan-entries {
+  display: grid;
+  gap: var(--space-2);
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.colophon {
+  border-block-start: var(--border) solid var(--color-rule);
+  color: var(--color-ink-muted);
+  display: grid;
+  font-size: var(--size-1);
+  gap: var(--space-2);
+  grid-template-columns: minmax(0, 1fr);
+  padding-block: var(--space-4) var(--space-7);
+}
+
+.doors {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 var(--space-5);
+}
+
+.door {
+  color: var(--color-ink);
+  display: inline-block;
+  min-inline-size: var(--target);
+  padding-block: var(--space-3);
+}
+
+/* Facts named and said, as on the back of a title page. */
+.facts {
+  display: grid;
+  gap: var(--space-1) var(--space-5);
+  grid-template-columns: minmax(0, 1fr);
+  margin: 0;
+}
+
+.facts dt {
+  color: var(--color-ink-muted);
+}
+
+.facts dd {
+  margin: 0 0 var(--space-2);
+}
+
+/* Letters and page numbers, each a way in. */
+.index {
+  display: grid;
+  gap: 0 var(--space-2);
+  grid-template-columns: repeat(auto-fill, minmax(var(--index-cell), 1fr));
+}
+
+.index-wide {
+  grid-column: 1 / -1;
+}
+
+.index-link {
+  align-items: center;
+  column-gap: var(--space-2);
+  display: flex;
+  font-size: var(--size-3);
+  min-block-size: var(--target);
+  min-inline-size: var(--target);
+}
+
+/* An English word over the Kutchi words for it. */
+.glosses {
+  margin: 0;
+}
+
+.gloss {
+  border-block-start: var(--border) solid var(--color-rule);
+  padding-block-start: var(--space-2);
+}
+
+.gloss-word {
+  font-weight: var(--weight-strong);
+}
+
+.gloss dd {
+  margin: 0;
+}
+
+.gloss-source {
+  color: var(--color-ink-muted);
+  font-size: var(--size-1);
+}
+
+.door[aria-current],
+.index-link[aria-current] {
+  font-weight: var(--weight-strong);
+  text-decoration-thickness: var(--line-pressed);
+}
+
+.types {
+  border-collapse: collapse;
+  overflow-wrap: break-word;
+  text-align: start;
+}
+
+.types th,
+.types td {
+  padding: var(--space-2) var(--space-4) var(--space-2) 0;
+  text-align: start;
+  vertical-align: baseline;
+}
+
+/* A mark and its spelling are a few letters each, and would otherwise break to give the English room. */
+.types td:not(:last-child) {
+  white-space: nowrap;
+}
+
+.types th {
+  border-block-end: var(--border) solid var(--color-rule);
+  font-weight: var(--weight-strong);
+}
+
+.cases {
+  display: grid;
+  gap: var(--space-3);
+}
+
+@media (min-width: 40rem) {
+  .facts {
+    grid-template-columns: auto minmax(0, 1fr);
+  }
+
+  .facts dd {
+    margin: 0;
+  }
+
+  .guide {
+    grid-template-areas: "before middle after";
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  }
+}
+
+@media (min-width: 64rem) {
+  .scan {
+    align-items: start;
+    grid-template-columns: minmax(0, 1fr) minmax(0, var(--measure));
+  }
+
+  .scan-figure {
+    inset-block-start: var(--space-4);
+    position: sticky;
+  }
+
+  .scan-image {
+    max-block-size: var(--scan-height);
+  }
+}

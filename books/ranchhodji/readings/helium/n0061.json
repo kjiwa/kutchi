@@ -1,0 +1,143 @@
+{
+ "leaf": 61,
+ "model": "openrouter:google/gemini-helium",
+ "reasoning": "low",
+ "printed_page": "૫૫",
+ "entries": [
+  {
+   "headword": "વરેડ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "વેરો, કર, ખરોશબ્દ વેઠછે. [કચ્છમાં ગામ ધણી વેઠ બાબતનો વેરો ઊઘરાવેછે તેને “વરેડ કહેછે.”]",
+   "uncertain": false
+  },
+  {
+   "headword": "વેસા",
+   "pos": "ના. પૂ.",
+   "gloss": "વિસામો, વિશ્રામ.",
+   "uncertain": false
+  },
+  {
+   "headword": "વોણ",
+   "pos": "ના. પૂ.",
+   "gloss": "વણ, કપાસના છોડ.",
+   "uncertain": false
+  },
+  {
+   "headword": "વોદ",
+   "pos": "ના. પૂ.",
+   "gloss": "શરત, હોડ.",
+   "uncertain": false
+  },
+  {
+   "headword": "વંજણી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "વિંજણો, પંખો.",
+   "uncertain": false
+  },
+  {
+   "headword": "વંજણ",
+   "pos": "ક્રિ.",
+   "gloss": "જવા.",
+   "uncertain": false
+  },
+  {
+   "headword": "વંજાડી",
+   "pos": "ક્રિ.",
+   "gloss": "ખોઈ.",
+   "uncertain": false
+  },
+  {
+   "headword": "વંજી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "વાંસની ચીપો. વંજિયું, ખપાટિઆં, વાંસલા.",
+   "uncertain": false
+  },
+  {
+   "headword": "વંઢ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "મધુરી, રાંધેલું અનાજ ભીખવું તે. [કચ્છમાં સુક્કાં રોટલા માગે છે તેને “વંઢ” કહે છે.]",
+   "uncertain": false
+  },
+  {
+   "headword": "શડખો",
+   "pos": "ના. પૂ.",
+   "gloss": "શેડા. [નાક માંથી લીટ નીકળે છે તે.]",
+   "uncertain": false
+  },
+  {
+   "headword": "શણ",
+   "pos": "ના. પૂ.",
+   "gloss": "સઢ, વહાણનો વાવટો.",
+   "uncertain": false
+  },
+  {
+   "headword": "શવ",
+   "pos": "ના. પૂ.",
+   "gloss": "શિવ.",
+   "uncertain": false
+  },
+  {
+   "headword": "શાઉડો",
+   "pos": "વિ. પૂ.",
+   "gloss": "સુંવાળો, [બેઠારૂં] તરસ્તી નહીં લીધેલી. શાઉડી, સુંવાળી.",
+   "uncertain": false
+  },
+  {
+   "headword": "શિક્રો",
+   "pos": "ના. પૂ.",
+   "gloss": "ડામર, રોગાન.",
+   "uncertain": false
+  },
+  {
+   "headword": "શીંભે",
+   "pos": "ક્રિ.",
+   "gloss": "ગોઠે. સહન થાય.",
+   "uncertain": false
+  },
+  {
+   "headword": "શિયાડો",
+   "pos": "ના. પૂ.",
+   "gloss": "શિઆળ. શિયાડી, શિઆળની માદા.",
+   "uncertain": false
+  },
+  {
+   "headword": "શિયાડો",
+   "pos": "ના. પૂ.",
+   "gloss": "શિઆળો.",
+   "uncertain": false
+  },
+  {
+   "headword": "શિરાણ",
+   "pos": "ના. પૂ.",
+   "gloss": "શીરામણ, સવારનું જમણ.",
+   "uncertain": false
+  },
+  {
+   "headword": "શિયાર",
+   "pos": "ના. પૂ.",
+   "gloss": "શેવાળ, પાણીમાં લીલ થાયછે તે.",
+   "uncertain": false
+  },
+  {
+   "headword": "શેડ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "શાહુડી. શેડ્યું, શાહુડીઓ.",
+   "uncertain": false
+  },
+  {
+   "headword": "શેડી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ઘોળી. શેડીમીટી, ઘોળી માટી.",
+   "uncertain": false
+  },
+  {
+   "headword": "શેણ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "સમળી, સમડી. શેણ્યું, સમડિઓ.",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 2283,
+ "output_tokens": 2020,
+ "cost_usd": 0.0185745
+}

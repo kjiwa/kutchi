@@ -1,0 +1,394 @@
+{
+ "leaf": 7,
+ "printed_page": "",
+ "printed_pages": {
+  "sonnet": "",
+  "helium": "",
+  "flash": ""
+ },
+ "entries": [
+  {
+   "id": 1,
+   "status": "disputed",
+   "variants": {
+    "sonnet": null,
+    "helium": null,
+    "flash": {
+     "headword": "અજર",
+     "pos": "",
+     "gloss": "",
+     "uncertain": true
+    }
+   }
+  },
+  {
+   "id": 2,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "",
+     "pos": "ના. પૂ.",
+     "gloss": "આકડો.",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "",
+     "pos": "ના. પૂ.",
+     "gloss": "આકડો.",
+     "uncertain": true
+    },
+    "flash": {
+     "headword": "અંજો",
+     "pos": "ના. પૂ.",
+     "gloss": "આંકડો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 3,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "ઈ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "તોહોમત, આળ.",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "ઈ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "તેહામત, આળ.",
+     "uncertain": true
+    },
+    "flash": {
+     "headword": "અગિઈ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "તોહોમત, આળ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 4,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "તો",
+     "pos": "ના. પૂ.",
+     "gloss": "અકરાંતિયો, માણુવગરનો, [બહુખાનારો] નારીજાતીમાં અકેતી.",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "તો",
+     "pos": "ના. પૂ.",
+     "gloss": "અક્રાંતિયો, માણવગરનો, [બહુખાનારો] નારીજાતીમાં અકેતી.",
+     "uncertain": true
+    },
+    "flash": {
+     "headword": "અટોતો",
+     "pos": "ના. પૂ.",
+     "gloss": "અકરાંતિયો, માણુવગરનો, [બહુખાનારો] નારીજાતીમાં અકેતી.",
+     "uncertain": true
+    }
+   }
+  },
+  {
+   "id": 5,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "ા",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "આંખ અખિયું આંખો.",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "આંખ અખિયું આંખો.",
+     "uncertain": true
+    },
+    "flash": {
+     "headword": "અડિડી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "આંખ અખિયું આંખો.",
+     "uncertain": true
+    }
+   }
+  },
+  {
+   "id": 6,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "ા",
+     "pos": "ના. પૂ.",
+     "gloss": "દાણા, કણ, આખાદાણા.",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "",
+     "pos": "ના. પૂ.",
+     "gloss": "દાણા, કણ, આખાદાણા.",
+     "uncertain": true
+    },
+    "flash": {
+     "headword": "અડિડો",
+     "pos": "ના. પૂ.",
+     "gloss": "દાણા, કણ, આખા દાણા.",
+     "uncertain": true
+    }
+   }
+  },
+  {
+   "id": 7,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "ડી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "થાગડી. અગડિયું થાગડિયો.",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "ડી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ઘાગડી. અગડિયું ઘાગડિયો.",
+     "uncertain": true
+    },
+    "flash": {
+     "headword": "અડ્ડી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "થાગડી. અગડિયું થાગડિયો.",
+     "uncertain": true
+    }
+   }
+  },
+  {
+   "id": 8,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "ી",
+     "pos": "વિ, સ્ત્રી.",
+     "gloss": "મેલી. અગલાશ મેલાઈ અગલો મેલો.",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "રી",
+     "pos": "વિ, સ્ત્રી.",
+     "gloss": "મેલી. અગલાશ મેલાઈ અગલો મેલો.",
+     "uncertain": true
+    },
+    "flash": {
+     "headword": "અડેડી",
+     "pos": "વિ, સ્ત્રી.",
+     "gloss": "મેલી. અગલાશ મેલાઈ અગલો મેલો.",
+     "uncertain": true
+    }
+   }
+  },
+  {
+   "id": 9,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "",
+     "pos": "ક્રિ",
+     "gloss": "આવ. અચો આવો. અચને આવીશ અચાં આવું અચાંતો, અચાંતી આવુંછું.",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "",
+     "pos": "ક્રિ",
+     "gloss": "આવ. અચો આવો. અચંને આવીશ અચાં આવું અચાંતો, અચાંતી આવુંછું.",
+     "uncertain": true
+    },
+    "flash": {
+     "headword": "અંધં",
+     "pos": "ક્રિ",
+     "gloss": "આવ. અચો આવો. અચને આવીશ અચાં આવું અચાંતો, અચાંતી આવુંછું.",
+     "uncertain": true
+    }
+   }
+  },
+  {
+   "id": 10,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "વિંજ",
+     "pos": "ક્રિ",
+     "gloss": "આવજાવ.",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "વિંજ",
+     "pos": "ક્રિ",
+     "gloss": "આવ જાવ.",
+     "uncertain": true
+    },
+    "flash": {
+     "headword": "અનાંવિંજ",
+     "pos": "ક્રિ",
+     "gloss": "આવ જાવ.",
+     "uncertain": true
+    }
+   }
+  },
+  {
+   "id": 11,
+   "status": "agreed",
+   "headword": "અચો",
+   "pos": "ના. પૂ.",
+   "gloss": "કચરો.",
+   "variants": {
+    "sonnet": {
+     "headword": "અચો",
+     "pos": "ના. પૂ.",
+     "gloss": "કચરો.",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "અચો",
+     "pos": "ના. પૂ.",
+     "gloss": "કચરો.",
+     "uncertain": true
+    },
+    "flash": {
+     "headword": "અચો",
+     "pos": "ના. પૂ.",
+     "gloss": "કચરો.",
+     "uncertain": true
+    }
+   }
+  },
+  {
+   "id": 12,
+   "status": "agreed",
+   "headword": "અછો",
+   "pos": "વિ. પૂ.",
+   "gloss": "ધોળો. અછી ધોળી. અછા ધોળા.",
+   "variants": {
+    "sonnet": {
+     "headword": "અછો",
+     "pos": "વિ. પૂ.",
+     "gloss": "ધોળો. અછી ધોળી. અછા ધોળા.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "અછો",
+     "pos": "વિ. પૂ.",
+     "gloss": "ધોળો. અછી ધોળી. અછા ધોળા.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "અછો",
+     "pos": "વિ. પૂ.",
+     "gloss": "ધોળો. અછી ધોળી. અછા ધોળા.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 13,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "અજાબી",
+     "pos": "ના, સ્ત્રી.",
+     "gloss": "આંગલી, જામો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "અજબી",
+     "pos": "ના, સ્ત્રી.",
+     "gloss": "આંગલી, જમો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "અજબ્બી",
+     "pos": "ના, સ્ત્રી.",
+     "gloss": "આંગલી, જમો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 14,
+   "status": "agreed",
+   "headword": "અજોર",
+   "pos": "ના. પૂ.",
+   "gloss": "ગામની વસ્તીની નજદીકનું ખેતર.",
+   "variants": {
+    "sonnet": {
+     "headword": "અજોર",
+     "pos": "ના. પૂ.",
+     "gloss": "ગામની વસ્તીની નજદીકનું ખેતર.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "અજોર",
+     "pos": "ના. પૂ.",
+     "gloss": "ગામની વસ્તીની નજદીકનું ખેતર.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "અજોર",
+     "pos": "ના. પૂ.",
+     "gloss": "ગામની વસ્તીની નજદીકનું ખેતર.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 15,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "અટેછેણું",
+     "pos": "ના. પૂ,",
+     "gloss": "ચાળણી. [આટો ચાળવાનું વાસણુ]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "અટેછણું",
+     "pos": "ના. પૂ,",
+     "gloss": "ચાળણી. [આટો ચાળવાનું વાસણ]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "અટેછેણું",
+     "pos": "ના. પૂ,",
+     "gloss": "ચાળણી. [આટો ચાળવાનું વાસણ]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 16,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "અઠું",
+     "pos": "વિ.",
+     "gloss": "આડ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "અઠું",
+     "pos": "વિ.",
+     "gloss": "આઠ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "અટ્ટુ",
+     "pos": "વિ.",
+     "gloss": "આડ.",
+     "uncertain": false
+    }
+   }
+  }
+ ]
+}

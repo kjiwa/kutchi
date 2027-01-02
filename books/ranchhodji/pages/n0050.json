@@ -1,0 +1,506 @@
+{
+ "leaf": 50,
+ "printed_page": "૪૪",
+ "printed_pages": {
+  "sonnet": "૪૪",
+  "helium": "૪૪",
+  "flash": "૪૪"
+ },
+ "entries": [
+  {
+   "id": 848,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "મખ્ય",
+     "pos": "ક્રિ.",
+     "gloss": "ચોપડય. મખિઆંતો, ચોપડુંછું.મખિઆં, ચોપડું. મખ્યને, ચોપડીશ. મખો,ચોપડો. મખી, ચોપડી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "મખ્ય",
+     "pos": "ક્રિ.",
+     "gloss": "ચોપડવ. મખિયાં તો, ચોપડું છું. મખિયાં, ચોપડું. મખ્યને, ચોપડીરા. મખો, ચોપડા. મખી, ચોપડી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "મખ્ય",
+     "pos": "ક્રિ.",
+     "gloss": "ચેાપડ્ય. મખિઆંતો, ચેાપડું છું. મખિઆં, ચેાપડ્યું. મખ્યને,ચેાપડીશ. મખો, ચેાપડો. મખી, ચેાપડી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 849,
+   "status": "agreed",
+   "headword": "મચ",
+   "pos": "ના. પૂ.",
+   "gloss": "ભડકો, તાપ. [કાઠિઆવાડમાં છેટે તાપ બળ તો હોય તેને “મટકું” કહેછે.]",
+   "variants": {
+    "sonnet": {
+     "headword": "મચ",
+     "pos": "ના. પૂ.",
+     "gloss": "ભડકો, તાપ. [કાઠિઆવાડમાં છેટે તાપ બળ તો હોય તેને “મટકું” કહેછે.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "મચ",
+     "pos": "ના. પૂ.",
+     "gloss": "ભડકો, તાપ. [કાઠિઆવાડમાં છેટે તાપ બળતો હોય તેને “મટકું” કહેછે.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "મચ્ય",
+     "pos": "ના. પૂ.",
+     "gloss": "ભડકો, તાપ. [કાઠિઆવાડમાં છેટે તાપ બળતો હોય તેને \"ભટકો\" કહે છે.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 850,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "મજા",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ગોઠય. [છોકરાંને ખાવામાટે મેવો વગેરે આપવો તેને “મજા” કહેછે.] જેમકે “તોકે મજા ડિયાં”તેને કાઠિઆવાડમાં ગોઠય કહેછે.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "મજા",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ગોઠવ. [છોકરાંને ખાવામાટે મેવો વગેરે આપવો તેને “મજા” કહેછે.] જેમકે “તોકે મજા ડિયાં” તેને કાઠિઆવાડમાં ગોઠવ કહેછે.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "મજા",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ગોઠ્ય. [છોકરાંને ખાવા માટે મેવો વગેરે આપવો તેને \"મજા\" કહે છે.] જેમકે 'તો કે મજા ડિયાં\" તેને કાઠિઆવાડમાં ગોઠ્ય કહે છે.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 851,
+   "status": "agreed",
+   "headword": "મટ",
+   "pos": "ના.પૂ.",
+   "gloss": "ગોળો,માટલું. [પાણી ભરવાનું માટીનું વાસણ.]",
+   "variants": {
+    "sonnet": {
+     "headword": "મટ",
+     "pos": "ના.પૂ.",
+     "gloss": "ગોળો,માટલું. [પાણી ભરવાનું માટીનું વાસણ.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "મટ",
+     "pos": "ના. પૂ.",
+     "gloss": "ગોળો, માટલું. [પાણી ભરવાનું માટીનું વાસણ.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "મટ",
+     "pos": "ના. પૂ.",
+     "gloss": "ગોળો, માટલું. [પાણી ભરવાનું માટીનું વાસણ.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 852,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "મટ",
+     "pos": "ના. પૂ.",
+     "gloss": "ભાવ, મૂલ, કિમત.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "મઠ",
+     "pos": "ના. પૂ.",
+     "gloss": "ભાવ, મૂલ, કિંમત.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "મટ્ટ",
+     "pos": "ના. પૂ.",
+     "gloss": "ભાવ, મૂલ, કિંમત.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 853,
+   "status": "agreed",
+   "headword": "મડૅ મડૅ",
+   "pos": "અ",
+   "gloss": "માંડ માંડ.",
+   "variants": {
+    "sonnet": {
+     "headword": "મડૅ મડૅ",
+     "pos": "અ",
+     "gloss": "માંડ માંડ.",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "મડૅ મડૅ",
+     "pos": "અ",
+     "gloss": "માંડ માંડ.",
+     "uncertain": true
+    },
+    "flash": {
+     "headword": "મંડે મંડે",
+     "pos": "અ",
+     "gloss": "માંડ માંડ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 854,
+   "status": "agreed",
+   "headword": "મત્રઈ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ઓરમાઈ, સાવકી.",
+   "variants": {
+    "sonnet": {
+     "headword": "મત્રઈ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ઓરમાઈ, સાવકી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "મત્રઈ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ઓરમાઈ, સાવકી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "મતઇ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ઓરમાઈ, સાવકી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 855,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "મન",
+     "pos": "ક્રિ.",
+     "gloss": "દાબ. મને, દાબે. મન્યો, દાબો. મનિઆંતો, દાબુંછું. મનિઆં, દાબું. મનેલ, દાબેલ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "મન",
+     "pos": "ક્રિ.",
+     "gloss": "દાબ. મને, દાબે. મન્યો, દાબો. મનિઆંતો, દાબું છું. મનિયાં, દાબું. મનેલ, દાબેલ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "મન",
+     "pos": "ક્રિ.",
+     "gloss": "દાબ. મને, દાબે. મન્યો, દાબો. મનિઆંતો, દાબું છું. મનિઆં, દાબ્યું. મનેલ, દાબેલ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 856,
+   "status": "agreed",
+   "headword": "મરવો",
+   "pos": "ના. પૂ.",
+   "gloss": "મરવાનાં બીજ, તુકમરીઆં.",
+   "variants": {
+    "sonnet": {
+     "headword": "મરવો",
+     "pos": "ના. પૂ.",
+     "gloss": "મરવાનાં બીજ, તુકમરીઆં.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "મરવો",
+     "pos": "ના. પૂ.",
+     "gloss": "મરવાનાં બીજ, તુકમરીઆં.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "મરવો",
+     "pos": "ના. પૂ.",
+     "gloss": "મરવાનાં બીજ, તુકમરીઆં.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 857,
+   "status": "agreed",
+   "headword": "મરૂ",
+   "pos": "વિ.",
+   "gloss": "ધીંગો, ધીંગી.",
+   "variants": {
+    "sonnet": {
+     "headword": "મરૂ",
+     "pos": "વિ.",
+     "gloss": "ધીંગો, ધીંગી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "મરૂ",
+     "pos": "વિ.",
+     "gloss": "ધાંગો, ધાંગી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "મરૂ",
+     "pos": "વિ.",
+     "gloss": "ધીંગો, ધીંગી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 858,
+   "status": "agreed",
+   "headword": "મલ્લી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "રૂની ગાંસડી, ધોકડું.",
+   "variants": {
+    "sonnet": {
+     "headword": "મલ્લી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "રૂની ગાંસડી, ધોકડું.",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "મલ્લી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "રૂની ગાંસડી. ધોકડું.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "મલ્લી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "રૂની ગાંસડી. ઘોકડું.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 859,
+   "status": "agreed",
+   "headword": "મલુક",
+   "pos": "વિ.",
+   "gloss": "સારો, સારી વગેરે.",
+   "variants": {
+    "sonnet": {
+     "headword": "મલુક",
+     "pos": "વિ.",
+     "gloss": "સારો, સારી વગેરે.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "મલુક",
+     "pos": "વિ.",
+     "gloss": "સારો, સારી વગેરે.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "મલુક",
+     "pos": "વિ.",
+     "gloss": "મારો, સારો વગેરે.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 860,
+   "status": "agreed",
+   "headword": "મલ",
+   "pos": "અ.",
+   "gloss": "પાસે. [જેમકે “મૂમલ અથવા તોમલ.”]",
+   "variants": {
+    "sonnet": {
+     "headword": "મલ",
+     "pos": "અ.",
+     "gloss": "પાસે. [જેમકે “મૂમલ અથવા તોમલ.”]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "મલ",
+     "pos": "અ.",
+     "gloss": "પાસે. [જેમકે “મૂમલ અથવા તોમલ.”]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "મલ",
+     "pos": "અ.",
+     "gloss": "પાસે. [જેમકે \"મૂમલ અથવા તોમલ.\"]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 861,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "માક",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ઠાર, ઝાકળ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "માક",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "હાર, ઝાકળ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "માક",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "હાર, ઝાકળ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 862,
+   "status": "agreed",
+   "headword": "માકુડી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "કીડી. માકુડિયું, કીડિઓ.",
+   "variants": {
+    "sonnet": {
+     "headword": "માકુડી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "કીડી. માકુડિયું, કીડિઓ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "માકુડી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "કીડી. માકુડિયું, કીડિઓ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "માકુડી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "કીડી. માકુડિયું, કીડીઓ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 863,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "માકુડી",
+     "pos": "ના. પૂ.",
+     "gloss": "મંકોડો. માકુડા, મંકોડા.",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "માકુડો",
+     "pos": "ના. પૂ.",
+     "gloss": "મંકોડો. માકુડા, મંકોડા.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "માકુડો",
+     "pos": "ના. પૂ.",
+     "gloss": "મંકોડો. માકુડા, મંકોડા.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 864,
+   "status": "agreed",
+   "headword": "માંગ",
+   "pos": "ના. પૂ",
+   "gloss": "માર્ગ, જગ્યા.",
+   "variants": {
+    "sonnet": {
+     "headword": "માંગ",
+     "pos": "ના. પૂ",
+     "gloss": "માર્ગ, જગ્યા.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "માંગ",
+     "pos": "ના. પૂ",
+     "gloss": "માર્ગ, જગ્યા.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "માંગ",
+     "pos": "ના. પૂ",
+     "gloss": "માર્ગ, જગ્યા.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 865,
+   "status": "agreed",
+   "headword": "માંધે",
+   "pos": "અ.",
+   "gloss": "ઉતાવળે.",
+   "variants": {
+    "sonnet": {
+     "headword": "માંધે",
+     "pos": "અ.",
+     "gloss": "ઉતાવળે.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "માંધે",
+     "pos": "અ.",
+     "gloss": "ઉતાવળે.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "માંધે",
+     "pos": "અ.",
+     "gloss": "ઉતાપણે.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 866,
+   "status": "agreed",
+   "headword": "માટી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "માટલી. [માટીનું એક વાસણ.]",
+   "variants": {
+    "sonnet": {
+     "headword": "માટી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "માટલી. [માટીનું એક વાસણ.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "માટી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "માટલી. [માટીનું એક વાસણ.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "માટી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "માટલી. [માટીનું એક વાસણ.]",
+     "uncertain": false
+    }
+   }
+  }
+ ]
+}

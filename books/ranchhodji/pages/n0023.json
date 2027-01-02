@@ -1,0 +1,563 @@
+{
+ "leaf": 23,
+ "printed_page": "૧૭",
+ "printed_pages": {
+  "sonnet": "૧૭",
+  "helium": "૧૭",
+  "flash": "૧૭"
+ },
+ "entries": [
+  {
+   "id": 314,
+   "status": "agreed",
+   "headword": "ઘુમરી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ફેર, ચકરી.",
+   "variants": {
+    "sonnet": {
+     "headword": "ઘુમરી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ફેર, ચકરી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ઘુમરી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ફેર, ચકરી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ઘુમરી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ફેર, ચકરી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 315,
+   "status": "agreed",
+   "headword": "ઘોડલો",
+   "pos": "ના. પૂ.",
+   "gloss": "ટોડલો. ઘોડલાટોડલા. ઘોડલીટોડલી.",
+   "variants": {
+    "sonnet": {
+     "headword": "ઘોડલો",
+     "pos": "ના. પૂ.",
+     "gloss": "ટોડલો. ઘોડલાટોડલા. ઘોડલીટોડલી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ઘોડલો",
+     "pos": "ના. પૂ.",
+     "gloss": "ટોડલો. ઘોડલા ટોડલા. ઘોડલી ટોડલી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ઘોડલો",
+     "pos": "ના. પૂ.",
+     "gloss": "ટોડલો. ઘોડલાટોડલા. ઘોડલીટોડલી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 316,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "ઘોર્યો",
+     "pos": "ક્રિ.",
+     "gloss": "ઘોળયો,ઘોળયું,[રહ્યું.]ઘોરી,રહી.[ઘોળી જઊં.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ઘોર્યો",
+     "pos": "ક્રિ.",
+     "gloss": "ઘોળ્યો, ઘોળ્યું, [રહ્યું.] ઘોરી, રહી. [ઘોળી જવું.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ઘોર્યો",
+     "pos": "ક્રિ.",
+     "gloss": "ઘોળ્યો, ઘોળ્યું, [રહ્યું.] ઘોરી, રહી. [ઘોળી જશે.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 317,
+   "status": "agreed",
+   "headword": "ઘંટી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ટોકરી. ઘંટ, ટોકરો.",
+   "variants": {
+    "sonnet": {
+     "headword": "ઘંટી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ટોકરી. ઘંટ, ટોકરો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ઘંટી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ટોકરી. ઘંટ, ટોકરો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ઘંટી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ટોકરી. ઘંટ, ટોકરો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 318,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "ચઈં",
+     "pos": "વિ.",
+     "gloss": "ચાર.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ચઈ",
+     "pos": "વિ.",
+     "gloss": "ચાર.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ચઇં",
+     "pos": "વિ.",
+     "gloss": "ચાર.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 319,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "ચકર",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ફેરકુદડી. ચકરરાંધ, ફેર કુદડીની રમત.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ચકર",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ફેરફુદડી. ચકરરાંધ, ફેર ફુદડીની રમત.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ચકર",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ફેરફુદરડી. ચકરરાંધ, ફેર ફુદરડીની રમત.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 320,
+   "status": "agreed",
+   "headword": "ચક",
+   "pos": "ના. પૂ.",
+   "gloss": "બચકું. ચક, કુંભારનો ચાકળો.",
+   "variants": {
+    "sonnet": {
+     "headword": "ચક",
+     "pos": "ના. પૂ.",
+     "gloss": "બચકું. ચક, કુંભારનો ચાકળો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ચક",
+     "pos": "ના. પૂ.",
+     "gloss": "બચકું. ચક, કુંભારનો ચાકળો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ચક",
+     "pos": "ના. પૂ.",
+     "gloss": "બચકું. ચક, કુંભારનો ચાકળો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 321,
+   "status": "agreed",
+   "headword": "ચકુતરી",
+   "pos": "ના. પૂ.",
+   "gloss": "કોઠી, કોઠ. [કોઠીનું ઝાડ.]",
+   "variants": {
+    "sonnet": {
+     "headword": "ચકુતરી",
+     "pos": "ના. પૂ.",
+     "gloss": "કોઠી, કોઠ. [કોઠીનું ઝાડ.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ચકુતરી",
+     "pos": "ના. પૂ.",
+     "gloss": "કોઠી, કોઠ. [કોઠીનું ઝાડ.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ચકુતરી",
+     "pos": "ના. પૂ.",
+     "gloss": "કોઠી, કોઠ. [કોઠીનું ઝાડ.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 322,
+   "status": "agreed",
+   "headword": "ચરચર",
+   "pos": "ના. પૂ.",
+   "gloss": "ગંદવાડો.",
+   "variants": {
+    "sonnet": {
+     "headword": "ચરચર",
+     "pos": "ના. પૂ.",
+     "gloss": "ગંદવાડો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ચચ્ચર",
+     "pos": "ના. પૂ.",
+     "gloss": "ગંદવાડો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ચરચર",
+     "pos": "ના. પૂ.",
+     "gloss": "ગંદવાડો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 323,
+   "status": "agreed",
+   "headword": "ચપ",
+   "pos": "ના.પૂ.",
+   "gloss": "હોઠ.",
+   "variants": {
+    "sonnet": {
+     "headword": "ચપ",
+     "pos": "ના.પૂ.",
+     "gloss": "હોઠ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ચપ",
+     "pos": "ના.પૂ.",
+     "gloss": "હોઠ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ચપ",
+     "pos": "ના. પૂ.",
+     "gloss": "હોઠ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 324,
+   "status": "agreed",
+   "headword": "ચમર",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ચિમેડ. [આંખમાં નાંખવાનું એકજાતનું ઓષડ.]",
+   "variants": {
+    "sonnet": {
+     "headword": "ચમર",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ચિમેડ. [આંખમાં નાંખવાનું એકજાતનું ઓષડ.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ચમર",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ચિમેડ. [આંખમાં નાંખવાનું એકજાતનું ઓષડ.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ચમર",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ચિમેડ. [આંખમાં નાંખવાનું એક જાતનું ઓપડ.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 325,
+   "status": "agreed",
+   "headword": "ચમર",
+   "pos": "ના. પૂ.",
+   "gloss": "વાળની પીંછી. [રાજા ઉપર ઢોળેછે તે.]",
+   "variants": {
+    "sonnet": {
+     "headword": "ચમર",
+     "pos": "ના. પૂ.",
+     "gloss": "વાળની પીંછી. [રાજા ઉપર ઢોળેછે તે.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ચમર",
+     "pos": "ના. પૂ.",
+     "gloss": "વાળની પીંછી. [રાજા ઉપર ઢોળેછે. તે.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ચમર",
+     "pos": "ના. પૂ.",
+     "gloss": "વાળની પીંછી. [રાજા ઉપર ઢોળે છે તે.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 326,
+   "status": "agreed",
+   "headword": "ચર્યો",
+   "pos": "વિ. પૂ.",
+   "gloss": "ગાંડો. ચર્યા, ગાંડા. ચરૈ, ગાંડી.",
+   "variants": {
+    "sonnet": {
+     "headword": "ચર્યો",
+     "pos": "વિ. પૂ.",
+     "gloss": "ગાંડો. ચર્યા, ગાંડા. ચરૈ, ગાંડી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ચર્યો",
+     "pos": "વિ. પૂ.",
+     "gloss": "ગાંડો. ચર્યા, ગાંડા. ચરૈ, ગાંડી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ચર્યોં",
+     "pos": "વિ. પૂ.",
+     "gloss": "ગાંડો. ચર્યાં, ગાંડા. ચરે, ગાંડી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 327,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "ચલા",
+     "pos": "ના. પૂ.",
+     "gloss": "પુડલા.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ચલ્લા",
+     "pos": "ના. પૂ.",
+     "gloss": "પુડલા.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ચલ્લા",
+     "pos": "ના. પૂ.",
+     "gloss": "પુડલા.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 328,
+   "status": "agreed",
+   "headword": "ચરૂ",
+   "pos": "ના. પૂ.",
+   "gloss": "ચળુ. જમીને હાથ મોં ધોવું તે.",
+   "variants": {
+    "sonnet": {
+     "headword": "ચરૂ",
+     "pos": "ના. પૂ.",
+     "gloss": "ચળુ. જમીને હાથ મોં ધોવું તે.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ચરૂ",
+     "pos": "ના. પૂ.",
+     "gloss": "ચળુ. જમીને હાથ મોં ધોવું તે.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ચરૂ",
+     "pos": "ના. પૂ.",
+     "gloss": "ચળુ. જમીને હાથ મોં ધોવું તે.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 329,
+   "status": "agreed",
+   "headword": "ચરવો",
+   "pos": "ના. પૂ.",
+   "gloss": "લોટિઓ, માટીનો લોટકો.",
+   "variants": {
+    "sonnet": {
+     "headword": "ચરવો",
+     "pos": "ના. પૂ.",
+     "gloss": "લોટિઓ, માટીનો લોટકો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ચરવો",
+     "pos": "ના. પૂ.",
+     "gloss": "લોટિઓ, માટીનો લોટકો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ચરવો",
+     "pos": "ના. પૂ.",
+     "gloss": "લોટિઓ, માટીનો લોટકો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 330,
+   "status": "agreed",
+   "headword": "ચાક",
+   "pos": "વિ.",
+   "gloss": "સાજો, સાજી, હુશિઆર. [મંદવાડમાંથી સાજો થાય તેને ચાક થયો કહે છે.]",
+   "variants": {
+    "sonnet": {
+     "headword": "ચાક",
+     "pos": "વિ.",
+     "gloss": "સાજો, સાજી, હુશિઆર. [મંદવાડમાંથી સાજો થાય તેને ચાક થયો કહે છે.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ચાક",
+     "pos": "વિ.",
+     "gloss": "સાજો, સાજી, હુશિઆર. [મંદવાડમાંથી સાજો થાય તેને ચાક થયો કહે છે.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ચાક",
+     "pos": "વિ.",
+     "gloss": "સાજો, સાજી, હુશિઆર. [મંદવાડમાંથી સાજો થાય તેને ચાક થયો કહે છે.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 331,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "ચાકી",
+     "pos": "ના.પૂ.",
+     "gloss": "ઘાંચી. ચાકણુ, ઘાંચણ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ચાકી",
+     "pos": "ના.પૂ.",
+     "gloss": "ઘાંચી. ચાકણ, ઘાંચણ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ચાકી",
+     "pos": "ના. પૂ.",
+     "gloss": "ઘાંચી. ચાકણ, ઘાંચણ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 332,
+   "status": "agreed",
+   "headword": "ચાં",
+   "pos": "ક્રિ.",
+   "gloss": "કહું. ચાંતોસ,કહુંછું. ચો,કહો.ચે,કહે. ચિઓ, કહ્યું. ચઈ,કઈ. ચોધોસ,કહીશ. ચોધાસી,કહીશું.",
+   "variants": {
+    "sonnet": {
+     "headword": "ચાં",
+     "pos": "ક્રિ.",
+     "gloss": "કહું. ચાંતોસ,કહુંછું. ચો,કહો.ચે,કહે. ચિઓ, કહ્યું. ચઈ,કઈ. ચોધોસ,કહીશ. ચોધાસી,કહીશું.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ચાં",
+     "pos": "ક્રિ.",
+     "gloss": "કહું. ચાંતોસ, કહુંછું. ચો, કહો. ચે, કહે. ચિઓ, કહ્યું. ચઈ, કઈ. ચોધોસ, કહીશ. ચોધાસી, કહીશું.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ચાં",
+     "pos": "ક્રિ.",
+     "gloss": "કહું. ચાંતોસ, કહું છું. ચો, કહે. ચે, કહે. ચિઓ, કહ્યું. ચઈ, કઈ. ચોધોસ, કહીશ. ચોધાસી, કહીશું.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 333,
+   "status": "agreed",
+   "headword": "ચાગ",
+   "pos": "ના. પૂ.",
+   "gloss": "લાડ.",
+   "variants": {
+    "sonnet": {
+     "headword": "ચાગ",
+     "pos": "ના. પૂ.",
+     "gloss": "લાડ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ચાગ",
+     "pos": "ના. પૂ.",
+     "gloss": "લાડ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ચાગ",
+     "pos": "ના. પૂ.",
+     "gloss": "લાડ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 334,
+   "status": "agreed",
+   "headword": "ચાગલો",
+   "pos": "વિ. પૂ.",
+   "gloss": "લાડકો, લાડકવાયો. ચાગલી,લાડકવાઈ.",
+   "variants": {
+    "sonnet": {
+     "headword": "ચાગલો",
+     "pos": "વિ. પૂ.",
+     "gloss": "લાડકો, લાડકવાયો. ચાગલી,લાડકવાઈ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ચાગલો",
+     "pos": "વિ. પૂ.",
+     "gloss": "લાડકો, લાડકવાયો. ચાગલી, લાડકવાઈ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ચાગલો",
+     "pos": "વિ. પૂ.",
+     "gloss": "લાડકો, લાડકવાયો. ચાગલી, લાડકવાઈ.",
+     "uncertain": false
+    }
+   }
+  }
+ ]
+}

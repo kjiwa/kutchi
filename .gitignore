@@ -1,0 +1,7 @@
+__pycache__/
+.DS_Store
+.venv/
+*.egg-info/
+.ruff_cache/
+_site/
+books/ranchhodji/images/

@@ -1,0 +1,33 @@
+name: check
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      UV_PYTHON: '3.11'
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+      - run: uv sync --locked
+      - run: uv run python -m unittest discover -s tests
+      - run: node --test site/search.test.mjs
+      - run: make site
+      - run: uv run ruff check
+      - run: uv run ruff format --check
+
+  privacy:
+    uses: kjiwa/.github/.github/workflows/privacy.yml@d756a3b8d6c56f46bbc68fee81863bec4af82eb3 # main
+
+  one-language:
+    uses: kjiwa/.github/.github/workflows/one-language.yml@d756a3b8d6c56f46bbc68fee81863bec4af82eb3 # main

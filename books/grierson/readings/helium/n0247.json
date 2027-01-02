@@ -1,0 +1,167 @@
+{
+ "leaf": 247,
+ "model": "openrouter:google/gemini-helium",
+ "reasoning": "low",
+ "printed_page": "227",
+ "entries": [
+  {
+   "headword": "Hū̃ aīn",
+   "pos": "",
+   "gloss": "They are",
+   "uncertain": false
+  },
+  {
+   "headword": "Ā̃ū̃ huwōs, hōs",
+   "pos": "",
+   "gloss": "I was",
+   "uncertain": false
+  },
+  {
+   "headword": "Tū̃ hōē̃",
+   "pos": "",
+   "gloss": "Thou wast",
+   "uncertain": false
+  },
+  {
+   "headword": "Hū̃ huō, hō",
+   "pos": "",
+   "gloss": "He was",
+   "uncertain": false
+  },
+  {
+   "headword": "Asī̃ huaū̃, hōāsī̃",
+   "pos": "",
+   "gloss": "We were",
+   "uncertain": false
+  },
+  {
+   "headword": "Āī̃ huā, hōā",
+   "pos": "",
+   "gloss": "You were",
+   "uncertain": false
+  },
+  {
+   "headword": "Hū̃ huā, hōā",
+   "pos": "",
+   "gloss": "They were",
+   "uncertain": false
+  },
+  {
+   "headword": "Thī",
+   "pos": "",
+   "gloss": "Be",
+   "uncertain": false
+  },
+  {
+   "headword": "Thīṇ, thīṇō",
+   "pos": "",
+   "gloss": "To be",
+   "uncertain": false
+  },
+  {
+   "headword": "Thī̃dhō",
+   "pos": "",
+   "gloss": "Being",
+   "uncertain": false
+  },
+  {
+   "headword": "Thīnē, thī",
+   "pos": "",
+   "gloss": "Having been",
+   "uncertain": false
+  },
+  {
+   "headword": "Ā̃ū̃ thiā̃",
+   "pos": "",
+   "gloss": "I may be",
+   "uncertain": false
+  },
+  {
+   "headword": "Thī̃dhōs",
+   "pos": "",
+   "gloss": "I shall be",
+   "uncertain": false
+  },
+  {
+   "headword": "Mār",
+   "pos": "",
+   "gloss": "Beat",
+   "uncertain": false
+  },
+  {
+   "headword": "Māraṇ, māraṇō",
+   "pos": "",
+   "gloss": "To beat",
+   "uncertain": false
+  },
+  {
+   "headword": "Mārī̃dhō",
+   "pos": "",
+   "gloss": "Beating",
+   "uncertain": false
+  },
+  {
+   "headword": "Mārīnē, mārī",
+   "pos": "",
+   "gloss": "Having beaten",
+   "uncertain": false
+  },
+  {
+   "headword": "Ā̃ū̃ māryā̃ tō",
+   "pos": "",
+   "gloss": "I beat",
+   "uncertain": false
+  },
+  {
+   "headword": "Tū̃ māryē̃ tō",
+   "pos": "",
+   "gloss": "Thou beatest",
+   "uncertain": false
+  },
+  {
+   "headword": "Hū̃ mārō tō",
+   "pos": "",
+   "gloss": "He beats",
+   "uncertain": false
+  },
+  {
+   "headword": "Asī̃ māryū̃ tā",
+   "pos": "",
+   "gloss": "We beat",
+   "uncertain": false
+  },
+  {
+   "headword": "Āī̃ māryō tā",
+   "pos": "",
+   "gloss": "You beat",
+   "uncertain": false
+  },
+  {
+   "headword": "Hū̃ mārīn tā",
+   "pos": "",
+   "gloss": "They beat",
+   "uncertain": false
+  },
+  {
+   "headword": "Mū̃ māryō",
+   "pos": "",
+   "gloss": "I beat (Past Tense)",
+   "uncertain": false
+  },
+  {
+   "headword": "Tō māryō",
+   "pos": "",
+   "gloss": "Thou beatest (Past Tense)",
+   "uncertain": false
+  },
+  {
+   "headword": "Hun māryō",
+   "pos": "",
+   "gloss": "He beat (Past Tense)",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 1972,
+ "output_tokens": 1909,
+ "cost_usd": 0.0172755
+}

@@ -1,0 +1,374 @@
+{
+ "leaf": 53,
+ "printed_page": "૪૭",
+ "printed_pages": {
+  "sonnet": "૪૭",
+  "helium": "૪૭",
+  "flash": "૪૭"
+ },
+ "entries": [
+  {
+   "id": 907,
+   "status": "agreed",
+   "headword": "મંજ",
+   "pos": "અ.",
+   "gloss": "માંહે, અંદર.",
+   "variants": {
+    "sonnet": {
+     "headword": "મંજ",
+     "pos": "અ.",
+     "gloss": "માંહે, અંદર.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "મંજ",
+     "pos": "અ.",
+     "gloss": "માંહે, અંદર.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "મંજ",
+     "pos": "અ.",
+     "gloss": "માંહે, અંદર.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 908,
+   "status": "agreed",
+   "headword": "મંજો",
+   "pos": "ના. પૂ.",
+   "gloss": "ખાટલો. મંજા, ખાટલા. મંજી, માંચી, ખાટલી.",
+   "variants": {
+    "sonnet": {
+     "headword": "મંજો",
+     "pos": "ના. પૂ.",
+     "gloss": "ખાટલો. મંજા, ખાટલા. મંજી, માંચી, ખાટલી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "મંજો",
+     "pos": "ના. પૂ.",
+     "gloss": "ખાટલો. મંજા, ખાટલા. મંજી, માંચી, ખાટલી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "મંજો",
+     "pos": "ના. પૂ.",
+     "gloss": "ખાટલો. મંજા, ખાટલા. મંજી, માંચી, ખાટલી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 909,
+   "status": "agreed",
+   "headword": "મંજા",
+   "pos": "એટલે માંહેથી.",
+   "gloss": "સાતમી અને પાંચમી સાથે મળે ત્યારે મંજા કહેવાયછે.",
+   "variants": {
+    "sonnet": {
+     "headword": "મંજા",
+     "pos": "એટલે માંહેથી.",
+     "gloss": "સાતમી અને પાંચમી સાથે મળે ત્યારે મંજા કહેવાયછે.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "મંજા",
+     "pos": "એટલે માંહેથી.",
+     "gloss": "સાતમી અને પાંચમી સાથે મળે ત્યારે મંજા કહેવાયછે.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "મંજા",
+     "pos": "એટલે માંહેથી.",
+     "gloss": "સાતમી અને પાંચમી સાથે મળે ત્યારે મંજા કહેવાય છે.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 910,
+   "status": "agreed",
+   "headword": "મંઢો",
+   "pos": "ના. પૂ",
+   "gloss": "લૂલો, લંગડો. મંઢી, લૂલી.",
+   "variants": {
+    "sonnet": {
+     "headword": "મંઢો",
+     "pos": "ના. પૂ",
+     "gloss": "લૂલો, લંગડો. મંઢી, લૂલી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "મંઢો",
+     "pos": "ના. પૂ",
+     "gloss": "લૂલો, લંગડો. મંઢી, લૂલી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "મંઢો",
+     "pos": "ના. પૂ.",
+     "gloss": "લૂલો, લંગડો. મંઢી, લૂલી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 911,
+   "status": "agreed",
+   "headword": "મંધરો",
+   "pos": "વિ.",
+   "gloss": "ઠીંગણો, કદમાં નાનો તે. મંધરી, ઠીંગણી.",
+   "variants": {
+    "sonnet": {
+     "headword": "મંધરો",
+     "pos": "વિ.",
+     "gloss": "ઠીંગણો, કદમાં નાનો તે. મંધરી, ઠીંગણી.",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "મંધરો",
+     "pos": "વિ.",
+     "gloss": "ઠીંગણો, કદમાં નાનો તે. મંધરી, ઠીંગણી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "મંધરો",
+     "pos": "વિ.",
+     "gloss": "ઠીંગણો, કદમાં નાનો તે. મંધરી, ઠીંગણી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 912,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "મંધિઆણી",
+     "pos": "ના.સ્ત્રી.",
+     "gloss": "રવાઈ, છાશ ફેરવવાની. મંધિઆણિયું, રવાઇઓ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "મંધિયાણી",
+     "pos": "ના.સ્ત્રી.",
+     "gloss": "રવાઇ, છાશ ફેરવવાની. મંધિયાણિયું, રવાઇઓ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "મંધિયાણી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "રવાઇ, છાશ ફેરવવાની. મંધિયાણિયું, રવાઇઓ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 913,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "રઈ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "કણકી, ચોખાના ભૂકા.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "રઇ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "કણકી, ચોખાના ભૂકા.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "રઇ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "કણકી, ચોખાના ભૂકા.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 914,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "રખ",
+     "pos": "ક્રિ.",
+     "gloss": "રાખ્ય. રખો, રાખો. રખ્યો, રાખ્યો. રખજ રાખજે. રખજા,રાખજો.*રખને, રાખીશ. રખાં,રાખું. રખાંતો, રાખુંછું. ‡રખંદો, રાખીશ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "રખ",
+     "pos": "ક્રિ.",
+     "gloss": "રાખ્ય. રખો, રાખો. રખ્યો, રાખ્યો. રખજ રાખજે. રખજા,રાખજે.*રખને, રાખીશ. રખાં, રાખું. રખાંતો, રાખુંછું. ‡રખંદો, રાખીશ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "રખ",
+     "pos": "ક્રિ.",
+     "gloss": "રાખ્ય. રખો, રાખો. રખ્યો, રાખ્યો. રખંજ રાખજે. રખજા, રાખજો.* રખને, રાખીશ. રખાં, રાખ્યું. રખાંતો, રાખું છું.‡ રખંદો, રાખીશ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 915,
+   "status": "agreed",
+   "headword": "રખાલ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "રાખેલ, જમીનના માલેકે ઘાસ વાઢી લેવાની મના કરેલી હોય તે જમીન.",
+   "variants": {
+    "sonnet": {
+     "headword": "રખાલ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "રાખેલ, જમીનના માલેકે ઘાસ વાઢી લેવાની મના કરેલી હોય તે જમીન.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "રખાલ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "રાખેલ, જમીનના માલેકે ઘાસ વાઢી લેવાની મના કરેલી હોય તે જમીન.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "રખાલ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "રાખેલ, જમીનના માલિકે ઘાસ વાઢી લેવાની મના કરેલી હોય તે જમીન.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 916,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "રખાડ",
+     "pos": "ના. પૂ.",
+     "gloss": "રખાણુ, ઘાસનું ખીડ.",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "રખાડ",
+     "pos": "ના. પૂ.",
+     "gloss": "રખાણ, ઘાસનું બીડ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "રખાડ",
+     "pos": "ના. પૂ.",
+     "gloss": "રખાણ, ઘાસનું બીડ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 917,
+   "status": "agreed",
+   "headword": "રગરગતો",
+   "pos": "(વિ.",
+   "gloss": "ધગધગતું. રગરગતી, ધગધગતી.",
+   "variants": {
+    "sonnet": {
+     "headword": "રગરગતો",
+     "pos": "(વિ.",
+     "gloss": "ધગધગતું. રગરગતી, ધગધગતી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "રગરગતો",
+     "pos": "(વિ.",
+     "gloss": "ધગધગતું. રગરગતી, ધગધગતી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "રગરગતો",
+     "pos": "(વિ.",
+     "gloss": "ધગધગતું. રગરગતી, ધગધગતી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 918,
+   "status": "agreed",
+   "headword": "રજુ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "મૂસ, [ધાતુની ઢાળ પાળવાની નાળ.)",
+   "variants": {
+    "sonnet": {
+     "headword": "રજુ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "મૂસ, [ધાતુની ઢાળ પાળવાની નાળ.)",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "રજુ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "મૂસ, [ધાતુની ઢાળ પાળવાની નાળ.)",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "રજી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "મૂસ, [ધાતુની ઢાળ પાળવાની નાળ.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 919,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "રચ્છી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "રૂંગી. ઉનાળામાં નહીં નહાવાથી મેલ શૂકાઈ જઈ ધોળાડાઘા શરીરઉપર પડી રહેછે તે.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "રચ્છી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ફૂંગી. ઉનાળામાં નહીં નહાવાથી મેલ શૂકાઇ જઇ ધોળાડાઘા શરીરઉપર પડી રહેછે તે.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "રચ્છી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ફૂંગી. ઉનાળામાં નહીં નહાવાથી મેલ શૂકાઇ જઇ ધોળાડાઘા શરીરઉપર પડી રહેછે તે.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 920,
+   "status": "agreed",
+   "headword": "રત્ત",
+   "pos": "ના. પૂ.",
+   "gloss": "લોહી.",
+   "variants": {
+    "sonnet": {
+     "headword": "રત્ત",
+     "pos": "ના. પૂ.",
+     "gloss": "લોહી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "રત્ત",
+     "pos": "ના. પૂ.",
+     "gloss": "લોહી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "રત્ત",
+     "pos": "ના. પૂ.",
+     "gloss": "લોહી.",
+     "uncertain": false
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{% extends "base.html" %}
+{% block title %}About{% endblock %}
+{% block main %}
+<h1 class="page-title">About {{ site_name }}</h1>
+<section class="group">
+<h2 class="section-title">Purpose</h2>
+<p>{{ site_name }} covers Kutchi, a language of Kutch in western India whose name is also spelled {{ also_spelled }}. Its entries come from printed books. Most books give Kutchi words in Gujarati script, with their meanings in Gujarati, and this site adds each word in Latin letters and its meaning in English.{% if english_books %} {% for each in english_books %}{{ each.cited_as }}'s{{ " and " if not loop.last else "" }}{% endfor %} gives its words in Latin letters, with their meanings in English.{% endif %}</p>
+</section>
+<section class="group">
+<h2 class="section-title">Sources</h2>
+{% for each in shelves %}
+<p><a href="{{ each.href }}"><cite class="book">{{ each.book.title }}</cite></a> ({{ each.book.title_english }}) by {{ each.book.author }} was published by {{ each.book.publisher }}, {{ each.book.place }}, in {{ each.book.year }}. The scan it was read from is at <a href="{{ each.book.source }}">{{ each.host }}</a>.</p>
+{% endfor %}
+</section>
+<section class="group" id="read">
+<h2 class="section-title">Transcription Method</h2>
+<p>{{ model_count|capitalize }} AI models, {{ models|listed }} (written maker/name), read each page image, each on its own. A model's reading of an entry has three parts: the headword (the word the entry defines), the word type (such as noun or adjective, printed as an abbreviation) and the definition.</p>
+<p>An entry is agreed when two models from different makers give the same reading, which is the better sign that the reading is right: {{ shares|listed }}.{% if shared %} {{ shared|capitalize }} of the models are from one maker, and the same reading from those {{ shared }} alone does not make an entry agreed.{% endif %}</p>
+<p>An entry that is not agreed shows the reading that shares the most of those three parts with the others. On any entry, a reading that differs from the one shown by more than spacing or punctuation is listed on its page.</p>
+</section>
+<section class="group" id="spelling">
+<h2 class="section-title">Latin Spellings</h2>
+<p>Each headword in Gujarati script has two Latin spellings, both made by rule from the Gujarati letters. The plain spelling uses only the letters a to z: <span class="book" lang="kfr-Latn">{{ example.plain }}</span> for <span class="book" lang="kfr">{{ example.script }}</span>. The other, called letter for letter, follows ISO 15919, a standard for writing Indian scripts in Latin letters, and keeps apart Gujarati letters that the plain spelling writes alike: in <span lang="kfr-Latn">{{ example.exact }}</span>, ḍ is <span class="book" lang="gu">ડ</span>, where d alone would be <span class="book" lang="gu">દ</span>.</p>
+{% if english_books %}
+<p>A headword that a book prints in Latin letters is shown as printed, after its plain spelling.</p>
+{% endif %}
+</section>
+<section class="group">
+<h2 class="section-title">Limits</h2>
+<p>Nobody who reads Gujarati has checked a reading, a spelling or a meaning on this site.</p>
+<p>An agreed reading can still be wrong: every model can miss the same small mark, such as the one that sets <span class="book" lang="gu">સૅ</span> apart from <span class="book" lang="gu">સે</span>.</p>
+<p>The English of each Gujarati definition is a translation by one AI model, {{ translators|listed }}.</p>
+<p>{% for each in shelves %}{% if each.absent %}Printed {{ "page" if each.absent|length == 1 else "pages" }} {{ each.absent|join(", ") }} of {{ each.book.cited_as }}'s book {{ "is" if each.absent|length == 1 else "are" }} not in the scan. {% endif %}{{ each.book.scan_note }} {% endfor %}</p>
+</section>
+<section class="group">
+<h2 class="section-title">Further Reading</h2>
+<p>Nothing on this site is copied from these works.</p>
+<p>R. L. Turner, <a href="https://dsal.uchicago.edu/dictionaries/soas/"><cite>A Comparative Dictionary of Indo-Aryan Languages</cite></a>, London, 1962 to 1966: Kutchi words beside their relatives in other languages, marked "kcch".</p>
+<p>S. R. Rohra, <a href="https://archive.org/details/20240517_20240517_1933"><cite>Descriptive Analysis of Kachi</cite></a>, a thesis at the University of Poona: a grammar, with a list of words in phonetic letters and their English.</p>
+<p>Neela J., <a href="https://archive.org/details/20240512_20240512_1426"><cite>Descriptive Analysis of Halai Bhatia</cite></a>, a thesis of 1977 on a dialect of Kutchi, with words and their English.</p>
+<p>Lalji Mevada, <a href="https://archive.org/details/20240320_20240320_2204"><cite class="book" lang="gu">સબધજી સુરમ</cite></a>, Mandvi, 2012: Kutchi words that have an open vowel or a dotted letter, with their meanings in Gujarati.</p>
+<p>People's Archive of Rural India, <a href="https://ruralindiaonline.org/en/articles/songs-of-the-rann-archive-of-kutchi-folk-songs/"><cite>Songs of the Rann</cite></a>: recordings of folk songs from Kutch.</p>
+</section>
+<section class="group" id="copyright">
+<h2 class="section-title">Copyright</h2>
+{% for each in shelves %}
+<p>{{ each.book.rights_note }}</p>
+{% endfor %}
+<p>If you hold rights in one of these books and want what this site made of it changed or taken down, write to <a href="mailto:{{ contact }}">{{ contact }}</a>.</p>
+</section>
+<section class="group" id="licence">
+<h2 class="section-title">Licence</h2>
+<p>This site made the plain and letter-for-letter spellings and the translated English. These, apart from any Gujarati quoted in the English, are under the <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0 licence</a>, which lets anyone copy and change them with credit to kutchi.org.</p>
+<p>The Gujarati text of an entry, including any quoted inside its English, is the book's own words and is not under this licence{% if english_books %}, and nor are the words and meanings of {% for each in english_books %}{{ each.cited_as }}'s{{ " and " if not loop.last else "" }}{% endfor %} book{% endif %}: see <a href="#copyright">each book's copyright</a>.</p>
+<p>Every entry is also in <a href="/data/">files to download</a>.</p>
+</section>
+<section class="group">
+<h2 class="section-title">Citation</h2>
+<p>A reference to the whole site reads:</p>
+<p class="cite"><cite>{{ site_name }}: Kutchi words from printed books</cite>. ({{ year }}). {{ origin }}/</p>
+<p>A reference to one entry is on that entry's page, under "Citation".</p>
+</section>
+<section class="group">
+<h2 class="section-title">Corrections and Contact</h2>
+<p>To correct an entry, use "Suggest a Correction" on its page, which opens a message to <a href="mailto:{{ contact }}">{{ contact }}</a>. Any other question goes to the same address.</p>
+</section>
+{% endblock %}

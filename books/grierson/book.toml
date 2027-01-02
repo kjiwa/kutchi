@@ -1,0 +1,33 @@
+source = "https://archive.org/details/in.ernet.dli.2015.32108"
+body_leaves = [235, 251]
+headword_language = "Kachchi, written in Latin letters with diacritics"
+gloss_language = "English"
+# The list prints no marks; the key needs one value, and every pos is empty.
+parts_of_speech = ['adj.']
+notes = """
+This is a page of a table of words and sentences in several languages. Its columns are Lāṛī, Kachchhī and English. Read the Kachchhī column and the English column alone.
+
+Entries:
+- Give one entry for each numbered row. The headword is the whole Kachchhī cell, and the gloss is the English cell without its number and without its final full stop. Do not read the Lāṛī column.
+- A cell may run over two or three lines: join them with a space, and join a word broken by a hyphen at the end of a line without the hyphen. A hyphen inside a line, as in hun-jō, is kept.
+- pos is always empty. Dot leaders are not part of a cell.
+- A row whose Kachchhī cell holds only dots is not an entry.
+- A question mark that ends a sentence belongs to both cells.
+
+Letters:
+- Copy every diacritic as printed: macrons (ā ē ī ō ū), tildes on nasal vowels (ã ẽ ĩ õ ũ, also over a macron), and dots under ḍ ṭ ṇ ḷ ṛ. A small raised vowel after a word, as in kanᵉ, is written as the raised letter.
+
+The page:
+- The printed page number stands at the foot, after "Sindhī—"; printed_page is those digits.
+"""
+
+[readers.sonnet]
+model = "openrouter:anthropic/claude-sonnet-5.6"
+
+[readers.helium]
+model = "openrouter:google/gemini-helium"
+reasoning = "low"
+
+[readers.flash]
+model = "openrouter:google/gemini-3.8-flash"
+reasoning = "low"

@@ -1,0 +1,143 @@
+{
+ "leaf": 59,
+ "model": "openrouter:anthropic/claude-sonnet-5.6",
+ "reasoning": null,
+ "printed_page": "૫૩",
+ "entries": [
+  {
+   "headword": "વરાણ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "પક્ષ, તરફેણ.",
+   "uncertain": false
+  },
+  {
+   "headword": "વલ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "વેલો. વલુ, વેલા.",
+   "uncertain": false
+  },
+  {
+   "headword": "વલ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ઠાર, ઝાકળ.",
+   "uncertain": false
+  },
+  {
+   "headword": "વસંદી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "વસ્તી.",
+   "uncertain": false
+  },
+  {
+   "headword": "વાઈફ",
+   "pos": "ના.સ્ત્રી",
+   "gloss": "રખોપું, રક્ષણ. [રખોપું કરનારને પણ વાઈફ [કહેછે.]",
+   "uncertain": false
+  },
+  {
+   "headword": "વાઈઠાઈ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "મશ્કરી, હાંસી.",
+   "uncertain": false
+  },
+  {
+   "headword": "વાંક",
+   "pos": "ના. પૂ.",
+   "gloss": "વરઘોડિયાં.",
+   "uncertain": false
+  },
+  {
+   "headword": "વાટકો",
+   "pos": "ના. પૂ.",
+   "gloss": "પિયાલો.",
+   "uncertain": false
+  },
+  {
+   "headword": "વાટ્ય",
+   "pos": "ક્રિ.",
+   "gloss": "વણ્ય. વાટિયાં,વણું. વાટિયાંતો, વાટિયાંતી, વણુંછું. વાટો, વણો. વાટ્યા, વણ્યા. વાટી, વણી.",
+   "uncertain": false
+  },
+  {
+   "headword": "વાઢો",
+   "pos": "ના. પૂ.",
+   "gloss": "સુતાર, વાઢનાર. વાઢી, સુતારણ.",
+   "uncertain": false
+  },
+  {
+   "headword": "વાસરો",
+   "pos": "ના. પૂ.",
+   "gloss": "વાયરો, પવન.",
+   "uncertain": false
+  },
+  {
+   "headword": "વ્યાળુ",
+   "pos": "ના. પૂ.",
+   "gloss": "વાળુ, રાતનું ખાણું.",
+   "uncertain": false
+  },
+  {
+   "headword": "વાત",
+   "pos": "ના. પૂ.",
+   "gloss": "મોં, મોઢું, એ વિષે કહેવત “જેંન્યે હથ્થમેં તેંન્યે વાતમેં” [જેના હાથમાં તેના મોંમાં] વાત, એટલે બચકું પણ થાયછે. જેમ “વાતતો પાય” [બચકું [ભરેછે.]",
+   "uncertain": false
+  },
+  {
+   "headword": "વાઈડી",
+   "pos": "ના. સ્ત્રી",
+   "gloss": "વાળી, કાનની કડી.",
+   "uncertain": false
+  },
+  {
+   "headword": "વાયડો",
+   "pos": "ના. પૂ.",
+   "gloss": "બહુ બોલકો.વાયડી, બહુ બોલકી.",
+   "uncertain": false
+  },
+  {
+   "headword": "વાર",
+   "pos": "ના. પૂ.",
+   "gloss": "વાળ, મોવાળા.",
+   "uncertain": false
+  },
+  {
+   "headword": "વારેસરે",
+   "pos": "અ.",
+   "gloss": "વારેવારે, ફરીફરીને.",
+   "uncertain": false
+  },
+  {
+   "headword": "વારોટડી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "કુલડી.",
+   "uncertain": false
+  },
+  {
+   "headword": "વ્યાર",
+   "pos": "ના. પૂ.",
+   "gloss": "ખાણ. [ગાયો ભેંસોને અનાજ બાફીને આ [પવું તે.",
+   "uncertain": false
+  },
+  {
+   "headword": "વાર્યો",
+   "pos": "ક્રિ.",
+   "gloss": "ઓક્યો, વારઈ, ઓકી.",
+   "uncertain": false
+  },
+  {
+   "headword": "વિકણે",
+   "pos": "ક્રિ",
+   "gloss": "વેચે. વિકણો,વેચો. વેકણોતા,વેચોછો.વેકણાં, વેચું. વિકણી, વેચી. વેકણુને,વેચીશ.[ખી. પૂ. ૧૯.]",
+   "uncertain": true
+  },
+  {
+   "headword": "વિંધી",
+   "pos": "વિ. સ્ત્રી.",
+   "gloss": "વાંકી. વિંધો, અથવા વંધો, વાંકો.",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 4086,
+ "output_tokens": 2749,
+ "cost_usd": 0.035662
+}

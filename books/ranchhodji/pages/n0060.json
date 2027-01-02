@@ -1,0 +1,503 @@
+{
+ "leaf": 60,
+ "printed_page": "૫૪",
+ "printed_pages": {
+  "sonnet": "૫૪",
+  "helium": "૫૪",
+  "flash": "૫૪"
+ },
+ "entries": [
+  {
+   "id": 1037,
+   "status": "agreed",
+   "headword": "વિછાણુ",
+   "pos": "ના.પૂ.",
+   "gloss": "બીછાનું, પથારી. [સૂવાને માટે બીછાવવું તે]",
+   "variants": {
+    "sonnet": {
+     "headword": "વિછાણુ",
+     "pos": "ના.પૂ.",
+     "gloss": "બીછાનું, પથારી. [સૂવાને માટે બીછાવવું તે]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "વિછાણું",
+     "pos": "ના.પૂ.",
+     "gloss": "બીછાનું, પથારી. [સૂવાને માટે બીછાવવું તે]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "વિછાણુ",
+     "pos": "ના. પૂ.",
+     "gloss": "બીછાનું, પથારી. [સૂવાને માટે બીછાવવું તે]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1038,
+   "status": "agreed",
+   "headword": "વિંજ",
+   "pos": "ક્રિ.",
+   "gloss": "જા. વિંજાતો, જાઊંછું. [નારીજાતીમાં વિંજાતી.] વન્યાં, જાઊં. વન્યો, જાઓ.",
+   "variants": {
+    "sonnet": {
+     "headword": "વિંજ",
+     "pos": "ક્રિ.",
+     "gloss": "જા. વિંજાતો, જાઊંછું. [નારીજાતીમાં વિંજાતી.] વન્યાં, જાઊં. વન્યો, જાઓ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "વિંજ",
+     "pos": "ક્રિ.",
+     "gloss": "જા. વિંજાતો, જાઊંછું. [ નારીજાતીમાં વિંજાતી. ] વન્યાં, જાઊં. વન્યો, જાઓ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "વિંજ",
+     "pos": "ક્રિ.",
+     "gloss": "જા. વિંજતો, જાઉંછું. [નારી જાતીમાં વિંજતી.] વન્યાં, જાઉં. વન્યો, જાઓ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1039,
+   "status": "agreed",
+   "headword": "વિંજાઈ",
+   "pos": "કૃ.",
+   "gloss": "ખોવાઈ, ખોવાણી.",
+   "variants": {
+    "sonnet": {
+     "headword": "વિંજાઈ",
+     "pos": "કૃ.",
+     "gloss": "ખોવાઈ, ખોવાણી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "વિંજાઈ",
+     "pos": "કૃ.",
+     "gloss": "ખોવાઈ, ખોવાણી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "વિંજાઈ",
+     "pos": "કૃ.",
+     "gloss": "જોવાઈ, જોવાણી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1040,
+   "status": "agreed",
+   "headword": "વિઝણુ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ઉલટી.",
+   "variants": {
+    "sonnet": {
+     "headword": "વિઝણુ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ઉલટી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "વિઝણ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ઉલટી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "વિઝણુ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ઉલટી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1041,
+   "status": "agreed",
+   "headword": "વિંઢી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "વીંટી, નાકમાં પેહેરવાની વાળી અથવા [વીંટી",
+   "variants": {
+    "sonnet": {
+     "headword": "વિંઢી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "વીંટી, નાકમાં પેહેરવાની વાળી અથવા [વીંટી",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "વિંઢી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "વીંટી, નાકમાં પેહેરવાની વાળી અથવા [વીંટી",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "વિંટી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "વીંટી, નાકમાં પેહેરવાની વાળી અથવા [વીંટી",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1042,
+   "status": "agreed",
+   "headword": "વિંઢો",
+   "pos": "ના. પૂ.",
+   "gloss": "નથ, નાકમાં બાઈડિઓ પહેરેછે તે.",
+   "variants": {
+    "sonnet": {
+     "headword": "વિંઢો",
+     "pos": "ના. પૂ.",
+     "gloss": "નથ, નાકમાં બાઈડિઓ પહેરેછે તે.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "વિંઢો",
+     "pos": "ના. પૂ.",
+     "gloss": "નથ, નાકમાં બાઈડિઓ પહેરેછે તે.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "વિંઢો",
+     "pos": "ના. પૂ.",
+     "gloss": "નથ, નાકમાં બાઈડિઓ પહેરે છે તે.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1043,
+   "status": "agreed",
+   "headword": "વિયા",
+   "pos": "ના.પૂ.",
+   "gloss": "વિવાહ. [આ શબ્દ એકવચનમાં બોલાતો નથી.]",
+   "variants": {
+    "sonnet": {
+     "headword": "વિયા",
+     "pos": "ના.પૂ.",
+     "gloss": "વિવાહ. [આ શબ્દ એકવચનમાં બોલાતો નથી.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "વિંયા",
+     "pos": "ના. પૂ.",
+     "gloss": "વિવાહ. [ આ શબ્દ એકવચનમાં બોલાતોનથી.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "વિયા",
+     "pos": "ના. પૂ.",
+     "gloss": "વિવાહ. [આ શબ્દ એકવચનમાં બોલાતો નથી.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1044,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "વિયા",
+     "pos": "ના. પૂ.",
+     "gloss": "સંતાન, છોરૂ. “વિયા ધારૂ ધર બોખો લગે” [સંતાન વગર ધર અડવું લાગે.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "વિયા",
+     "pos": "ના. પૂ.",
+     "gloss": "સંતાન, છોરૂ. “વિયા ધારૂ ઘર ઓખો લગે” [સંતાન વગર ઘર અડવું લાગે.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "વિયા",
+     "pos": "ના. પૂ.",
+     "gloss": "સંતાન, છોરૂ. “વિયા ધારૂ ઘર ખાખ લગે” [સંતાન વગર ઘર અડવું લાગે.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1045,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "વિયો",
+     "pos": "ક્રિ.",
+     "gloss": "ગયો. વિયા, ગયા. બાપા કેડાં “વિયા” આંઈં. [બાપા ક્યાં ગયા છે.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "વિયો",
+     "pos": "ક્રિ.",
+     "gloss": "ગયો. વિયા, ગયા. બાપા કેડાં “વિયા” આંઈ. [બાપા ક્યાં ગયા છે.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "વિયો",
+     "pos": "ક્રિ.",
+     "gloss": "ગયો. વિયા, ગયા. બાપા કેડાં “વિયા” આંઈ. [બાપા ક્યાં ગયા છે.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1046,
+   "status": "agreed",
+   "headword": "વિયારોક",
+   "pos": "વિ.",
+   "gloss": "વિશેક, વીશથી અધિક.",
+   "variants": {
+    "sonnet": {
+     "headword": "વિયારોક",
+     "pos": "વિ.",
+     "gloss": "વિશેક, વીશથી અધિક.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "વિયાશેક",
+     "pos": "વિ.",
+     "gloss": "વિશેક, વીશથી અધિક.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "વિયારોક",
+     "pos": "વિ.",
+     "gloss": "વિશેક, વીશથી અધિક.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1047,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "વિરચે",
+     "pos": "ક્રિ.",
+     "gloss": "વઢે. વિરચ્યો, વઢ્યો. વિરચી, વઢી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "વિરચે",
+     "pos": "ક્રિ.",
+     "gloss": "વઢે. વિરચ્યો, વઢો. વિરચી, વઢી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "વિરચે",
+     "pos": "ક્રિ.",
+     "gloss": "વઢે. વિરચ્યો, વઢો. વિરચી, વઢી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1048,
+   "status": "agreed",
+   "headword": "વિસવિસો",
+   "pos": "ના. પૂ.",
+   "gloss": "ચિંતા, ફિકર.",
+   "variants": {
+    "sonnet": {
+     "headword": "વિસવિસો",
+     "pos": "ના. પૂ.",
+     "gloss": "ચિંતા, ફિકર.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "વિસવિસો",
+     "pos": "ના. પૂ.",
+     "gloss": "ચિંતા, ફિકર.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "વિસવિસો",
+     "pos": "ના. પૂ.",
+     "gloss": "ચિંતા, ફિકર.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1049,
+   "status": "agreed",
+   "headword": "વે",
+   "pos": "ક્રિ",
+   "gloss": "બેસ. વેયો, બેસો. વેયાં, બેસું. વેયાંતો, બેસું છું. વેએણ, બેસવા. વેઠી, બેઠી. વેને, બેસીસ. [બી.પૂ.૧.વ.] વેઠો, બેઠો.",
+   "variants": {
+    "sonnet": {
+     "headword": "વે",
+     "pos": "ક્રિ",
+     "gloss": "બેસ. વેયો, બેસો. વેયાં, બેસું. વેયાંતો, બેસું છું. વેએણ, બેસવા. વેઠી, બેઠી. વેને, બેસીસ. [બી.પૂ.૧.વ.] વેઠો, બેઠો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "વે",
+     "pos": "ક્રિ",
+     "gloss": "બેસ. વેયો, બેસો. વેયાં, બેસું. વેયાં તો, બેસું છું. વેએણ, બેસવા. વેઠી, બેઠી. વેને, બેસીસ. [બી. પૂ. ૧. વ.] વેઠો, બેઠો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "વે",
+     "pos": "ક્રિ.",
+     "gloss": "બેસ. વેયો, બેસો. વેયાં, બેસું. વેયાંતો, બેસું છું. વેઅણુ, બેસવા. વેઠી, બેઠી. વેને, બેસીસ. [બી. પૂ. ૧. વ.] વેઠો, બેઠો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1050,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "વેંજ",
+     "pos": "ક્રિ",
+     "gloss": "નહા. વેંજાં, નહાંઊં. વેજાંતો, વેજાંતા, નહાંઊંછું. વેંન્યો, નહાયો. વેંજી, નહાઇ. વેજણ, નહાવા. વેજનેં, નહાઈ. [બી.પુ.૧ વ.] વેંજંદો, નહાઈશ. [પે. પૂ. ૧ વ.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "વેંજ",
+     "pos": "ક્રિ",
+     "gloss": "નહા. વેંજાં, નહાઊં. વેજાંતો, વેજાંતા, નહાઊં છું. વેંન્યો, નહાયો. વેંજી, નહાઇ. વેજણ, નહાવા. વેજને, નહાઇ. [બી. પુ. ૧ વ.] વેંજદો, નહાઇશ. [પે. પૂ. ૧ વ.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "વેંજ",
+     "pos": "ક્રિ",
+     "gloss": "નહા. વેંજાં, નહાઉં. વેજાંતો, વેજાંતી, નહાઉંછું. વેંજ્યો, નહાયો. વેંજી, નહાઈ. વેંજણ, નહાવા. વેજનેં, નહાઈ. [બી. પુ. ૧ વ.] વેંજંદો, નહાઈરા. [પે. પૂ. ૧ વ.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1051,
+   "status": "agreed",
+   "headword": "વેજ અથવા વિજ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "વિજળી.",
+   "variants": {
+    "sonnet": {
+     "headword": "વેજ અથવા વિજ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "વિજળી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "વેજ અથવા વિજ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "વિજળી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "વેજ અથવા વિજ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "વિજળી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1052,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "વેડય",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "વઢવાડ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "વેડચ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "વઢવાડ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "વેડચ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "વઢવાડ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1053,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "વેડય",
+     "pos": "ક્રિ.",
+     "gloss": "ઓળ્ય. વેડિઆં, ઓળું. વેડો, ઓળો. વેડી, ઓળી. વેડને, ઓળીશ. [બીજો પૂરૂષ ૧ વચન.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "વેડચ",
+     "pos": "ક્રિ.",
+     "gloss": "ઓળ્ય. વેડિયાં, ઓળું. વેડો, ઓળો. વેડી, ઓળી. વેડને, ઓળીશ. [બીજો પૂરૂષ ૧ વચન.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "વેડચ",
+     "pos": "ક્રિ.",
+     "gloss": "ઓખ્ય. વેડિચ્યાં, ઓખું. વેડો, ઓખો. વેડી, ઓખી. વેડને, ઓખીશ. [બીજો પૂરૂષ ૧ વચન.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1054,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "વેંધો અથવા વેંધોસ",
+     "pos": "ક્રિ",
+     "gloss": "જઈશ. વેંધા, જશો. વેબો, જવાશે.",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "વેંધો અથવા વેંધોસ",
+     "pos": "ક્રિ",
+     "gloss": "જઇશ. વેંધા, જશો. વેબ્બો, જવાશે.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "વેંધો અથવા વેંધોસ",
+     "pos": "ક્રિ",
+     "gloss": "જઈશ. વેંધા, જશો. વેધો, જવાશે.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1055,
+   "status": "agreed",
+   "headword": "વેને",
+   "pos": "ક્રિ",
+   "gloss": "જઇશ. [બી. પૂ. ૧ વચન]",
+   "variants": {
+    "sonnet": {
+     "headword": "વેને",
+     "pos": "ક્રિ",
+     "gloss": "જઇશ. [બી. પૂ. ૧ વચન]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "વેને",
+     "pos": "ક્રિ",
+     "gloss": "જઇશ. [બી. પૂ. ૧ વચન]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "વેને",
+     "pos": "ક્રિ",
+     "gloss": "જઇશ. [બી. પૂ. ૧ વચન]",
+     "uncertain": false
+    }
+   }
+  }
+ ]
+}

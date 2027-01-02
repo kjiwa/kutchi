@@ -1,0 +1,131 @@
+{
+ "leaf": 8,
+ "model": "openrouter:google/gemini-helium",
+ "reasoning": "low",
+ "printed_page": "૨",
+ "entries": [
+  {
+   "headword": "અઠાક",
+   "pos": "ના. પૂ.",
+   "gloss": "નાડી. [ચોરણા તથા ઘાઘરાની",
+   "uncertain": true
+  },
+  {
+   "headword": "અડ",
+   "pos": "ક્રિ",
+   "gloss": "ચણવ. અડે ચણે. અડાખી ચણાવી. ચણીશ.",
+   "uncertain": false
+  },
+  {
+   "headword": "અતાલો",
+   "pos": "વિ. પૂ.",
+   "gloss": "મુઝાએલો, અટકચાળો. અતાલ એલી અટકચાળી.",
+   "uncertain": true
+  },
+  {
+   "headword": "અધડો",
+   "pos": "ના. પૂ.",
+   "gloss": "અરધી ત્રાંબીઓ. [અરધી પાઇ",
+   "uncertain": true
+  },
+  {
+   "headword": "અધા",
+   "pos": "ના. પૂ.",
+   "gloss": "બાપ. [મોટાભાઇને પણ કહેછે]",
+   "uncertain": false
+  },
+  {
+   "headword": "અપાકે",
+   "pos": "ક્રિ.",
+   "gloss": "અજાણતાં.",
+   "uncertain": false
+  },
+  {
+   "headword": "અભરો",
+   "pos": "વિ. પૂ.",
+   "gloss": "નઠારો, નબળો. અભરી નઠારી",
+   "uncertain": false
+  },
+  {
+   "headword": "અભરોસભરો",
+   "pos": "વિ. પૂ.",
+   "gloss": "સારોનરસો. અભરીસભ રીનરતી.",
+   "uncertain": true
+  },
+  {
+   "headword": "અભા",
+   "pos": "ના. પૂ.",
+   "gloss": "ડોસલ. [માણસનું નામ પણ પડે",
+   "uncertain": true
+  },
+  {
+   "headword": "અમા",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ડોશીમા.",
+   "uncertain": false
+  },
+  {
+   "headword": "અરટ, અરોટ",
+   "pos": "ના. પૂ.",
+   "gloss": "રેંટીયો, ચરખો.",
+   "uncertain": false
+  },
+  {
+   "headword": "અલાયો",
+   "pos": "ના. પૂ.",
+   "gloss": "આંખલો. [ગોધાને ત્રિશુળ જેવ કાઢેલો હોય તે)",
+   "uncertain": true
+  },
+  {
+   "headword": "અવેર",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "અસુર મોડું. [વખતજતાં મોડું",
+   "uncertain": true
+  },
+  {
+   "headword": "અસાંજો",
+   "pos": "સ. પૂ.",
+   "gloss": "અમારો “જો” છઠી વિભક્તિનો",
+   "uncertain": true
+  },
+  {
+   "headword": "અસાંકે",
+   "pos": "સ.",
+   "gloss": "અમને “કે” બીજી વિભક્તિનો પ્ર",
+   "uncertain": true
+  },
+  {
+   "headword": "અસીં",
+   "pos": "સ.",
+   "gloss": "અમે. [પેહેલા પૂરૂષનું બહુ વચન]",
+   "uncertain": false
+  },
+  {
+   "headword": "અસો",
+   "pos": "ના. પૂ.",
+   "gloss": "મસ. અસા મસા.",
+   "uncertain": false
+  },
+  {
+   "headword": "અસોસ",
+   "pos": "અ.",
+   "gloss": "ખાંચ આવ્યા વગર.",
+   "uncertain": false
+  },
+  {
+   "headword": "આંઇં",
+   "pos": "સ.",
+   "gloss": "તમે. [બીજા પુરૂષનું બહુ વચન]",
+   "uncertain": false
+  },
+  {
+   "headword": "આંઉં",
+   "pos": "સ.",
+   "gloss": "હું. [પહેલા પુરૂષનું એક વચન]",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 2269,
+ "output_tokens": 2422,
+ "cost_usd": 0.0215685
+}

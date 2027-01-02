@@ -1,0 +1,63 @@
+{% extends "base.html" %}
+{% from "macros.html" import browse, lookup, mixed, row, rows %}
+{% block title %}{% if query %}&quot;{{ query }}&quot;: {% endif %}Search{% endblock %}
+{% block masthead %}{% endblock %}
+{% block robots %}<meta name="robots" content="noindex">{% endblock %}
+
+{# One block of each state, which a static state shows and the waiting page holds for its script to copy. #}
+{% macro group(name, found_rows) %}
+<section class="group">
+<h2 class="section-title">{{ name }}</h2>
+{{ rows(found_rows) }}
+</section>
+{% endmacro %}
+
+{% macro loading() %}
+<ol class="rows" aria-hidden="true">
+{% for _ in range(4) %}
+<li><span class="row"><span class="row-word waiting">&nbsp;</span><span class="row-meaning waiting">&nbsp;</span></span></li>
+{% endfor %}
+</ol>
+{% endmacro %}
+
+{% macro nothing() %}
+<p>{{ browse("Try fewer letters, or browse a book by letter:") }}</p>
+{% endmacro %}
+
+{% macro failed(query) %}
+<p><button class="button" form="retry">Search Again</button></p>
+<form id="retry" action="/search/" method="get"><input type="hidden" name="q" value="{{ query }}"></form>
+{% endmacro %}
+
+{% block main %}
+<h1 class="lookup-title lookup-title-results"><label for="q">Look Up a Word</label></h1>
+{{ lookup("large", query) }}
+<p class="hint" id="lookup-hint">A Kutchi word in any spelling, or an English word.</p>
+<noscript><p class="notice">Search needs JavaScript. Without it, each book's list of letters leads to every entry.</p></noscript>
+<p class="found" role="status"{% if state == "waiting" %}{% for name, sentence in said.items() %} data-{{ name }}="{{ sentence }}"{% endfor %}{% endif %}>{{ found }}</p>
+{% if state == "loading" %}
+{{ loading() -}}
+{% elif state == "nothing" %}
+{{ nothing() -}}
+{% elif state == "failed" %}
+{{ failed(query) -}}
+{% endif %}
+{% for name, found_rows in groups %}
+{{ group(name, found_rows) -}}
+{% endfor %}
+{% if state == "waiting" %}
+<template id="group" data-names='{{ group_names|tojson }}'>{{ group("{name}", []) }}</template>
+<template id="row">{{ row({"href": "", "word": {"plain": "{plain}", "script": "{script}", "lang": "kfr"}, "meaning": [(none, "{meaning}")], "source": "{source}"}) }}</template>
+<template id="row-unread">{{ row({"href": "", "word": none, "meaning": [(none, "{meaning}")], "source": "{source}"}) }}</template>
+<template id="quoted">{{ mixed([("{script}", "{plain}")]) }}</template>
+<template id="loading">{{ loading() }}</template>
+<template id="nothing">{{ nothing() }}</template>
+<template id="failed">{{ failed("") }}</template>
+<template id="more" data-label="{{ show_all }}"><button class="button" type="button"></button></template>
+{% endif %}
+{% endblock %}
+{% block scripts %}
+{% if state == "waiting" %}
+<script type="module" src="/lookup.js"></script>
+{% endif %}
+{% endblock %}

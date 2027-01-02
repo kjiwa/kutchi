@@ -1,0 +1,125 @@
+{
+ "leaf": 28,
+ "model": "openrouter:google/gemini-helium",
+ "reasoning": "low",
+ "printed_page": "૨૨",
+ "entries": [
+  {
+   "headword": "જુયરી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ઘોંસરી.",
+   "uncertain": false
+  },
+  {
+   "headword": "જુરખી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ઝુમખું, ઝુમખી. જુરખિયું ઝુમખાં.",
+   "uncertain": false
+  },
+  {
+   "headword": "જેણા",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "જરણા, ધીરજ.",
+   "uncertain": false
+  },
+  {
+   "headword": "જેડલ",
+   "pos": "ના, સ્ત્રી.",
+   "gloss": "ગોઠણ, સહિયર. જેડલુ ગોઠણો, સહિયરો.",
+   "uncertain": false
+  },
+  {
+   "headword": "જેડો",
+   "pos": "વિ. પૂ.",
+   "gloss": "જેવો. જેડા જેવા. જેડી જેવી. જેડોતેડો જેવોતેવો. જેડીતેડી જેવીતેવી.",
+   "uncertain": false
+  },
+  {
+   "headword": "જેરો",
+   "pos": "ના. પૂ.",
+   "gloss": "આગ, લાહે.",
+   "uncertain": false
+  },
+  {
+   "headword": "જોરી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ઝોળી.",
+   "uncertain": false
+  },
+  {
+   "headword": "જંઘ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "જાંગ, સાથળ. જંઘુ જાંગો.",
+   "uncertain": false
+  },
+  {
+   "headword": "જંદ્ય",
+   "pos": "ક્રિ.",
+   "gloss": "વલોવ્ય. [છારા કસ્ય.] જંધિયાં તો વલોવું છું. જંધિયાં વલોવું. જંઘો વલોવો. જંઘને વ વલોવીશ. જંઘણ વલોવવો. જંઘઈ વલોવી.",
+   "uncertain": false
+  },
+  {
+   "headword": "જંગ",
+   "pos": "ના. પૂ.",
+   "gloss": "તોફાન, બખેડો.",
+   "uncertain": false
+  },
+  {
+   "headword": "ઝઝો",
+   "pos": "વિ. પૂ.",
+   "gloss": "ઝાઝો. ઝઝા ઝાઝા. ઝઝી ઝાઝી.",
+   "uncertain": false
+  },
+  {
+   "headword": "ઝમરપૂછાં",
+   "pos": "ના. પૂ.",
+   "gloss": "બાઉ. બાવડો. [છોકરાંને બીવરાવવા કહેવામાં આવે છે તે.]",
+   "uncertain": false
+  },
+  {
+   "headword": "ઝલ",
+   "pos": "",
+   "gloss": "ઓથ.",
+   "uncertain": false
+  },
+  {
+   "headword": "ઝડ્",
+   "pos": "ના. પૂ.",
+   "gloss": "ઝાડો. [માંદાને ઝાડો ન આવે છે તે.]",
+   "uncertain": true
+  },
+  {
+   "headword": "ઝલો",
+   "pos": "ના. પૂ.",
+   "gloss": "ભોગ, વિટંબણા. ઝલા પણ કહે છે",
+   "uncertain": false
+  },
+  {
+   "headword": "ઝાંકડી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ખાતરણી. ઝાંકડિયું. ખાતરણીઓ.",
+   "uncertain": false
+  },
+  {
+   "headword": "ઝારો",
+   "pos": "ના. પૂ.",
+   "gloss": "બોરડીના ઝાડનાં જાળાં.",
+   "uncertain": false
+  },
+  {
+   "headword": "ઝારો",
+   "pos": "ના. પૂ.",
+   "gloss": "ગોખલો.",
+   "uncertain": false
+  },
+  {
+   "headword": "ઝુઝારો",
+   "pos": "ના. પૂ.",
+   "gloss": "પાવળીઓ, પાળીઓ. [ઝુઝીને એટલે લડીને મરેલો હોય તેનો પથ્થરો ખોડેલો હોય તે.]",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 2295,
+ "output_tokens": 2153,
+ "cost_usd": 0.01959
+}

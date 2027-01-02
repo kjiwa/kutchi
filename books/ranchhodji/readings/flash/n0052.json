@@ -1,0 +1,125 @@
+{
+ "leaf": 52,
+ "model": "openrouter:google/gemini-3.8-flash",
+ "reasoning": "low",
+ "printed_page": "૪૬",
+ "entries": [
+  {
+   "headword": "",
+   "pos": "",
+   "gloss": "અપશબ્દ ગણાયછે. પણ કચ્છમાં હજામતને ઠેકાણે બોલવામાં [આ શબ્દ સાધારણછે.]",
+   "uncertain": false
+  },
+  {
+   "headword": "મુડસાઈ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "મગરૂરી, અહંકાર.",
+   "uncertain": false
+  },
+  {
+   "headword": "મુડસ",
+   "pos": "ના. પૂ.",
+   "gloss": "બહાદુર.",
+   "uncertain": false
+  },
+  {
+   "headword": "મુઠ્ઠી",
+   "pos": "વિ.",
+   "gloss": "અભાગણી. મુઠ્ઠો, અભાગીઓ.",
+   "uncertain": false
+  },
+  {
+   "headword": "મુસલો",
+   "pos": "ના. પૂ.",
+   "gloss": "મૂસલમાન. [હલકું લગાડવા બોલવું હોય ત્યારે.)",
+   "uncertain": false
+  },
+  {
+   "headword": "મે",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "વાઘરી થોરી વગેરે નીચ જાત.",
+   "uncertain": false
+  },
+  {
+   "headword": "મેઘવાળ",
+   "pos": "ના. પૂ.",
+   "gloss": "ઢેઢ.",
+   "uncertain": false
+  },
+  {
+   "headword": "મેધો",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "વડની પાકેલી મોટી પેપડીઓ. [એ વિશે છોકરાં બોલેછે કે, “ કાગડા કાગડા મેધો હલાય, તોકે મખ્ખણ માની ડીયાં”]",
+   "uncertain": false
+  },
+  {
+   "headword": "મેડો",
+   "pos": "ના. પૂ.",
+   "gloss": "મેળાપ.",
+   "uncertain": false
+  },
+  {
+   "headword": "મેંય",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ભેંસ. મેંયું, ભેંસો.",
+   "uncertain": false
+  },
+  {
+   "headword": "મેળાવો",
+   "pos": "ના. પૂ.",
+   "gloss": "મેળાપ.",
+   "uncertain": false
+  },
+  {
+   "headword": "મોકામ અથવા મુકામ",
+   "pos": "ના. પૂ.",
+   "gloss": "કબરસ્તાન, મુસલમાનનું સ્મશાન.",
+   "uncertain": false
+  },
+  {
+   "headword": "મોજ્ય.",
+   "pos": "ક્રી.",
+   "gloss": "ગણ્ય. મોજિઆંતો, ગણું છું. મોજિયાં, ગણ્યું. મોજા, ગણે. મોજી, ગણી.",
+   "uncertain": false
+  },
+  {
+   "headword": "મોઠ્ઠો",
+   "pos": "ના. પૂ.",
+   "gloss": "જાડો ભાખરો, મોટો રોટલો.",
+   "uncertain": false
+  },
+  {
+   "headword": "મોઢૈયો.",
+   "pos": "ના. પૂ.",
+   "gloss": "મોઢવું, [છાણાં ખડકીને ગંજ કરેલો હોય તે.]",
+   "uncertain": false
+  },
+  {
+   "headword": "મોંદ",
+   "pos": "અ.",
+   "gloss": "મોર, આગળ.",
+   "uncertain": false
+  },
+  {
+   "headword": "મોયડી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "મોરી, [ગાય ભેંસનું બાંધન.]",
+   "uncertain": false
+  },
+  {
+   "headword": "મોયડો",
+   "pos": "ના. પૂ.",
+   "gloss": "ખીલ્લ, [બહુવચનમાં મોયડો, જૂવાનીમાં મો ઉપર ફોલ્લા થાયછે તે.]",
+   "uncertain": false
+  },
+  {
+   "headword": "મોર",
+   "pos": "ના. પૂ.",
+   "gloss": "સાંભેલું મુસળ.",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 2151,
+ "output_tokens": 1076,
+ "cost_usd": 0.00564825
+}

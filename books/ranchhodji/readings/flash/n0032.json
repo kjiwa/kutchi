@@ -1,0 +1,125 @@
+{
+ "leaf": 32,
+ "model": "openrouter:google/gemini-3.8-flash",
+ "reasoning": "low",
+ "printed_page": "૨૬",
+ "entries": [
+  {
+   "headword": "ઢક",
+   "pos": "ક્રિ.",
+   "gloss": "ઢાંક્ય. ઢકિયાંતો ઢાંકું છું. ઢકિયાં ઢાંક્યું. ઢકને ઢાંકો.",
+   "uncertain": false
+  },
+  {
+   "headword": "ઢગો",
+   "pos": "ના. પૂ.",
+   "gloss": "બળદ. ઢગા. બળદો.",
+   "uncertain": false
+  },
+  {
+   "headword": "ઢલ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ઢાલ. બીજે રૂપે ઢાળ. [ખેતરના ધાન્યનો ક્યાસ કરવો તે.]",
+   "uncertain": false
+  },
+  {
+   "headword": "ઢિગ",
+   "pos": "ના. પૂ.",
+   "gloss": "ઢગલો, ઢગલા. ઢિગી. ઢગલી.",
+   "uncertain": false
+  },
+  {
+   "headword": "ઢોંગલી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "છીનાળ. ઢોંગલો છીનાળવો, વ્યભિચારી.",
+   "uncertain": false
+  },
+  {
+   "headword": "ડુક",
+   "pos": "ના. પૂ.",
+   "gloss": "ઘુંટ, ઘુંટડો, ઘુંટડા.",
+   "uncertain": false
+  },
+  {
+   "headword": "ડુર",
+   "pos": "ક્રિ",
+   "gloss": "પેસ. ગર્વ. ડુરિયાંતો. પેસું છું. ડુરિયાં [અથવા ડુરાં] પેઠું. ડુર્યો પેઠો. ડુરો પેસો. ડુરી પેસી. ડુરને પેસીશ ડૂરે પેઠી.",
+   "uncertain": false
+  },
+  {
+   "headword": "ઢેકો",
+   "pos": "ના. પૂ.",
+   "gloss": "નિતંબ, કુલો. ઢેકા કુલા.",
+   "uncertain": false
+  },
+  {
+   "headword": "ઢેરી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "દડી, સીવવાના દોરાની કોકડી.",
+   "uncertain": false
+  },
+  {
+   "headword": "ઢોઈ",
+   "pos": "કૃ.",
+   "gloss": "રોકી.",
+   "uncertain": false
+  },
+  {
+   "headword": "ઢંઢ",
+   "pos": "ના. પૂ.",
+   "gloss": "પાણીનો ભરેલો ખાડો, ખાબોચિયું.",
+   "uncertain": false
+  },
+  {
+   "headword": "ત",
+   "pos": "અ.",
+   "gloss": "તો.",
+   "uncertain": false
+  },
+  {
+   "headword": "તક",
+   "pos": "ના. સ્ત્રી",
+   "gloss": "વખત, વેળા.",
+   "uncertain": false
+  },
+  {
+   "headword": "તકડ",
+   "pos": "ના સ્ત્રી.",
+   "gloss": "ઉતાવળ. તકડો ઉતાવળો. તકડી ઉતાવળી.",
+   "uncertain": false
+  },
+  {
+   "headword": "તગદ.",
+   "pos": "વિ.",
+   "gloss": "અગાઉથી, ઉબલેક.",
+   "uncertain": false
+  },
+  {
+   "headword": "તંડે",
+   "pos": "અ.",
+   "gloss": "ત્યારે.",
+   "uncertain": false
+  },
+  {
+   "headword": "તપ",
+   "pos": "ના પૂ.",
+   "gloss": "તાપ, તડકો.",
+   "uncertain": false
+  },
+  {
+   "headword": "તરપોતો.",
+   "pos": "ના. પૂ.",
+   "gloss": "ત્રણ ફાળીઓનો સાથે શીવેલો તગફાળ. તરપોતી ત્રણપાતી.",
+   "uncertain": false
+  },
+  {
+   "headword": "તરક",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ત્રાક, [રેંટીઆની]",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 2151,
+ "output_tokens": 1071,
+ "cost_usd": 0.0056295
+}

@@ -1,0 +1,440 @@
+{
+ "leaf": 41,
+ "printed_page": "૩૫",
+ "printed_pages": {
+  "sonnet": "૩૫",
+  "helium": "૩૫",
+  "flash": "૩૫"
+ },
+ "entries": [
+  {
+   "id": 675,
+   "status": "agreed",
+   "headword": "પાઘ અથવા પાગ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "પાઘડી. પાઘું, પાઘડીઓ.",
+   "variants": {
+    "sonnet": {
+     "headword": "પાઘ અથવા પાગ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "પાઘડી. પાઘું, પાઘડીઓ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પાઘ અથવા પાગ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "પાઘડી. પાઘું, પાઘડીઓ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પાઘ અથવા પાગ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "પાઘડી. પાઘ્યું, પાઘડીઓ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 676,
+   "status": "agreed",
+   "headword": "પાચ",
+   "pos": "ના. પૂ.",
+   "gloss": "પરૂ, રસી. [ ગુમડામાંથી પાકીને બિગાડ નિકળે છે તે.]",
+   "variants": {
+    "sonnet": {
+     "headword": "પાચ",
+     "pos": "ના. પૂ.",
+     "gloss": "પરૂ, રસી. [ ગુમડામાંથી પાકીને બિગાડ નિકળે છે તે.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પાચ",
+     "pos": "ના. પૂ.",
+     "gloss": "પરુ, રસી. [ગુમડામાંથી પાકીને બગાડ નિકળે છે તે.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પાચ",
+     "pos": "ના. પૂ.",
+     "gloss": "પરૂ, રસી. [ગુમડામાંથી પાકીને બિગાડ નિકળે છે તે.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 677,
+   "status": "agreed",
+   "headword": "પાંચાડો",
+   "pos": "ના. પૂ.",
+   "gloss": "આસપાસનાં પાંચ પાંચ ગાઊ દુરનાં ગામોનો એકંદર જથો.",
+   "variants": {
+    "sonnet": {
+     "headword": "પાંચાડો",
+     "pos": "ના. પૂ.",
+     "gloss": "આસપાસનાં પાંચ પાંચ ગાઊ દુરનાં ગામોનો એકંદર જથો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પાંચાડો",
+     "pos": "ના. પૂ.",
+     "gloss": "આસપાસનાં પાંચ પાંચ ગાઊ દુરનાં ગામોનો એકંદર જથો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પાંચાડો",
+     "pos": "ના. પૂ.",
+     "gloss": "આસપાસનાં પાંચ પાંચ ગાઉ દુરનાં ગામોનો એકંદર જથ્થો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 678,
+   "status": "agreed",
+   "headword": "પાછિયા",
+   "pos": "ના. પૂ.",
+   "gloss": "ટાંગા.",
+   "variants": {
+    "sonnet": {
+     "headword": "પાછિયા",
+     "pos": "ના. પૂ.",
+     "gloss": "ટાંગા.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પાછિયા",
+     "pos": "ના. પૂ.",
+     "gloss": "ટાંગા.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પાછિયા",
+     "pos": "ના. પૂ.",
+     "gloss": "ટાંગા.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 679,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "પ્રાજો",
+     "pos": "ના પૂ.",
+     "gloss": "૨૪ વિંધાનું ભરપ. બહુવચનમાં પ્રાજા.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પ્રાજો",
+     "pos": "ના પૂ.",
+     "gloss": "૨૪ વિંઘાનું ભરપ. બહુવચનમાં પ્રાજા.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પ્રાજો",
+     "pos": "ના પૂ.",
+     "gloss": "૨૪ વિંઘાનું ભરપ. બહુવચનમાં પ્રાજા.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 680,
+   "status": "agreed",
+   "headword": "પાંટિઓ",
+   "pos": "ના પૂ",
+   "gloss": "કોટવાળ. [હાલમાં કાઠિયાવાડમાં દરેક ગામ દીઠ એક એક માણસ દરબારી મેમાનોને ગાદલાં, ગોદડાં વગેરે ગામમાંથી લાવી આપવા માણસ રાખેલો હોયછે, તેને કોટવાળ કહેછે. કચ્છમાં “પાંટીઆ” નું પણ એવુંજ કામ હોયછે, તેથી તેનો અર્થ કોટવાળ લખ્યોછે]",
+   "variants": {
+    "sonnet": {
+     "headword": "પાંટિઓ",
+     "pos": "ના પૂ",
+     "gloss": "કોટવાળ. [હાલમાં કાઠિયાવાડમાં દરેક ગામ દીઠ એક એક માણસ દરબારી મેમાનોને ગાદલાં, ગોદડાં વગેરે ગામમાંથી લાવી આપવા માણસ રાખેલો હોયછે, તેને કોટવાળ કહેછે. કચ્છમાં “પાંટીઆ” નું પણ એવુંજ કામ હોયછે, તેથી તેનો અર્થ કોટવાળ લખ્યોછે]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પાંટિઓ",
+     "pos": "ના પૂ",
+     "gloss": "કોટવાળ. [હાલમાં કાઠિયાવાડમાં દરેક ગામ દીઠ એક એક માણસ દરબારી મેમાનોને ગાદલાં, ગોદડાં વગેરે ગામમાંથી લાવી આપવા માણસ રાખેલો હોયછે, તેને કોટવાળ કહેછે. કચ્છમાં “પાંટીઆ” નું પણ એવું જ કામ હોયછે, તેથી તેનો અર્થ કોટવાળ લખ્યોછે]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પાંટિઓ",
+     "pos": "ના પૂ",
+     "gloss": "કોટવાળ. [હાલમાં કાઠિયાવાડમાં દરેક ગામ દીઠ એક એક માણસ દરબારી મેમાનોને ગાદલાં, ગોદડાં વગેરે ગામમાંથી લાવી આપવા માણસ રાખેલો હોયછે, તેને કોટવાળ કહેછે. કચ્છમાં \"પાંટીઆ\" નું પણ એવુંજ કામ હોયછે, તેથી તેનો અર્થ કોટવાળ લખ્યો છે.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 681,
+   "status": "agreed",
+   "headword": "પાટવી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "પાલી, [અનાજ માપવાનું ભરપ.]",
+   "variants": {
+    "sonnet": {
+     "headword": "પાટવી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "પાલી, [અનાજ માપવાનું ભરપ.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પાઢવી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "પાલી, [અનાજ માપવાનું ભરપ.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પાટવી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "પાલી, [અનાજ માપવાનું ભરપ.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 682,
+   "status": "agreed",
+   "headword": "પાડય",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "મૂળ [પાદ ઉપરથી] પાડયું, મૂળિઆં.",
+   "variants": {
+    "sonnet": {
+     "headword": "પાડય",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "મૂળ [પાદ ઉપરથી] પાડયું, મૂળિઆં.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પાડય",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "મૂળ [પાદ ઉપરથી] પાડયું, મૂળિઆં.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પાડય",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "મૂળ [પાદ ઉપરથી] પાડ્યું, મૂળિઆં.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 683,
+   "status": "agreed",
+   "headword": "પાડ",
+   "pos": "ના. પૂ.",
+   "gloss": "ભાવ, મૂલ.",
+   "variants": {
+    "sonnet": {
+     "headword": "પાડ",
+     "pos": "ના. પૂ.",
+     "gloss": "ભાવ, મૂલ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પાડ",
+     "pos": "ના. પૂ.",
+     "gloss": "ભાવ, મૂલ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પાડ",
+     "pos": "ના. પૂ.",
+     "gloss": "ભાવ, મૂલ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 684,
+   "status": "agreed",
+   "headword": "પાડો",
+   "pos": "ના. પૂ.",
+   "gloss": "પાડોશ.",
+   "variants": {
+    "sonnet": {
+     "headword": "પાડો",
+     "pos": "ના. પૂ.",
+     "gloss": "પાડોશ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પાડો",
+     "pos": "ના. પૂ.",
+     "gloss": "પાડોશ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પાડો",
+     "pos": "ના. પૂ.",
+     "gloss": "પાડોશ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 685,
+   "status": "agreed",
+   "headword": "પાઢય",
+   "pos": "ક્રિ.",
+   "gloss": "દોર્ય. પાઢવું, દોરવું. પાઢિયાંતો, દોરૂંછું. પાઢિયાં, દોરૂં.",
+   "variants": {
+    "sonnet": {
+     "headword": "પાઢય",
+     "pos": "ક્રિ.",
+     "gloss": "દોર્ય. પાઢવું, દોરવું. પાઢિયાંતો, દોરૂંછું. પાઢિયાં, દોરૂં.",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "પાઢય",
+     "pos": "ક્રિ.",
+     "gloss": "દોર્ય. પાઢવું, દોરવું. પાઢિયાંતો, દોરૂં છું. પાઢિયાં, દોરૂં.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પાઢય",
+     "pos": "ક્રિ.",
+     "gloss": "દોર્ય. પાઢવું, દોરવું. પાઢિયાંતો, દોરૂં છું. પાઢિયાં, દોરૂં.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 686,
+   "status": "agreed",
+   "headword": "પાણ",
+   "pos": "સ.",
+   "gloss": "આપણ, આપણે. (પ્રાણ) પિંડે, સ્વયં.",
+   "variants": {
+    "sonnet": {
+     "headword": "પાણ",
+     "pos": "સ.",
+     "gloss": "આપણ, આપણે. (પ્રાણ) પિંડે, સ્વયં.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પાણ",
+     "pos": "સ.",
+     "gloss": "આપણ, આપણે. (પ્રાણ) પિંડે, સ્વયં.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પાણ",
+     "pos": "સ.",
+     "gloss": "આપણ, આપણે. (પ્રાણ) પિંડે, સ્વયં.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 687,
+   "status": "agreed",
+   "headword": "પાણ",
+   "pos": "ના. પૂ.",
+   "gloss": "પાણો, પથ્થરો.",
+   "variants": {
+    "sonnet": {
+     "headword": "પાણ",
+     "pos": "ના. પૂ.",
+     "gloss": "પાણો, પથ્થરો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પાણ",
+     "pos": "ના. પૂ.",
+     "gloss": "પાણો, પથ્થરો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પાણ",
+     "pos": "ના. પૂ.",
+     "gloss": "પાણો, પથ્થરો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 688,
+   "status": "agreed",
+   "headword": "પાતર",
+   "pos": "ના. પૂ.",
+   "gloss": "કથરોટ.",
+   "variants": {
+    "sonnet": {
+     "headword": "પાતર",
+     "pos": "ના. પૂ.",
+     "gloss": "કથરોટ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પાતર",
+     "pos": "ના. પૂ.",
+     "gloss": "કથરોટ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પાતર",
+     "pos": "ના. પૂ.",
+     "gloss": "કથરોટ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 689,
+   "status": "agreed",
+   "headword": "પાંત",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "પંગત, હાર. પાત્યું, હારો.",
+   "variants": {
+    "sonnet": {
+     "headword": "પાંત",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "પંગત, હાર. પાત્યું, હારો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પાંત",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "પંગત, હાર. પાંત્યું, હારો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પાંત",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "પંગત, હાર. પાત્યું, હારો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 690,
+   "status": "agreed",
+   "headword": "પાંતી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ભાગ. પાંતિયું, ભાગ.",
+   "variants": {
+    "sonnet": {
+     "headword": "પાંતી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ભાગ. પાંતિયું, ભાગ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પાંતી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ભાગ. પાંતિયું, ભાગ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પાંતી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ભાગ. પાંતિયું, ભાગ.",
+     "uncertain": false
+    }
+   }
+  }
+ ]
+}

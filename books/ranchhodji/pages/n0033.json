@@ -1,0 +1,659 @@
+{
+ "leaf": 33,
+ "printed_page": "૨૭",
+ "printed_pages": {
+  "sonnet": "૨૭",
+  "helium": "૨૭",
+  "flash": "૨૭"
+ },
+ "entries": [
+  {
+   "id": 512,
+   "status": "agreed",
+   "headword": "તરખીયું",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "છુંદણાં. તરખી. છુંદણું.",
+   "variants": {
+    "sonnet": {
+     "headword": "તરખીયું",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "છુંદણાં. તરખી. છુંદણું.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "તરખીયું",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "છુંદણાં. તરખી. છુંદણું.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "તરખીયું",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "છુંદણાં. તરખી. છુંદણું.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 513,
+   "status": "agreed",
+   "headword": "તરાર",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "તરવાર.",
+   "variants": {
+    "sonnet": {
+     "headword": "તરાર",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "તરવાર.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "તરાર",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "તરવાર.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "તરાર",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "તરવાર.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 514,
+   "status": "agreed",
+   "headword": "તરા",
+   "pos": "ના. પૂ.",
+   "gloss": "તળાવ. તરાઈ તળાવડી.",
+   "variants": {
+    "sonnet": {
+     "headword": "તરા",
+     "pos": "ના. પૂ.",
+     "gloss": "તળાવ. તરાઈ તળાવડી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "તરા",
+     "pos": "ના. પૂ.",
+     "gloss": "તળાવ. તરાઈ તળાવડી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "તરા",
+     "pos": "ના. પૂ.",
+     "gloss": "તળાવ. તરાઈ તળાવડી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 515,
+   "status": "agreed",
+   "headword": "તસ",
+   "pos": "ના. પૂ.",
+   "gloss": "માટલી. આને તસલો પણ કહેછે.",
+   "variants": {
+    "sonnet": {
+     "headword": "તસ",
+     "pos": "ના. પૂ.",
+     "gloss": "માટલી. આને તસલો પણ કહેછે.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "તસ",
+     "pos": "ના. પૂ.",
+     "gloss": "માટલી. આને તસલો પણ કહેછે.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "તસ",
+     "pos": "ના. પૂ.",
+     "gloss": "માટલી. આને તસલો પણ કહેછે.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 516,
+   "status": "agreed",
+   "headword": "તળોટ",
+   "pos": "ના. પૂ.",
+   "gloss": "ખુરાકીની જકાત, માપું.",
+   "variants": {
+    "sonnet": {
+     "headword": "તળોટ",
+     "pos": "ના. પૂ.",
+     "gloss": "ખુરાકીની જકાત, માપું.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "તળોટ",
+     "pos": "ના. પૂ.",
+     "gloss": "ખુરાકીની જકાત, માપું.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "તળોટ",
+     "pos": "ના. પૂ.",
+     "gloss": "ખુરાકીની જકાત, માપું.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 517,
+   "status": "agreed",
+   "headword": "તળોટી",
+   "pos": "વિ. પૂ.",
+   "gloss": "માપાદાર, જકાત લેનાર.",
+   "variants": {
+    "sonnet": {
+     "headword": "તળોટી",
+     "pos": "વિ. પૂ.",
+     "gloss": "માપાદાર, જકાત લેનાર.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "તળોટી",
+     "pos": "વિ. પૂ.",
+     "gloss": "માપાદાર, જકાત લેનાર.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "તળોટી",
+     "pos": "વિ. પૂ.",
+     "gloss": "માપાદાર, જકાત લેનાર.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 518,
+   "status": "agreed",
+   "headword": "ત્રાકડી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ત્રાજવું. ત્રાંકડિયું ત્રાજવાં.",
+   "variants": {
+    "sonnet": {
+     "headword": "ત્રાકડી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ત્રાજવું. ત્રાંકડિયું ત્રાજવાં.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ત્રાકડી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ત્રાજવું. ત્રાંકડિયું ત્રાજવાં.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ત્રાકડી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ત્રાજવું. ત્રાંકડિયું ત્રાજવાં.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 519,
+   "status": "agreed",
+   "headword": "તાંકડ",
+   "pos": "ના. પૂ.",
+   "gloss": "લૂગડું, લૂગડાં.",
+   "variants": {
+    "sonnet": {
+     "headword": "તાંકડ",
+     "pos": "ના. પૂ.",
+     "gloss": "લૂગડું, લૂગડાં.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "તાંકડ",
+     "pos": "ના. પૂ.",
+     "gloss": "લૂગડું, લૂગડાં.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "તાંકડ",
+     "pos": "ના. પૂ.",
+     "gloss": "લૂગડું, લૂગડાં.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 520,
+   "status": "agreed",
+   "headword": "તાજાણુ",
+   "pos": "ના. પૂ.",
+   "gloss": "ચાબકો.",
+   "variants": {
+    "sonnet": {
+     "headword": "તાજાણુ",
+     "pos": "ના. પૂ.",
+     "gloss": "ચાબકો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "તાજાણ",
+     "pos": "ના. પૂ.",
+     "gloss": "ચાબકો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "તાજાણુ",
+     "pos": "ના. પૂ.",
+     "gloss": "ચાબકો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 521,
+   "status": "agreed",
+   "headword": "તાડી",
+   "pos": "ના.. સ્ત્રી.",
+   "gloss": "આગળી, આગળિયો. [કમાડ બંધ રાખવાનો સંચો.]",
+   "variants": {
+    "sonnet": {
+     "headword": "તાડી",
+     "pos": "ના.. સ્ત્રી.",
+     "gloss": "આગળી, આગળિયો. [કમાડ બંધ રાખવાનો સંચો.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "તાડો",
+     "pos": "ના.. સ્ત્રી.",
+     "gloss": "આગળી, આગળિયો. [કમાડ બંધ રાખવાનો સંચો.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "તાડી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "આગળી, આગળિયો. [કમાડ બંધ રાખવાનો સંચો.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 522,
+   "status": "agreed",
+   "headword": "તિડો",
+   "pos": "ના. પૂ.",
+   "gloss": "વાંસો. તિડા વાંસાનાં હાડકાં.",
+   "variants": {
+    "sonnet": {
+     "headword": "તિડો",
+     "pos": "ના. પૂ.",
+     "gloss": "વાંસો. તિડા વાંસાનાં હાડકાં.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "તિડો",
+     "pos": "ના. પૂ.",
+     "gloss": "વાંસો. તિડા વાંસાનાં હાડકાં.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "તિડો",
+     "pos": "ના. પૂ.",
+     "gloss": "વાંસો. તિડા વાંસાનાં હાડકાં.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 523,
+   "status": "agreed",
+   "headword": "તાબુસ",
+   "pos": "ના. પૂ.",
+   "gloss": "તાબુત, ડોલો, તાજિયો.",
+   "variants": {
+    "sonnet": {
+     "headword": "તાબુસ",
+     "pos": "ના. પૂ.",
+     "gloss": "તાબુત, ડોલો, તાજિયો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "તાબુસ",
+     "pos": "ના. પૂ.",
+     "gloss": "તાબુત, ડોલો, તાજિયો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "તાબુસ",
+     "pos": "ના. પૂ.",
+     "gloss": "તાબુત, ડોલો, તાજિયો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 524,
+   "status": "agreed",
+   "headword": "તારૂ",
+   "pos": "ના. પૂ.",
+   "gloss": "તરિયો, પાણીમાં તરનાર.",
+   "variants": {
+    "sonnet": {
+     "headword": "તારૂ",
+     "pos": "ના. પૂ.",
+     "gloss": "તરિયો, પાણીમાં તરનાર.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "તારૂ",
+     "pos": "ના. પૂ.",
+     "gloss": "તરિયો, પાણીમાં તરનાર.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "તારૂ",
+     "pos": "ના. પૂ.",
+     "gloss": "તરિયો, પાણીમાં તરનાર.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 525,
+   "status": "agreed",
+   "headword": "તારો",
+   "pos": "ના. પૂ.",
+   "gloss": "તાળું. તારા તાળાં.",
+   "variants": {
+    "sonnet": {
+     "headword": "તારો",
+     "pos": "ના. પૂ.",
+     "gloss": "તાળું. તારા તાળાં.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "તારો",
+     "pos": "ના, પૂ.",
+     "gloss": "તાળું. તારા તાળાં.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "તારો",
+     "pos": "ના. પૂ.",
+     "gloss": "તાળું. તારા તાળાં.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 526,
+   "status": "agreed",
+   "headword": "ત્રાંસ",
+   "pos": "ના. પૂ",
+   "gloss": "તાસક, ત્રાંબા પીતળની કથરોટ.",
+   "variants": {
+    "sonnet": {
+     "headword": "ત્રાંસ",
+     "pos": "ના. પૂ",
+     "gloss": "તાસક, ત્રાંબા પીતળની કથરોટ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ત્રાંસ",
+     "pos": "ના. પૂ",
+     "gloss": "તાસક, તાંબા પીતળની કથરોટ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ત્રાંસ",
+     "pos": "ના. પૂ",
+     "gloss": "તાસક, ત્રાંબા પીતળની કથરોટ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 527,
+   "status": "agreed",
+   "headword": "તુરછી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "તુલશી [એક પવિત્ર છોડ.]",
+   "variants": {
+    "sonnet": {
+     "headword": "તુરછી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "તુલશી [એક પવિત્ર છોડ.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "તુરછી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "તુલશી [એક પવિત્ર છોડ.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "તુરછી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "તુલશી [એક પવિત્ર છોડ.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 528,
+   "status": "agreed",
+   "headword": "તેં",
+   "pos": "અ.",
+   "gloss": "ઉપર.",
+   "variants": {
+    "sonnet": {
+     "headword": "તેં",
+     "pos": "અ.",
+     "gloss": "ઉપર.",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "તેં",
+     "pos": "અ.",
+     "gloss": "ઉપર.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "તેં",
+     "pos": "અ.",
+     "gloss": "ઉપર.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 529,
+   "status": "agreed",
+   "headword": "ત્રે",
+   "pos": "વિ.",
+   "gloss": "ત્રણ.",
+   "variants": {
+    "sonnet": {
+     "headword": "ત્રે",
+     "pos": "વિ.",
+     "gloss": "ત્રણ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ત્રે",
+     "pos": "વિ.",
+     "gloss": "ત્રણ",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ત્રે",
+     "pos": "વિ.",
+     "gloss": "ત્રણ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 530,
+   "status": "agreed",
+   "headword": "તેડો",
+   "pos": "વિ. પૂ.",
+   "gloss": "તેવો. તેડા તેવા. તેડી તેવી.",
+   "variants": {
+    "sonnet": {
+     "headword": "તેડો",
+     "pos": "વિ. પૂ.",
+     "gloss": "તેવો. તેડા તેવા. તેડી તેવી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "તેડો",
+     "pos": "વિ. પૂ.",
+     "gloss": "તેવો. તેડા તેવા. તેડી તેવી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "તેડો",
+     "pos": "વિ. પૂ.",
+     "gloss": "તેવો. તેડા તેવા. તેડી તેવી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 531,
+   "status": "agreed",
+   "headword": "તેંકે",
+   "pos": "સ.",
+   "gloss": "તેને.",
+   "variants": {
+    "sonnet": {
+     "headword": "તેંકે",
+     "pos": "સ.",
+     "gloss": "તેને.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "તેંકે",
+     "pos": "સ.",
+     "gloss": "તેને.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "તેંકે",
+     "pos": "સ.",
+     "gloss": "તેને.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 532,
+   "status": "agreed",
+   "headword": "તેર",
+   "pos": "અ",
+   "gloss": "ત્યારે.",
+   "variants": {
+    "sonnet": {
+     "headword": "તેર",
+     "pos": "અ",
+     "gloss": "ત્યારે.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "તેર",
+     "pos": "અ",
+     "gloss": "ત્યારે.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "તેર",
+     "pos": "અ",
+     "gloss": "ત્યારે.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 533,
+   "status": "agreed",
+   "headword": "તોકે",
+   "pos": "સ.",
+   "gloss": "તારે, તને, [કે બીજીનો પ્રત્યય.]",
+   "variants": {
+    "sonnet": {
+     "headword": "તોકે",
+     "pos": "સ.",
+     "gloss": "તારે, તને, [કે બીજીનો પ્રત્યય.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "તોકે",
+     "pos": "સ.",
+     "gloss": "તારે, તને, [કે બીજીનો પ્રત્યય.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "તોકે",
+     "pos": "સ.",
+     "gloss": "તારે, તને, [કે બીજીનો પ્રત્યય.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 534,
+   "status": "agreed",
+   "headword": "તોંગલ",
+   "pos": "ના. પૂ.",
+   "gloss": "કુન્ડળ, [કાનમાં પેહેરવાનાં ચોકડાં.]",
+   "variants": {
+    "sonnet": {
+     "headword": "તોંગલ",
+     "pos": "ના. પૂ.",
+     "gloss": "કુન્ડળ, [કાનમાં પેહેરવાનાં ચોકડાં.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "તોંગલ",
+     "pos": "ના. પૂ.",
+     "gloss": "કુન્ડળ, [કાનમાં પેહેરવાનાં ચોકડાં.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "તોંગલ",
+     "pos": "ના. પૂ.",
+     "gloss": "કુન્ડળ, [કાનમાં પેહેરવાનાં ચોકડાં.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 535,
+   "status": "agreed",
+   "headword": "તોમ",
+   "pos": "ના. પૂ.",
+   "gloss": "તુંબડું. તોમા તુમડાં. તોમી તુમડી.",
+   "variants": {
+    "sonnet": {
+     "headword": "તોમ",
+     "pos": "ના. પૂ.",
+     "gloss": "તુંબડું. તોમા તુમડાં. તોમી તુમડી.",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "તોમ",
+     "pos": "ના. પૂ.",
+     "gloss": "તુંબડું. તોમા તુમડાં. તોમી તુમડી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "તોમ",
+     "pos": "ના. પૂ.",
+     "gloss": "તુંબડું. તોમા તુમડાં. તોમી તુમડી.",
+     "uncertain": false
+    }
+   }
+  }
+ ]
+}

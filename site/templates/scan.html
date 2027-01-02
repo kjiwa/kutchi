@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% from "macros.html" import rows, guide %}
+{% block title %}{{ page }}, {{ book.cited_as }}, {{ book.year }}{% endblock %}
+{% block width %} class="wide"{% endblock %}
+{% block main %}
+{% call(neighbour) guide("Pages before and after", before, {"href": "/" ~ book.key ~ "/", "name": book.cited_as ~ ", " ~ book.year}, after) %}{{ neighbour.name }}{% endcall %}
+<h1 class="page-title">{{ page }}</h1>
+<div class="scan">
+<figure class="scan-figure">
+<img class="scan-image" src="{{ image.src }}" width="{{ image.width }}" height="{{ image.height }}" alt="{{ page }} of {{ book.cited_as }}'s book, as scanned.">
+<figcaption class="note"><a href="{{ image.src }}">Open the Image on Its Own</a>. The scan is from <a href="{{ book.source }}">{{ image.host }}</a>.</figcaption>
+</figure>
+<section class="scan-entries">
+<h2 class="section-title">{{ found|length }} Entries on This Page</h2>
+{{ rows(found) }}
+</section>
+</div>
+{% endblock %}

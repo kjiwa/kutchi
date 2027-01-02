@@ -1,0 +1,515 @@
+{
+ "leaf": 57,
+ "printed_page": "૫૧",
+ "printed_pages": {
+  "sonnet": "૫૨",
+  "helium": "૫૨",
+  "flash": "૫૮"
+ },
+ "entries": [
+  {
+   "id": 979,
+   "status": "agreed",
+   "headword": "લિંધો",
+   "pos": "ના. પૂ.",
+   "gloss": "લીંટો. લીધા, લીંટા.",
+   "variants": {
+    "sonnet": {
+     "headword": "લિંધો",
+     "pos": "ના. પૂ.",
+     "gloss": "લીંટો. લીધા, લીંટા.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "લિંધો",
+     "pos": "ના. પૂ.",
+     "gloss": "લીંટો. લીધા, લીંટા.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "લિંઘો",
+     "pos": "ના. પૂ.",
+     "gloss": "લીટો. લીંધા, લીંટા.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 980,
+   "status": "agreed",
+   "headword": "લિભ",
+   "pos": "ક્રિ.",
+   "gloss": "લીંપ્ય, ગારકર.લિંભ્યો, લીંપ્યો. લિંભીઆં, લીંપું. લિભને, લીંપીશ.[બી પૂ. ૧ વચન.]",
+   "variants": {
+    "sonnet": {
+     "headword": "લિભ",
+     "pos": "ક્રિ.",
+     "gloss": "લીંપ્ય, ગારકર.લિંભ્યો, લીંપ્યો. લિંભીઆં, લીંપું. લિભને, લીંપીશ.[બી પૂ. ૧ વચન.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "લિભ",
+     "pos": "ક્રિ.",
+     "gloss": "લીંપ્ય, ગારકર.લિંભ્યો, લીંપ્યો. લિંભીઆં, લીંપું. લિભને, લીંપીશ.[બી પૂ. ૧ વચન.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "લિભ",
+     "pos": "ક્રિ.",
+     "gloss": "લીંપ, ગારકર. લિંભ્યો, લીંપ્યો. લિંભીઆં, લીંપું. લિભને, લીંપીશ.[બી પૂ. ૧ વચન.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 981,
+   "status": "agreed",
+   "headword": "લુખ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "લૂ, તડકાથી ગરમ થએલો પવન.",
+   "variants": {
+    "sonnet": {
+     "headword": "લુખ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "લૂ, તડકાથી ગરમ થએલો પવન.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "લુખ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "લૂ, તડકાથી ગરમ થએલો પવન.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "લુખ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "લૂ, તડકાથી ગરમ થએલો પવન.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 982,
+   "status": "agreed",
+   "headword": "લુછેતો",
+   "pos": "અ.",
+   "gloss": "ઉતાવળો થાયછે.",
+   "variants": {
+    "sonnet": {
+     "headword": "લુછેતો",
+     "pos": "અ.",
+     "gloss": "ઉતાવળો થાયછે.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "લુછેતો",
+     "pos": "અ.",
+     "gloss": "ઉતાવળો થાયછે.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "લુછે તો",
+     "pos": "અ.",
+     "gloss": "ઉતાવળો થાય છે.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 983,
+   "status": "agreed",
+   "headword": "લેખ",
+   "pos": "ક્રિ",
+   "gloss": "ગણ્ય. લેખિયાંતો,ગણુંછું. લેખિયાં,ગણું.લેખો, ગણો. લેખી,ગણી. લેખને,ગણીશ.[બી.પુ.૧ વચન.]",
+   "variants": {
+    "sonnet": {
+     "headword": "લેખ",
+     "pos": "ક્રિ",
+     "gloss": "ગણ્ય. લેખિયાંતો,ગણુંછું. લેખિયાં,ગણું.લેખો, ગણો. લેખી,ગણી. લેખને,ગણીશ.[બી.પુ.૧ વચન.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "લેખ",
+     "pos": "ક્રિ",
+     "gloss": "ગણ્ય. લેખિયાં તો,ગણું છું. લેખિયાં,ગણું.લેખો, ગણો. લેખી,ગણી. લેખને,ગણીશ.[બી.પુ.૧ વચન.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "લેખ",
+     "pos": "ક્રિ",
+     "gloss": "ગણ્ય. લેખિયાંતો, ગણું છું. લેખિયાં, ગણું. લેખો, ગણો. લેખી, ગણી. લેખને, ગણીશ.[બી. પુ. ૧ વચન.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 984,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "લેટ",
+     "pos": "ક્રિ.",
+     "gloss": "આળોટ. લેટે, આળોટે. લેટિઆં, આળોટું. લટિ, યાંતો,આળોટુંછું.લેટયો,આળોટયો.લેટને,આળોટીશ. [બી.પૂ.૧વચન.] લેટંધો, આળોટીશ[પે.પૂ.૧વચન.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "લેટ",
+     "pos": "ક્રિ.",
+     "gloss": "આળોટ.લેટે, આળોટે.લેટિયાં, આળોટું. લટિ, યાંતો,આળોટું છું.લેટયો,આળોટયો.લેટને,આળોટીશ. [બી.પૂ.૧વચન.]લેટંધો,આળોટીશ[પે.પૂ.૧વચન.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "લેટ",
+     "pos": "ક્રિ.",
+     "gloss": "આળોટ. લેટે, આળોટે. લેટિયાં, આળોટું. લટિયાંતો, આળોટું છું. લેટયો, આળોટયો. લેટને, આળોટીશ. [બી. પૂ. ૧ વચન.] લેટંધો, આળોટીશ [પે. પૂ. ૧ વચન.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 985,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "લેસ",
+     "pos": "ના. પૂ.",
+     "gloss": "સળેખમ, સળેખમા. સ્લેશ્મા ઉપરથી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "લેસ",
+     "pos": "ના. પૂ.",
+     "gloss": "સળેખમ, સળેખમા. સ્લેશમા ઉપરથી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "લેસ",
+     "pos": "ના. પૂ.",
+     "gloss": "સળેખમ, સળેખમા. શ્લેશ્મા ઉપરથી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 986,
+   "status": "agreed",
+   "headword": "લોડ અથવા લોડો",
+   "pos": "",
+   "gloss": "હીંચકો. લોડા, હીંચકા.",
+   "variants": {
+    "sonnet": {
+     "headword": "લોડ અથવા લોડો",
+     "pos": "",
+     "gloss": "હીંચકો. લોડા, હીંચકા.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "લોડ અથવા લોડો",
+     "pos": "",
+     "gloss": "હીંચકો. લોડા, હીંચકા.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "લોડ અથવા લોડો",
+     "pos": "",
+     "gloss": "હીંચકો. લોડા, હીંચકા.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 987,
+   "status": "agreed",
+   "headword": "લોડો",
+   "pos": "ના. પૂ.",
+   "gloss": "લટકો.",
+   "variants": {
+    "sonnet": {
+     "headword": "લોડો",
+     "pos": "ના. પૂ.",
+     "gloss": "લટકો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "લોડો",
+     "pos": "ના. પૂ.",
+     "gloss": "લટકો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "લોડો",
+     "pos": "ના. પૂ.",
+     "gloss": "લટકો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 988,
+   "status": "agreed",
+   "headword": "લોડ અથવા લોર",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "કબ્બર, ઘોર.",
+   "variants": {
+    "sonnet": {
+     "headword": "લોડ અથવા લોર",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "કબ્બર, ઘોર.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "લોડ અથવા લોર",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "કબ્બર, ઘોર.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "લોડ અથવા લોર",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "કબ્બર, ઘોર.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 989,
+   "status": "agreed",
+   "headword": "લોણો",
+   "pos": "ના પૂ.",
+   "gloss": "લમણો. લોણા, લમણા.",
+   "variants": {
+    "sonnet": {
+     "headword": "લોણો",
+     "pos": "ના પૂ.",
+     "gloss": "લમણો. લોણા, લમણા.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "લોણો",
+     "pos": "ના પૂ.",
+     "gloss": "લમણો. લોણા, લમણા.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "લોણો",
+     "pos": "ના પૂ.",
+     "gloss": "લમણો. લોણા, લમણા.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 990,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "લોસે",
+     "pos": "ક્રિ.",
+     "gloss": "ખીજે. લોસંદો, ખીજશે. લોઠો, ખીજ્યો. લોઠી. ખીજી. લોસિઆં, ખીજું.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "લોસે",
+     "pos": "ક્રિ.",
+     "gloss": "ખીજે. લોસંદો, ખીજશે. લોઠો, ખીજ્યો. લોઠી. ખીજી. લોસિયાં, ખીજું.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "લોસે",
+     "pos": "ક્રિ.",
+     "gloss": "ખીજે. લોસંધો, ખીજશે. લોઠો, ખીજ્યો. લોઠી. ખીજી. લોસિઆં, ખીજું.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 991,
+   "status": "agreed",
+   "headword": "લંભ",
+   "pos": "ના.પૂ.",
+   "gloss": "એકજાતનુંઘાસ, જેની સાવરણિઓ થાયછે તે.",
+   "variants": {
+    "sonnet": {
+     "headword": "લંભ",
+     "pos": "ના.પૂ.",
+     "gloss": "એકજાતનુંઘાસ, જેની સાવરણિઓ થાયછે તે.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "લંભ",
+     "pos": "ના.પૂ.",
+     "gloss": "એકજાતનું ઘાસ, જેની સાવરણિઓ થાયછે તે.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "લંભ",
+     "pos": "ના. પૂ.",
+     "gloss": "એક જાતનું ઘાસ, જેની સાવરણિઓ થાય છે તે.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 992,
+   "status": "agreed",
+   "headword": "વઈ",
+   "pos": "ક્રિ.",
+   "gloss": "ગઇ.",
+   "variants": {
+    "sonnet": {
+     "headword": "વઈ",
+     "pos": "ક્રિ.",
+     "gloss": "ગઇ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "વઈ",
+     "pos": "ક્રિ.",
+     "gloss": "ગઈ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "વઈ",
+     "pos": "ક્રિ.",
+     "gloss": "ગઇ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 993,
+   "status": "agreed",
+   "headword": "વઈ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "નામાની ચોપડી.",
+   "variants": {
+    "sonnet": {
+     "headword": "વઈ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "નામાની ચોપડી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "વઈ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "નામાની ચોપડી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "વઈ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "નામાની ચોપડી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 994,
+   "status": "agreed",
+   "headword": "વઈ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "અવસ્થા, ‘‘વય’’ શબ્દ ઉપરથી.",
+   "variants": {
+    "sonnet": {
+     "headword": "વઈ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "અવસ્થા, ‘‘વય’’ શબ્દ ઉપરથી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "વઈ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "અવસ્થા, “વય” શબ્દ ઉપરથી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "વઈ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "અવસ્થા, \"વય\" શબ્દ ઉપરથી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 995,
+   "status": "agreed",
+   "headword": "વગ",
+   "pos": "ના. પૂ.",
+   "gloss": "બકરાનું ધણુ, ચાળક.",
+   "variants": {
+    "sonnet": {
+     "headword": "વગ",
+     "pos": "ના. પૂ.",
+     "gloss": "બકરાનું ધણુ, ચાળક.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "વગ",
+     "pos": "ના. પૂ.",
+     "gloss": "બકરાનું ધણુ, ચાળક.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "વગ",
+     "pos": "ના. પૂ.",
+     "gloss": "બકરાનું ધણ, ચાળક,",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 996,
+   "status": "agreed",
+   "headword": "વચ્છ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "પાડી.",
+   "variants": {
+    "sonnet": {
+     "headword": "વચ્છ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "પાડી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "વચ્છ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "પાડી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "વચ્છ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "પાડી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 997,
+   "status": "agreed",
+   "headword": "વચા",
+   "pos": "અ.",
+   "gloss": "વચમાં.",
+   "variants": {
+    "sonnet": {
+     "headword": "વચા",
+     "pos": "અ.",
+     "gloss": "વચમાં.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "વચા",
+     "pos": "અ.",
+     "gloss": "વચમાં.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "વચા",
+     "pos": "અ.",
+     "gloss": "વચમાં.",
+     "uncertain": false
+    }
+   }
+  }
+ ]
+}

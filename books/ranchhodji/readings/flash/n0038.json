@@ -1,0 +1,125 @@
+{
+ "leaf": 38,
+ "model": "openrouter:google/gemini-3.8-flash",
+ "reasoning": "low",
+ "printed_page": "૩૨",
+ "entries": [
+  {
+   "headword": "નિંદર",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "હાથ ગરણું, વેહેવાર. [વિવાહમાં સગાંસાઇ તરફથી જે હાથ ગરણમાં નાણું અપાય છે તે.]",
+   "uncertain": false
+  },
+  {
+   "headword": "નિંદર",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "નિદ્રા. ઊંઘ. [ઊંઘને ઠેકાણે નિંદર બોલે છે.]",
+   "uncertain": false
+  },
+  {
+   "headword": "નિપટ્ટ",
+   "pos": "અ.",
+   "gloss": "મુદ્દલ. ખીલકુલ.",
+   "uncertain": false
+  },
+  {
+   "headword": "નિપુટો",
+   "pos": "ના. પૂ.",
+   "gloss": "ગળાફાંસો.",
+   "uncertain": false
+  },
+  {
+   "headword": "નિપોડૅ",
+   "pos": "ક્રિ.",
+   "gloss": "નીંચોવ. નિપોડિચાંતો. નીંચોવું છું. નિપોડિયાં નીંચોવ્યું. નિપોડો. નીંચોવો નિપોડી નીંચોવી.",
+   "uncertain": false
+  },
+  {
+   "headword": "નિફ્રૂ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ઘસાણાથી ફોલ્લો થાય તે. આંટાણ.",
+   "uncertain": false
+  },
+  {
+   "headword": "નિબ્ર",
+   "pos": "ના. પૂ.",
+   "gloss": "લીંબડો.",
+   "uncertain": false
+  },
+  {
+   "headword": "નિભરો",
+   "pos": "વિ. પૂ.",
+   "gloss": "ઠીક, દુરસ્ત (નારીજાતિમાં નિભરી.",
+   "uncertain": false
+  },
+  {
+   "headword": "નિભોરી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "લીંબોળિયે. નિભોરિયું લીંબોળિયા",
+   "uncertain": false
+  },
+  {
+   "headword": "નિયથ",
+   "pos": "ના સ્ત્રી.",
+   "gloss": "દાનત, નિયત.",
+   "uncertain": false
+  },
+  {
+   "headword": "નિયાંઈ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "નિભાડો, કુંભારની ભઠ્ઠી.",
+   "uncertain": false
+  },
+  {
+   "headword": "નિયાણો",
+   "pos": "ના. પૂ.",
+   "gloss": "કળોઈ, દીકરાની સંતતી, નિયાણી દીકરી",
+   "uncertain": false
+  },
+  {
+   "headword": "નિયાપો",
+   "pos": "ના. પૂ.",
+   "gloss": "સંદેશો, નિયાપા સંદેશા.",
+   "uncertain": false
+  },
+  {
+   "headword": "નિરજો",
+   "pos": "વિ. પૂ.",
+   "gloss": "નિર્લજ્જે, લાજ વગરનો નિરજા, લાજ વગરના નિરજી, લાજ વગરની.",
+   "uncertain": false
+  },
+  {
+   "headword": "નિરજ",
+   "pos": "ના. પૂ.",
+   "gloss": "નીંદ, [ખેતરમાં વાવેલા અનાજ ભેળા કાઢી નાંખવા જેવા બીજા નકામા છોડ ઘાસ વગેરે હોય તે.]",
+   "uncertain": false
+  },
+  {
+   "headword": "નિરપલો",
+   "pos": "વિ. પૂ.",
+   "gloss": "અટકચાળો, નિરપલી, અટકચાળી.",
+   "uncertain": false
+  },
+  {
+   "headword": "નિરપલાઈ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "અટકચાળી ટેવ.",
+   "uncertain": false
+  },
+  {
+   "headword": "નુખ",
+   "pos": "ના- સ્ત્રી.",
+   "gloss": "અટક, અવાટક.",
+   "uncertain": false
+  },
+  {
+   "headword": "નેય",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "નદી, નેયું, નદિયે.",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 2151,
+ "output_tokens": 1107,
+ "cost_usd": 0.0057645
+}

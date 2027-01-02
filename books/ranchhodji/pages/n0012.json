@@ -1,0 +1,536 @@
+{
+ "leaf": 12,
+ "printed_page": "૬",
+ "printed_pages": {
+  "sonnet": "૬",
+  "helium": "૬",
+  "flash": "૬"
+ },
+ "entries": [
+  {
+   "id": 98,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "ઓગમ.",
+     "pos": "ના. પૂ.",
+     "gloss": "ઘામ, બફારો.",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "ઓગમ.",
+     "pos": "ના. પૂ.",
+     "gloss": "ધામ, બફારો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ઓગમ.",
+     "pos": "ના. પૂ.",
+     "gloss": "ધામ, બફારો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 99,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "ઓબરાઈ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ઓડકાર.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ઓઘરાઈ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ઓડકાર.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ઓગરાઈ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ઓડકાર.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 100,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "ઓગન",
+     "pos": "ના. પૂ.",
+     "gloss": "તળાવ ભરાઇ ગયા પછી જે ભાગમાંથી પાણી છલી જતું હોય તે ભાગ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ઓગન",
+     "pos": "ના. પૂ.",
+     "gloss": "તળાવ ભરાઈ ગયા પછી જે ભાગમાંથી પાણી છલી જતું હોય તે ભાગ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ઓગન",
+     "pos": "ના. પૂ.",
+     "gloss": "તળાવ ભરાઈ ગયા પછી જે ભાગમાંથી પાણી છલી જતું હોય તે ભાગ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 101,
+   "status": "agreed",
+   "headword": "ઓગાડ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ઉગરાણી.",
+   "variants": {
+    "sonnet": {
+     "headword": "ઓગાડ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ઉગરાણી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ઓગાડ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ઉગરાણી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ઓગાડ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ઉઘરાણી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 102,
+   "status": "agreed",
+   "headword": "ઓગાર",
+   "pos": "ના. પૂ.",
+   "gloss": "ગાય, ભેંસ વગેરે ઓગાળ વાળેછે તે.",
+   "variants": {
+    "sonnet": {
+     "headword": "ઓગાર",
+     "pos": "ના. પૂ.",
+     "gloss": "ગાય, ભેંસ વગેરે ઓગાળ વાળેછે તે.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ઓગાર",
+     "pos": "ના. પૂ.",
+     "gloss": "ગાય, ભેંસ વગેરે ઓગાળ વાળેછે તે.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ઓગાર",
+     "pos": "ના. પૂ.",
+     "gloss": "ગાય, ભેંસ વગેરે ઓગાળ વાળેછે તે.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 103,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "ઓચ્છે",
+     "pos": "અ.",
+     "gloss": "અહીંયાં.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ઓરછે",
+     "pos": "અ.",
+     "gloss": "અહીંયાં.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ઓછે",
+     "pos": "અ.",
+     "gloss": "અહીંયાં.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 104,
+   "status": "agreed",
+   "headword": "ઓંજ",
+   "pos": "અ.",
+   "gloss": "દુઃખ, નરસું.",
+   "variants": {
+    "sonnet": {
+     "headword": "ઓંજ",
+     "pos": "અ.",
+     "gloss": "દુઃખ, નરસું.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ઓંજ",
+     "pos": "અ.",
+     "gloss": "દુઃખ, નરસું.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ઓંજ",
+     "pos": "અ.",
+     "gloss": "દુઃખ, નરસું.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 105,
+   "status": "agreed",
+   "headword": "ઓંજો",
+   "pos": "વિ. પૂ.",
+   "gloss": "દુષ્કર, કઠણ.",
+   "variants": {
+    "sonnet": {
+     "headword": "ઓંજો",
+     "pos": "વિ. પૂ.",
+     "gloss": "દુષ્કર, કઠણ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ઓંજો",
+     "pos": "વિ. પૂ.",
+     "gloss": "દુષ્કર, કઠણ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ઓંજો",
+     "pos": "વિ. પૂ.",
+     "gloss": "દુષ્કર, કઠણ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 106,
+   "status": "agreed",
+   "headword": "ઓટો",
+   "pos": "ના. પૂ.",
+   "gloss": "ઓટલો, પડથાર, ઓટા, ઓટલા.",
+   "variants": {
+    "sonnet": {
+     "headword": "ઓટો",
+     "pos": "ના. પૂ.",
+     "gloss": "ઓટલો, પડથાર, ઓટા, ઓટલા.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ઓટો",
+     "pos": "ના. પૂ.",
+     "gloss": "ઓટલો, પડથાર, ઓટા, ઓટલા.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ઓટો",
+     "pos": "ના. પૂ.",
+     "gloss": "ઓટલો, પડથાર, ઓટા, ઓટલા.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 107,
+   "status": "agreed",
+   "headword": "ઓઠો",
+   "pos": "ના. પૂ.",
+   "gloss": "એંધાણ, નિશાની, ઓઠા નિશાનીઓ.",
+   "variants": {
+    "sonnet": {
+     "headword": "ઓઠો",
+     "pos": "ના. પૂ.",
+     "gloss": "એંધાણ, નિશાની, ઓઠા નિશાનીઓ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ઓઠો",
+     "pos": "ના. પૂ.",
+     "gloss": "એંધાણ, નિશાની, ઓઠા નિશાનીઓ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ઓઠો",
+     "pos": "ના. પૂ.",
+     "gloss": "એંધાણ, નિશાની, ઓઠા નિશાનીઓ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 108,
+   "status": "agreed",
+   "headword": "ઓડો",
+   "pos": "ના. પૂ.",
+   "gloss": "ઓરો, ઓડા ઓરા, ઓડી ઓરી.",
+   "variants": {
+    "sonnet": {
+     "headword": "ઓડો",
+     "pos": "ના. પૂ.",
+     "gloss": "ઓરો, ઓડા ઓરા, ઓડી ઓરી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ઓડો",
+     "pos": "ના. પૂ.",
+     "gloss": "ઓરો, ઓડા ઓરા, ઓડી ઓરી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ઓડો",
+     "pos": "ના. પૂ.",
+     "gloss": "ઓરો, ઓડા ઓરા, ઓડી ઓરી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 109,
+   "status": "agreed",
+   "headword": "ઓડો",
+   "pos": "ના. પૂ.",
+   "gloss": "ચાડીઓ, [ખેતર, વાડીમાં મોલને નુકશાન ન થવા માટે, એટલે જનાવરોને બીવરાવતાં લૂગડાં ઓઢાડી ચાડીઆ કરવામાં આવેછે તે]",
+   "variants": {
+    "sonnet": {
+     "headword": "ઓડો",
+     "pos": "ના. પૂ.",
+     "gloss": "ચાડીઓ, [ખેતર, વાડીમાં મોલને નુકશાન ન થવા માટે, એટલે જનાવરોને બીવરાવતાં લૂગડાં ઓઢાડી ચાડીઆ કરવામાં આવેછે તે]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ઓડો",
+     "pos": "ના. પૂ.",
+     "gloss": "ચાડીઓ, [ખેતર, વાડીમાં મોલને નુકશાન ન થવા માટે, એટલે જનાવરોને બીવરાવતાં લૂગડાં ઓઢાડી ચાડીઆકરવામાં આવેછે તે]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ઓડો",
+     "pos": "ના. પૂ.",
+     "gloss": "ચાડીઓ, [ખેતર, વાડીમાં મોલને નુકશાન ન થવા માટે, એટલે જનાવરોને બીવરાવતાં લૂગડાં ઓઢાડી ચાડીઓ કરવામાં આવેછે તે]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 110,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "ઓઢક",
+     "pos": "ના. પૂ.",
+     "gloss": "ઓઠીંગણ, અડકણ ઓથને પણ “ઓઢક” કહેછે.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ઓઢક",
+     "pos": "ના. પૂ.",
+     "gloss": "ઓઠીંગણ, અડકણ ઓયનેપણ “ઓઢક” કહેછે.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ઓઢક",
+     "pos": "ના. પૂ.",
+     "gloss": "ઓઠીંગણ, અડકણ ઓયને પણ “ઓઢક” કહેછે.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 111,
+   "status": "agreed",
+   "headword": "ઓત્તે",
+   "pos": "અ.",
+   "gloss": "પણે.",
+   "variants": {
+    "sonnet": {
+     "headword": "ઓત્તે",
+     "pos": "અ.",
+     "gloss": "પણે.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ઓત્તે",
+     "pos": "અ.",
+     "gloss": "પણ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ઓત્તે",
+     "pos": "અ.",
+     "gloss": "પણે,",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 112,
+   "status": "agreed",
+   "headword": "ઓર્યા",
+   "pos": "અ.",
+   "gloss": "પાસે.",
+   "variants": {
+    "sonnet": {
+     "headword": "ઓર્યા",
+     "pos": "અ.",
+     "gloss": "પાસે.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ઓર્યા",
+     "pos": "અ.",
+     "gloss": "પાસે.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ઓર્યાં",
+     "pos": "અ.",
+     "gloss": "પાસે.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 113,
+   "status": "agreed",
+   "headword": "ઓરતરે",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ઓરતરેહ.",
+   "variants": {
+    "sonnet": {
+     "headword": "ઓરતરે",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ઓરતરેહ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ઓરતરે",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ઓરતરેહ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ઓરતરે",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ઓરતરેહ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 114,
+   "status": "agreed",
+   "headword": "ઓલ્લ",
+   "pos": "ના. પૂ.",
+   "gloss": "ઓવાળ, અથવા પૂંજો.",
+   "variants": {
+    "sonnet": {
+     "headword": "ઓલ્લ",
+     "pos": "ના. પૂ.",
+     "gloss": "ઓવાળ, અથવા પૂંજો.",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "ઓલ",
+     "pos": "ના. પૂ.",
+     "gloss": "ઓવાળ, અથવા પૂંજો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ઓલ્લ",
+     "pos": "ના. પૂ.",
+     "gloss": "ઓવાળ, અથવા પૂંજો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 115,
+   "status": "agreed",
+   "headword": "ઓલર્યો",
+   "pos": "ક્રિ.",
+   "gloss": "આથડયો, ઓલરે આથડે.",
+   "variants": {
+    "sonnet": {
+     "headword": "ઓલર્યો",
+     "pos": "ક્રિ.",
+     "gloss": "આથડયો, ઓલરે આથડે.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ઓલર્યો",
+     "pos": "ક્રિ.",
+     "gloss": "આથડયો, ઓલરે આથડે.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ઓલર્યો",
+     "pos": "ક્રિ.",
+     "gloss": "આથમડ્યો, ઓલરે આથમડે.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 116,
+   "status": "agreed",
+   "headword": "ઓલ્લે",
+   "pos": "ક્રિ.",
+   "gloss": "આથમે, ઓલ્લો, આથમ્યો.",
+   "variants": {
+    "sonnet": {
+     "headword": "ઓલ્લે",
+     "pos": "ક્રિ.",
+     "gloss": "આથમે, ઓલ્લો, આથમ્યો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ઓલ્લે",
+     "pos": "ક્રિ.",
+     "gloss": "આથમે, ઓલ્લો, આથમ્યો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ઓલ્લે",
+     "pos": "ક્રિ.",
+     "gloss": "આથમે, ઓલ્લો, આથમ્યો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 117,
+   "status": "agreed",
+   "headword": "ઓસરાય",
+   "pos": "ક્રિ.",
+   "gloss": "ગોઠે, ગમે.",
+   "variants": {
+    "sonnet": {
+     "headword": "ઓસરાય",
+     "pos": "ક્રિ.",
+     "gloss": "ગોઠે, ગમે.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ઓસરાય",
+     "pos": "ક્રિ.",
+     "gloss": "ગોઠે, ગમે.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ઓસરાય",
+     "pos": "ક્રિ.",
+     "gloss": "ગોઠે, ગમે.",
+     "uncertain": false
+    }
+   }
+  }
+ ]
+}

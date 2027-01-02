@@ -1,0 +1,83 @@
+/* Breakpoints, which a custom property cannot hold: 40rem sets facts and guide words abreast; 64rem sets a scan beside
+   its entries. */
+@font-face {
+  font-display: swap;
+  font-family: "Rasa";
+  font-weight: 400 600;
+  /* Rasa is drawn small on its body: its x-height is 0.413 of the size where Noto Sans's is 0.536. */
+  size-adjust: 125%;
+  src: url("/fonts/rasa.woff2") format("woff2");
+}
+
+@font-face {
+  font-display: swap;
+  font-family: "Noto Sans";
+  font-weight: 400 600;
+  src: url("/fonts/noto-sans.woff2") format("woff2");
+}
+
+:root {
+  color-scheme: light dark;
+
+  /* Two inks: indigo is all type, madder is the line that marks what can be pressed. */
+  --color-canvas: #f4f6f7;
+  --color-wash: #e7ebf0;
+  --color-ink: #1b2455;
+  --color-ink-muted: #4b5380;
+  --color-rule: #7d85a3;
+  --color-line: #b3312b;
+
+  /* Two voices: the book's own words in both scripts, and everything the site adds. */
+  --font-book: "Rasa", "Noto Serif Gujarati", "Kohinoor Gujarati", "Gujarati Sangam MN", "Nirmala UI", "Shruti", serif;
+  --font-site: "Noto Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --weight-regular: 400;
+  --weight-strong: 600;
+
+  --size-1: 0.875rem;
+  --size-2: 1rem;
+  --size-3: 1.125rem;
+  --size-4: 1.5rem;
+  --size-5: 2.25rem;
+  --size-6: 3rem;
+  --size-headword: clamp(var(--size-5), 1.5rem + 3vw, var(--size-6));
+  /* Gujarati's vowel signs stand above and below the line. */
+  --leading-book: 1.7;
+  --leading-site: 1.5;
+  --leading-headword: 1.3;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+  --gutter: clamp(1rem, 4vw, 2.5rem);
+  /* The one column every page is set in; a scan beside its entries takes the wider one. */
+  --measure: 38rem;
+  --measure-wide: 72rem;
+  /* A letter or a page number in a grid of them. */
+  --index-cell: 4rem;
+  /* A scan beside its entries stays whole in the window. */
+  --scan-height: calc(100vh - var(--space-8));
+
+  --border: 1px;
+  --line: 2px;
+  --line-pressed: 4px;
+  --frame: 4px;
+  --radius: 0.25rem;
+  /* A pixel over the 44 a tap needs: far down a long page, layout rounds a box down by a fraction. */
+  --target: 2.8125rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-canvas: #121a40;
+    --color-wash: #1c2656;
+    --color-ink: #eef1f8;
+    --color-ink-muted: #a9b1d0;
+    --color-rule: #6c76a6;
+    --color-line: #e2574a;
+  }
+}

@@ -1,0 +1,161 @@
+{
+ "leaf": 15,
+ "model": "openrouter:google/gemini-3.8-flash",
+ "reasoning": "low",
+ "printed_page": "૯",
+ "entries": [
+  {
+   "headword": "કાલીંગો",
+   "pos": "ના. પૂ.",
+   "gloss": "તરબૂચ, ખડબૂચ [કાલીંગડું]",
+   "uncertain": false
+  },
+  {
+   "headword": "કાંસી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ઘાસ સુકવેલું.",
+   "uncertain": false
+  },
+  {
+   "headword": "કી",
+   "pos": "ક્રિ.",
+   "gloss": "કરી, કે કર્યું, કર્યાં.",
+   "uncertain": false
+  },
+  {
+   "headword": "કીં",
+   "pos": "અ.",
+   "gloss": "કેમ.",
+   "uncertain": false
+  },
+  {
+   "headword": "કીં",
+   "pos": "વિ.",
+   "gloss": "કાંઇ.",
+   "uncertain": false
+  },
+  {
+   "headword": "કિટ",
+   "pos": "ના. પૂ.",
+   "gloss": "કાટ, મેલ, કિટ હોંશિયાર.",
+   "uncertain": false
+  },
+  {
+   "headword": "કીડાંય",
+   "pos": "અ.",
+   "gloss": "ક્યાં.",
+   "uncertain": false
+  },
+  {
+   "headword": "કિત્ત",
+   "pos": "અ.",
+   "gloss": "ક્યાં.",
+   "uncertain": false
+  },
+  {
+   "headword": "કુચ્ચો",
+   "pos": "ના. પૂ",
+   "gloss": "ઊંદર. કુચ્ચા ઊંદરો.",
+   "uncertain": false
+  },
+  {
+   "headword": "કુચ્ચા",
+   "pos": "ના. પૂ.",
+   "gloss": "શફાં [ગુહ્યેન્દ્રી ઉપરના વાળ]",
+   "uncertain": false
+  },
+  {
+   "headword": "કુછ",
+   "pos": "ક્રિ.",
+   "gloss": "બોલ, કુછાતો બોલું છું, કુછાં, બોલું, કુછો બોલો, કુછને બોલીરા, કુછયો બોલ્યો.",
+   "uncertain": false
+  },
+  {
+   "headword": "કુજીવ",
+   "pos": "ના. પૂ.",
+   "gloss": "માંકડ.",
+   "uncertain": false
+  },
+  {
+   "headword": "કુટ્ય",
+   "pos": "ક્રિ.",
+   "gloss": "ખાંડ્ય. કુટિયાં ખાંડું, કુટો ખાંડો.",
+   "uncertain": false
+  },
+  {
+   "headword": "કુડક",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "કાનની વચમાં ઘાલવાનું ફૂલ, કુડકું ફૂલો",
+   "uncertain": false
+  },
+  {
+   "headword": "કુન્હો",
+   "pos": "ના. પૂ.",
+   "gloss": "કોંટો, ફણગો.",
+   "uncertain": false
+  },
+  {
+   "headword": "કુત્તો",
+   "pos": "ના. પૂ.",
+   "gloss": "કુતરો કુત્તી, કુતરી.",
+   "uncertain": false
+  },
+  {
+   "headword": "કુંનજી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "કૂંચી, ચાવી, કુંનજીયું, કૂંચિયો.",
+   "uncertain": false
+  },
+  {
+   "headword": "કુનડી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "કુલડી, કુલ્લી.",
+   "uncertain": false
+  },
+  {
+   "headword": "કુન્ની",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "હાંલ્લી, કુન્નો, હાંલ્લું.",
+   "uncertain": false
+  },
+  {
+   "headword": "કુરિયો",
+   "pos": "ના. પૂ.",
+   "gloss": "કલિયું, જમીન ખેડવા માટે હળમાં હોય છે તે.",
+   "uncertain": false
+  },
+  {
+   "headword": "કુરાજ",
+   "pos": "ના. પૂ.",
+   "gloss": "કાચનો શીશો.",
+   "uncertain": false
+  },
+  {
+   "headword": "કુરેલાય",
+   "pos": "અ.",
+   "gloss": "કેમ, શાવાસ્તે, એને કુલાય પણ બોલે છે.",
+   "uncertain": false
+  },
+  {
+   "headword": "કુરો",
+   "pos": "વિ.",
+   "gloss": "શું [આ શબ્દ ત્રણે જાતીમાં એમજ વપરાય છે.]",
+   "uncertain": false
+  },
+  {
+   "headword": "કુલ્લો",
+   "pos": "ના. પૂ.",
+   "gloss": "ખભો, કુલ્લા ખભા.",
+   "uncertain": false
+  },
+  {
+   "headword": "કેએર",
+   "pos": "સ.",
+   "gloss": "કોણ.",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 2139,
+ "output_tokens": 1272,
+ "cost_usd": 0.00637425
+}

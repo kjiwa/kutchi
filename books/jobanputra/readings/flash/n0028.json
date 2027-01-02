@@ -1,0 +1,335 @@
+{
+ "leaf": 28,
+ "model": "openrouter:google/gemini-3.8-flash",
+ "reasoning": "low",
+ "printed_page": "૧૧",
+ "entries": [
+  {
+   "headword": "અક્ક",
+   "pos": "",
+   "gloss": "આંકડો",
+   "uncertain": false
+  },
+  {
+   "headword": "બેર",
+   "pos": "",
+   "gloss": "બોરડી.",
+   "uncertain": false
+  },
+  {
+   "headword": "આમરી",
+   "pos": "",
+   "gloss": "આંબલી",
+   "uncertain": false
+  },
+  {
+   "headword": "કંઢો",
+   "pos": "",
+   "gloss": "ખીજડો",
+   "uncertain": false
+  },
+  {
+   "headword": "આમોં",
+   "pos": "",
+   "gloss": "આંબો",
+   "uncertain": false
+  },
+  {
+   "headword": "મીં",
+   "pos": "",
+   "gloss": "વરસાદ",
+   "uncertain": false
+  },
+  {
+   "headword": "ટાંઢો",
+   "pos": "",
+   "gloss": "અગ્નિ",
+   "uncertain": false
+  },
+  {
+   "headword": "વા",
+   "pos": "",
+   "gloss": "પવન",
+   "uncertain": false
+  },
+  {
+   "headword": "સિજ્જ",
+   "pos": "",
+   "gloss": "સૂરજ",
+   "uncertain": false
+  },
+  {
+   "headword": "ચંધર",
+   "pos": "",
+   "gloss": "ચંદ્ર",
+   "uncertain": false
+  },
+  {
+   "headword": "વિજ્જ",
+   "pos": "",
+   "gloss": "વીજળી",
+   "uncertain": false
+  },
+  {
+   "headword": "સી",
+   "pos": "",
+   "gloss": "ટાઢ",
+   "uncertain": false
+  },
+  {
+   "headword": "વડર",
+   "pos": "",
+   "gloss": "વાદળાં",
+   "uncertain": false
+  },
+  {
+   "headword": "આકાસ",
+   "pos": "",
+   "gloss": "આકાસ",
+   "uncertain": false
+  },
+  {
+   "headword": "ગંવ",
+   "pos": "",
+   "gloss": "ઘઉં",
+   "uncertain": false
+  },
+  {
+   "headword": "બાજર",
+   "pos": "",
+   "gloss": "બાજરો.",
+   "uncertain": false
+  },
+  {
+   "headword": "મું઼ઙ",
+   "pos": "",
+   "gloss": "મગ",
+   "uncertain": false
+  },
+  {
+   "headword": "ઉડધ",
+   "pos": "",
+   "gloss": "અડદ",
+   "uncertain": false
+  },
+  {
+   "headword": "કાએડ",
+   "pos": "",
+   "gloss": "મઠ",
+   "uncertain": false
+  },
+  {
+   "headword": "નાંગલી",
+   "pos": "",
+   "gloss": "નાગલી",
+   "uncertain": false
+  },
+  {
+   "headword": "જુવાર",
+   "pos": "",
+   "gloss": "જાર",
+   "uncertain": false
+  },
+  {
+   "headword": "બધામ",
+   "pos": "",
+   "gloss": "બદામ",
+   "uncertain": false
+  },
+  {
+   "headword": "દ્રાખ",
+   "pos": "",
+   "gloss": "દ્રાક્ષ",
+   "uncertain": false
+  },
+  {
+   "headword": "બેર",
+   "pos": "",
+   "gloss": "બોર",
+   "uncertain": false
+  },
+  {
+   "headword": "કાઠાચિભડ",
+   "pos": "",
+   "gloss": "પોપૈયું",
+   "uncertain": false
+  },
+  {
+   "headword": "લીંબું",
+   "pos": "",
+   "gloss": "લીંબુ",
+   "uncertain": false
+  },
+  {
+   "headword": "ઝાંદર",
+   "pos": "",
+   "gloss": "જામફળ",
+   "uncertain": false
+  },
+  {
+   "headword": "ગજ્જર",
+   "pos": "",
+   "gloss": "ગાજર",
+   "uncertain": false
+  },
+  {
+   "headword": "ગજ્જર",
+   "pos": "",
+   "gloss": "રતાળુ ગાજર",
+   "uncertain": false
+  },
+  {
+   "headword": "મુરી",
+   "pos": "",
+   "gloss": "મુળો",
+   "uncertain": false
+  },
+  {
+   "headword": "બટાટા",
+   "pos": "",
+   "gloss": "બટેટા",
+   "uncertain": false
+  },
+  {
+   "headword": "ત્રીસોડી",
+   "pos": "",
+   "gloss": "તુરિયાં",
+   "uncertain": false
+  },
+  {
+   "headword": "રીંગણા",
+   "pos": "",
+   "gloss": "વંટાક",
+   "uncertain": false
+  },
+  {
+   "headword": "ભીંઢા",
+   "pos": "",
+   "gloss": "ભીંડા",
+   "uncertain": false
+  },
+  {
+   "headword": "ચિભડ",
+   "pos": "",
+   "gloss": "ચીભડાં",
+   "uncertain": false
+  },
+  {
+   "headword": "કારીંગા",
+   "pos": "",
+   "gloss": "તરબુચ",
+   "uncertain": false
+  },
+  {
+   "headword": "મિરચ્યું",
+   "pos": "",
+   "gloss": "મરચાં",
+   "uncertain": false
+  },
+  {
+   "headword": "ધાણા",
+   "pos": "",
+   "gloss": "ધાણા",
+   "uncertain": false
+  },
+  {
+   "headword": "હૈધર",
+   "pos": "",
+   "gloss": "હળદર",
+   "uncertain": false
+  },
+  {
+   "headword": "જીરો",
+   "pos": "",
+   "gloss": "જીરૂં",
+   "uncertain": false
+  },
+  {
+   "headword": "વઘાણી",
+   "pos": "",
+   "gloss": "હીંગ",
+   "uncertain": false
+  },
+  {
+   "headword": "કડિયો",
+   "pos": "",
+   "gloss": "અંગરખું",
+   "uncertain": false
+  },
+  {
+   "headword": "આમો",
+   "pos": "",
+   "gloss": "પહેરાણ",
+   "uncertain": false
+  },
+  {
+   "headword": "સુથણ",
+   "pos": "",
+   "gloss": "(ગંણી) ઇજાર",
+   "uncertain": false
+  },
+  {
+   "headword": "પાગ",
+   "pos": "",
+   "gloss": "પાઘડી",
+   "uncertain": false
+  },
+  {
+   "headword": "પુતારો અથવા ગંધી",
+   "pos": "",
+   "gloss": "ઓઢણી",
+   "uncertain": false
+  },
+  {
+   "headword": "કપડો",
+   "pos": "",
+   "gloss": "કાપડું",
+   "uncertain": false
+  },
+  {
+   "headword": "મથો",
+   "pos": "",
+   "gloss": "માથું.",
+   "uncertain": false
+  },
+  {
+   "headword": "કન",
+   "pos": "",
+   "gloss": "કાન",
+   "uncertain": false
+  },
+  {
+   "headword": "અખ્યૂં",
+   "pos": "",
+   "gloss": "આંખો",
+   "uncertain": false
+  },
+  {
+   "headword": "નક્ક",
+   "pos": "",
+   "gloss": "નાક.",
+   "uncertain": false
+  },
+  {
+   "headword": "મોં",
+   "pos": "",
+   "gloss": "મોહોઢું",
+   "uncertain": false
+  },
+  {
+   "headword": "ચપ",
+   "pos": "",
+   "gloss": "હોઠ",
+   "uncertain": false
+  },
+  {
+   "headword": "દંધ",
+   "pos": "",
+   "gloss": "દાંત",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 1959,
+ "output_tokens": 2133,
+ "cost_usd": 0.018936
+}

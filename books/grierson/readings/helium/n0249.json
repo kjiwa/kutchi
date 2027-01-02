@@ -1,0 +1,167 @@
+{
+ "leaf": 249,
+ "model": "openrouter:google/gemini-helium",
+ "reasoning": "low",
+ "printed_page": "229",
+ "entries": [
+  {
+   "headword": "Asã māryō",
+   "pos": "",
+   "gloss": "We beat (Past Tense)",
+   "uncertain": false
+  },
+  {
+   "headword": "Ã māryō",
+   "pos": "",
+   "gloss": "You beat (Past Tense)",
+   "uncertain": false
+  },
+  {
+   "headword": "Hunī māryo",
+   "pos": "",
+   "gloss": "They beat (Past Tense)",
+   "uncertain": false
+  },
+  {
+   "headword": "Aũ māryã to",
+   "pos": "",
+   "gloss": "I am beating",
+   "uncertain": false
+  },
+  {
+   "headword": "Mũ māryō tō",
+   "pos": "",
+   "gloss": "I was beating",
+   "uncertain": false
+  },
+  {
+   "headword": "Mũ māryō huō",
+   "pos": "",
+   "gloss": "I had beaten",
+   "uncertain": false
+  },
+  {
+   "headword": "Ā̃ũ māryã",
+   "pos": "",
+   "gloss": "I may beat",
+   "uncertain": false
+  },
+  {
+   "headword": "Ā̃ũ mārī̃dhōs",
+   "pos": "",
+   "gloss": "I shall beat",
+   "uncertain": false
+  },
+  {
+   "headword": "Tũ mārīnē̃",
+   "pos": "",
+   "gloss": "Thou wilt beat",
+   "uncertain": false
+  },
+  {
+   "headword": "Hū mārī̃dhō",
+   "pos": "",
+   "gloss": "He will beat",
+   "uncertain": false
+  },
+  {
+   "headword": "Asī̃ mārī̃dhāsī̃",
+   "pos": "",
+   "gloss": "We shall beat",
+   "uncertain": false
+  },
+  {
+   "headword": "Ā̃ī̃ mārī̃dhā",
+   "pos": "",
+   "gloss": "You will beat",
+   "uncertain": false
+  },
+  {
+   "headword": "Hū mārī̃dhā",
+   "pos": "",
+   "gloss": "They will beat",
+   "uncertain": false
+  },
+  {
+   "headword": "Aũ marāṇũ aĩyã",
+   "pos": "",
+   "gloss": "I am beaten",
+   "uncertain": false
+  },
+  {
+   "headword": "Aũ marāṇũ hōs",
+   "pos": "",
+   "gloss": "I was beaten",
+   "uncertain": false
+  },
+  {
+   "headword": "Aũ marãdhōs",
+   "pos": "",
+   "gloss": "I shall be beaten",
+   "uncertain": true
+  },
+  {
+   "headword": "Ā̃ũ viñã tō",
+   "pos": "",
+   "gloss": "I go",
+   "uncertain": false
+  },
+  {
+   "headword": "Tũ viñẽ tō",
+   "pos": "",
+   "gloss": "Thou goest",
+   "uncertain": false
+  },
+  {
+   "headword": "Hū viñē tō",
+   "pos": "",
+   "gloss": "He goes",
+   "uncertain": false
+  },
+  {
+   "headword": "Asĩ viñũ tā",
+   "pos": "",
+   "gloss": "We go",
+   "uncertain": false
+  },
+  {
+   "headword": "Ā̃ĩ viñō tā",
+   "pos": "",
+   "gloss": "You go",
+   "uncertain": false
+  },
+  {
+   "headword": "Hū viñan tā",
+   "pos": "",
+   "gloss": "They go",
+   "uncertain": false
+  },
+  {
+   "headword": "Ā̃ũ veōs, vyōs",
+   "pos": "",
+   "gloss": "I went",
+   "uncertain": false
+  },
+  {
+   "headword": "Tũ vē",
+   "pos": "",
+   "gloss": "Thou wentest",
+   "uncertain": false
+  },
+  {
+   "headword": "Hū veō, vyō",
+   "pos": "",
+   "gloss": "He went",
+   "uncertain": false
+  },
+  {
+   "headword": "Asĩ veāsĩ, vyāsĩ",
+   "pos": "",
+   "gloss": "We went",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 1972,
+ "output_tokens": 2324,
+ "cost_usd": 0.020388
+}

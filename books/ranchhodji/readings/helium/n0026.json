@@ -1,0 +1,131 @@
+{
+ "leaf": 26,
+ "model": "openrouter:google/gemini-helium",
+ "reasoning": "low",
+ "printed_page": "૨૦",
+ "entries": [
+  {
+   "headword": "છડો",
+   "pos": "વિ. પૂ.",
+   "gloss": "એકલો, કુટુંબ વગરનો. છડી, એકલી.",
+   "uncertain": false
+  },
+  {
+   "headword": "છડિયો",
+   "pos": "ના. પૂ.",
+   "gloss": "ઉતારૂ, બેસનારો. છડિયા, બેસનારા [ગાડી, વહાણ, આગબોટમાં ચડનારાં.]",
+   "uncertain": false
+  },
+  {
+   "headword": "છડી",
+   "pos": "વિ.",
+   "gloss": "બગડી, સડી.",
+   "uncertain": false
+  },
+  {
+   "headword": "છણી",
+   "pos": "ક્રિ.",
+   "gloss": "પડી, સટકી. છણ્યો, પડ્યો, સટક્યો.",
+   "uncertain": false
+  },
+  {
+   "headword": "છત્તર",
+   "pos": "ના. પૂ.",
+   "gloss": "છત્રી. [વરસાદમાં તથા તડકામાં ઓઢવાની.]",
+   "uncertain": false
+  },
+  {
+   "headword": "છત્તડી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ગાડી ઉપરનો છાંયો.",
+   "uncertain": false
+  },
+  {
+   "headword": "છનીછર",
+   "pos": "ના. પૂ.",
+   "gloss": "શનિશ્ચર, શનિવાર.",
+   "uncertain": false
+  },
+  {
+   "headword": "છનોડ",
+   "pos": "ના. પૂ.",
+   "gloss": "માંડવો. [છાંયો કરવા માંડવો કરવો તે.]",
+   "uncertain": false
+  },
+  {
+   "headword": "છબર",
+   "pos": "ના. સ્ત્રી",
+   "gloss": "એકજાતનું લીલું ઘાસ, દૂર્વા જેવું થાયછેતે.",
+   "uncertain": false
+  },
+  {
+   "headword": "છરાવે",
+   "pos": "ક્રિ.",
+   "gloss": "ખીજવે. છરાયાંતો, ખીજવું છું. છરાયાં, ખીજવું.",
+   "uncertain": false
+  },
+  {
+   "headword": "છલકો",
+   "pos": "ના. પૂ.",
+   "gloss": "ટુંટીયું, મરકી. [જેને હાલ કોલેરા કહેછે તે.]",
+   "uncertain": false
+  },
+  {
+   "headword": "છલ્લી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "છોલકી, સાદરીની ગુથણીની સુંડલી. છલ્લીયું [છાલની બની માટે] છોલકિયો ટોપલી.",
+   "uncertain": false
+  },
+  {
+   "headword": "છાબાસ",
+   "pos": "અ.",
+   "gloss": "શાબાશ, ધન્ય.",
+   "uncertain": false
+  },
+  {
+   "headword": "છાય",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "છાશ.",
+   "uncertain": false
+  },
+  {
+   "headword": "છારી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ધુંગી, ક્ષાર. [શરીરઉપર મેલ સૂકાઈ જઈને ધોળા ડાઘ થાયછે તે.",
+   "uncertain": false
+  },
+  {
+   "headword": "છાલ",
+   "pos": "ના. પૂ.",
+   "gloss": "છાયલ. [બહુવચનથી રૂપમાં ફેર પડતો નથી].",
+   "uncertain": false
+  },
+  {
+   "headword": "છિદરો",
+   "pos": "વિ. પૂ.",
+   "gloss": "પારવો. છિદરા પારવા. છિદરી પારવી.",
+   "uncertain": false
+  },
+  {
+   "headword": "છિન",
+   "pos": "ક્રિ.",
+   "gloss": "તોડ, કાપ્ય. છિની કાપી, તોડી. છિનિયાંતો તોડુંછું. છિનિયાં તોડું. છિન્યો તોડ્યો.",
+   "uncertain": false
+  },
+  {
+   "headword": "છૂ",
+   "pos": "ક્રિ.",
+   "gloss": "અડ્ય. છૂયાંતો અડુંછું. છૂયાં અડું. છૂને અડીશ, છૂતો અડ્યો, છૂઈ અડી.",
+   "uncertain": false
+  },
+  {
+   "headword": "છૂય",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "આડભછેટ. [નહીં અડવું તે,]",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 2295,
+ "output_tokens": 3049,
+ "cost_usd": 0.02631
+}

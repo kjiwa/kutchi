@@ -1,0 +1,347 @@
+{
+ "leaf": 29,
+ "model": "openrouter:google/gemini-3.8-flash",
+ "reasoning": "low",
+ "printed_page": "૧૨",
+ "entries": [
+  {
+   "headword": "મા",
+   "pos": "",
+   "gloss": "મા",
+   "uncertain": false
+  },
+  {
+   "headword": "પે",
+   "pos": "",
+   "gloss": "બાપ, અથવા અધા, બાવા",
+   "uncertain": false
+  },
+  {
+   "headword": "ભા",
+   "pos": "",
+   "gloss": "ભાઇ",
+   "uncertain": false
+  },
+  {
+   "headword": "ભેણુ",
+   "pos": "",
+   "gloss": "બેન",
+   "uncertain": false
+  },
+  {
+   "headword": "બાયડી",
+   "pos": "",
+   "gloss": "સ્ત્રી, ( બહુ વચનમાં બાયડયું ) ઘરની સ્ત્રીને વઉ",
+   "uncertain": false
+  },
+  {
+   "headword": "નોં",
+   "pos": "",
+   "gloss": "છોકરાની સ્ત્રી",
+   "uncertain": false
+  },
+  {
+   "headword": "સસ",
+   "pos": "",
+   "gloss": "સાસુ",
+   "uncertain": false
+  },
+  {
+   "headword": "ગભરૂ",
+   "pos": "",
+   "gloss": "બાળક",
+   "uncertain": false
+  },
+  {
+   "headword": "કાકા",
+   "pos": "",
+   "gloss": "કાકા",
+   "uncertain": false
+  },
+  {
+   "headword": "મામા",
+   "pos": "",
+   "gloss": "મામા",
+   "uncertain": false
+  },
+  {
+   "headword": "માનીં",
+   "pos": "",
+   "gloss": "રોટલો કે રોટલી",
+   "uncertain": false
+  },
+  {
+   "headword": "લડું",
+   "pos": "",
+   "gloss": "લાડુ",
+   "uncertain": false
+  },
+  {
+   "headword": "લપૈ",
+   "pos": "",
+   "gloss": "લાપસી",
+   "uncertain": false
+  },
+  {
+   "headword": "દાર",
+   "pos": "",
+   "gloss": "દાળ",
+   "uncertain": false
+  },
+  {
+   "headword": "રબ",
+   "pos": "",
+   "gloss": "રાબ",
+   "uncertain": false
+  },
+  {
+   "headword": "જલેબી",
+   "pos": "",
+   "gloss": "જલેબી",
+   "uncertain": false
+  },
+  {
+   "headword": "મોનથાર",
+   "pos": "",
+   "gloss": "મોનથાળ",
+   "uncertain": false
+  },
+  {
+   "headword": "સાટા",
+   "pos": "",
+   "gloss": "સાટા",
+   "uncertain": false
+  },
+  {
+   "headword": "આસાડ",
+   "pos": "",
+   "gloss": "અસાડ",
+   "uncertain": false
+  },
+  {
+   "headword": "શ્રાણ",
+   "pos": "",
+   "gloss": "શ્રાવણ",
+   "uncertain": false
+  },
+  {
+   "headword": "ભદ્રો",
+   "pos": "",
+   "gloss": "ભાદરવો",
+   "uncertain": false
+  },
+  {
+   "headword": "અસુ",
+   "pos": "",
+   "gloss": "આસુ",
+   "uncertain": false
+  },
+  {
+   "headword": "કતી",
+   "pos": "",
+   "gloss": "કારતક",
+   "uncertain": false
+  },
+  {
+   "headword": "નારી",
+   "pos": "",
+   "gloss": "માગસર",
+   "uncertain": false
+  },
+  {
+   "headword": "પોહ",
+   "pos": "",
+   "gloss": "પોસ",
+   "uncertain": false
+  },
+  {
+   "headword": "મા",
+   "pos": "",
+   "gloss": "મહા",
+   "uncertain": false
+  },
+  {
+   "headword": "ફગણુ",
+   "pos": "",
+   "gloss": "ફાગણ",
+   "uncertain": false
+  },
+  {
+   "headword": "ચેતર",
+   "pos": "",
+   "gloss": "ચૈત્ર",
+   "uncertain": false
+  },
+  {
+   "headword": "વૈસાખ",
+   "pos": "",
+   "gloss": "વૈશાખ",
+   "uncertain": false
+  },
+  {
+   "headword": "જેઠ",
+   "pos": "",
+   "gloss": "જેઠ",
+   "uncertain": false
+  },
+  {
+   "headword": "આતવાર",
+   "pos": "",
+   "gloss": "રવિવાર",
+   "uncertain": false
+  },
+  {
+   "headword": "સોમવાર",
+   "pos": "",
+   "gloss": "સોમવાર",
+   "uncertain": false
+  },
+  {
+   "headword": "મંગલવાર",
+   "pos": "",
+   "gloss": "ભોમવાર",
+   "uncertain": false
+  },
+  {
+   "headword": "બુધવાર",
+   "pos": "",
+   "gloss": "બુધવાર",
+   "uncertain": false
+  },
+  {
+   "headword": "ભેસપતવાર",
+   "pos": "",
+   "gloss": "ગુરૂવાર",
+   "uncertain": false
+  },
+  {
+   "headword": "સુક્રવાર",
+   "pos": "",
+   "gloss": "શુક્રવાર",
+   "uncertain": false
+  },
+  {
+   "headword": "છનીવાર-(છણ્છરવાર)",
+   "pos": "",
+   "gloss": "શનિવાર",
+   "uncertain": false
+  },
+  {
+   "headword": "વિજ્યાડસમ",
+   "pos": "",
+   "gloss": "વિજયાદશમ",
+   "uncertain": false
+  },
+  {
+   "headword": "ધણુતેરસ",
+   "pos": "",
+   "gloss": "ધનતેરસ",
+   "uncertain": false
+  },
+  {
+   "headword": "કારીચોડસ",
+   "pos": "",
+   "gloss": "કાળીચૌદશ",
+   "uncertain": false
+  },
+  {
+   "headword": "ડીઆરી",
+   "pos": "",
+   "gloss": "દીવાળી",
+   "uncertain": false
+  },
+  {
+   "headword": "હોરી-હુતાસની",
+   "pos": "",
+   "gloss": "હોળી",
+   "uncertain": false
+  },
+  {
+   "headword": "રામનામી",
+   "pos": "",
+   "gloss": "રામનવમી",
+   "uncertain": false
+  },
+  {
+   "headword": "ડીવાસો",
+   "pos": "",
+   "gloss": "દીવાસો",
+   "uncertain": false
+  },
+  {
+   "headword": "ગોકુલઆઠમ",
+   "pos": "",
+   "gloss": "ગોકુળઅષ્ટમી",
+   "uncertain": false
+  },
+  {
+   "headword": "હાઢો",
+   "pos": "",
+   "gloss": "હાડો",
+   "uncertain": false
+  },
+  {
+   "headword": "કરસો",
+   "pos": "",
+   "gloss": "કળસો",
+   "uncertain": false
+  },
+  {
+   "headword": "કરસિયો",
+   "pos": "",
+   "gloss": "કળસિયો",
+   "uncertain": false
+  },
+  {
+   "headword": "ટબુડ=કંરસલી",
+   "pos": "",
+   "gloss": "કુળસલી",
+   "uncertain": false
+  },
+  {
+   "headword": "થારી",
+   "pos": "",
+   "gloss": "થાળી",
+   "uncertain": false
+  },
+  {
+   "headword": "મટ",
+   "pos": "",
+   "gloss": "માટલું",
+   "uncertain": false
+  },
+  {
+   "headword": "માટી",
+   "pos": "",
+   "gloss": "માટલી",
+   "uncertain": false
+  },
+  {
+   "headword": "મેરિયો",
+   "pos": "",
+   "gloss": "ઘડો",
+   "uncertain": false
+  },
+  {
+   "headword": "કુંની",
+   "pos": "",
+   "gloss": "હાંડલું",
+   "uncertain": false
+  },
+  {
+   "headword": "માંનૈ",
+   "pos": "",
+   "gloss": "તાવડી",
+   "uncertain": false
+  },
+  {
+   "headword": "ઢકણી",
+   "pos": "",
+   "gloss": "ઢાંકણી",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 1959,
+ "output_tokens": 2250,
+ "cost_usd": 0.0198135
+}

@@ -1,0 +1,143 @@
+{
+ "leaf": 14,
+ "model": "openrouter:anthropic/claude-sonnet-5.6",
+ "reasoning": null,
+ "printed_page": "૮",
+ "entries": [
+  {
+   "headword": "કન્ન",
+   "pos": "ના. પૂ.",
+   "gloss": "કાન.",
+   "uncertain": false
+  },
+  {
+   "headword": "કનો",
+   "pos": "ના. પૂ.",
+   "gloss": "સાંઠો. કના સાંઠા.",
+   "uncertain": false
+  },
+  {
+   "headword": "કપ્પર",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ભેખડ. [બહુવચનમાં કપરૂ.]",
+   "uncertain": false
+  },
+  {
+   "headword": "કપા",
+   "pos": "ના. પૂ.",
+   "gloss": "કપાસ.",
+   "uncertain": false
+  },
+  {
+   "headword": "કપ્પી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ગરેડી.",
+   "uncertain": false
+  },
+  {
+   "headword": "કબ્બર",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "કાબરપક્ષી.",
+   "uncertain": false
+  },
+  {
+   "headword": "કમ્",
+   "pos": "ના. પૂ.",
+   "gloss": "કામ.",
+   "uncertain": false
+  },
+  {
+   "headword": "કરીયાં",
+   "pos": "ક્રિ.",
+   "gloss": "કરૂં. કરને કરીશ. કરેતી કરેછે.",
+   "uncertain": false
+  },
+  {
+   "headword": "કરૈ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ઓરડો, ઘર. કરૈયું ઓરડા.",
+   "uncertain": true
+  },
+  {
+   "headword": "કવરી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "કુવામાં ખોદવાના સારડી.",
+   "uncertain": false
+  },
+  {
+   "headword": "કવો",
+   "pos": "ના. પૂ.",
+   "gloss": "પતંગ, કાગળની હવામાં ઉડાડવાની પડાઇ.",
+   "uncertain": false
+  },
+  {
+   "headword": "કસલી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "કળસલી, તબુડી.",
+   "uncertain": false
+  },
+  {
+   "headword": "કસુંબો",
+   "pos": "ના, પૂ.",
+   "gloss": "અફીણ, [રોગા અફીણને કસુંબોજ કેહેછે.",
+   "uncertain": false
+  },
+  {
+   "headword": "કાગડો",
+   "pos": "ના. પૂ.",
+   "gloss": "પતંગ, કાગડીઓ.",
+   "uncertain": false
+  },
+  {
+   "headword": "કાઠચિભડ",
+   "pos": "ના. પૂ.",
+   "gloss": "પોપૈયું, પોપૈયાં.",
+   "uncertain": false
+  },
+  {
+   "headword": "કાઠ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "હેડ્ય, લાકડાની બેડી.",
+   "uncertain": false
+  },
+  {
+   "headword": "કાઠી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "લાકડું. કાઠીયું લાકડાં.",
+   "uncertain": false
+  },
+  {
+   "headword": "કાડી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "દિવાસળી.",
+   "uncertain": false
+  },
+  {
+   "headword": "કાડો",
+   "pos": "ના. પૂ.",
+   "gloss": "તાપ, તડકો, ગરમો, કાડો ઉકાળો.",
+   "uncertain": false
+  },
+  {
+   "headword": "કાંભી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ગામડામાં બાયડિયો કડલાંસાથે પેહેરે છે તે. ગરાશિયા એક પગમાં રૂપાની બેડી પેહેરેછે તેને પણ “કાંભી” કહેછે. કાંભીયું કાંબીઓ.",
+   "uncertain": false
+  },
+  {
+   "headword": "કાંભુડો",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "કાંપો, ]બાથમાં સમાય તેટલું]",
+   "uncertain": false
+  },
+  {
+   "headword": "કાલર",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ગંજી, કાલરૂ, ગંજીઓ.",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 3970,
+ "output_tokens": 2413,
+ "cost_usd": 0.03207
+}

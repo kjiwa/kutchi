@@ -1,0 +1,137 @@
+{
+ "leaf": 44,
+ "model": "openrouter:google/gemini-helium",
+ "reasoning": "low",
+ "printed_page": "૩૮",
+ "entries": [
+  {
+   "headword": "પેણય",
+   "pos": "ક્રિ.",
+   "gloss": "પરણ. પેણયો. પરણયો. પેયણી, પરણી. પેણને, [પરણીશ.]",
+   "uncertain": false
+  },
+  {
+   "headword": "પેણી",
+   "pos": "ના. સ્ત્રી",
+   "gloss": "કડાયું, તવી.",
+   "uncertain": false
+  },
+  {
+   "headword": "પેએડ",
+   "pos": "ન. પૂ.",
+   "gloss": "નાનો અને કાંઇક પીળાશપર એર (સાપ) થાયછે તે એને પડકું પણ કહેછે.",
+   "uncertain": false
+  },
+  {
+   "headword": "પેડી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "નિવેદ.",
+   "uncertain": false
+  },
+  {
+   "headword": "પેનોત",
+   "pos": "ના. પૂ.",
+   "gloss": "વાઘરી, ભીખમાગનાર ભટકતી એક જાત.",
+   "uncertain": false
+  },
+  {
+   "headword": "પેય",
+   "pos": "ક્રિ.",
+   "gloss": "પડે, પોને, પડીશ.",
+   "uncertain": false
+  },
+  {
+   "headword": "પોં",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "બકરી, પોયું. બકરિઓ.",
+   "uncertain": false
+  },
+  {
+   "headword": "પો",
+   "pos": "ના. પૂ.",
+   "gloss": "પોદળો, [બહુવચનમાં પણ એમજ બોલાયછે.]",
+   "uncertain": false
+  },
+  {
+   "headword": "પોઈ",
+   "pos": "ક્રિ.",
+   "gloss": "રોકી. પોયાંતો, પોયાંતી, રોકું છું. પોયા, રોકું.",
+   "uncertain": false
+  },
+  {
+   "headword": "પોખુ",
+   "pos": "ક્રિ.",
+   "gloss": "વાવ્ય. પોખિયાં, વાવું. પોખો, વાવો. પોખ્યો, વાવ્યું. વાવ્યો. પોખિયાંતો, પોખિયાંતી, વાવું છું. પોખુને, વાવીશ.",
+   "uncertain": false
+  },
+  {
+   "headword": "પાખ્ય",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "વાવણી.",
+   "uncertain": false
+  },
+  {
+   "headword": "પોચો",
+   "pos": "વિ. પૂ.",
+   "gloss": "પોલો. પોચા, પોલા. પોચી, પોલી.",
+   "uncertain": false
+  },
+  {
+   "headword": "પોતમાડો",
+   "pos": "સ. અ.",
+   "gloss": "પોતાનીમેળે. [નારીજાતિમાં પોતમાડી.]",
+   "uncertain": false
+  },
+  {
+   "headword": "પોને",
+   "pos": "ક્રિ.",
+   "gloss": "પડીશ.",
+   "uncertain": false
+  },
+  {
+   "headword": "પોપિયા",
+   "pos": "ના. પૂ.",
+   "gloss": "રેતીના પોપડા, ઢેફાં.",
+   "uncertain": false
+  },
+  {
+   "headword": "પોય",
+   "pos": "અ.",
+   "gloss": "પછી, પછીથી, પાછળથી.",
+   "uncertain": false
+  },
+  {
+   "headword": "પોયરો",
+   "pos": "ના. પૂ.",
+   "gloss": "મેહેનત, તસ્તી, તરખડય.",
+   "uncertain": false
+  },
+  {
+   "headword": "પોલડો",
+   "pos": "ના. પૂ.",
+   "gloss": "લીંડું, લીંડારો. પોલડા, લીંડાં. પોલડી, લીંડી. પોલડીયું, લીંડિઓ.",
+   "uncertain": false
+  },
+  {
+   "headword": "પ્રોલી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "સમસ્યા. પ્રોલિયું, સમસ્યાઓ.",
+   "uncertain": false
+  },
+  {
+   "headword": "પોષાવડા",
+   "pos": "ના. પૂ.",
+   "gloss": "પલળીને ફુલેલા દાણા.",
+   "uncertain": false
+  },
+  {
+   "headword": "પંઝ",
+   "pos": "વિ.",
+   "gloss": "પાંચ.",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 2295,
+ "output_tokens": 2207,
+ "cost_usd": 0.019995
+}

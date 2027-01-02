@@ -1,0 +1,131 @@
+{
+ "leaf": 54,
+ "model": "openrouter:google/gemini-helium",
+ "reasoning": "low",
+ "printed_page": "૪૮",
+ "entries": [
+  {
+   "headword": "રત્તો",
+   "pos": "વિ. પૂ.",
+   "gloss": "રાતો. રત્તી, રાતી.",
+   "uncertain": false
+  },
+  {
+   "headword": "રત્તડ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "રાતી, જૂવાર.",
+   "uncertain": false
+  },
+  {
+   "headword": "રધ",
+   "pos": "ક્રિ.",
+   "gloss": "રાંધ્ય. રધાં, રાધ્યું. રદ્યો, રાંધ્યા. રધીઆંતો, રાંધું છું. રધિયાં, રાંધું. રધને, રાંધીરા. સ્ત્રીને પૂ. ૧ વચન. રધી, રાંધી. રધજ, રાંધજે.",
+   "uncertain": true
+  },
+  {
+   "headword": "રજ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "રાંડ.",
+   "uncertain": false
+  },
+  {
+   "headword": "રન્યો",
+   "pos": "ક્રિ.",
+   "gloss": "રાંડ્યો. રનઈ, રાંડી.",
+   "uncertain": false
+  },
+  {
+   "headword": "રબ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "રાબ, ઘેરા.",
+   "uncertain": false
+  },
+  {
+   "headword": "રસ્યો",
+   "pos": "ક્રિ.",
+   "gloss": "આવ્યો, પુગ્યો, પોહોંચ્યો.",
+   "uncertain": false
+  },
+  {
+   "headword": "રસો",
+   "pos": "ના. પૂ.",
+   "gloss": "દોર, દોરડું. રસા, દોરડી. દોરી.",
+   "uncertain": false
+  },
+  {
+   "headword": "રાં",
+   "pos": "ક્રિ.",
+   "gloss": "રહું. રેને, રહીરા. સ્ત્રી. પુ. ૧ વચન.",
+   "uncertain": false
+  },
+  {
+   "headword": "રાગો",
+   "pos": "ના. પુ.",
+   "gloss": "લીપણ, ગાર. રાગ્ય, લીપ્ય. રાગિયાંતો, તથા રાગિયાંતી, લીંપુછું. રાગીઆં, લીંપુ [રાગી, લીંપી.]",
+   "uncertain": false
+  },
+  {
+   "headword": "રાંધ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "રમત, ખેલ.",
+   "uncertain": false
+  },
+  {
+   "headword": "રાંધીકો",
+   "pos": "ના. પુ.",
+   "gloss": "રમકડું. રાંધીકા, રમકડાં.",
+   "uncertain": false
+  },
+  {
+   "headword": "રાંધિયાર",
+   "pos": "વિ.",
+   "gloss": "રમત કરનાર, ખેલ કરનાર.",
+   "uncertain": false
+  },
+  {
+   "headword": "રાસ",
+   "pos": "વિ.",
+   "gloss": "દુરસ્ત, સમું.",
+   "uncertain": false
+  },
+  {
+   "headword": "રિઢ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ઘેટી, રિઢ્યું, ઘેટીઓ.",
+   "uncertain": false
+  },
+  {
+   "headword": "રૂંગ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "વધારો, [હરકાંઇ માલ લેવો તેમાં તોલ અથવા ગણત્રી ઉપરાંત વધારે લેવું તે.]",
+   "uncertain": false
+  },
+  {
+   "headword": "રૂંગારો",
+   "pos": "ના. પૂ.",
+   "gloss": "પોકાર, રેણું. રૂંગો, રેણું. રૂંગા, રેણાં.",
+   "uncertain": false
+  },
+  {
+   "headword": "રેચ",
+   "pos": "ના. પૂ.",
+   "gloss": "ભેજ, ભીનાશ.",
+   "uncertain": false
+  },
+  {
+   "headword": "રેજો",
+   "pos": "અ.",
+   "gloss": "છુટક. રેજે રેજે. છુટક છુટક.",
+   "uncertain": false
+  },
+  {
+   "headword": "રેણ્યું",
+   "pos": "ના, સ્ત્રી.",
+   "gloss": "રાણ્યો, રાયણના ફળ. (આ શબ્દ એક વચનમાં બોલાતો નથી.]",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 2295,
+ "output_tokens": 3290,
+ "cost_usd": 0.0281175
+}

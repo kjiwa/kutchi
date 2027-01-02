@@ -1,0 +1,440 @@
+{
+ "leaf": 32,
+ "printed_page": "૧૫",
+ "printed_pages": {
+  "sonnet": "૧૫",
+  "helium": "૧૫",
+  "flash": "૧૫"
+ },
+ "entries": [
+  {
+   "id": 200,
+   "status": "agreed",
+   "headword": "હરેં",
+   "pos": "",
+   "gloss": "ધીમો",
+   "variants": {
+    "sonnet": {
+     "headword": "હરેં",
+     "pos": "",
+     "gloss": "ધીમો",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "હરેં",
+     "pos": "",
+     "gloss": "ધીમો",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "હરેં",
+     "pos": "",
+     "gloss": "ધીમો, ધીમો, ધીમી, ધીમું, ધીમાં",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 201,
+   "status": "agreed",
+   "headword": "મું ઇલાજ કિયો પણ, કીં ફાયધો થ્યોન",
+   "pos": "",
+   "gloss": "મેં યત્ન કર્યો પણ કાંઇ ફાયદો થયો નહીં",
+   "variants": {
+    "sonnet": {
+     "headword": "મું ઇલાજ કિયો પણ, કીં ફાયધો થ્યોન",
+     "pos": "",
+     "gloss": "મેં યત્ન કર્યો પણ કાંઇ ફાયદો થયો નહીં",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "મું ઇલાજ કિયોપણ, કીં ફાયધો થ્યોન",
+     "pos": "",
+     "gloss": "મેં યત્ન કર્યો પણ કાંઇ ફાયદો થયો નહીં",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "મું ઇલાજ કિયો પણ, કાં ફાયદો થ્યોન",
+     "pos": "",
+     "gloss": "મેં યત્ન કર્યો પણ કાંઇ ફાયદો થયો નહીં",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 202,
+   "status": "agreed",
+   "headword": "પંજનેં પંજ ડો થિન",
+   "pos": "",
+   "gloss": "પાંચને પાંચ દશ થાય",
+   "variants": {
+    "sonnet": {
+     "headword": "પંજનેં પંજ ડો થિન",
+     "pos": "",
+     "gloss": "પાંચને પાંચ દશ થાય",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પંજનેં પંજ ડો થિન",
+     "pos": "",
+     "gloss": "પાંચને પાંચ દશ થાય",
+     "uncertain": true
+    },
+    "flash": {
+     "headword": "પંજનં પંજ ડેા થિન",
+     "pos": "",
+     "gloss": "પાંચને પાંચ દશ થાય",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 203,
+   "status": "agreed",
+   "headword": "નારાયણજી અને રામજી આયા ઐન",
+   "pos": "",
+   "gloss": "નારાયણજી અને રામજી આવ્યા છે",
+   "variants": {
+    "sonnet": {
+     "headword": "નારાયણજી અને રામજી આયા ઐન",
+     "pos": "",
+     "gloss": "નારાયણજી અને રામજી આવ્યા છે",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "નારાયણજી અને રામજી આયા અૈન",
+     "pos": "",
+     "gloss": "નારાયણજી અને રામજી આવ્યા છે",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "નારાયણજી અને રામજી આયા ઐન",
+     "pos": "",
+     "gloss": "નારાયણજી અને રામજી આવ્યા છે",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 204,
+   "status": "agreed",
+   "headword": "ત",
+   "pos": "",
+   "gloss": "તથા",
+   "variants": {
+    "sonnet": {
+     "headword": "ત",
+     "pos": "",
+     "gloss": "તથા",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ત",
+     "pos": "",
+     "gloss": "તથા",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ત",
+     "pos": "",
+     "gloss": "તથા, અથવા, વા, અને, ને",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 205,
+   "status": "agreed",
+   "headword": "ક",
+   "pos": "",
+   "gloss": "કે",
+   "variants": {
+    "sonnet": {
+     "headword": "ક",
+     "pos": "",
+     "gloss": "કે",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ક",
+     "pos": "",
+     "gloss": "કે",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ક",
+     "pos": "",
+     "gloss": "કે, જે",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 206,
+   "status": "agreed",
+   "headword": "ત",
+   "pos": "",
+   "gloss": "તો",
+   "variants": {
+    "sonnet": {
+     "headword": "ત",
+     "pos": "",
+     "gloss": "તો",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ત",
+     "pos": "",
+     "gloss": "તો",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ત",
+     "pos": "",
+     "gloss": "તેા",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 207,
+   "status": "agreed",
+   "headword": "કીંક",
+   "pos": "",
+   "gloss": "કેમકે",
+   "variants": {
+    "sonnet": {
+     "headword": "કીંક",
+     "pos": "",
+     "gloss": "કેમકે",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "કીંક",
+     "pos": "",
+     "gloss": "કેમકે",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "કીંઇ",
+     "pos": "",
+     "gloss": "કેમકે",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 208,
+   "status": "agreed",
+   "headword": "જ",
+   "pos": "",
+   "gloss": "જો",
+   "variants": {
+    "sonnet": {
+     "headword": "જ",
+     "pos": "",
+     "gloss": "જો",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "જ",
+     "pos": "",
+     "gloss": "જો",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "જ",
+     "pos": "",
+     "gloss": "જે",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 209,
+   "status": "agreed",
+   "headword": "લાય",
+   "pos": "",
+   "gloss": "માટે",
+   "variants": {
+    "sonnet": {
+     "headword": "લાય",
+     "pos": "",
+     "gloss": "માટે",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "લાય",
+     "pos": "",
+     "gloss": "માટે",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "લાય",
+     "pos": "",
+     "gloss": "માટે, વાસ્તે",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 210,
+   "status": "agreed",
+   "headword": "ઇત્રે",
+   "pos": "",
+   "gloss": "એટલે",
+   "variants": {
+    "sonnet": {
+     "headword": "ઇત્રે",
+     "pos": "",
+     "gloss": "એટલે",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ઇત્રે",
+     "pos": "",
+     "gloss": "એટલે",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ઇત્રે",
+     "pos": "",
+     "gloss": "એટલે",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 211,
+   "status": "agreed",
+   "headword": "કીંજ",
+   "pos": "",
+   "gloss": "કેમજે",
+   "variants": {
+    "sonnet": {
+     "headword": "કીંજ",
+     "pos": "",
+     "gloss": "કેમજે",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "કીંજ",
+     "pos": "",
+     "gloss": "કેમજે",
+     "uncertain": true
+    },
+    "flash": {
+     "headword": "કીંજ",
+     "pos": "",
+     "gloss": "કેમજે",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 212,
+   "status": "agreed",
+   "headword": "તપણ",
+   "pos": "",
+   "gloss": "તોપણ",
+   "variants": {
+    "sonnet": {
+     "headword": "તપણ",
+     "pos": "",
+     "gloss": "તોપણ",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "તપણ",
+     "pos": "",
+     "gloss": "તોપણ",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "તપણ",
+     "pos": "",
+     "gloss": "તોપણ, તથાપિ",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 213,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "કડેંક",
+     "pos": "",
+     "gloss": "કદાચ્",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "કડેંક",
+     "pos": "",
+     "gloss": "કદાચ",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "કડેંક",
+     "pos": "",
+     "gloss": "કદાચ",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 214,
+   "status": "agreed",
+   "headword": "કેનીંક",
+   "pos": "",
+   "gloss": "કદાચિત્",
+   "variants": {
+    "sonnet": {
+     "headword": "કેનીંક",
+     "pos": "",
+     "gloss": "કદાચિત્",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "કેનીંક",
+     "pos": "",
+     "gloss": "કદાચિત્",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "કેનીંક",
+     "pos": "",
+     "gloss": "કદાચિત",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 215,
+   "status": "agreed",
+   "headword": "વરી",
+   "pos": "",
+   "gloss": "વળી",
+   "variants": {
+    "sonnet": {
+     "headword": "વરી",
+     "pos": "",
+     "gloss": "વળી",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "વરી",
+     "pos": "",
+     "gloss": "વળી",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "વરી",
+     "pos": "",
+     "gloss": "વળી",
+     "uncertain": false
+    }
+   }
+  }
+ ]
+}

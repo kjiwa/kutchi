@@ -1,0 +1,572 @@
+{
+ "leaf": 47,
+ "printed_page": "૪૧",
+ "printed_pages": {
+  "sonnet": "૪૧",
+  "helium": "૪૧",
+  "flash": "૪૧"
+ },
+ "entries": [
+  {
+   "id": 785,
+   "status": "agreed",
+   "headword": "બોખો",
+   "pos": "ના. પૂ.",
+   "gloss": "અડવો, [કઢંગો] અડવું. બોખી અડવી.",
+   "variants": {
+    "sonnet": {
+     "headword": "બોખો",
+     "pos": "ના. પૂ.",
+     "gloss": "અડવો, [કઢંગો] અડવું. બોખી અડવી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "બોખો",
+     "pos": "ના. પૂ.",
+     "gloss": "અડવો, [કઢંગો] અડવું. બોખી અડવી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "બોખો",
+     "pos": "ના. પૂ.",
+     "gloss": "અડવો, [કઠંગો] અડવું. બોખી અડવી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 786,
+   "status": "agreed",
+   "headword": "બોધરી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "સાવરણી. બોગરો, સાવરણો.",
+   "variants": {
+    "sonnet": {
+     "headword": "બોધરી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "સાવરણી. બોગરો, સાવરણો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "બોધરી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "સાવરણી. બોગરો, સાવરણા.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "બોધરી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "સાવરણી. બોગરો, સાવરણો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 787,
+   "status": "agreed",
+   "headword": "બોડો",
+   "pos": "ના. પૂ.",
+   "gloss": "બેહેરો, બોડી, બેહેરી.",
+   "variants": {
+    "sonnet": {
+     "headword": "બોડો",
+     "pos": "ના. પૂ.",
+     "gloss": "બેહેરો, બોડી, બેહેરી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "બોડો",
+     "pos": "ના. પૂ.",
+     "gloss": "બેહેરો, બોડી, બેહેરી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "બોડો",
+     "pos": "ના. પૂ.",
+     "gloss": "બેહેરો, બોડી, બેહેરી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 788,
+   "status": "agreed",
+   "headword": "બોઢો",
+   "pos": "ના. પૂ.",
+   "gloss": "બૂઢો.",
+   "variants": {
+    "sonnet": {
+     "headword": "બોઢો",
+     "pos": "ના. પૂ.",
+     "gloss": "બૂઢો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "બોઢો",
+     "pos": "ના. પૂ.",
+     "gloss": "બૂઢો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "બોઢો",
+     "pos": "ના. પૂ.",
+     "gloss": "બૂઢો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 789,
+   "status": "agreed",
+   "headword": "બોય",
+   "pos": "વિ.",
+   "gloss": "બેઊ.",
+   "variants": {
+    "sonnet": {
+     "headword": "બોય",
+     "pos": "વિ.",
+     "gloss": "બેઊ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ઓય",
+     "pos": "વિ.",
+     "gloss": "બેઊ.",
+     "uncertain": true
+    },
+    "flash": {
+     "headword": "બોય",
+     "pos": "વિ.",
+     "gloss": "બેઊ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 790,
+   "status": "agreed",
+   "headword": "બોરો",
+   "pos": "વિ. પૂ.",
+   "gloss": "બોહોળો, ઝાઝો. બોરી, બોહોળી.",
+   "variants": {
+    "sonnet": {
+     "headword": "બોરો",
+     "pos": "વિ. પૂ.",
+     "gloss": "બોહોળો, ઝાઝો. બોરી, બોહોળી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "બોરો",
+     "pos": "વિ. પૂ.",
+     "gloss": "બોહોળો, ઝાઝો. બોરી, બોહોળી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "બોરો",
+     "pos": "વિ. પૂ.",
+     "gloss": "બોહોળો, ઝાઝો. બોરી, બોહોળી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 791,
+   "status": "agreed",
+   "headword": "બંભ",
+   "pos": "ના. પૂ.",
+   "gloss": "બારણું, બારણાં.",
+   "variants": {
+    "sonnet": {
+     "headword": "બંભ",
+     "pos": "ના. પૂ.",
+     "gloss": "બારણું, બારણાં.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "બંભ",
+     "pos": "ના. પૂ.",
+     "gloss": "બારણું, બારણાં.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "બંભ",
+     "pos": "ના. પૂ.",
+     "gloss": "બારણું, બારણાં.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 792,
+   "status": "agreed",
+   "headword": "ભખિયો",
+   "pos": "ના. પૂ.",
+   "gloss": "પેટપીડ, [ખાતાં કોઈની નજર લાગ વાનો વેહેમ.]",
+   "variants": {
+    "sonnet": {
+     "headword": "ભખિયો",
+     "pos": "ના. પૂ.",
+     "gloss": "પેટપીડ, [ખાતાં કોઈની નજર લાગ વાનો વેહેમ.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ભખિયો",
+     "pos": "ના. પૂ.",
+     "gloss": "પેટપીડ, [ખાતાં કોઈની નજર લાગ વાનો વેહેમ.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ભખિયો",
+     "pos": "ના. પૂ.",
+     "gloss": "પેટપીડ, [ખાતાં કોઈની નજર લાગવાનો વેહેમ.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 793,
+   "status": "agreed",
+   "headword": "ભગાડ",
+   "pos": "ના. પૂ.",
+   "gloss": "વરૂ, નહાર.",
+   "variants": {
+    "sonnet": {
+     "headword": "ભગાડ",
+     "pos": "ના. પૂ.",
+     "gloss": "વરૂ, નહાર.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ભગાડ",
+     "pos": "ના. પૂ.",
+     "gloss": "વરૂ, નહાર.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ભગાડ",
+     "pos": "ના. પૂ.",
+     "gloss": "વરૂ, નહાર.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 794,
+   "status": "agreed",
+   "headword": "ભચા",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "બચાવ.",
+   "variants": {
+    "sonnet": {
+     "headword": "ભચા",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "બચાવ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ભચા",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "બચાવ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ભચા",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "બચાવ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 795,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "ભજ્જ",
+     "pos": "ક્રિ.",
+     "gloss": "ભાગ, નાશ. ભજાંતો, ભજાંતી, ભાગુછું. ભજાં, ભાગું. ભજો, ભાગો, નાશો. ભજી, [ભાગી.ભજને, ભાગીશ ]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ભજ્જ",
+     "pos": "ક્રિ.",
+     "gloss": "ભાગ, નારા. ભજાંતો, ભજાંતી, ભાગુછું. ભજાં, ભાગ્યું. ભજો, ભાગો, નાશો. ભજી, [ભાગી. ભજને, ભાગીરા ]",
+     "uncertain": true
+    },
+    "flash": {
+     "headword": "ભજ્જ",
+     "pos": "ક્રિ.",
+     "gloss": "ભાગ, નાશ. ભજંતો, ભજંતી, ભાગ્યુંછું. ભજં, ભાગ્યું. ભજો, ભાગો, નાશો. ભજી, ભાગી. ભજને, ભાગીશ]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 796,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "ભટકી",
+     "pos": "કૃ.",
+     "gloss": "તરડાઇ, ફાટી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ભટકી",
+     "pos": "કૃ.",
+     "gloss": "તરડાઈ, ફાટી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ભટકી",
+     "pos": "કૃ.",
+     "gloss": "તરડાછ, ફાટી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 797,
+   "status": "agreed",
+   "headword": "ભટાકા",
+   "pos": "ના. પૂ.",
+   "gloss": "બટાટાં.",
+   "variants": {
+    "sonnet": {
+     "headword": "ભટાકા",
+     "pos": "ના. પૂ.",
+     "gloss": "બટાટાં.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ભટાકા",
+     "pos": "ના. પૂ.",
+     "gloss": "બટાટાં.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ભટાકા",
+     "pos": "ના. પૂ.",
+     "gloss": "બટાટાં.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 798,
+   "status": "agreed",
+   "headword": "ભઠ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ચરક, હગાર. [ગુઆનો.] ભઠયું, ચરક.",
+   "variants": {
+    "sonnet": {
+     "headword": "ભઠ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ચરક, હગાર. [ગુઆનો.] ભઠયું, ચરક.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ભઠ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ચરક, હગાર. [ગુઆનો.] ભઠયું, ચરક.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ભઠ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ચરક, હગાર. [ગુઆનો.] ભઠચ્યું, ચરક.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 799,
+   "status": "agreed",
+   "headword": "ભઠો",
+   "pos": "ના. પૂ.",
+   "gloss": "ચાઠું. ભઠા, ચાઠાં.",
+   "variants": {
+    "sonnet": {
+     "headword": "ભઠો",
+     "pos": "ના. પૂ.",
+     "gloss": "ચાઠું. ભઠા, ચાઠાં.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ભઠો",
+     "pos": "ના. પૂ.",
+     "gloss": "ચાઠું. ભઠા, ચાઠાં.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ભઠો",
+     "pos": "ના. પૂ.",
+     "gloss": "થાઠું. ભઠા, થાઠાં.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 800,
+   "status": "agreed",
+   "headword": "ભત્ત",
+   "pos": "ના. પૂ.",
+   "gloss": "ભાત, રાંધેલા ચોખા. [ભકતં.]",
+   "variants": {
+    "sonnet": {
+     "headword": "ભત્ત",
+     "pos": "ના. પૂ.",
+     "gloss": "ભાત, રાંધેલા ચોખા. [ભકતં.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ભત્ત",
+     "pos": "ના. પૂ.",
+     "gloss": "ભાત, રાંધેલા ચોખા. [ભક્તં.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ભત્ત",
+     "pos": "ના. પૂ.",
+     "gloss": "ભાત, રાંધેલા ચોખા. [ભકતં.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 801,
+   "status": "agreed",
+   "headword": "ભત્ત",
+   "pos": "ના. પૂ.",
+   "gloss": "ભાત, [ખેતરમાં ખાવા ભાતું લઈજવું તે.]",
+   "variants": {
+    "sonnet": {
+     "headword": "ભત્ત",
+     "pos": "ના. પૂ.",
+     "gloss": "ભાત, [ખેતરમાં ખાવા ભાતું લઈજવું તે.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ભત્ત",
+     "pos": "ના. પૂ.",
+     "gloss": "ભાત, [ખેતરમાં ખાવા ભાતું લઈજવું તે.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ભત્ત",
+     "pos": "ના. પૂ.",
+     "gloss": "ભાત, [ખેતરમાં ખાવા ભાતું લઈજવું તે.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 802,
+   "status": "agreed",
+   "headword": "ભતાર",
+   "pos": "કૃ.",
+   "gloss": "ખેડુને ખેતરમાં ભાતું આપવા જનાર.",
+   "variants": {
+    "sonnet": {
+     "headword": "ભતાર",
+     "pos": "કૃ.",
+     "gloss": "ખેડુને ખેતરમાં ભાતું આપવા જનાર.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ભતાર",
+     "pos": "કૃ.",
+     "gloss": "ખેડુને ખેતરમાં ભાતું આપવા જનાર.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ભતાર",
+     "pos": "કૃ.",
+     "gloss": "ખેડુને ખેતરમાં ભાતું આપવા જનાર.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 803,
+   "status": "agreed",
+   "headword": "ભધક",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ભોટવો, કુંપી.",
+   "variants": {
+    "sonnet": {
+     "headword": "ભધક",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ભોટવો, કુંપી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ભધક",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ભોટવો, કુંપી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ભધક",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ભોટવો, કુંપી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 804,
+   "status": "agreed",
+   "headword": "ભધ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "બદ, આળ.",
+   "variants": {
+    "sonnet": {
+     "headword": "ભધ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "બદ, આળ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ભધ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "બદ, આળ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ભધ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "બદ, આળ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 805,
+   "status": "agreed",
+   "headword": "ભભુ",
+   "pos": "ના. પૂ.",
+   "gloss": "ભોટવો, કુંપી. [ભભુ, આતશબાજીમાં દારૂ નાં દાડમ થાયછે તે.]",
+   "variants": {
+    "sonnet": {
+     "headword": "ભભુ",
+     "pos": "ના. પૂ.",
+     "gloss": "ભોટવો, કુંપી. [ભભુ, આતશબાજીમાં દારૂ નાં દાડમ થાયછે તે.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ભભુ",
+     "pos": "ના. પૂ.",
+     "gloss": "ભોટવો, કુંપી. [ભભુ, આતરાબાજીમાં દારૂ નાં દાડમ થાયછે તે.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ભભુ",
+     "pos": "ના. પૂ.",
+     "gloss": "ભોટવો, કુંપી. [ભભુ, આતશબાજીમાં દારૂનાં દાડમ થાયછે તે.]",
+     "uncertain": false
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,143 @@
+{
+ "leaf": 51,
+ "model": "openrouter:google/gemini-3.8-flash",
+ "reasoning": "low",
+ "printed_page": "૪૫",
+ "entries": [
+  {
+   "headword": "માઠ",
+   "pos": "અ.",
+   "gloss": "ચૂપ, છાના, છાની, વગેરે.",
+   "uncertain": false
+  },
+  {
+   "headword": "માડુ",
+   "pos": "ના. પૂ.",
+   "gloss": "માણસ, પુરૂષ.",
+   "uncertain": false
+  },
+  {
+   "headword": "માડયાસી",
+   "pos": "",
+   "gloss": "ન્યાલ થયા.",
+   "uncertain": false
+  },
+  {
+   "headword": "માણકી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "આંખની કીકી, રત્ન.[બહુ વચનમાં માણકિયું.",
+   "uncertain": false
+  },
+  {
+   "headword": "માથલો",
+   "pos": "ના. પૂ.",
+   "gloss": "ઉપરનો. માથલા, ઉપરના. માથલી, [ઉપરની.",
+   "uncertain": false
+  },
+  {
+   "headword": "માની",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "રોટલો. માનિયું, રોટલા.",
+   "uncertain": false
+  },
+  {
+   "headword": "માનઈ",
+   "pos": "ના. સ્ત્રી",
+   "gloss": "તાવડી, કલેઠું.",
+   "uncertain": false
+  },
+  {
+   "headword": "મીં",
+   "pos": "ના. પૂ.",
+   "gloss": "મેહ, વર્ષાદ.",
+   "uncertain": false
+  },
+  {
+   "headword": "મિટ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "નજર. [એનું બહુવચન થતું નથી.]",
+   "uncertain": false
+  },
+  {
+   "headword": "મિટ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ગાલ. મીઠુ, ગાલો.",
+   "uncertain": false
+  },
+  {
+   "headword": "મિટ્ટી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "માટી, ધૂળ. [લોઢું]",
+   "uncertain": false
+  },
+  {
+   "headword": "મિઠ્ઠો, લો",
+   "pos": "ના. પૂ.",
+   "gloss": "પોલાદ, ગજવેલ, ખરૂં લોઢું. [મોંઠું",
+   "uncertain": false
+  },
+  {
+   "headword": "મીડે",
+   "pos": "અ.",
+   "gloss": "બધા. [મળે ઉપરથી] [કચ્છમાં “ળ” ને ઠેકાણે ઘણાખરા “ડ” બોલેછે. તેથી “મળે” ઉપરથી “મડે.”]",
+   "uncertain": false
+  },
+  {
+   "headword": "મિધી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "મેંધી.",
+   "uncertain": false
+  },
+  {
+   "headword": "મિરિયું",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "મરીઓ. [ગુજરાતીમાં “મરી” શબ્દ બહુવચનમાંજ બોલાય છે, તેમજ કચ્છીમાં પણ મીરિયું બોલાય છે.",
+   "uncertain": false
+  },
+  {
+   "headword": "મીસ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ખડી, ધોળી માટી.",
+   "uncertain": false
+  },
+  {
+   "headword": "મુ",
+   "pos": "સ.",
+   "gloss": "હું. મુકે, મને. મુલા, મારે કાજે. મુંજો, મારો. મુંમેં, મારામાં.",
+   "uncertain": false
+  },
+  {
+   "headword": "મુંગણુ",
+   "pos": "ના. પૂ.",
+   "gloss": "માંકડ. [બહુવચનમાં પણ એવું જ રૂપ [રહે છે.]",
+   "uncertain": false
+  },
+  {
+   "headword": "મુંગ",
+   "pos": "ના. પૂ.",
+   "gloss": "મગ.",
+   "uncertain": false
+  },
+  {
+   "headword": "મુછો",
+   "pos": "ના. પૂ.",
+   "gloss": "કૂંચો. [લોટો અંદરથી સાફ કરવાનો લાકડાનો કૂચો.]]",
+   "uncertain": true
+  },
+  {
+   "headword": "મુંઝ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "અકડામણ.",
+   "uncertain": true
+  },
+  {
+   "headword": "મુંડ",
+   "pos": "ના. સ્ત્રી",
+   "gloss": "હજામત. [ગુજરાત કાઠીયાવાડમાં “મુંડ”",
+   "uncertain": true
+  }
+ ],
+ "input_tokens": 2139,
+ "output_tokens": 1238,
+ "cost_usd": 0.00624675
+}

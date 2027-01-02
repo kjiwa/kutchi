@@ -1,0 +1,119 @@
+{
+ "leaf": 29,
+ "model": "openrouter:google/gemini-3.8-flash",
+ "reasoning": "low",
+ "printed_page": "૨૩",
+ "entries": [
+  {
+   "headword": "ઝુર",
+   "pos": "ક્રિ.",
+   "gloss": "ભાંગ્ય, ભાગીનાંખ. ઝૂરિયાંતો ભાંગું છું, ઝુરિયાં ભાંગ્યું. ઝુડો ભાંગો. ઝુરી ભાંગી, ઝુરને ભાંગીશ. ઝુર્યો ભાંગ્યો.",
+   "uncertain": false
+  },
+  {
+   "headword": "ઝોપ",
+   "pos": "અ.",
+   "gloss": "બરાબર. ઝોપે બરાબર રીતે.",
+   "uncertain": false
+  },
+  {
+   "headword": "ઝંડા",
+   "pos": "ના. પૂ.",
+   "gloss": "બાળમોવાળા.",
+   "uncertain": false
+  },
+  {
+   "headword": "ટક",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ટંક, વેળા.",
+   "uncertain": false
+  },
+  {
+   "headword": "ટકી",
+   "pos": "ના. સ્ત્રી",
+   "gloss": "પૂરી ગોળવાળી. અથવા ગળી પૂરી. ટકિયું પૂરિઓ.",
+   "uncertain": false
+  },
+  {
+   "headword": "ટર",
+   "pos": "ક્રિ.",
+   "gloss": "ટીંગા. ટરે અથવા ટેરે ટીંગાય. ટરિયાંતો ટીંગાઉં છું. ટરિયાં ટીંગાઊં. ટરો ટીંગાઓ. ટર્યો ટીંગાણો. ટરે ટીંગાણી. ટરને ટીંગાઇશ.",
+   "uncertain": false
+  },
+  {
+   "headword": "ટાંડી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "દિવાસળી.",
+   "uncertain": false
+  },
+  {
+   "headword": "ટાંડો",
+   "pos": "ના. પૂ.",
+   "gloss": "દેવતા.",
+   "uncertain": false
+  },
+  {
+   "headword": "ટાય",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "મેહેનત, ત્રસ્તી.",
+   "uncertain": false
+  },
+  {
+   "headword": "ટિક",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "કાચનો તખ્તો.",
+   "uncertain": false
+  },
+  {
+   "headword": "ટિકો",
+   "pos": "ના. પૂ.",
+   "gloss": "ચાંદલો, ટીલું. ટકા ચાંદલા. ટીકી ટિલડી.",
+   "uncertain": false
+  },
+  {
+   "headword": "ટિપૂ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "વાયદો.",
+   "uncertain": false
+  },
+  {
+   "headword": "ટિપર",
+   "pos": "ના. સ્ત્રી",
+   "gloss": "મૂંડ, માથું.",
+   "uncertain": false
+  },
+  {
+   "headword": "ટુકર",
+   "pos": "વિ.",
+   "gloss": "કડકો. ટુકરી કડકી.",
+   "uncertain": false
+  },
+  {
+   "headword": "ટુંટડા",
+   "pos": "ના. પૂ",
+   "gloss": "કુંટીઆં. [પગ વાળીને સૂવું તે.]",
+   "uncertain": false
+  },
+  {
+   "headword": "ટોખી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ડુબકી ટોખિયું ડુબકિઓ.",
+   "uncertain": false
+  },
+  {
+   "headword": "ટોડી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "વાંસની લાકડી.",
+   "uncertain": false
+  },
+  {
+   "headword": "ટોપી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "હુક્કાની ચલમ. ટોપિયું ચલમો.",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 2139,
+ "output_tokens": 1005,
+ "cost_usd": 0.005373
+}

@@ -1,0 +1,143 @@
+{
+ "leaf": 40,
+ "model": "openrouter:anthropic/claude-sonnet-5.6",
+ "reasoning": null,
+ "printed_page": "૩૪",
+ "entries": [
+  {
+   "headword": "પગર",
+   "pos": "ના. પૂ.",
+   "gloss": "પરસેવો.",
+   "uncertain": false
+  },
+  {
+   "headword": "પગર",
+   "pos": "ના. પૂ.",
+   "gloss": "ડુંડાંની વલ્ય, [અનાજ ડુંડામાંથી કાઢવા ઊપર બળદ ફેરવવા માટે ગોળ કુંડાળાં રૂપે પાથરવામાં આવેછે તે.]",
+   "uncertain": false
+  },
+  {
+   "headword": "પછોટી, અથવા પીછોટી.",
+   "pos": "ના.સ્ત્રી.",
+   "gloss": "લંગોટી. પછોટો,લંગોટો.",
+   "uncertain": false
+  },
+  {
+   "headword": "પટ્ટ",
+   "pos": "ના. પૂ.",
+   "gloss": "ભોંય.",
+   "uncertain": false
+  },
+  {
+   "headword": "પટ",
+   "pos": "ના. પૂ.",
+   "gloss": "હીર.",
+   "uncertain": false
+  },
+  {
+   "headword": "પઠ્ઠું",
+   "pos": "ના.પૂ.",
+   "gloss": "બકરીનું મોટું,બચ્ચું. પઠ્ઠ,બકરીનાં મોટાં બચાં.",
+   "uncertain": false
+  },
+  {
+   "headword": "પઠંદો",
+   "pos": "ના.પૂ.",
+   "gloss": "ઓથ,આરારો.કોઇ એને પઠંજો પણ કહેછે.",
+   "uncertain": false
+  },
+  {
+   "headword": "પન્યે અથવા પનઈ",
+   "pos": "ના. પૂ.",
+   "gloss": "પંડે.",
+   "uncertain": false
+  },
+  {
+   "headword": "પન્યઉ",
+   "pos": "વિ.",
+   "gloss": "પાંચમો, પાચમું. પન્યઈ, પાચમી.",
+   "uncertain": false
+  },
+  {
+   "headword": "પન્ન",
+   "pos": "ના. પૂ.",
+   "gloss": "પાન, પાંદડાં, પાંદડું.",
+   "uncertain": true
+  },
+  {
+   "headword": "પનો",
+   "pos": "ના. પૂ.",
+   "gloss": "પાનું, એક આખો કાગળ અથવા તા.",
+   "uncertain": false
+  },
+  {
+   "headword": "પત્તર",
+   "pos": "ના. પૂ.",
+   "gloss": "જવાબ, [પત્ર ઊપરથી]",
+   "uncertain": false
+  },
+  {
+   "headword": "પત્તી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "પાંતી, ભાગ. પત્તીયું, પાંતીઓ.",
+   "uncertain": false
+  },
+  {
+   "headword": "પતંગ",
+   "pos": "ના. પૂ.",
+   "gloss": "તણખો, દેવતાનો ઝેર.",
+   "uncertain": false
+  },
+  {
+   "headword": "પતંગ",
+   "pos": "ના. પૂ.",
+   "gloss": "એક જાતનું લાકડું જેને ખત્રીલોકો રંગમાં વાપરે છે તે,",
+   "uncertain": false
+  },
+  {
+   "headword": "પપ્પ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "પેપડી, પપ્પું, પેપડિયો.",
+   "uncertain": false
+  },
+  {
+   "headword": "પર્યાં",
+   "pos": "અવ્યય",
+   "gloss": "છેટે, આઘે. [ત્રણે જાતીમાં રૂપ બદલાતું નથી.]",
+   "uncertain": true
+  },
+  {
+   "headword": "પરિએં",
+   "pos": "અ.",
+   "gloss": "પરમ દહાડે, ત્રીજે દિવસે.",
+   "uncertain": false
+  },
+  {
+   "headword": "પલ્લી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "બોરડીનાં પાંદડાં. [કાડિયાાવાડમાં “પાલો” કહેછે]",
+   "uncertain": false
+  },
+  {
+   "headword": "પાં",
+   "pos": "ક્રિ.",
+   "gloss": "પડું.",
+   "uncertain": false
+  },
+  {
+   "headword": "પાઈ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ફાંસી.",
+   "uncertain": false
+  },
+  {
+   "headword": "પાંકે",
+   "pos": "સ.",
+   "gloss": "આપણને. “કે” બીજીનો પ્રત્યય.",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 4202,
+ "output_tokens": 2200,
+ "cost_usd": 0.030404
+}

@@ -1,0 +1,101 @@
+{
+ "leaf": 62,
+ "model": "openrouter:anthropic/claude-sonnet-5.6",
+ "reasoning": null,
+ "printed_page": "૫૬",
+ "entries": [
+  {
+   "headword": "શેતર",
+   "pos": "ક્રિ.",
+   "gloss": "સીંચ, શેતરિયાં, સીંચું. શેતરો. સીંચો. શેતરને, સીંચીશ [બી. પૂ. ૧ વચન.]",
+   "uncertain": false
+  },
+  {
+   "headword": "શેવડો",
+   "pos": "ના.પૂ.",
+   "gloss": "શેળો, એક કાંટાવાળું નાનું જનાવર થાયછેતે.",
+   "uncertain": false
+  },
+  {
+   "headword": "શોખ",
+   "pos": "ના. પૂ.",
+   "gloss": "શોક, અફશોશ.",
+   "uncertain": false
+  },
+  {
+   "headword": "સઈ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "એકજાતનું દાણાભરવાનું માપ, તેનું માપ જૂદે જૂદે ઠેકાણે જુદુંછે. દરબારી તોલ ૮માપના સઈ [થાયછે તે.",
+   "uncertain": false
+  },
+  {
+   "headword": "સખ્ખર",
+   "pos": "વિ.",
+   "gloss": "સરસ.",
+   "uncertain": false
+  },
+  {
+   "headword": "સચબુચલો",
+   "pos": "વિ. પૂ.",
+   "gloss": "ખરેખરો, સાચેસાચો. સચબુચલી, [સાચી.",
+   "uncertain": false
+  },
+  {
+   "headword": "સટ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "દોડ, [દોડવું.] સટુ દોડો.",
+   "uncertain": false
+  },
+  {
+   "headword": "સડસલો",
+   "pos": "ના. પૂ.",
+   "gloss": "હજારી ગુલ. [પીળા ઘણી પાંખડીવાળા ગલ ગોટા થાયછે તેનો છોડ.]",
+   "uncertain": false
+  },
+  {
+   "headword": "સણુસ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "શરમ, ઓશિઆળ.",
+   "uncertain": false
+  },
+  {
+   "headword": "સણાઓ",
+   "pos": "વિ. પૂ.",
+   "gloss": "પાંશરો. સણાઈ, પાંશરી.",
+   "uncertain": false
+  },
+  {
+   "headword": "સત્ત",
+   "pos": "વિ.",
+   "gloss": "સાત.",
+   "uncertain": false
+  },
+  {
+   "headword": "સદ",
+   "pos": "ના. પૂ.",
+   "gloss": "સાદ જેમકે ફલાણો §“સદતો” કરે.",
+   "uncertain": false
+  },
+  {
+   "headword": "સધપાક",
+   "pos": "ના પૂ.",
+   "gloss": "પેટપીડ.",
+   "uncertain": false
+  },
+  {
+   "headword": "સન",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "સારણ. સનુ, સારણો. [નદીનું. પાણી વાડીમાં વાળીલેવું તે.]",
+   "uncertain": false
+  },
+  {
+   "headword": "સનો",
+   "pos": "વિ",
+   "gloss": "નાનો, ઝીણો. સની, ઝીણી. સનડો, ઝીણકો. સનડી, ઝીણકી. [ગુજરાતમાં નાનાસાથે “સ્નો,સ્ની” જોડીને બોલાયછે, જેમકે, “નાનોસ્નો” “નાનાસ્ના” તે ઉપરથી સનો થયો હશે.",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 4202,
+ "output_tokens": 1844,
+ "cost_usd": 0.026844
+}

@@ -1,0 +1,458 @@
+{
+ "leaf": 43,
+ "printed_page": "૩૭",
+ "printed_pages": {
+  "sonnet": "૩૭",
+  "helium": "૩૭",
+  "flash": "૩૭"
+ },
+ "entries": [
+  {
+   "id": 710,
+   "status": "agreed",
+   "headword": "પીતાઈગાજર",
+   "pos": "ના. પૂ.",
+   "gloss": "પીતાળુ ગાજર.",
+   "variants": {
+    "sonnet": {
+     "headword": "પીતાઈગાજર",
+     "pos": "ના. પૂ.",
+     "gloss": "પીતાળુ ગાજર.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પીતાઈગાજર",
+     "pos": "ના. પૂ.",
+     "gloss": "પીતાળુ ગાજર.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પીતાઈગાજર",
+     "pos": "ના. પૂ.",
+     "gloss": "પીતાળુ ગાજર.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 711,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "પિનણુ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ભીખ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પિનણ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ભીખ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પિનણ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ભીખ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 712,
+   "status": "agreed",
+   "headword": "પિનવું",
+   "pos": "ક્રિ.",
+   "gloss": "ભીખમાગવી.",
+   "variants": {
+    "sonnet": {
+     "headword": "પિનવું",
+     "pos": "ક્રિ.",
+     "gloss": "ભીખમાગવી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પિનવું",
+     "pos": "ક્રિ.",
+     "gloss": "ભીખમાગવી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પિનવું",
+     "pos": "ક્રિ.",
+     "gloss": "ભીખમાગવી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 713,
+   "status": "agreed",
+   "headword": "પિનો",
+   "pos": "વિ. પૂ.",
+   "gloss": "નક્કર, [નારીજાતીમાં પીની.]",
+   "variants": {
+    "sonnet": {
+     "headword": "પિનો",
+     "pos": "વિ. પૂ.",
+     "gloss": "નક્કર, [નારીજાતીમાં પીની.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પિનો",
+     "pos": "વિ. પૂ.",
+     "gloss": "નક્કર, [નારીજાતીમાં પીની.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પિનો",
+     "pos": "વિ. પૂ.",
+     "gloss": "નક્કર, [નારીજાતીમાં પીની.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 714,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "પિય",
+     "pos": "ક્રિ.",
+     "gloss": "દલ્ય, પીય. પિયાંતો, પિયાેતી, દળુંછું. પિયાં, દળું. પીઠો, દળ્યો. પીને,દળીશ. પિયણુ,દળવા. પિયો,દળો.",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "પિય",
+     "pos": "ક્રિ.",
+     "gloss": "દલ્ય, પીય. પિયાંતો, પિયોતી, દળુંછું. પિયાં, દળું. પીઠો, દળ્યો. પીને,દળીરા. પિયણ,દળવા. પિયો,દળો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પિય",
+     "pos": "ક્રિ.",
+     "gloss": "દલ્ય, પીય. પિયાંતો, પિયોતી, દળુંછું. પિયાં, દળ્યું. પીઠો, દળ્યો. પીને, દળીશ. પિયણ, દળવા. પિયો, દળો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 715,
+   "status": "agreed",
+   "headword": "પિયણું",
+   "pos": "ના. પૂ",
+   "gloss": "દળણું. પિયણા, દળણાં.",
+   "variants": {
+    "sonnet": {
+     "headword": "પિયણું",
+     "pos": "ના. પૂ",
+     "gloss": "દળણું. પિયણા, દળણાં.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પિયણું",
+     "pos": "ના. પૂ",
+     "gloss": "દળણું. પિયણા, દળણાં.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પિયણું",
+     "pos": "ના. પૂ.",
+     "gloss": "દળણું. પિયણા, દળણાં.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 716,
+   "status": "agreed",
+   "headword": "પિયો",
+   "pos": "ના. પૂ",
+   "gloss": "પયું, [કોસ ખેડે ત્યારે બળદો જે જગ્યામાં ચાલેછે તે જગ્યાનું નામ.]",
+   "variants": {
+    "sonnet": {
+     "headword": "પિયો",
+     "pos": "ના. પૂ",
+     "gloss": "પયું, [કોસ ખેડે ત્યારે બળદો જે જગ્યામાં ચાલેછે તે જગ્યાનું નામ.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પિયો",
+     "pos": "ના. પૂ",
+     "gloss": "પયું, [કોસ ખેડે ત્યારે બળદો જે જગ્યામાં ચાલેછે તે જગ્યાનું નામ.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પિયો",
+     "pos": "ના. પૂ.",
+     "gloss": "પયું, [કોસ ખેડે ત્યારે બળદો જે જગ્યામાં ચાલેછે તે જગ્યાનું નામ.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 717,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "પુજ્જ",
+     "pos": "ક્રિ.",
+     "gloss": "પોંહોચ, પુગ. પુજો,પોંહોચો. પુજાં,પોંહોચું. પુજને,પોંહોચીશ,પુગીશ,પુજ્યો, પોંહોચ્યો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પુજ્જ",
+     "pos": "ક્રિ.",
+     "gloss": "પોંહોચ, પુગ. પુજો, પોંહોચો. પુજાં, પોંહોચું. પુજને, પોંહોચીરા,પુગીરા, પુજ્યો, પોંહોચ્યો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પુજ્જ",
+     "pos": "ક્રિ.",
+     "gloss": "પોંહોચ, પુગ. પુજો, પોંહોચો. પુજ્યાં, પોંહોચ્યું. પુજને, પોંહોચીશ, પુગીશ, પુજ્યો, પોંહોચ્યો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 718,
+   "status": "agreed",
+   "headword": "પુઠા",
+   "pos": "ના. પૂ.",
+   "gloss": "પીઠ, વાંસો.",
+   "variants": {
+    "sonnet": {
+     "headword": "પુઠા",
+     "pos": "ના. પૂ.",
+     "gloss": "પીઠ, વાંસો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પુઠા",
+     "pos": "ના. પૂ.",
+     "gloss": "પીઠ, વાંસો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પુઠા",
+     "pos": "ના. પૂ.",
+     "gloss": "પીઠ, વાંસો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 719,
+   "status": "agreed",
+   "headword": "પુઠિયા",
+   "pos": "અ.",
+   "gloss": "પાછળ,વાંસે.",
+   "variants": {
+    "sonnet": {
+     "headword": "પુઠિયા",
+     "pos": "અ.",
+     "gloss": "પાછળ,વાંસે.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પુઠિયા",
+     "pos": "અ.",
+     "gloss": "પાછળ, વાંસે.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પુઠિયા",
+     "pos": "અ.",
+     "gloss": "પાછળ, વાંસે.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 720,
+   "status": "agreed",
+   "headword": "પુણી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "પૂરી. પુણિયું પૂરિયો.",
+   "variants": {
+    "sonnet": {
+     "headword": "પુણી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "પૂરી. પુણિયું પૂરિયો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પુણી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "પૂરી. પુણિયું પૂરિયો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પુણી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "પૂરી. પુણિયું પૂરીયો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 721,
+   "status": "agreed",
+   "headword": "પૂત્ર",
+   "pos": "ના. પૂ.",
+   "gloss": "દિકરો. [દીકરાને “પૂત્રજ” બોલેછે તેથીઆ શબ્દ આંહી દાખલ કર્યોછે.]",
+   "variants": {
+    "sonnet": {
+     "headword": "પૂત્ર",
+     "pos": "ના. પૂ.",
+     "gloss": "દિકરો. [દીકરાને “પૂત્રજ” બોલેછે તેથીઆ શબ્દ આંહી દાખલ કર્યોછે.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પૂત્ર",
+     "pos": "ના. પૂ.",
+     "gloss": "દિકરો. [દીકરાને “પૂત્રજ” બોલેછે તેથી આ શબ્દ આંહી દાખલ કર્યોછે.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પૂત્ર",
+     "pos": "ના. પૂ.",
+     "gloss": "દિકરો. [દીકરાને \"પૂત્રજ\" બોલેછે તેથી આ શબ્દ આંહી દાખલ કર્યોછે.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 722,
+   "status": "agreed",
+   "headword": "પુંભડો",
+   "pos": "ના. પૂ.",
+   "gloss": "બચોળિયું, [બિલાડીનું બચ્ચું.] પુંભડા,બચોળિયાં.",
+   "variants": {
+    "sonnet": {
+     "headword": "પુંભડો",
+     "pos": "ના. પૂ.",
+     "gloss": "બચોળિયું, [બિલાડીનું બચ્ચું.] પુંભડા,બચોળિયાં.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પુંભડો",
+     "pos": "ના. પૂ.",
+     "gloss": "બચોળિયું, [બિલાડીનું બચ્ચું.] પુંભડા,બચોળિયાં.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પુંભડો",
+     "pos": "ના. પૂ.",
+     "gloss": "બચોળિયું, [બિલાડીનું બચ્ચું.] પુંભડા, બચોળિયાં.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 723,
+   "status": "agreed",
+   "headword": "પુરે",
+   "pos": "ના. પૂ.",
+   "gloss": "માથોડું, માથાપુર. પુરૂષ.",
+   "variants": {
+    "sonnet": {
+     "headword": "પુરે",
+     "pos": "ના. પૂ.",
+     "gloss": "માથોડું, માથાપુર. પુરૂષ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પુરે",
+     "pos": "ના. પૂ.",
+     "gloss": "માથોડું, માથાપુર. પુરૂષ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પુરે",
+     "pos": "ના. પૂ.",
+     "gloss": "માથોડું, માથાપુર. પુરૂષ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 724,
+   "status": "agreed",
+   "headword": "પે",
+   "pos": "ના. પૂ.",
+   "gloss": "બાપ, પિતા.",
+   "variants": {
+    "sonnet": {
+     "headword": "પે",
+     "pos": "ના. પૂ.",
+     "gloss": "બાપ, પિતા.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પે",
+     "pos": "ના. પૂ.",
+     "gloss": "બાપ, પિતા.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પે",
+     "pos": "ના. પૂ.",
+     "gloss": "બાપ, પિતા.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 725,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "પેચ્ચો",
+     "pos": "ના. પૂ.",
+     "gloss": "ચીપડો, [આંખોમાંથી છોકરાંને ધોળો રસી જેવો બગાડ નીકળેછે તે.] પેચ્ચા, ચીપડા.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પેરચો",
+     "pos": "ના. પૂ.",
+     "gloss": "ચીપડો, [આંખોમાંથી છોકરાંને ધોળો રસી જેવો બગાડ નીકળેછે તે.] પેરચા, ચીપડા.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પેરચ્યો",
+     "pos": "ના. પૂ.",
+     "gloss": "ચીપેડો, [આંખોમાંથી છોકરાંને ધોળો રસી જેવો બગાડ નીકળેછે તે.] પેરચ્યા, ચીપડા.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 726,
+   "status": "agreed",
+   "headword": "પેણ",
+   "pos": "ના. પૂ.",
+   "gloss": "પાણ, [નવાં લુગડાંને વણકર અનાજનો આર દેછે તે.]",
+   "variants": {
+    "sonnet": {
+     "headword": "પેણ",
+     "pos": "ના. પૂ.",
+     "gloss": "પાણ, [નવાં લુગડાંને વણકર અનાજનો આર દેછે તે.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પેણ",
+     "pos": "ના. પૂ.",
+     "gloss": "પાણ, [નવાં લુગડાંને વણકર અનાજનો આર દેછે તે.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પેણ",
+     "pos": "ના. પૂ.",
+     "gloss": "પાણ, [નવાં લુગડાંને વણકર અનાજનો આર્ દેછે તે.]",
+     "uncertain": false
+    }
+   }
+  }
+ ]
+}

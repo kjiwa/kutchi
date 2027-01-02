@@ -1,0 +1,173 @@
+{
+ "leaf": 237,
+ "model": "openrouter:google/gemini-helium",
+ "reasoning": "low",
+ "printed_page": "217",
+ "entries": [
+  {
+   "headword": "Ū, hū, sō, ī, hī",
+   "pos": "",
+   "gloss": "He",
+   "uncertain": false
+  },
+  {
+   "headword": "Un-jō, hun-jō, tẽ-jō",
+   "pos": "",
+   "gloss": "Of him",
+   "uncertain": false
+  },
+  {
+   "headword": "Un-jō, hun-jō, tẽ-jō",
+   "pos": "",
+   "gloss": "His",
+   "uncertain": false
+  },
+  {
+   "headword": "Ū, hū, sē, ī, hī",
+   "pos": "",
+   "gloss": "They",
+   "uncertain": false
+  },
+  {
+   "headword": "Unī-jō, hunī-jō, tēnī-jō",
+   "pos": "",
+   "gloss": "Of them",
+   "uncertain": false
+  },
+  {
+   "headword": "Unī-jō, hunī-jō, tēnī-jō",
+   "pos": "",
+   "gloss": "Their",
+   "uncertain": false
+  },
+  {
+   "headword": "Hath",
+   "pos": "",
+   "gloss": "Hand",
+   "uncertain": false
+  },
+  {
+   "headword": "Pag",
+   "pos": "",
+   "gloss": "Foot",
+   "uncertain": false
+  },
+  {
+   "headword": "Nak",
+   "pos": "",
+   "gloss": "Nose",
+   "uncertain": false
+  },
+  {
+   "headword": "Akh",
+   "pos": "",
+   "gloss": "Eye",
+   "uncertain": false
+  },
+  {
+   "headword": "Mõ",
+   "pos": "",
+   "gloss": "Mouth",
+   "uncertain": false
+  },
+  {
+   "headword": "Ḍandh",
+   "pos": "",
+   "gloss": "Tooth",
+   "uncertain": false
+  },
+  {
+   "headword": "Kan",
+   "pos": "",
+   "gloss": "Ear",
+   "uncertain": false
+  },
+  {
+   "headword": "Wār",
+   "pos": "",
+   "gloss": "Hair",
+   "uncertain": false
+  },
+  {
+   "headword": "Mathō",
+   "pos": "",
+   "gloss": "Head",
+   "uncertain": false
+  },
+  {
+   "headword": "Jibh, jibh",
+   "pos": "",
+   "gloss": "Tongue",
+   "uncertain": false
+  },
+  {
+   "headword": "Pēṭ",
+   "pos": "",
+   "gloss": "Belly",
+   "uncertain": false
+  },
+  {
+   "headword": "Puṭh, taḍō",
+   "pos": "",
+   "gloss": "Back",
+   "uncertain": false
+  },
+  {
+   "headword": "Lhō, lō",
+   "pos": "",
+   "gloss": "Iron",
+   "uncertain": false
+  },
+  {
+   "headword": "Sōna",
+   "pos": "",
+   "gloss": "Gold",
+   "uncertain": false
+  },
+  {
+   "headword": "Rupō",
+   "pos": "",
+   "gloss": "Silver",
+   "uncertain": false
+  },
+  {
+   "headword": "Pē, bāpā",
+   "pos": "",
+   "gloss": "Father",
+   "uncertain": false
+  },
+  {
+   "headword": "Mā, bhābhī",
+   "pos": "",
+   "gloss": "Mother",
+   "uncertain": false
+  },
+  {
+   "headword": "Bhā",
+   "pos": "",
+   "gloss": "Brother",
+   "uncertain": false
+  },
+  {
+   "headword": "Bhēṇ",
+   "pos": "",
+   "gloss": "Sister",
+   "uncertain": false
+  },
+  {
+   "headword": "Māḍū, māṛū",
+   "pos": "",
+   "gloss": "Man",
+   "uncertain": false
+  },
+  {
+   "headword": "Bāeḍī, bāyaḍī",
+   "pos": "",
+   "gloss": "Woman",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 1972,
+ "output_tokens": 1805,
+ "cost_usd": 0.0164955
+}

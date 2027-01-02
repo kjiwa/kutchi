@@ -1,0 +1,137 @@
+{
+ "leaf": 56,
+ "model": "openrouter:google/gemini-helium",
+ "reasoning": "low",
+ "printed_page": "૫૦",
+ "entries": [
+  {
+   "headword": "લડ",
+   "pos": "ક્રિ.",
+   "gloss": "ઉચાળો ભર.",
+   "uncertain": false
+  },
+  {
+   "headword": "લડો",
+   "pos": "ના. પૂ.",
+   "gloss": "ઉચાળો.",
+   "uncertain": false
+  },
+  {
+   "headword": "લપ્પાડ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "લપડાક, ઢીંટ.",
+   "uncertain": false
+  },
+  {
+   "headword": "લપ્પઈ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "લાપશી, [કચ્છમાં ગોળ, ખાંડના પાણીમાં ચોખા રાંધેછે તેને “લપ્પઈ” કહેછે.",
+   "uncertain": false
+  },
+  {
+   "headword": "લબ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "લાળ, થુંક. (બહુવચનમાં લબુ.]",
+   "uncertain": true
+  },
+  {
+   "headword": "લભે",
+   "pos": "ક્રિ.",
+   "gloss": "જડે, હાથ આવે. લભ્યો, જડ્યો, લભી, જડી. [લભાણી, હાથ આવી.",
+   "uncertain": false
+  },
+  {
+   "headword": "લાંધ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "કાછડી.",
+   "uncertain": false
+  },
+  {
+   "headword": "લાંઠી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ઠેકડી, મશ્કરી.",
+   "uncertain": false
+  },
+  {
+   "headword": "લાડી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ચાથરૂં, લાડિયું, ચીથરાં.",
+   "uncertain": false
+  },
+  {
+   "headword": "લાડો",
+   "pos": "ના. પૂ.",
+   "gloss": "વર, લાડી, વહુ. [તરતમાં પરણેલ હોયછે તેને “લાડા લાડી” કહેછે.]",
+   "uncertain": false
+  },
+  {
+   "headword": "લાણ અથવા લોણ,",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "નજર, ચોટ.",
+   "uncertain": false
+  },
+  {
+   "headword": "લાણ અથવા લાણી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "લાહાણું. [નાતમાં કોઇ પ્રસંગે કાંઈ વાસણ અથવા બીજી કાંઈ વસ્તુ ઘરે ઘરે આપવી તે.]",
+   "uncertain": false
+  },
+  {
+   "headword": "લાથો",
+   "pos": "ક્રિ.",
+   "gloss": "ઉતાર્યો. લાથા, ઉતાર્યા. લાથી, ઉતારી.",
+   "uncertain": false
+  },
+  {
+   "headword": "લાખડચટો",
+   "pos": "ના. પુ.",
+   "gloss": "લબાડ, લાસડીઓ. [લંબાણ કરનાર.]",
+   "uncertain": false
+  },
+  {
+   "headword": "લાય",
+   "pos": "ક્રિ.",
+   "gloss": "ઉતાર. લાઈ, ઉતારી. લાયાંતો, ઉતારૂં છું. લાયાં, ઉતારૂં. લાયને, ઉતારીશ.[બી.પૂ. ૧ વચન લાયંદો, ઉતારીશ. પે. પૂ. ૧ વચન]",
+   "uncertain": false
+  },
+  {
+   "headword": "લાવરીગજર",
+   "pos": "ના. પૂ.",
+   "gloss": "સકરકંદ, સકરિઆં.",
+   "uncertain": false
+  },
+  {
+   "headword": "લી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "લીંટી. લિયો, લીંટા. લિયા, લીંટા. લિયાર, [આંક્ય. લીટા. દોર.",
+   "uncertain": false
+  },
+  {
+   "headword": "લિખ",
+   "pos": "અ.",
+   "gloss": "જરા.",
+   "uncertain": false
+  },
+  {
+   "headword": "લિખીયો",
+   "pos": "ના. પૂ.",
+   "gloss": "લીખ આવે એવી દાંતની કાંચકી.",
+   "uncertain": false
+  },
+  {
+   "headword": "લિયાર",
+   "pos": "ના. પૂ.",
+   "gloss": "ગુંદીનું ઝાડ.[ગુંદાને પણ “લીયાર” કહેછે.]",
+   "uncertain": false
+  },
+  {
+   "headword": "લીટો",
+   "pos": "ના, પૂ.",
+   "gloss": "શેડા: (નાકમાંથી લીટ નીકળે છે તે)",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 2295,
+ "output_tokens": 2356,
+ "cost_usd": 0.0211125
+}

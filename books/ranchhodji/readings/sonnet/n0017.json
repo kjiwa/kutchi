@@ -1,0 +1,119 @@
+{
+ "leaf": 17,
+ "model": "openrouter:anthropic/claude-sonnet-5.6",
+ "reasoning": null,
+ "printed_page": "૧૧",
+ "entries": [
+  {
+   "headword": "કંઢો",
+   "pos": "ના. પૂ.",
+   "gloss": "કાંટો. કંઢા કાંટા.",
+   "uncertain": false
+  },
+  {
+   "headword": "કંધ",
+   "pos": "ના. પૂ.",
+   "gloss": "કાંધ, ખાંધ.",
+   "uncertain": false
+  },
+  {
+   "headword": "કંધોયો",
+   "pos": "ના. પૂ.",
+   "gloss": "કંદોઈ, સુખડીઓ. કંધોયા સુખડીઆ. કંધોયાણી સુખડીઆણી.",
+   "uncertain": false
+  },
+  {
+   "headword": "ખંઈયો",
+   "pos": "ના. પૂ.",
+   "gloss": "કોદાળી. ખઈયા કોદાળિયો.",
+   "uncertain": false
+  },
+  {
+   "headword": "ખખ્ખી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ખારેકનો ઠળિયો, કુચકો. ખખ્ખું ઠળિઆ. કુચકા.",
+   "uncertain": false
+  },
+  {
+   "headword": "ખંરચુ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "હગણુ, હગવા.",
+   "uncertain": false
+  },
+  {
+   "headword": "ખિરંટીઓ, ખટીઓ",
+   "pos": "ના. પૂ.",
+   "gloss": "મોટી ઊધરસ.",
+   "uncertain": true
+  },
+  {
+   "headword": "ખટયો",
+   "pos": "ના. પૂ.",
+   "gloss": "ખાટયો, કમાણો, [ખટયો ખેંગાર ને ભોગવ્યો ભારે)",
+   "uncertain": false
+  },
+  {
+   "headword": "ખડકી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ગોખલો. ખંડકિયું ગોખલા.",
+   "uncertain": false
+  },
+  {
+   "headword": "ખડ",
+   "pos": "ના. પૂ.",
+   "gloss": "ખોળ.",
+   "uncertain": false
+  },
+  {
+   "headword": "ખડીયો",
+   "pos": "ના. પૂ.",
+   "gloss": "લાદી, ફાંટ.",
+   "uncertain": false
+  },
+  {
+   "headword": "ખણ્ય",
+   "pos": "ક્રિ.",
+   "gloss": "ઉપાડ. ખણાંતો ઉપાડુંછું. ખણાં ઉપાડું, ખયો અથવા ખયા ઉપાડયો, ઉપાડયું. ખણો ઉપાડો. ખણુને ઉપાડીશ. ખઈ ઊપાડી.",
+   "uncertain": true
+  },
+  {
+   "headword": "ખંરથો",
+   "pos": "ના. પૂ.",
+   "gloss": "ધાબળો, કામળો. ખરથી,ધાબળી કામળી.",
+   "uncertain": false
+  },
+  {
+   "headword": "ખપે",
+   "pos": "ક્રિ.",
+   "gloss": "જોઈએ. ખપંદો જોઈશે.",
+   "uncertain": false
+  },
+  {
+   "headword": "ખબો",
+   "pos": "ના. પૂ.",
+   "gloss": "બોખો, દાંત વગરનો. ખંબી બોખી, દાંત વગરની. ખબલો બોખો. ખબલી બોખી.",
+   "uncertain": false
+  },
+  {
+   "headword": "ખલ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "છાલ, ચાંમડી, [ખાલ ઉપરથી.]",
+   "uncertain": false
+  },
+  {
+   "headword": "ખલ્લા",
+   "pos": "ના. પૂ.",
+   "gloss": "ખાસડાં, સુકલ જુના જોડા. ખલ્લો જોડો.",
+   "uncertain": false
+  },
+  {
+   "headword": "ખાજી",
+   "pos": "ના.સ્ત્રી",
+   "gloss": "ખસ. [શરીરે ફોલ્લા થઈ ચલ્ય આવે તે દરદ]",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 4086,
+ "output_tokens": 2658,
+ "cost_usd": 0.034752
+}

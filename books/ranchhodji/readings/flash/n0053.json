@@ -1,0 +1,95 @@
+{
+ "leaf": 53,
+ "model": "openrouter:google/gemini-3.8-flash",
+ "reasoning": "low",
+ "printed_page": "૪૭",
+ "entries": [
+  {
+   "headword": "મંજ",
+   "pos": "અ.",
+   "gloss": "માંહે, અંદર.",
+   "uncertain": false
+  },
+  {
+   "headword": "મંજો",
+   "pos": "ના. પૂ.",
+   "gloss": "ખાટલો. મંજા, ખાટલા. મંજી, માંચી, ખાટલી.",
+   "uncertain": false
+  },
+  {
+   "headword": "મંજા",
+   "pos": "એટલે માંહેથી.",
+   "gloss": "સાતમી અને પાંચમી સાથે મળે ત્યારે મંજા કહેવાય છે.",
+   "uncertain": false
+  },
+  {
+   "headword": "મંઢો",
+   "pos": "ના. પૂ.",
+   "gloss": "લૂલો, લંગડો. મંઢી, લૂલી.",
+   "uncertain": false
+  },
+  {
+   "headword": "મંધરો",
+   "pos": "વિ.",
+   "gloss": "ઠીંગણો, કદમાં નાનો તે. મંધરી, ઠીંગણી.",
+   "uncertain": false
+  },
+  {
+   "headword": "મંધિયાણી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "રવાઇ, છાશ ફેરવવાની. મંધિયાણિયું, રવાઇઓ.",
+   "uncertain": false
+  },
+  {
+   "headword": "રઇ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "કણકી, ચોખાના ભૂકા.",
+   "uncertain": false
+  },
+  {
+   "headword": "રખ",
+   "pos": "ક્રિ.",
+   "gloss": "રાખ્ય. રખો, રાખો. રખ્યો, રાખ્યો. રખંજ રાખજે. રખજા, રાખજો.* રખને, રાખીશ. રખાં, રાખ્યું. રખાંતો, રાખું છું.‡ રખંદો, રાખીશ.",
+   "uncertain": false
+  },
+  {
+   "headword": "રખાલ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "રાખેલ, જમીનના માલિકે ઘાસ વાઢી લેવાની મના કરેલી હોય તે જમીન.",
+   "uncertain": false
+  },
+  {
+   "headword": "રખાડ",
+   "pos": "ના. પૂ.",
+   "gloss": "રખાણ, ઘાસનું બીડ.",
+   "uncertain": false
+  },
+  {
+   "headword": "રગરગતો",
+   "pos": "(વિ.",
+   "gloss": "ધગધગતું. રગરગતી, ધગધગતી.",
+   "uncertain": false
+  },
+  {
+   "headword": "રજી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "મૂસ, [ધાતુની ઢાળ પાળવાની નાળ.]",
+   "uncertain": false
+  },
+  {
+   "headword": "રચ્છી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ફૂંગી. ઉનાળામાં નહીં નહાવાથી મેલ શૂકાઇ જઇ ધોળાડાઘા શરીરઉપર પડી રહેછે તે.",
+   "uncertain": false
+  },
+  {
+   "headword": "રત્ત",
+   "pos": "ના. પૂ.",
+   "gloss": "લોહી.",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 2139,
+ "output_tokens": 853,
+ "cost_usd": 0.004803
+}

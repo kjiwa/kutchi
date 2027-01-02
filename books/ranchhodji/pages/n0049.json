@@ -1,0 +1,569 @@
+{
+ "leaf": 49,
+ "printed_page": "૪૩",
+ "printed_pages": {
+  "sonnet": "૪૩",
+  "helium": "૪૩",
+  "flash": "૪૩"
+ },
+ "entries": [
+  {
+   "id": 827,
+   "status": "agreed",
+   "headword": "ભિલો",
+   "pos": "ના. પૂ",
+   "gloss": "બાબત. ભિલા, બાબતો.",
+   "variants": {
+    "sonnet": {
+     "headword": "ભિલો",
+     "pos": "ના. પૂ",
+     "gloss": "બાબત. ભિલા, બાબતો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ભિલો",
+     "pos": "ના. પૂ",
+     "gloss": "બાબત. ભિલા, બાબતો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ભિલો",
+     "pos": "ના. પૂ",
+     "gloss": "બાબત. ભિલા, બાબતો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 828,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "ભિસિચ્યાળ.",
+     "pos": "અ.",
+     "gloss": "બહુ.",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "ભિસિઆળ.",
+     "pos": "અ.",
+     "gloss": "બહુ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ભિસિઆળ.",
+     "pos": "અ.",
+     "gloss": "બહુ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 829,
+   "status": "agreed",
+   "headword": "ભુઈ",
+   "pos": "ના. પૂ.",
+   "gloss": "ઘરડો શિયાળ.",
+   "variants": {
+    "sonnet": {
+     "headword": "ભુઈ",
+     "pos": "ના. પૂ.",
+     "gloss": "ઘરડો શિયાળ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ભુઈ",
+     "pos": "ના. પૂ.",
+     "gloss": "ઘરડો શિયાળ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ભુઈ",
+     "pos": "ના. પૂ.",
+     "gloss": "ઘરડો શિયાળ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 830,
+   "status": "agreed",
+   "headword": "ભુક્કી.",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "પગની પીંડી.",
+   "variants": {
+    "sonnet": {
+     "headword": "ભુક્કી.",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "પગની પીંડી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ભુક્કી.",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "પગની પીંડી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ભુક્કી.",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "પગની પીંડી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 831,
+   "status": "agreed",
+   "headword": "ભુંગી.",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ઝુંપડી, પર્ણ કુટી.ભુંગો. ઝુંપડું.ભુંગા. ઝુપડાં.",
+   "variants": {
+    "sonnet": {
+     "headword": "ભુંગી.",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ઝુંપડી, પર્ણ કુટી.ભુંગો. ઝુંપડું.ભુંગા. ઝુપડાં.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ભુંગી.",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ઝુંપડી, પર્ણ કુટી. ભુંગો. ઝુંપડું. ભુંગા. ઝુપડાં.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ભુંગી.",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ઝૂંપડી, પર્ણ કુટી. ભુંગો. ઝૂંપડું. ભુંગા. ઝૂંપડાં.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 832,
+   "status": "agreed",
+   "headword": "ભુછડો",
+   "pos": "વિ. પૂ.",
+   "gloss": "ભૂંડો. ભુછડી, ભૂંડી. [આને ઉતાવળથી કેટલાક “ભુચ્છો ભુચ્છી” પણ કહેછે.]",
+   "variants": {
+    "sonnet": {
+     "headword": "ભુછડો",
+     "pos": "વિ. પૂ.",
+     "gloss": "ભૂંડો. ભુછડી, ભૂંડી. [આને ઉતાવળથી કેટલાક “ભુચ્છો ભુચ્છી” પણ કહેછે.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ભુછડો",
+     "pos": "વિ. પૂ.",
+     "gloss": "ભૂંડો. ભુછડી, ભૂંડી. [આને ઉતાવળથી કેટલાક “ભુચ્છો ભુચ્છી” પણ કહેછે.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ભુછડો",
+     "pos": "વિ. પૂ.",
+     "gloss": "ભૂંડો. ભુછડી, ભૂંડી. [આને ઉતાવળથી કેટલાક “ભુચ્છો ભુચ્છી” પણ કહે છે.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 833,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "ભૂતડા",
+     "pos": "ના. પૂ.",
+     "gloss": "મગફળી, શીંગો. [ભોંયના અંદર નીપજે તેથી “ભૂતળા”.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ભૂતડા",
+     "pos": "ના. પૂ.",
+     "gloss": "મગફળી, શીંગો. [ભોંયની અંદર નીપજે તેથી “ભૂતળા”.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ભૂતડા",
+     "pos": "ના. પૂ.",
+     "gloss": "મગફળી, શીંગો. [ભોંયની અંદર નીપજે તેથી “ભૂતળા”.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 834,
+   "status": "agreed",
+   "headword": "ભૂધ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ફાંદ.",
+   "variants": {
+    "sonnet": {
+     "headword": "ભૂધ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ફાંદ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ભૂધ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ફાંદ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ભૂધ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ફાંદ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 835,
+   "status": "agreed",
+   "headword": "ભૂવા",
+   "pos": "ના. પૂ.",
+   "gloss": "પાણી, ભૂ. [નાનાં છોકરાં ભૂ કહેછે તે.]",
+   "variants": {
+    "sonnet": {
+     "headword": "ભૂવા",
+     "pos": "ના. પૂ.",
+     "gloss": "પાણી, ભૂ. [નાનાં છોકરાં ભૂ કહેછે તે.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ભૂવા",
+     "pos": "ના. પૂ.",
+     "gloss": "પાણી, ભૂ. [નાનાં છોકરાં ભૂ કહેછે. તે.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ભૂવા",
+     "pos": "ના. પૂ.",
+     "gloss": "પાણી, ભૂ. [નાનાં છોકરાં ભૂ કહે છે તે.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 836,
+   "status": "agreed",
+   "headword": "ભભો",
+   "pos": "ના. પૂ.",
+   "gloss": "સ્તન, ધાઈ. ભોભા, ધાયાં, સ્તનો.",
+   "variants": {
+    "sonnet": {
+     "headword": "ભભો",
+     "pos": "ના. પૂ.",
+     "gloss": "સ્તન, ધાઈ. ભોભા, ધાયાં, સ્તનો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ભભો",
+     "pos": "ના. પૂ.",
+     "gloss": "સ્તન, થાઈ. ભોભા, થાયાં, સ્તનો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ભભો",
+     "pos": "ના. પૂ.",
+     "gloss": "સ્તન, ધાઈ. ભોભા, ધાયાં, સ્તનો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 837,
+   "status": "agreed",
+   "headword": "ભો",
+   "pos": "અ.",
+   "gloss": "હા.",
+   "variants": {
+    "sonnet": {
+     "headword": "ભો",
+     "pos": "અ.",
+     "gloss": "હા.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ભો",
+     "pos": "અ.",
+     "gloss": "હા.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ભો",
+     "pos": "અ.",
+     "gloss": "હા.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 838,
+   "status": "agreed",
+   "headword": "ભોગ",
+   "pos": "ના. પૂ.",
+   "gloss": "વજેભાગ.",
+   "variants": {
+    "sonnet": {
+     "headword": "ભોગ",
+     "pos": "ના. પૂ.",
+     "gloss": "વજેભાગ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ભોગ",
+     "pos": "ના. પૂ.",
+     "gloss": "વજેભાગ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ભોગ",
+     "pos": "ના. પૂ.",
+     "gloss": "વજેભાગ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 839,
+   "status": "agreed",
+   "headword": "ભોગે",
+   "pos": "કૃ.",
+   "gloss": "કવરાવે, અકળાવે. ભોગેતો, કવરાવે છે. ભોગિયાં, કવરાવું. ભોગતે. કવરાવીશ.",
+   "variants": {
+    "sonnet": {
+     "headword": "ભોગે",
+     "pos": "કૃ.",
+     "gloss": "કવરાવે, અકળાવે. ભોગેતો, કવરાવે છે. ભોગિયાં, કવરાવું. ભોગતે. કવરાવીશ.",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "ભોગે",
+     "pos": "કૃ.",
+     "gloss": "કવરાવે, અકળાવે. ભોગેતો, કવરાવે છે. ભોગિયાં, કવરાવું. ભોગતે. કવરાવીશ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ભોગે",
+     "pos": "કૃ.",
+     "gloss": "કવરાવે, અકળાવે. ભોગે તો, કવરાવે છે. ભોગિયાં, કવરાવ્યું. ભોગેતે, કવરાવીશ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 840,
+   "status": "agreed",
+   "headword": "ભોટો",
+   "pos": "ના. પૂ",
+   "gloss": "મકાઇનો ડોડો. ભોટા, ડોડા.",
+   "variants": {
+    "sonnet": {
+     "headword": "ભોટો",
+     "pos": "ના. પૂ",
+     "gloss": "મકાઇનો ડોડો. ભોટા, ડોડા.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ભોટો",
+     "pos": "ના. પૂ",
+     "gloss": "મકાઈનો ડોડો. ભોટા, ડોડા.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ભોટો",
+     "pos": "ના. પૂ",
+     "gloss": "મકાઇનો ડોડો. ભોટા, ડોડા.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 841,
+   "status": "agreed",
+   "headword": "ભોથો",
+   "pos": "ના. પૂ.",
+   "gloss": "ચોટલો, ચોટલી.",
+   "variants": {
+    "sonnet": {
+     "headword": "ભોથો",
+     "pos": "ના. પૂ.",
+     "gloss": "ચોટલો, ચોટલી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ભોથો",
+     "pos": "ના. પૂ.",
+     "gloss": "ચોટલો, ચોટલી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ભોથો",
+     "pos": "ના. પૂ.",
+     "gloss": "ચોટલો, ચોટલી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 842,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "ભોધલો",
+     "pos": "ના. પૂ.",
+     "gloss": "પતંગ, પડાઇ, કાગડિઓ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ભોધલો",
+     "pos": "ના. પૂ.",
+     "gloss": "પતંગ, પડાઈ, કાગડિઓ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ભોધલો",
+     "pos": "ના. પૂ.",
+     "gloss": "પતંગ, પડાદા, કાગડિયો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 843,
+   "status": "agreed",
+   "headword": "ભોરીમૂંગ",
+   "pos": "ના. પૂ.",
+   "gloss": "ભોંયશીંગ, મગફળી.",
+   "variants": {
+    "sonnet": {
+     "headword": "ભોરીમૂંગ",
+     "pos": "ના. પૂ.",
+     "gloss": "ભોંયશીંગ, મગફળી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ભોરીમૂંગ",
+     "pos": "ના. પૂ.",
+     "gloss": "ભોંયશીંગ, મગફળી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ભોરીમૂંગ",
+     "pos": "ના. પૂ.",
+     "gloss": "ભોંયશીંગ, મગફળી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 844,
+   "status": "agreed",
+   "headword": "ભંગ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ભાંગ. [લીલાગર ભાંગ્ય ]",
+   "variants": {
+    "sonnet": {
+     "headword": "ભંગ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ભાંગ. [લીલાગર ભાંગ્ય ]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ભંગ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ભાંગ. [લીલાગર ભાંગ્ય ]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ભંગ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ભાંગ. [લીલાગર ભાંગ્ય ]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 845,
+   "status": "agreed",
+   "headword": "મ",
+   "pos": "અ.",
+   "gloss": "માં, ના.",
+   "variants": {
+    "sonnet": {
+     "headword": "મ",
+     "pos": "અ.",
+     "gloss": "માં, ના.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "મ",
+     "pos": "અ.",
+     "gloss": "માં, ના.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "મ",
+     "pos": "અ.",
+     "gloss": "માં, ના.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 846,
+   "status": "agreed",
+   "headword": "મક્કડ",
+   "pos": "ના. પૂ.",
+   "gloss": "તીડ. [બહુવચનમાં રૂપ બદલાતું નથી.]",
+   "variants": {
+    "sonnet": {
+     "headword": "મક્કડ",
+     "pos": "ના. પૂ.",
+     "gloss": "તીડ. [બહુવચનમાં રૂપ બદલાતું નથી.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "મક્કડ",
+     "pos": "ના. પૂ.",
+     "gloss": "તીડ. [બહુવચનમાં રૂપ બદલાતું નથી.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "મક્કડ",
+     "pos": "ના. પૂ.",
+     "gloss": "તીડ. [બહુવચનમાં રૂપ બદલાતું નથી.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 847,
+   "status": "agreed",
+   "headword": "મખ",
+   "pos": "ના.સ્ત્રી.",
+   "gloss": "માંખ, માખી.[બહુવચનમાં પણ “મખ”.]",
+   "variants": {
+    "sonnet": {
+     "headword": "મખ",
+     "pos": "ના.સ્ત્રી.",
+     "gloss": "માંખ, માખી.[બહુવચનમાં પણ “મખ”.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "મખ",
+     "pos": "ના.સ્ત્રી.",
+     "gloss": "માંખ, માખી. [બહુવચનમાં પણ “મખ”.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "મખ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "માંખ, માખી. [બહુવચનમાં પણ “મખ”.]",
+     "uncertain": false
+    }
+   }
+  }
+ ]
+}

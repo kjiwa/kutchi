@@ -1,0 +1,131 @@
+{
+ "leaf": 12,
+ "model": "openrouter:anthropic/claude-sonnet-5.6",
+ "reasoning": null,
+ "printed_page": "૬",
+ "entries": [
+  {
+   "headword": "ઓગમ.",
+   "pos": "ના. પૂ.",
+   "gloss": "ઘામ, બફારો.",
+   "uncertain": true
+  },
+  {
+   "headword": "ઓબરાઈ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ઓડકાર.",
+   "uncertain": false
+  },
+  {
+   "headword": "ઓગન",
+   "pos": "ના. પૂ.",
+   "gloss": "તળાવ ભરાઇ ગયા પછી જે ભાગમાંથી પાણી છલી જતું હોય તે ભાગ.",
+   "uncertain": false
+  },
+  {
+   "headword": "ઓગાડ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ઉગરાણી.",
+   "uncertain": false
+  },
+  {
+   "headword": "ઓગાર",
+   "pos": "ના. પૂ.",
+   "gloss": "ગાય, ભેંસ વગેરે ઓગાળ વાળેછે તે.",
+   "uncertain": false
+  },
+  {
+   "headword": "ઓચ્છે",
+   "pos": "અ.",
+   "gloss": "અહીંયાં.",
+   "uncertain": false
+  },
+  {
+   "headword": "ઓંજ",
+   "pos": "અ.",
+   "gloss": "દુઃખ, નરસું.",
+   "uncertain": false
+  },
+  {
+   "headword": "ઓંજો",
+   "pos": "વિ. પૂ.",
+   "gloss": "દુષ્કર, કઠણ.",
+   "uncertain": false
+  },
+  {
+   "headword": "ઓટો",
+   "pos": "ના. પૂ.",
+   "gloss": "ઓટલો, પડથાર, ઓટા, ઓટલા.",
+   "uncertain": false
+  },
+  {
+   "headword": "ઓઠો",
+   "pos": "ના. પૂ.",
+   "gloss": "એંધાણ, નિશાની, ઓઠા નિશાનીઓ.",
+   "uncertain": false
+  },
+  {
+   "headword": "ઓડો",
+   "pos": "ના. પૂ.",
+   "gloss": "ઓરો, ઓડા ઓરા, ઓડી ઓરી.",
+   "uncertain": false
+  },
+  {
+   "headword": "ઓડો",
+   "pos": "ના. પૂ.",
+   "gloss": "ચાડીઓ, [ખેતર, વાડીમાં મોલને નુકશાન ન થવા માટે, એટલે જનાવરોને બીવરાવતાં લૂગડાં ઓઢાડી ચાડીઆ કરવામાં આવેછે તે]",
+   "uncertain": false
+  },
+  {
+   "headword": "ઓઢક",
+   "pos": "ના. પૂ.",
+   "gloss": "ઓઠીંગણ, અડકણ ઓથને પણ “ઓઢક” કહેછે.",
+   "uncertain": false
+  },
+  {
+   "headword": "ઓત્તે",
+   "pos": "અ.",
+   "gloss": "પણે.",
+   "uncertain": false
+  },
+  {
+   "headword": "ઓર્યા",
+   "pos": "અ.",
+   "gloss": "પાસે.",
+   "uncertain": false
+  },
+  {
+   "headword": "ઓરતરે",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ઓરતરેહ.",
+   "uncertain": false
+  },
+  {
+   "headword": "ઓલ્લ",
+   "pos": "ના. પૂ.",
+   "gloss": "ઓવાળ, અથવા પૂંજો.",
+   "uncertain": true
+  },
+  {
+   "headword": "ઓલર્યો",
+   "pos": "ક્રિ.",
+   "gloss": "આથડયો, ઓલરે આથડે.",
+   "uncertain": false
+  },
+  {
+   "headword": "ઓલ્લે",
+   "pos": "ક્રિ.",
+   "gloss": "આથમે, ઓલ્લો, આથમ્યો.",
+   "uncertain": false
+  },
+  {
+   "headword": "ઓસરાય",
+   "pos": "ક્રિ.",
+   "gloss": "ગોઠે, ગમે.",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 3970,
+ "output_tokens": 2090,
+ "cost_usd": 0.02884
+}

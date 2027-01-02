@@ -1,0 +1,173 @@
+{
+ "leaf": 239,
+ "model": "openrouter:google/gemini-helium",
+ "reasoning": "low",
+ "printed_page": "219",
+ "entries": [
+  {
+   "headword": "Vahn, vaü",
+   "pos": "",
+   "gloss": "Wife",
+   "uncertain": false
+  },
+  {
+   "headword": "Gabhar, gabhrū, ninghrō, bār.",
+   "pos": "",
+   "gloss": "Child",
+   "uncertain": false
+  },
+  {
+   "headword": "Chhōkrō, puṭar, chhōrō",
+   "pos": "",
+   "gloss": "Son",
+   "uncertain": false
+  },
+  {
+   "headword": "Chhōkrī, dhī, diy, niyāṇī",
+   "pos": "",
+   "gloss": "Daughter",
+   "uncertain": false
+  },
+  {
+   "headword": "Gōlō",
+   "pos": "",
+   "gloss": "Slave",
+   "uncertain": false
+  },
+  {
+   "headword": "Khēḍū",
+   "pos": "",
+   "gloss": "Cultivator",
+   "uncertain": false
+  },
+  {
+   "headword": "Rabārī, bharwāḍ",
+   "pos": "",
+   "gloss": "Shepherd",
+   "uncertain": false
+  },
+  {
+   "headword": "Bhagawān, Parmēsar, Prabhu.",
+   "pos": "",
+   "gloss": "God",
+   "uncertain": false
+  },
+  {
+   "headword": "Sētān, bhūt, rākās, palīt",
+   "pos": "",
+   "gloss": "Devil",
+   "uncertain": false
+  },
+  {
+   "headword": "Sūraj",
+   "pos": "",
+   "gloss": "Sun",
+   "uncertain": false
+  },
+  {
+   "headword": "Chandhar",
+   "pos": "",
+   "gloss": "Moon",
+   "uncertain": false
+  },
+  {
+   "headword": "Tārō",
+   "pos": "",
+   "gloss": "Star",
+   "uncertain": false
+  },
+  {
+   "headword": "Jīrō, lagāṇō, tā̃ḍhō, āg",
+   "pos": "",
+   "gloss": "Fire",
+   "uncertain": false
+  },
+  {
+   "headword": "Pāṇī, jal",
+   "pos": "",
+   "gloss": "Water",
+   "uncertain": false
+  },
+  {
+   "headword": "Khōoḍō, ghar",
+   "pos": "",
+   "gloss": "House",
+   "uncertain": false
+  },
+  {
+   "headword": "Ghōḍō",
+   "pos": "",
+   "gloss": "Horse",
+   "uncertain": false
+  },
+  {
+   "headword": "Gō, gā̃ē",
+   "pos": "",
+   "gloss": "Cow",
+   "uncertain": false
+  },
+  {
+   "headword": "Kuttō",
+   "pos": "",
+   "gloss": "Dog",
+   "uncertain": false
+  },
+  {
+   "headword": "Minnī",
+   "pos": "",
+   "gloss": "Cat",
+   "uncertain": false
+  },
+  {
+   "headword": "Kukaḍ, kukḍō, kōkaḍ",
+   "pos": "",
+   "gloss": "Cock",
+   "uncertain": false
+  },
+  {
+   "headword": "Badak, bhadhak",
+   "pos": "",
+   "gloss": "Duck",
+   "uncertain": false
+  },
+  {
+   "headword": "Gadhēḍō, gaḍḍōḍō",
+   "pos": "",
+   "gloss": "Ass",
+   "uncertain": false
+  },
+  {
+   "headword": "Uṭh, ūṭ",
+   "pos": "",
+   "gloss": "Camel",
+   "uncertain": false
+  },
+  {
+   "headword": "Paṅkhī",
+   "pos": "",
+   "gloss": "Bird",
+   "uncertain": false
+  },
+  {
+   "headword": "Viñ",
+   "pos": "",
+   "gloss": "Go (2nd sg. impve.)",
+   "uncertain": false
+  },
+  {
+   "headword": "Khā, jim",
+   "pos": "",
+   "gloss": "Eat",
+   "uncertain": false
+  },
+  {
+   "headword": "Vē",
+   "pos": "",
+   "gloss": "Sit",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 1972,
+ "output_tokens": 2110,
+ "cost_usd": 0.018783
+}

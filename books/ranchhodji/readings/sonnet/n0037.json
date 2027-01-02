@@ -1,0 +1,131 @@
+{
+ "leaf": 37,
+ "model": "openrouter:anthropic/claude-sonnet-5.6",
+ "reasoning": null,
+ "printed_page": "૩૨",
+ "entries": [
+  {
+   "headword": "નક્ક",
+   "pos": "ના. પૂ.",
+   "gloss": "નાક.",
+   "uncertain": false
+  },
+  {
+   "headword": "નકારો",
+   "pos": "વિ. પૂ.",
+   "gloss": "નઠારો,નઠારૂં. નકારા નઠારા. નકારી. નઠારી.",
+   "uncertain": false
+  },
+  {
+   "headword": "નડો",
+   "pos": "ના.પૂ.",
+   "gloss": "કોકડું.[સૂતરનું]નડાં કોકડાં.",
+   "uncertain": false
+  },
+  {
+   "headword": "નતો, નતા, નતી",
+   "pos": "અ.",
+   "gloss": "નથી.",
+   "uncertain": true
+  },
+  {
+   "headword": "નરાનું",
+   "pos": "ના. પૂ.",
+   "gloss": "નરાળવો, વગરખાધેલો.",
+   "uncertain": false
+  },
+  {
+   "headword": "નવાર",
+   "pos": "ના. પૂ.",
+   "gloss": "સૂતરની ખાટલામાં ભરવાની પાટી.",
+   "uncertain": false
+  },
+  {
+   "headword": "નાં, નાલો",
+   "pos": "ના. પૂ.",
+   "gloss": "નામ. નાલા નામો.",
+   "uncertain": false
+  },
+  {
+   "headword": "નાંઈં",
+   "pos": "અ.",
+   "gloss": "નહીં.",
+   "uncertain": false
+  },
+  {
+   "headword": "નાકો",
+   "pos": "ના.પૂ.",
+   "gloss": "દરવાજોં,નાકું,ઝાંપો. [બહુ વચનમાં નાકા]",
+   "uncertain": false
+  },
+  {
+   "headword": "નાઠી",
+   "pos": "ના. પૂ",
+   "gloss": "મેમાન, પરોણો, પરોણા.",
+   "uncertain": false
+  },
+  {
+   "headword": "નાઠીચ્યો",
+   "pos": "ના. પૂ.",
+   "gloss": "મીજબાની, મેમાની.",
+   "uncertain": true
+  },
+  {
+   "headword": "નાડૅઈ",
+   "pos": "ના. સ્ત્રી",
+   "gloss": "કોકડી. [સૂતરની]",
+   "uncertain": false
+  },
+  {
+   "headword": "નાનાણું",
+   "pos": "ના. પૂ.",
+   "gloss": "મોસાળ.",
+   "uncertain": false
+  },
+  {
+   "headword": "નાનો",
+   "pos": "ના. પૂ",
+   "gloss": "માનો બાપ. નાની માનીમા.",
+   "uncertain": false
+  },
+  {
+   "headword": "ન્યાર",
+   "pos": "ક્રિ.",
+   "gloss": "જો. [નિહાળ ઉપરથી] ન્યારિયાંતો જોઊંછું ન્યારિયાં જોઊં. ન્યારો જુઓ. ન્યારો જોઈ. ન્યારયો જોયો. ન્યારે જોઈ. ન્યારને જોઈશ. ન્યાણુ જોવા.",
+   "uncertain": true
+  },
+  {
+   "headword": "નાર",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "તોપ. (નાળ પરથી) નાર્યું તોપો.",
+   "uncertain": true
+  },
+  {
+   "headword": "નારીમહિનો",
+   "pos": "ના. પૂ.",
+   "gloss": "માગશર મહિનો.",
+   "uncertain": false
+  },
+  {
+   "headword": "નીંધરો",
+   "pos": "ના. પૂ.",
+   "gloss": "છોકરો. નીંધરા છોકરા. નીંધરી છોકરી. નીંધરીયુ છોકરીઓ.",
+   "uncertain": false
+  },
+  {
+   "headword": "નિડિ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ગળું. નિડિયું ગળાં.",
+   "uncertain": false
+  },
+  {
+   "headword": "નિઢો",
+   "pos": "વિ. પૂ.",
+   "gloss": "નાનો. નિઢા નાના. નિઢિ નાની.",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 4086,
+ "output_tokens": 1444,
+ "cost_usd": 0.022612
+}

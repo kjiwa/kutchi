@@ -1,0 +1,587 @@
+{
+ "leaf": 51,
+ "printed_page": "૪૫",
+ "printed_pages": {
+  "sonnet": "૪૫",
+  "helium": "૪૫",
+  "flash": "૪૫"
+ },
+ "entries": [
+  {
+   "id": 867,
+   "status": "agreed",
+   "headword": "માઠ",
+   "pos": "અ.",
+   "gloss": "ચૂપ, છાનો, છાની, વગેરે.",
+   "variants": {
+    "sonnet": {
+     "headword": "માઠ",
+     "pos": "અ.",
+     "gloss": "ચૂપ, છાનો, છાની, વગેરે.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "માઠ",
+     "pos": "અ.",
+     "gloss": "ચૂપ, છાનો, છાની, વગેરે.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "માઠ",
+     "pos": "અ.",
+     "gloss": "ચૂપ, છાના, છાની, વગેરે.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 868,
+   "status": "agreed",
+   "headword": "માડુ",
+   "pos": "ના. પૂ.",
+   "gloss": "માણસ, પૂરૂષ.",
+   "variants": {
+    "sonnet": {
+     "headword": "માડુ",
+     "pos": "ના. પૂ.",
+     "gloss": "માણસ, પૂરૂષ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "માડુ",
+     "pos": "ના. પૂ.",
+     "gloss": "માણસ, પૂરૂષ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "માડુ",
+     "pos": "ના. પૂ.",
+     "gloss": "માણસ, પુરૂષ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 869,
+   "status": "agreed",
+   "headword": "માડયાસી",
+   "pos": "",
+   "gloss": "ન્યાલ થયા.",
+   "variants": {
+    "sonnet": {
+     "headword": "માડયાસી",
+     "pos": "",
+     "gloss": "ન્યાલ થયા.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "માડયાસી",
+     "pos": "",
+     "gloss": "ન્યાલ થયા.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "માડયાસી",
+     "pos": "",
+     "gloss": "ન્યાલ થયા.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 870,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "માણુકી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "આંખની કીકી, રત્ન.[બહુ વચનમાં [માણકિયું.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "માણકી",
+     "pos": "ના. સ્ત્રી. ",
+     "gloss": "આંખના કીકી, રત્ન. [બહુ વચનમાં માણકિયું.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "માણકી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "આંખની કીકી, રત્ન.[બહુ વચનમાં માણકિયું.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 871,
+   "status": "agreed",
+   "headword": "માથલો",
+   "pos": "ના. પૂ.",
+   "gloss": "ઉપરનો. માથલા, ઉપરના. માથલી, [ઉપરની.",
+   "variants": {
+    "sonnet": {
+     "headword": "માથલો",
+     "pos": "ના. પૂ.",
+     "gloss": "ઉપરનો. માથલા, ઉપરના. માથલી, [ઉપરની.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "માથલો",
+     "pos": "ના. પૂ.",
+     "gloss": "ઉપરનો. માથલા, ઉપરના. માથલી, ઉપરની.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "માથલો",
+     "pos": "ના. પૂ.",
+     "gloss": "ઉપરનો. માથલા, ઉપરના. માથલી, [ઉપરની.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 872,
+   "status": "agreed",
+   "headword": "માની",
+   "pos": "ના.સ્ત્રી.",
+   "gloss": "રોટલો. માનિયું, રોટલા.",
+   "variants": {
+    "sonnet": {
+     "headword": "માની",
+     "pos": "ના.સ્ત્રી.",
+     "gloss": "રોટલો. માનિયું, રોટલા.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "માની",
+     "pos": "ના.સ્ત્રી.",
+     "gloss": "રોટલો. માનિયું, રોટલા.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "માની",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "રોટલો. માનિયું, રોટલા.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 873,
+   "status": "agreed",
+   "headword": "માનઈ",
+   "pos": "ના. સ્ત્રી",
+   "gloss": "તાવડી, કલેઢું.",
+   "variants": {
+    "sonnet": {
+     "headword": "માનઈ",
+     "pos": "ના. સ્ત્રી",
+     "gloss": "તાવડી, કલેઢું.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "માનઈ",
+     "pos": "ના. સ્ત્રી",
+     "gloss": "તાવડી, કલેઢું.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "માનઈ",
+     "pos": "ના. સ્ત્રી",
+     "gloss": "તાવડી, કલેઠું.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 874,
+   "status": "agreed",
+   "headword": "મીં",
+   "pos": "ના. પૂ.",
+   "gloss": "મેહ, વર્ષાદ.",
+   "variants": {
+    "sonnet": {
+     "headword": "મીં",
+     "pos": "ના. પૂ.",
+     "gloss": "મેહ, વર્ષાદ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "મીં",
+     "pos": "ના. પૂ.",
+     "gloss": "મેહ, વર્ષાદ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "મીં",
+     "pos": "ના. પૂ.",
+     "gloss": "મેહ, વર્ષાદ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 875,
+   "status": "agreed",
+   "headword": "મિટ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "નજર. [એનું બહુવચન થતું નથી.]",
+   "variants": {
+    "sonnet": {
+     "headword": "મિટ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "નજર. [એનું બહુવચન થતું નથી.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "મિટ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "નજર. [એનું બહુવચન થતું નથી.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "મિટ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "નજર. [એનું બહુવચન થતું નથી.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 876,
+   "status": "agreed",
+   "headword": "મિટ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ગાલ. મીટુ, ગાલો.",
+   "variants": {
+    "sonnet": {
+     "headword": "મિટ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ગાલ. મીટુ, ગાલો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "મિટ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ગાલ. મીટુ, ગાલો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "મિટ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ગાલ. મીઠુ, ગાલો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 877,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "મિટ્ટી",
+     "pos": "ના. સ્ત્રો.",
+     "gloss": "માટી, ધૂળ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "મિટ્ટી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "માટી, ધૂળ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "મિટ્ટી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "માટી, ધૂળ. [લોઢું]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 878,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "મિઠ્ઠો, લો",
+     "pos": "ના. પૂ.",
+     "gloss": "પોલાદ, ગજવેલ, ખરૂં લોઢું. [માંઠું [લોઢું]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "મિટ્ઠો, લો",
+     "pos": "ના. પૂ.",
+     "gloss": "પોલાદ, ગજવેલ, ખરૂં લોઢું. [માંઠું લોઢું]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "મિઠ્ઠો, લો",
+     "pos": "ના. પૂ.",
+     "gloss": "પોલાદ, ગજવેલ, ખરૂં લોઢું. [મોંઠું",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 879,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "મીડે",
+     "pos": "અ.",
+     "gloss": "બધા. [મળે ઉપરથી] [કચ્છમાં “ળ” ને ઠેકાણે ઘણાખરા “ ડ ” બોલેછે. તેથી “ મળે ” “ઉપરથીં” મડે.”]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "મીડે",
+     "pos": "અ.",
+     "gloss": "બધા. [મળે ઉપરથી] [કચ્છમાં “ળ” ને ઠેકાણે ઘણાખરા “ ડ ” બોલેછે. તેથી “ મળે ” “ઉપરથી” મડે.”]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "મીડે",
+     "pos": "અ.",
+     "gloss": "બધા. [મળે ઉપરથી] [કચ્છમાં “ળ” ને ઠેકાણે ઘણાખરા “ડ” બોલેછે. તેથી “મળે” ઉપરથી “મડે.”]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 880,
+   "status": "agreed",
+   "headword": "મિંધી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "મેંધી.",
+   "variants": {
+    "sonnet": {
+     "headword": "મિંધી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "મેંધી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "મિંધી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "મેંધી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "મિધી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "મેંધી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 881,
+   "status": "agreed",
+   "headword": "મિરિયું",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "મરીઓ. [ગુજરાતીમાં “મરી” શબ્દ બહુવચનમાંજ બોલાયછે, તેમજ કચ્છીમાં પણ મીરિયું બોલાયછે.",
+   "variants": {
+    "sonnet": {
+     "headword": "મિરિયું",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "મરીઓ. [ગુજરાતીમાં “મરી” શબ્દ બહુવચનમાંજ બોલાયછે, તેમજ કચ્છીમાં પણ મીરિયું બોલાયછે.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "મિરિયું",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "મરીઓ. [ગુજરાતીમાં “મરી” શબ્દ બહુવચનમાંજ બોલાયછે, તેમજ કચ્છીમાં પણ મીરિયું બોલાયછે.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "મિરિયું",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "મરીઓ. [ગુજરાતીમાં “મરી” શબ્દ બહુવચનમાંજ બોલાય છે, તેમજ કચ્છીમાં પણ મીરિયું બોલાય છે.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 882,
+   "status": "agreed",
+   "headword": "મીસ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ખડી, ધોળી માટી.",
+   "variants": {
+    "sonnet": {
+     "headword": "મીસ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ખડી, ધોળી માટી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "મીસ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ખડી, ધોળી માટી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "મીસ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ખડી, ધોળી માટી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 883,
+   "status": "agreed",
+   "headword": "મુ",
+   "pos": "સ.",
+   "gloss": "હું. મુકે, મને. મુલા, મારે કાજે. મુંજો, મારો. મુંમેં, મારામાં.",
+   "variants": {
+    "sonnet": {
+     "headword": "મુ",
+     "pos": "સ.",
+     "gloss": "હું. મુકે, મને. મુલા, મારે કાજે. મુંજો, મારો. મુંમેં, મારામાં.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "મુ",
+     "pos": "સ.",
+     "gloss": "હું. મુકે, મને. મુલા, મારે કાજે. મુંજો, મારો. મુંમેં, મારામાં.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "મુ",
+     "pos": "સ.",
+     "gloss": "હું. મુકે, મને. મુલા, મારે કાજે. મુંજો, મારો. મુંમેં, મારામાં.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 884,
+   "status": "agreed",
+   "headword": "મુંગણુ",
+   "pos": "ના. પૂ.",
+   "gloss": "માંકડ. [બહુવચનમાં પણ એવુંજ રૂપ [રહેછે.]",
+   "variants": {
+    "sonnet": {
+     "headword": "મુંગણુ",
+     "pos": "ના. પૂ.",
+     "gloss": "માંકડ. [બહુવચનમાં પણ એવુંજ રૂપ [રહેછે.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "મુંગણ",
+     "pos": "ના. પૂ.",
+     "gloss": "માંકડ. [બહુવચનમાં પણ એવું જ રૂપ રહેછે.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "મુંગણુ",
+     "pos": "ના. પૂ.",
+     "gloss": "માંકડ. [બહુવચનમાં પણ એવું જ રૂપ [રહે છે.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 885,
+   "status": "agreed",
+   "headword": "મુંગ",
+   "pos": "ના. પૂ.",
+   "gloss": "મગ.",
+   "variants": {
+    "sonnet": {
+     "headword": "મુંગ",
+     "pos": "ના. પૂ.",
+     "gloss": "મગ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "મુંગ",
+     "pos": "ના. પૂ.",
+     "gloss": "મગ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "મુંગ",
+     "pos": "ના. પૂ.",
+     "gloss": "મગ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 886,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "મુછો",
+     "pos": "ના.પૂ.",
+     "gloss": "કુંચો. [લોટા અંદરથી સાફ કરવાનો લાક [ડાનો કૂચો.]]",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "મુછો",
+     "pos": "ના.પૂ.",
+     "gloss": "કુંચો. [લોટા અંદરથી માફ કરવાનો લાકડાનો કૂચો.]]",
+     "uncertain": true
+    },
+    "flash": {
+     "headword": "મુછો",
+     "pos": "ના. પૂ.",
+     "gloss": "કૂંચો. [લોટો અંદરથી સાફ કરવાનો લાકડાનો કૂચો.]]",
+     "uncertain": true
+    }
+   }
+  },
+  {
+   "id": 887,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "મુંઝ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "અકડાપણ.",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "મુંઝ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "અકડામણ.",
+     "uncertain": true
+    },
+    "flash": {
+     "headword": "મુંઝ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "અકડામણ.",
+     "uncertain": true
+    }
+   }
+  },
+  {
+   "id": 888,
+   "status": "agreed",
+   "headword": "મુંડ",
+   "pos": "ના. સ્ત્રી",
+   "gloss": "હજામત [ગુજરાત કાઠીયાવાડમાં “મુંડ”",
+   "variants": {
+    "sonnet": {
+     "headword": "મુંડ",
+     "pos": "ના. સ્ત્રી",
+     "gloss": "હજામત [ગુજરાત કાઠીયાવાડમાં “મુંડ”",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "મુંડ",
+     "pos": "ના. સ્ત્રી",
+     "gloss": "હજામત. [ગુજરાત કાઠીયાવાડમાં “મુંડ”",
+     "uncertain": true
+    },
+    "flash": {
+     "headword": "મુંડ",
+     "pos": "ના. સ્ત્રી",
+     "gloss": "હજામત. [ગુજરાત કાઠીયાવાડમાં “મુંડ”",
+     "uncertain": true
+    }
+   }
+  }
+ ]
+}

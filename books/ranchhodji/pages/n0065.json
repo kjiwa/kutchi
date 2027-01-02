@@ -1,0 +1,599 @@
+{
+ "leaf": 65,
+ "printed_page": "૫૯",
+ "printed_pages": {
+  "sonnet": "૫૯",
+  "helium": "૫૯",
+  "flash": "૫૯"
+ },
+ "entries": [
+  {
+   "id": 1139,
+   "status": "agreed",
+   "headword": "સૂવો",
+   "pos": "ના. પૂ.",
+   "gloss": "સુયો, જાડી સોય.",
+   "variants": {
+    "sonnet": {
+     "headword": "સૂવો",
+     "pos": "ના. પૂ.",
+     "gloss": "સુયો, જાડી સોય.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "સૂવો",
+     "pos": "ના. પૂ.",
+     "gloss": "સુયો, જાડી સોય.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સૂવો",
+     "pos": "ના. પૂ.",
+     "gloss": "સુયો, જાડી સોય.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1140,
+   "status": "agreed",
+   "headword": "સે",
+   "pos": "અ.",
+   "gloss": "તે.",
+   "variants": {
+    "sonnet": {
+     "headword": "સે",
+     "pos": "અ.",
+     "gloss": "તે.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "સે",
+     "pos": "અ.",
+     "gloss": "તે.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સે",
+     "pos": "અ.",
+     "gloss": "તે.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1141,
+   "status": "agreed",
+   "headword": "સેંથો.",
+   "pos": "ના. પૂ.",
+   "gloss": "સળેથો. સેંથી, સળેંથી. [કાંટા ઉપાડવાનું બે પાંખડાંવાળું લાકડું.]",
+   "variants": {
+    "sonnet": {
+     "headword": "સેંથો.",
+     "pos": "ના. પૂ.",
+     "gloss": "સળેથો. સેંથી, સળેંથી. [કાંટા ઉપાડવાનું બે પાંખડાંવાળું લાકડું.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "સેંથો.",
+     "pos": "ના. પૂ.",
+     "gloss": "સળેથો. સેંથી, સળેંથી. [કાંટા ઉપાડવાનું બે પાંખડાંવાળું લાકડું.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સેંથો.",
+     "pos": "ના. પૂ.",
+     "gloss": "સળેથો. સેંથી, સળેથી. [કાંટા ઉપાડવાનું બે પાંખડાંવાળું લાકડું.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1142,
+   "status": "agreed",
+   "headword": "સેભો",
+   "pos": "ના.પૂ.",
+   "gloss": "ટેભો, ટાંકો. સેભા, ટેભા: [લૂગડું ફાટવાથી દોરો ભરવો તે.]",
+   "variants": {
+    "sonnet": {
+     "headword": "સેભો",
+     "pos": "ના.પૂ.",
+     "gloss": "ટેભો, ટાંકો. સેભા, ટેભા: [લૂગડું ફાટવાથી દોરો ભરવો તે.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "સેભો",
+     "pos": "ના. પૂ.",
+     "gloss": "ટેભો, ટાંકો. સેભા, ટેભા. [લૂગડું ફાટવાથી દોરો ભરવો તે.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સેભો",
+     "pos": "ના.પૂ.",
+     "gloss": "ટેભો, ટાંકો. સેભા, ટેભા; [લૂગડું ફાટવાથી દોરો ભરવો તે.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1143,
+   "status": "agreed",
+   "headword": "સેરો",
+   "pos": "ના.પૂ.",
+   "gloss": "ડુંડું, સેરા, ડુંડાં. ગુજરાતમાં “તલસરા” કહેવાય છે. એટલે તેનો અર્થ પણ આને મળતો આવે છે જેમકે તલના “સેરા.”",
+   "variants": {
+    "sonnet": {
+     "headword": "સેરો",
+     "pos": "ના.પૂ.",
+     "gloss": "ડુંડું, સેરા, ડુંડાં. ગુજરાતમાં “તલસરા” કહેવાય છે. એટલે તેનો અર્થ પણ આને મળતો આવે છે જેમકે તલના “સેરા.”",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "સેરો",
+     "pos": "ના. પૂ.",
+     "gloss": "ડુંડું, સેરા, ડુંડાં. ગુજરાતમાં “તલસરા” કહેવાય છે. એટલે તેનો અર્થ પણ આને મળતો આવે છે જેમકે તલના “સેરા.”",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સેરો",
+     "pos": "ના.પૂ.",
+     "gloss": "ડૂંડું, સેરા, ડૂંડાં. ગુજરાતમાં “તલસરા” કહેવાય છે. એટલે તેનો અર્થ પણ આને મળતો આવે છે જેમકે તલના “સેરા.”",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1144,
+   "status": "agreed",
+   "headword": "સેલોર",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "વાવ. સેલોરવાવ, પગથીઆં વાળો કૂવો.",
+   "variants": {
+    "sonnet": {
+     "headword": "સેલોર",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "વાવ. સેલોરવાવ, પગથીઆં વાળો કૂવો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "સેલોર",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "વાવ. સેલોરવાવ, પગથીઆં વાળો કૂવો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સેલોર",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "વાવ. સેલોરવાવ, પગથીઆં વાળો કૂવો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1145,
+   "status": "agreed",
+   "headword": "સેવ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "શુન્ય, મીંડું. “જેમકે દસની સેવ.”",
+   "variants": {
+    "sonnet": {
+     "headword": "સેવ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "શુન્ય, મીંડું. “જેમકે દસની સેવ.”",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "સેવ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "શુન્ય, મીંડું. “જેમકે દસની સેવ.”",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સેવ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "શૂન્ય, મીંડું. “જેમકે દસની સેવ.”",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1146,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "સો",
+     "pos": "ના. પૂ.",
+     "gloss": "સસલો, સોઓ, પણ કહછે.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "સો",
+     "pos": "ના. પૂ.",
+     "gloss": "સસલો, સોવ્યો, પણ કહેછે.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સો",
+     "pos": "ના. પૂ.",
+     "gloss": "સસલો, સોચ્યો, પણ કહ્ને.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1147,
+   "status": "agreed",
+   "headword": "સોં",
+   "pos": "ના. પૂ.",
+   "gloss": "સમ, સોગન.",
+   "variants": {
+    "sonnet": {
+     "headword": "સોં",
+     "pos": "ના. પૂ.",
+     "gloss": "સમ, સોગન.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "સોં",
+     "pos": "ના. પૂ.",
+     "gloss": "સમ, સોગન.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સોં",
+     "pos": "ના. પૂ.",
+     "gloss": "સમ, સોગન.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1148,
+   "status": "agreed",
+   "headword": "સોખો",
+   "pos": "ના. પૂ.",
+   "gloss": "સુલભ. [નારીજાતીમાં સોખી.]",
+   "variants": {
+    "sonnet": {
+     "headword": "સોખો",
+     "pos": "ના. પૂ.",
+     "gloss": "સુલભ. [નારીજાતીમાં સોખી.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "સોખો",
+     "pos": "ના. પૂ.",
+     "gloss": "સુલભ. [નારીજાતીમાં સોખી.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સોખો",
+     "pos": "ના. પૂ.",
+     "gloss": "સુલભ. [નારીજાતીમાં સોખી.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1149,
+   "status": "agreed",
+   "headword": "સોંજ",
+   "pos": "ના. પૂ.",
+   "gloss": "ત્રેવડ, સગવડ.",
+   "variants": {
+    "sonnet": {
+     "headword": "સોંજ",
+     "pos": "ના. પૂ.",
+     "gloss": "ત્રેવડ, સગવડ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "સોંજ",
+     "pos": "ના. પૂ.",
+     "gloss": "ત્રેવડ, સગવડ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સોંજ",
+     "pos": "ના. પૂ.",
+     "gloss": "ત્રેવડ, સગવડ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1150,
+   "status": "agreed",
+   "headword": "સોંજો",
+   "pos": "વિ. પૂ.",
+   "gloss": "સમો, દુરસ્ત. સોંજી, સમી.",
+   "variants": {
+    "sonnet": {
+     "headword": "સોંજો",
+     "pos": "વિ. પૂ.",
+     "gloss": "સમો, દુરસ્ત. સોંજી, સમી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "સોંજો",
+     "pos": "વિ. પૂ.",
+     "gloss": "સમો, દુરસ્ત. સોંજી, સમી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સોંજો",
+     "pos": "વિ. પૂ.",
+     "gloss": "સમો, દુરસ્ત. સોંજી, સમી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1151,
+   "status": "agreed",
+   "headword": "સોડૅ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "સંકડાશ.",
+   "variants": {
+    "sonnet": {
+     "headword": "સોડૅ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "સંકડાશ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "સોડૅ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "સંકડાશ.",
+     "uncertain": true
+    },
+    "flash": {
+     "headword": "સોડૅ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "સંકડાશ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1152,
+   "status": "agreed",
+   "headword": "સોડાયો",
+   "pos": "ક્રિ.",
+   "gloss": "દબાણો, સંકડાણો.",
+   "variants": {
+    "sonnet": {
+     "headword": "સોડાયો",
+     "pos": "ક્રિ.",
+     "gloss": "દબાણો, સંકડાણો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "સોડાયો",
+     "pos": "ક્રિ.",
+     "gloss": "દબાણો, સંકડાણો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સોડાયો",
+     "pos": "ક્રિ.",
+     "gloss": "દબાણો, સંકડાણો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1153,
+   "status": "agreed",
+   "headword": "સોડો",
+   "pos": "વિ. પૂ.",
+   "gloss": "સાંકડો. સોડી, સાંકડી.",
+   "variants": {
+    "sonnet": {
+     "headword": "સોડો",
+     "pos": "વિ. પૂ.",
+     "gloss": "સાંકડો. સોડી, સાંકડી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "સોડો",
+     "pos": "વિ. પૂ.",
+     "gloss": "સાંકડો. સોડી, સાંકડી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સોડો",
+     "pos": "વિ. પૂ.",
+     "gloss": "સાંકડો. સોડી, સાંકડી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1154,
+   "status": "agreed",
+   "headword": "સોયો",
+   "pos": "ક્રિ.",
+   "gloss": "સૂણ્યો, સાંભલ્યો. સોયેં, સાંભલ્યું.",
+   "variants": {
+    "sonnet": {
+     "headword": "સોયો",
+     "pos": "ક્રિ.",
+     "gloss": "સૂણ્યો, સાંભલ્યો. સોયેં, સાંભલ્યું.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "સોયો",
+     "pos": "ક્રિ.",
+     "gloss": "સૂણ્યો, સાંભલ્યો. સોયેં, સાંભલ્યું.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સોયો",
+     "pos": "ક્રિ.",
+     "gloss": "સૂણ્યો, સાંભળ્યો. સોયેં, સાંભળ્યું.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1155,
+   "status": "agreed",
+   "headword": "સોરો",
+   "pos": "ના. પૂ.",
+   "gloss": "સાસરો.",
+   "variants": {
+    "sonnet": {
+     "headword": "સોરો",
+     "pos": "ના. પૂ.",
+     "gloss": "સાસરો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "સોરો",
+     "pos": "ના. પૂ.",
+     "gloss": "સાસરો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સોરો",
+     "pos": "ના. પૂ.",
+     "gloss": "સાસરો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1156,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "સંઘર",
+     "pos": "ના.સ્ત્રી.",
+     "gloss": "સાંકળ. સંગરૂ, સાંકળો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "સંધર",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "સાંકળ. સંગરુ, સાંકળો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સંધર",
+     "pos": "ના.સ્ત્રી.",
+     "gloss": "સાંકળ. સંઘરૂ, સાંકળો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1157,
+   "status": "agreed",
+   "headword": "સંચાર",
+   "pos": "ના.સ્ત્રી.",
+   "gloss": "નળિયાં ચાળવાં. સંચારો, નળિયાં ચાળનારો.",
+   "variants": {
+    "sonnet": {
+     "headword": "સંચાર",
+     "pos": "ના.સ્ત્રી.",
+     "gloss": "નળિયાં ચાળવાં. સંચારો, નળિયાં ચાળનારો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "સંચાર",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "નળિયાં ચાળવાં. સંચારો, નળિયાં ચાળનારો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સંચાર",
+     "pos": "ના.સ્ત્રી.",
+     "gloss": "નળિયાં ચાળવાં. સંચારો, નળિયાં ચાળનારો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1158,
+   "status": "agreed",
+   "headword": "સંજા",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "દિવો.",
+   "variants": {
+    "sonnet": {
+     "headword": "સંજા",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "દિવો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "સંજા",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "દિવો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સંજ્ઞ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "દિવો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1159,
+   "status": "agreed",
+   "headword": "સંઢુ",
+   "pos": "ના. પૂ",
+   "gloss": "સાઢુ, સાળીનો વર.",
+   "variants": {
+    "sonnet": {
+     "headword": "સંઢુ",
+     "pos": "ના. પૂ",
+     "gloss": "સાઢુ, સાળીનો વર.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "સંઢુ",
+     "pos": "ના. પૂ",
+     "gloss": "સાઢુ, સાળીનો વર.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સંઢુ",
+     "pos": "ના. પૂ.",
+     "gloss": "સાઢુ, સાળીનો વર.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1160,
+   "status": "agreed",
+   "headword": "સંભાઈ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "તૈયારી.",
+   "variants": {
+    "sonnet": {
+     "headword": "સંભાઈ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "તૈયારી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "સંભાઈ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "તૈયારી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સંભાઈ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "તૈયારી.",
+     "uncertain": false
+    }
+   }
+  }
+ ]
+}

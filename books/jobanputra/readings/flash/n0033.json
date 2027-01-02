@@ -1,0 +1,275 @@
+{
+ "leaf": 33,
+ "model": "openrouter:google/gemini-3.8-flash",
+ "reasoning": "low",
+ "printed_page": "૧૬",
+ "entries": [
+  {
+   "headword": "વા !",
+   "pos": "",
+   "gloss": "વાહ !",
+   "uncertain": false
+  },
+  {
+   "headword": "અરેરે!",
+   "pos": "",
+   "gloss": "અડેડે !",
+   "uncertain": false
+  },
+  {
+   "headword": "આહાહા અરે",
+   "pos": "",
+   "gloss": "અડે !",
+   "uncertain": false
+  },
+  {
+   "headword": "વોયડે",
+   "pos": "",
+   "gloss": "વોયરે !",
+   "uncertain": false
+  },
+  {
+   "headword": "કા !",
+   "pos": "",
+   "gloss": "કાં !",
+   "uncertain": false
+  },
+  {
+   "headword": "માઠ",
+   "pos": "",
+   "gloss": "ચુપ !",
+   "uncertain": false
+  },
+  {
+   "headword": "ખિસ",
+   "pos": "",
+   "gloss": "ખસ!",
+   "uncertain": false
+  },
+  {
+   "headword": "વાત્રા",
+   "pos": "",
+   "gloss": "વાહવાહ !",
+   "uncertain": false
+  },
+  {
+   "headword": "સચેં",
+   "pos": "",
+   "gloss": "ખરે!",
+   "uncertain": false
+  },
+  {
+   "headword": "સચાસચ !",
+   "pos": "",
+   "gloss": "ખરેખરા પોઇસ!",
+   "uncertain": false
+  },
+  {
+   "headword": "ભલેં",
+   "pos": "",
+   "gloss": "ભલે !",
+   "uncertain": false
+  },
+  {
+   "headword": "છાબાસ !",
+   "pos": "",
+   "gloss": "સાબાસ !",
+   "uncertain": false
+  },
+  {
+   "headword": "ઠીક !",
+   "pos": "",
+   "gloss": "વારૂ !",
+   "uncertain": false
+  },
+  {
+   "headword": "પર્યાં !",
+   "pos": "",
+   "gloss": "દુર !",
+   "uncertain": false
+  },
+  {
+   "headword": "હિતે ! અથવા હિત્તા",
+   "pos": "",
+   "gloss": "અહિંયા !",
+   "uncertain": false
+  },
+  {
+   "headword": "બસબસ !",
+   "pos": "",
+   "gloss": "ખસ ખસ !",
+   "uncertain": false
+  },
+  {
+   "headword": "ઇ પિંડને ભા ભેરો આયો",
+   "pos": "",
+   "gloss": "તે પોતાના ભાઇની સાથે આવ્યો",
+   "uncertain": false
+  },
+  {
+   "headword": "પાટલે વટ લેખણ પૈ આય",
+   "pos": "",
+   "gloss": "પાટલા આગળ કલમ પડેલી છે",
+   "uncertain": false
+  },
+  {
+   "headword": "લિખે લાય લેખણ ડયો",
+   "pos": "",
+   "gloss": "લખવાને માટે કલમ આપો",
+   "uncertain": false
+  },
+  {
+   "headword": "અગિયા",
+   "pos": "",
+   "gloss": "અગાઉ",
+   "uncertain": false
+  },
+  {
+   "headword": "મિંજ",
+   "pos": "",
+   "gloss": "અંદર",
+   "uncertain": false
+  },
+  {
+   "headword": "સોંસરો",
+   "pos": "",
+   "gloss": "ખારપાર",
+   "uncertain": false
+  },
+  {
+   "headword": "વટોવટ",
+   "pos": "",
+   "gloss": "આસપાસ",
+   "uncertain": false
+  },
+  {
+   "headword": "વટે",
+   "pos": "",
+   "gloss": "પાસે",
+   "uncertain": false
+  },
+  {
+   "headword": "મથે",
+   "pos": "",
+   "gloss": "ઉપરાંત",
+   "uncertain": false
+  },
+  {
+   "headword": "વટે",
+   "pos": "",
+   "gloss": "કને",
+   "uncertain": false
+  },
+  {
+   "headword": "હેઠ",
+   "pos": "",
+   "gloss": "નીચે",
+   "uncertain": false
+  },
+  {
+   "headword": "પુઠિયા",
+   "pos": "",
+   "gloss": "પુઠે",
+   "uncertain": false
+  },
+  {
+   "headword": "પોય",
+   "pos": "",
+   "gloss": "પછી",
+   "uncertain": false
+  },
+  {
+   "headword": "જીં",
+   "pos": "",
+   "gloss": "પેઠે",
+   "uncertain": false
+  },
+  {
+   "headword": "વગર",
+   "pos": "",
+   "gloss": "વિના",
+   "uncertain": false
+  },
+  {
+   "headword": "બાર",
+   "pos": "",
+   "gloss": "ખહાર",
+   "uncertain": false
+  },
+  {
+   "headword": "વચમેં",
+   "pos": "",
+   "gloss": "વચ્ચે",
+   "uncertain": false
+  },
+  {
+   "headword": "ભધસે",
+   "pos": "",
+   "gloss": "વતી",
+   "uncertain": false
+  },
+  {
+   "headword": "વચોવચ",
+   "pos": "",
+   "gloss": "મધ્યે",
+   "uncertain": false
+  },
+  {
+   "headword": "સામું",
+   "pos": "",
+   "gloss": "સનમુખ",
+   "uncertain": false
+  },
+  {
+   "headword": "સામું",
+   "pos": "",
+   "gloss": "સામા",
+   "uncertain": false
+  },
+  {
+   "headword": "ભેરો",
+   "pos": "",
+   "gloss": "સાથે",
+   "uncertain": false
+  },
+  {
+   "headword": "વગર",
+   "pos": "",
+   "gloss": "શિવાય",
+   "uncertain": false
+  },
+  {
+   "headword": "સીખેં",
+   "pos": "",
+   "gloss": "સુધાં",
+   "uncertain": false
+  },
+  {
+   "headword": "હેઠ",
+   "pos": "",
+   "gloss": "હેઠે, હેઠળ",
+   "uncertain": false
+  },
+  {
+   "headword": "કભા",
+   "pos": "",
+   "gloss": "કરતાં",
+   "uncertain": false
+  },
+  {
+   "headword": "૪ન્નું",
+   "pos": "",
+   "gloss": "વડે",
+   "uncertain": false
+  },
+  {
+   "headword": "સીખે",
+   "pos": "",
+   "gloss": "સહિત",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 1959,
+ "output_tokens": 1764,
+ "cost_usd": 0.0161685
+}

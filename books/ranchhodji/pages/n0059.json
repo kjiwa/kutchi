@@ -1,0 +1,590 @@
+{
+ "leaf": 59,
+ "printed_page": "૫૩",
+ "printed_pages": {
+  "sonnet": "૫૩",
+  "helium": "૫૩",
+  "flash": "૫૩"
+ },
+ "entries": [
+  {
+   "id": 1015,
+   "status": "agreed",
+   "headword": "વરાણ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "પક્ષ, તરફેણ.",
+   "variants": {
+    "sonnet": {
+     "headword": "વરાણ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "પક્ષ, તરફેણ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "વરાણ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "પક્ષ, તરફેણ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "વરાણુ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "પક્ષ, તરફ઼ેણ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1016,
+   "status": "agreed",
+   "headword": "વલ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "વેલો. વલુ, વેલા.",
+   "variants": {
+    "sonnet": {
+     "headword": "વલ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "વેલો. વલુ, વેલા.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "વલ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "વેલો. વલુ, વેલા.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "વલ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "વેલો. વલુ, વેલો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1017,
+   "status": "agreed",
+   "headword": "વલ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ઠાર, ઝાકળ.",
+   "variants": {
+    "sonnet": {
+     "headword": "વલ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ઠાર, ઝાકળ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "વલ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ઠાર, ઝાકળ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "વલ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ઠાર, ઝાકળ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1018,
+   "status": "agreed",
+   "headword": "વસંદી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "વસ્તી.",
+   "variants": {
+    "sonnet": {
+     "headword": "વસંદી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "વસ્તી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "વસંદી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "વસ્તી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "વસંદી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "વસ્તી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1019,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "વાઈફ",
+     "pos": "ના.સ્ત્રી",
+     "gloss": "રખોપું, રક્ષણ. [રખોપું કરનારને પણ વાઈફ [કહેછે.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "વાઈરૂ",
+     "pos": "ના. સ્ત્રી",
+     "gloss": "રખોપું, રક્ષણ. [રખોપું કરનારને પણ વાઈરૂ કહેછે.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "વાઇફ઼",
+     "pos": "ના. સ્ત્રી",
+     "gloss": "રખેવાપું, રક્ષણ. [રખેવાપું કરનારને પણ વાઇફ઼ કહેછે.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1020,
+   "status": "agreed",
+   "headword": "વાઈઠાઈ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "મશ્કરી, હાંસી.",
+   "variants": {
+    "sonnet": {
+     "headword": "વાઈઠાઈ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "મશ્કરી, હાંસી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "વાઈઠાઈ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "મશ્કરી, હાંસી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "વાઇઠાઈ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "મશ્કરી, હાંસી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1021,
+   "status": "agreed",
+   "headword": "વાંક",
+   "pos": "ના. પૂ.",
+   "gloss": "વરઘોડિયાં.",
+   "variants": {
+    "sonnet": {
+     "headword": "વાંક",
+     "pos": "ના. પૂ.",
+     "gloss": "વરઘોડિયાં.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "વાંક",
+     "pos": "ના. પૂ.",
+     "gloss": "વરઘોડિયાં.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "વાંક",
+     "pos": "ના. પૂ.",
+     "gloss": "વરઘોડિયાં.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1022,
+   "status": "agreed",
+   "headword": "વાટકો",
+   "pos": "ના. પૂ.",
+   "gloss": "પિયાલો.",
+   "variants": {
+    "sonnet": {
+     "headword": "વાટકો",
+     "pos": "ના. પૂ.",
+     "gloss": "પિયાલો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "વાટકો",
+     "pos": "ના. પૂ.",
+     "gloss": "પિયાલો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "વાટકો",
+     "pos": "ના. પૂ.",
+     "gloss": "પિયાલો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1023,
+   "status": "agreed",
+   "headword": "વાટ્ય",
+   "pos": "ક્રિ.",
+   "gloss": "વણ્ય. વાટિયાં,વણું. વાટિયાંતો, વાટિયાંતી, વણુંછું. વાટો, વણો. વાટ્યા, વણ્યા. વાટી, વણી.",
+   "variants": {
+    "sonnet": {
+     "headword": "વાટ્ય",
+     "pos": "ક્રિ.",
+     "gloss": "વણ્ય. વાટિયાં,વણું. વાટિયાંતો, વાટિયાંતી, વણુંછું. વાટો, વણો. વાટ્યા, વણ્યા. વાટી, વણી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "વાટ્ય",
+     "pos": "ક્રિ.",
+     "gloss": "વણ્ય. વાટિયાં, વણું. વાટિયાંતો, વાટિયાંતી, વણુંછું. વાટો, વણો. વાટ્યા, વણ્યા. વાટી, વણી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "વાટ્ય",
+     "pos": "ક્રિ.",
+     "gloss": "વણ્ય. વાટિયાં, વણ્યું. વાટિયાંતો, વાટિયાંતી, વણ્યુંછું. વાટો, વણો. વાટયા, વણ્યા. વાટી, વણી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1024,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "વાઢો",
+     "pos": "ના. પૂ.",
+     "gloss": "સુતાર, વાઢનાર. વાઢી, સુતારણ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "વાઢો",
+     "pos": "ના. પૂ.",
+     "gloss": "સૂતાર, વાઢનાર. વાઢી, સૂતારણ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "વાઢો",
+     "pos": "ના. પૂ.",
+     "gloss": "સ્લૂતાર, વાઢનાર. વાઢી, સ્લૂતારણ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1025,
+   "status": "agreed",
+   "headword": "વાસરો",
+   "pos": "ના. પૂ.",
+   "gloss": "વાયરો, પવન.",
+   "variants": {
+    "sonnet": {
+     "headword": "વાસરો",
+     "pos": "ના. પૂ.",
+     "gloss": "વાયરો, પવન.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "વાસરો",
+     "pos": "ના. પૂ.",
+     "gloss": "વાયરો, પવન.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "વાસરો",
+     "pos": "ના. પૂ.",
+     "gloss": "વાયરો, પવન.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1026,
+   "status": "agreed",
+   "headword": "વ્યાળુ",
+   "pos": "ના. પૂ.",
+   "gloss": "વાળુ, રાતનું ખાણું.",
+   "variants": {
+    "sonnet": {
+     "headword": "વ્યાળુ",
+     "pos": "ના. પૂ.",
+     "gloss": "વાળુ, રાતનું ખાણું.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "વ્યાળુ",
+     "pos": "ના. પૂ.",
+     "gloss": "વાળુ, રાતનું ખાણું.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "વ્યાળુ",
+     "pos": "ના. પૂ.",
+     "gloss": "વાળુ, રાતનું ખાણું.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1027,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "વાત",
+     "pos": "ના. પૂ.",
+     "gloss": "મોં, મોઢું, એ વિષે કહેવત “જેંન્યે હથ્થમેં તેંન્યે વાતમેં” [જેના હાથમાં તેના મોંમાં] વાત, એટલે બચકું પણ થાયછે. જેમ “વાતતો પાય” [બચકું [ભરેછે.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "વાત",
+     "pos": "ના. પૂ.",
+     "gloss": "મોં, મોઢું, એ વિષે કહેવત “જેં જ્યે હથ્થમેં તેં જ્યે વાતમેં” [જેના હાથમાં તેના મોંમાં] વાત, એટલે બચકું પણ થાયછે. જેમ “વાતતો પાય” [બચકું ભરેછે.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "વાત",
+     "pos": "ના. પૂ.",
+     "gloss": "મોં, મોહું, એ વિષે કહેવત “જેં જ્યે હથ્યમેં તેં જ્યે વાતમેં” [જેના હાથમાં તેના મોંમાં] વાત, એટલે બચકું પણ થાય છે. જેમ “વાતતો પાય” [બચકું ભરે છે.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1028,
+   "status": "agreed",
+   "headword": "વાઈડી",
+   "pos": "ના. સ્ત્રી",
+   "gloss": "વાળી, કાનની કડી.",
+   "variants": {
+    "sonnet": {
+     "headword": "વાઈડી",
+     "pos": "ના. સ્ત્રી",
+     "gloss": "વાળી, કાનની કડી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "વાઈડી",
+     "pos": "ના. સ્ત્રી",
+     "gloss": "વાળી, કાનની કડી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "વાઇડી",
+     "pos": "ના. સ્ત્રી",
+     "gloss": "વાળી, કાનની કડી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1029,
+   "status": "agreed",
+   "headword": "વાયડો",
+   "pos": "ના. પૂ.",
+   "gloss": "બહુ બોલકો.વાયડી, બહુ બોલકી.",
+   "variants": {
+    "sonnet": {
+     "headword": "વાયડો",
+     "pos": "ના. પૂ.",
+     "gloss": "બહુ બોલકો.વાયડી, બહુ બોલકી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "વાયડો",
+     "pos": "ના. પૂ.",
+     "gloss": "બહુ બોલકો. વાયડી, બહુ બોલકી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "વાયડો",
+     "pos": "ના. પૂ.",
+     "gloss": "બહુ બોલકો. વાયડી, બહુ બોલકી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1030,
+   "status": "agreed",
+   "headword": "વાર",
+   "pos": "ના. પૂ.",
+   "gloss": "વાળ, મોવાળા.",
+   "variants": {
+    "sonnet": {
+     "headword": "વાર",
+     "pos": "ના. પૂ.",
+     "gloss": "વાળ, મોવાળા.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "વાર",
+     "pos": "ના. પૂ.",
+     "gloss": "વાળ, મોવાળા.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "વાર",
+     "pos": "ના. પૂ.",
+     "gloss": "વાળ, મોવાળો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1031,
+   "status": "agreed",
+   "headword": "વારેસરે",
+   "pos": "અ.",
+   "gloss": "વારેવારે, ફરીફરીને.",
+   "variants": {
+    "sonnet": {
+     "headword": "વારેસરે",
+     "pos": "અ.",
+     "gloss": "વારેવારે, ફરીફરીને.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "વારેસરે",
+     "pos": "અ.",
+     "gloss": "વારેવારે, ફરીફરીને.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "વારેસરે",
+     "pos": "અ.",
+     "gloss": "વારેવારે, ફરીફરીને.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1032,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "વારોટડી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "કુલડી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "વારોટડો",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "કુલડી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "વારોટડો",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "કુલડી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1033,
+   "status": "agreed",
+   "headword": "વ્યાર",
+   "pos": "ના. પૂ.",
+   "gloss": "ખાણ. [ગાયો ભેંસોને અનાજ બાફીને આ [પવું તે.",
+   "variants": {
+    "sonnet": {
+     "headword": "વ્યાર",
+     "pos": "ના. પૂ.",
+     "gloss": "ખાણ. [ગાયો ભેંસોને અનાજ બાફીને આ [પવું તે.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "વ્યાર",
+     "pos": "ના. પૂ.",
+     "gloss": "ખાણ. [ગાયો ભેંસોને અનાજ બાફીને આપવું તે.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "વ્યાર",
+     "pos": "ના. પૂ.",
+     "gloss": "ખાણ. [ગાયો ભેંસોને અનાજ બાફીને આપવું તે.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1034,
+   "status": "agreed",
+   "headword": "વાર્યો",
+   "pos": "ક્રિ.",
+   "gloss": "ઓક્યો, વારઈ, ઓકી.",
+   "variants": {
+    "sonnet": {
+     "headword": "વાર્યો",
+     "pos": "ક્રિ.",
+     "gloss": "ઓક્યો, વારઈ, ઓકી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "વાર્યો",
+     "pos": "ક્રિ.",
+     "gloss": "ઓક્યો, વારઈ, ઓકી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "વાર્યો",
+     "pos": "ક્રિ.",
+     "gloss": "ઓક્યો, વારઈ, ઓકી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1035,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "વિકણે",
+     "pos": "ક્રિ",
+     "gloss": "વેચે. વિકણો,વેચો. વેકણોતા,વેચોછો.વેકણાં, વેચું. વિકણી, વેચી. વેકણુને,વેચીશ.[ખી. પૂ. ૧૯.]",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "વિકણે",
+     "pos": "ક્રિ",
+     "gloss": "વેચે. વિકણો, વેચો. વેકણોતા, વેચોછો. વેકણાં, વેચું. વિકણી, વેચી. વેકણને, વેચીશ. [બી. પૂ. ૧વ.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "વિકણે",
+     "pos": "ક્રિ",
+     "gloss": "વેચે. વિકણો, વેચો. વેકણોતો, વેચોછો. વેકણાં, વેચ્યું. વિકણી, વેચી. વેકણુને, વેચીશ. [બી. પૂ. ૧વ.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1036,
+   "status": "agreed",
+   "headword": "વિંધી",
+   "pos": "વિ. સ્ત્રી.",
+   "gloss": "વાંકી. વિંધો, અથવા વંધો, વાંકો.",
+   "variants": {
+    "sonnet": {
+     "headword": "વિંધી",
+     "pos": "વિ. સ્ત્રી.",
+     "gloss": "વાંકી. વિંધો, અથવા વંધો, વાંકો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "વિંધી",
+     "pos": "વિ. સ્ત્રી.",
+     "gloss": "વાંકી. વિંધો, અથવા વંધો, વાંકો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "વિંધી",
+     "pos": "વિ. સ્ત્રી.",
+     "gloss": "વાંકી. વિંધો, અથવા વંધો, વાંકો.",
+     "uncertain": false
+    }
+   }
+  }
+ ]
+}

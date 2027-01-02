@@ -1,0 +1,119 @@
+{
+ "leaf": 45,
+ "model": "openrouter:google/gemini-3.8-flash",
+ "reasoning": "low",
+ "printed_page": "૩૯",
+ "entries": [
+  {
+   "headword": "પંજરો",
+   "pos": "ના. પૂ.",
+   "gloss": "પાંજરૂં, પંજરા, પાંજરાં.",
+   "uncertain": false
+  },
+  {
+   "headword": "પંઝા",
+   "pos": "વિ.",
+   "gloss": "૫યાસ.",
+   "uncertain": false
+  },
+  {
+   "headword": "પંઝોસણ",
+   "pos": "ના. પૂ.",
+   "gloss": "પચ્યુસણ. જૈનના તેહેવારના દિવસ.",
+   "uncertain": false
+  },
+  {
+   "headword": "પંઘ",
+   "pos": "ના. પૂ.",
+   "gloss": "પંથ. પગે ચાલવું.",
+   "uncertain": false
+  },
+  {
+   "headword": "પન્યો",
+   "pos": "ના. પૂ.",
+   "gloss": "ડાહ્યો. પન્યઈ, ડાહી.",
+   "uncertain": false
+  },
+  {
+   "headword": "ફંગાવ",
+   "pos": "ક્રિ.",
+   "gloss": "નાંખ [ગુજરાતમાં આ શબ્દનો અર્થ \"ધાકર\" એવો થાય છે પણ કચ્છમાં \"નાખીજવુ\" એમ થાય છે] ફગાવિવ્યાં, નાંખ્યું. ફગાવિવ્યાં તો, ફગાવીવ્યાંતી, નાંખું છું. ફગાવો, ફગાવને, નાંખીરા.",
+   "uncertain": false
+  },
+  {
+   "headword": "ફંડો",
+   "pos": "ના. પૂ.",
+   "gloss": "ખજૂરીનું પાંદડું. ફંડા, ખજૂરીનાં પાંદડાં.",
+   "uncertain": false
+  },
+  {
+   "headword": "ફણી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "કાંયકી, વાળ ઓળવાની. ફણિયું, કાંચકિયો.",
+   "uncertain": false
+  },
+  {
+   "headword": "ફસ્યો",
+   "pos": "ક્રિ.",
+   "gloss": "રૂંટયો. ફીસંદો, રૂટશે.",
+   "uncertain": false
+  },
+  {
+   "headword": "ફાંટ.",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "પોટકી, ગાંસડી. ફાંટું, પોટકીઓ.",
+   "uncertain": false
+  },
+  {
+   "headword": "ફાડય",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ચીર્ય. ફાડચુ, ચીર્યો.",
+   "uncertain": false
+  },
+  {
+   "headword": "ફિટાવવું",
+   "pos": "ક્રિ.",
+   "gloss": "બગાડવું. ફિટાવિવ્યાં, બગાડ્યું. ફિટાવો, બગાડો.",
+   "uncertain": false
+  },
+  {
+   "headword": "ફિડો",
+   "pos": "વિ. પૂ.",
+   "gloss": "વાંકો, ત્રાંસો. ફિડી, વિ ત્રાંશી.",
+   "uncertain": false
+  },
+  {
+   "headword": "ફુટિયું",
+   "pos": "ના. પૂ.",
+   "gloss": "કપાસ.",
+   "uncertain": false
+  },
+  {
+   "headword": "ફુલા",
+   "pos": "ના. પૂ.",
+   "gloss": "ધાણી. [અનાજ શેકવાથી ફૂલે તે.]",
+   "uncertain": false
+  },
+  {
+   "headword": "ફોફીલો",
+   "pos": "ના. પૂ.",
+   "gloss": "ફોલ્લો. એને ફોફીડો પણ કહે છે.",
+   "uncertain": false
+  },
+  {
+   "headword": "ફોરાઈ",
+   "pos": "ક્રિ.",
+   "gloss": "લૂંટાણી.",
+   "uncertain": false
+  },
+  {
+   "headword": "ફંગણ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "બાંહ્ય, બાવડું.",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 2139,
+ "output_tokens": 1041,
+ "cost_usd": 0.005508
+}

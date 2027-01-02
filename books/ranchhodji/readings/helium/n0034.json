@@ -1,0 +1,125 @@
+{
+ "leaf": 34,
+ "model": "openrouter:google/gemini-helium",
+ "reasoning": "low",
+ "printed_page": "૨૬",
+ "entries": [
+  {
+   "headword": "તોલિયો",
+   "pos": "ના. પૂ",
+   "gloss": "હાંલ્લું, હાંલ્લી. તોલિયા હાંલ્લાં.",
+   "uncertain": false
+  },
+  {
+   "headword": "ત્રૈયાર",
+   "pos": "વિ.",
+   "gloss": "ત્રીજીવાર.",
+   "uncertain": false
+  },
+  {
+   "headword": "થણ",
+   "pos": "ના. પૂ.",
+   "gloss": "આંચળ, થાન. [સ્તન ઉપરથી] બહુવચનમાં રૂપ બદલાતું નથી.",
+   "uncertain": false
+  },
+  {
+   "headword": "થધો",
+   "pos": "વિ. પૂ.",
+   "gloss": "ટાઢું, ટાઢો. થધિ ટાઢી.",
+   "uncertain": false
+  },
+  {
+   "headword": "થધો",
+   "pos": "ના. પૂ.",
+   "gloss": "ડામ. થધા ટાઢા, ડામ.",
+   "uncertain": false
+  },
+  {
+   "headword": "થાકેડો",
+   "pos": "ના. પૂ.",
+   "gloss": "થાક, પરિશ્રમ.",
+   "uncertain": false
+  },
+  {
+   "headword": "થાણો",
+   "pos": "ના. પૂ.",
+   "gloss": "ખામણું, ક્યારો. થાણા ખામણા, ક્યારા.",
+   "uncertain": false
+  },
+  {
+   "headword": "થાવા",
+   "pos": "ના. પૂ.",
+   "gloss": "ફાંફાં.",
+   "uncertain": false
+  },
+  {
+   "headword": "થીંદો",
+   "pos": "ક્રિ. પૂ.",
+   "gloss": "થાશે, [બહુવચનમાં થીંદા.]",
+   "uncertain": false
+  },
+  {
+   "headword": "થીંદી",
+   "pos": "ક્રિ. સ્ત્રી.",
+   "gloss": "થાશે [બહુવચનમાં થીંદીયું.]",
+   "uncertain": false
+  },
+  {
+   "headword": "થિયે",
+   "pos": "ક્રિ.",
+   "gloss": "થાય, થિયેતો થિયેતી થાયછે. થિને. થઇશ થિયો થયો, થયું. થી થા.",
+   "uncertain": false
+  },
+  {
+   "headword": "થૂચ્યો",
+   "pos": "ના. પૂ.",
+   "gloss": "ખુંધ, ઢેકો. [ઊંટના પીઠમાં ખુંધ હોયછે તે.]",
+   "uncertain": true
+  },
+  {
+   "headword": "થૂવર",
+   "pos": "ના. પૂ.",
+   "gloss": "થોર.",
+   "uncertain": false
+  },
+  {
+   "headword": "થેપાડો",
+   "pos": "ના. પૂ.",
+   "gloss": "ઘરડી બાઇડીને પેહેરવાનું પેરણું.",
+   "uncertain": false
+  },
+  {
+   "headword": "થેલો",
+   "pos": "ના. પૂ.",
+   "gloss": "કોથળો. થેલા કોથળા કાંઈ વસ્તુથી ભરેલા. થેલી કોથળી રૂપીયાથી ભરેલી.",
+   "uncertain": false
+  },
+  {
+   "headword": "દલ્લો અથવા ડલ્લી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ઠોઠીઝ. ફુલ્લાના તળીઆનું [છાબડું.",
+   "uncertain": false
+  },
+  {
+   "headword": "દાખડો",
+   "pos": "ના. પુ.",
+   "gloss": "મેહેનત.",
+   "uncertain": false
+  },
+  {
+   "headword": "દાયખોક",
+   "pos": "વિ",
+   "gloss": "દરોક.",
+   "uncertain": false
+  },
+  {
+   "headword": "દાઝ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ડાળ, ઝાડની શાખા. દાઝુ ડાળો.",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 2295,
+ "output_tokens": 2818,
+ "cost_usd": 0.0245775
+}

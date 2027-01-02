@@ -1,0 +1,143 @@
+{
+ "leaf": 9,
+ "model": "openrouter:google/gemini-3.8-flash",
+ "reasoning": "low",
+ "printed_page": "૩",
+ "entries": [
+  {
+   "headword": "આકાઈ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "કુટુંબ.",
+   "uncertain": false
+  },
+  {
+   "headword": "આંકે",
+   "pos": "સ.",
+   "gloss": "તમને. “કે” [બીજીનો પ્રત્યય.]",
+   "uncertain": false
+  },
+  {
+   "headword": "આખાણી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "કહાણી, વાર્તા. [કાઠિઆવાડમાં તેને “ઉખાણા” કહે છે]",
+   "uncertain": false
+  },
+  {
+   "headword": "આખાડો",
+   "pos": "ના. પૂ.",
+   "gloss": "કળા, મોરપીછાં પોહોળાં કરી કળા કરે છે તે, મલ્લનો અખાડો, ચાર જણ ભેગા થઈ બેસતા હોય તે જગ્યા.",
+   "uncertain": false
+  },
+  {
+   "headword": "આજર",
+   "pos": "ના. પૂ.",
+   "gloss": "દુઃખ, પીડા.",
+   "uncertain": false
+  },
+  {
+   "headword": "આંજો",
+   "pos": "સ.",
+   "gloss": "તમારો, “જો” [છઠીનો પ્રત્યય]",
+   "uncertain": false
+  },
+  {
+   "headword": "આગિયા",
+   "pos": "અ.",
+   "gloss": "આગળ, પાસે.",
+   "uncertain": false
+  },
+  {
+   "headword": "આટાર",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "રેતી.",
+   "uncertain": false
+  },
+  {
+   "headword": "આડી",
+   "pos": "ના. સ્ત્રી",
+   "gloss": "ગે.",
+   "uncertain": false
+  },
+  {
+   "headword": "આડિયો",
+   "pos": "ના. પૂ.",
+   "gloss": "પછેડી, અર્ધું ધોતીયું.",
+   "uncertain": false
+  },
+  {
+   "headword": "આડિકો",
+   "pos": "ના. પૂ.",
+   "gloss": "આગળીઓ.",
+   "uncertain": false
+  },
+  {
+   "headword": "આડુ",
+   "pos": "ના. પૂ",
+   "gloss": "ધણ સાથે ચારવા જનાર.",
+   "uncertain": false
+  },
+  {
+   "headword": "આડે",
+   "pos": "ક્રિ.",
+   "gloss": "ભાવે, ગમે, પસંદ આવે.",
+   "uncertain": false
+  },
+  {
+   "headword": "આંધરો",
+   "pos": "ના. પૂ.",
+   "gloss": "આંતરડું. આંઘરા આંતરડાં.",
+   "uncertain": false
+  },
+  {
+   "headword": "આનાં",
+   "pos": "ક્રિ.",
+   "gloss": "આણ્યા, આણ્યા, આણી.",
+   "uncertain": false
+  },
+  {
+   "headword": "આભો",
+   "pos": "ના. પૂ.",
+   "gloss": "ઝભો, પેરણ. [બહુવચનમાં આભા]",
+   "uncertain": true
+  },
+  {
+   "headword": "આંબો",
+   "pos": "ના. પૂ.",
+   "gloss": "આંબો [પાકેલી કેરી] આંબા આંબા.",
+   "uncertain": true
+  },
+  {
+   "headword": "આયાન",
+   "pos": "ક્રિ.",
+   "gloss": "છે. આયાં છું. આયો છો. આઈયું છીએ.",
+   "uncertain": true
+  },
+  {
+   "headword": "આજો",
+   "pos": "ના. પૂ.",
+   "gloss": "નિસાસો.",
+   "uncertain": true
+  },
+  {
+   "headword": "આટે છે",
+   "pos": "ક્રિ.",
+   "gloss": "આવ્યો. આયા આવ્યા. આવઈ આવી.",
+   "uncertain": true
+  },
+  {
+   "headword": "આઇનો",
+   "pos": "ના. પૂ.",
+   "gloss": "દર્પણ. [મોં જોવાનો કાચ.]",
+   "uncertain": true
+  },
+  {
+   "headword": "",
+   "pos": "ના. પૂ.",
+   "gloss": "તાકું. [મોટા બારણાં વાળો ગોખલો]",
+   "uncertain": true
+  }
+ ],
+ "input_tokens": 2139,
+ "output_tokens": 1140,
+ "cost_usd": 0.00587925
+}

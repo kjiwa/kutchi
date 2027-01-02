@@ -1,0 +1,143 @@
+{
+ "leaf": 31,
+ "model": "openrouter:google/gemini-helium",
+ "reasoning": "low",
+ "printed_page": "૧૪",
+ "entries": [
+  {
+   "headword": "છટ",
+   "pos": "",
+   "gloss": "દુર્ગંધ",
+   "uncertain": false
+  },
+  {
+   "headword": "ડો",
+   "pos": "",
+   "gloss": "એક, બે, ત્રણ",
+   "uncertain": false
+  },
+  {
+   "headword": "ખિલેતો",
+   "pos": "",
+   "gloss": "હસે છે",
+   "uncertain": false
+  },
+  {
+   "headword": "કુડેતો",
+   "pos": "",
+   "gloss": "કુદે છે",
+   "uncertain": false
+  },
+  {
+   "headword": "હાલેતો",
+   "pos": "",
+   "gloss": "ચાલે છે",
+   "uncertain": false
+  },
+  {
+   "headword": "વિંઝ",
+   "pos": "",
+   "gloss": "જા",
+   "uncertain": false
+  },
+  {
+   "headword": "હલાં?",
+   "pos": "",
+   "gloss": "ચાલું?",
+   "uncertain": false
+  },
+  {
+   "headword": "અચિંધોસ",
+   "pos": "",
+   "gloss": "આવીશ",
+   "uncertain": false
+  },
+  {
+   "headword": "નચેતો",
+   "pos": "",
+   "gloss": "નાચે છે",
+   "uncertain": false
+  },
+  {
+   "headword": "ભજેતો",
+   "pos": "",
+   "gloss": "નાસે છે",
+   "uncertain": false
+  },
+  {
+   "headword": "કતેતી ( નારિજાતિ )",
+   "pos": "",
+   "gloss": "કાતે છે",
+   "uncertain": false
+  },
+  {
+   "headword": "સીભેતો",
+   "pos": "",
+   "gloss": "સીવે છે",
+   "uncertain": false
+  },
+  {
+   "headword": "લખંધી",
+   "pos": "",
+   "gloss": "લખતી",
+   "uncertain": true
+  },
+  {
+   "headword": "લખંધા",
+   "pos": "",
+   "gloss": "લખતા",
+   "uncertain": false
+  },
+  {
+   "headword": "લખણું",
+   "pos": "",
+   "gloss": "લખવું",
+   "uncertain": false
+  },
+  {
+   "headword": "લખાવું",
+   "pos": "",
+   "gloss": "લખાંણું",
+   "uncertain": false
+  },
+  {
+   "headword": "લખાયો",
+   "pos": "",
+   "gloss": "લખાવાયો",
+   "uncertain": false
+  },
+  {
+   "headword": "લખેજો",
+   "pos": "",
+   "gloss": "લખવાનો",
+   "uncertain": false
+  },
+  {
+   "headword": "લિખ્યો",
+   "pos": "",
+   "gloss": "લખ્યો",
+   "uncertain": false
+  },
+  {
+   "headword": "લિખેલો",
+   "pos": "",
+   "gloss": "લખેલો",
+   "uncertain": false
+  },
+  {
+   "headword": "લિખેલ",
+   "pos": "",
+   "gloss": "લખેલ",
+   "uncertain": false
+  },
+  {
+   "headword": "લિખી",
+   "pos": "",
+   "gloss": "લખી",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 2106,
+ "output_tokens": 2441,
+ "cost_usd": 0.0214665
+}

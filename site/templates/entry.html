@@ -1,0 +1,85 @@
+{% extends "base.html" %}
+{% from "macros.html" import word, mixed, rows, guide %}
+{% block title %}{{ title }}{% endblock %}
+{% block scripts %}
+{% if term %}
+<script type="application/ld+json">{{ term|tojson }}</script>
+{% endif %}
+{% endblock %}
+{% block main %}
+{% call(neighbour) guide("Entries before and after", before, {"href": "/" ~ book.key ~ "/", "name": book.cited_as ~ ", " ~ book.year}, after) %}{{ word(neighbour.word) }}{% endcall %}
+<article class="entry">
+<header class="entry-head">
+{% if headword %}
+<h1 class="headword"><span class="book" lang="kfr-Latn">{{ headword.plain }}</span> <span class="book" lang="{{ headword.lang }}">{{ headword.script }}</span></h1>
+{% if not book.in_english %}
+<p class="exact"><a href="/about/#spelling">Letter for Letter</a>: <span class="exact-spelling" lang="kfr-Latn">{{ headword.exact }}</span></p>
+{% endif %}
+{% else %}
+<h1 class="headword-unread">Headword not read</h1>
+{% endif %}
+</header>
+<div class="entry-text">
+{% if kinds %}
+<p class="kind">{% for kind in kinds %}{% if kind.english %}{{ kind.english }}{% else %}<span class="book" lang="gu">{{ kind.mark }}</span> <span class="book" lang="gu-Latn">({{ kind.plain }})</span>{% endif %}{{ "; " if not loop.last else "" }}{% endfor %}</p>
+{% endif %}
+{% if meaning %}
+<p class="meaning">{{ mixed(meaning.text) }}</p>
+{% if book.in_english %}
+<p class="note">The meaning as the book prints it.</p>
+{% else %}
+<p class="note">Machine translation, not checked by a reader of Gujarati.</p>
+{% endif %}
+{% if meaning.unrecognised %}
+<p class="note">The translator did not recognise: {{ mixed(meaning.unrecognised) }}</p>
+{% endif %}
+{% endif %}
+{% if printed %}
+<p class="note printed-label">As read from the page, in Gujarati{% if printed.marked %}: the word type's abbreviation, then the definition{% endif %}</p>
+<p class="printed book" lang="gu">{{ printed.script }}</p>
+<p class="note">The same line in Latin letters</p>
+<p class="printed printed-plain book" lang="gu-Latn">{{ printed.plain }}</p>
+{% elif not meaning %}
+<p class="meaning">Definition not read</p>
+{% endif %}
+</div>
+<section class="group">
+<h2 class="section-title">Source</h2>
+<p>{{ book.author }}, <cite class="book">{{ book.title }}</cite>, {{ book.place }}, {{ book.year }}. {{ page }}.</p>
+<p><a href="{{ scan.href }}">{{ scan.name }}</a></p>
+{% if standing and standing.readings %}
+<details class="readings">
+<summary>{{ standing.summary }}</summary>
+<p class="note">{{ standing.asked }} AI models read this page. {% if standing.readings|length == 1 %}This reading differs{% else %}These readings differ{% endif %} from the one shown.</p>
+<ul class="readings-list">
+{% for reading in standing.readings %}
+<li>
+{% if book.in_english %}
+<p class="printed book"><span lang="kfr-Latn">{{ reading.headword }}</span> {{ reading.gloss }}</p>
+{% else %}
+<p class="printed book" lang="gu">{{ reading.script }}</p>
+<p class="printed printed-plain book" lang="gu-Latn">{{ reading.plain }}</p>
+{% endif %}
+</li>
+{% endfor %}
+</ul>
+</details>
+{% elif standing %}
+<p class="note">{{ standing.summary }}.</p>
+{% else %}
+<p class="note">No AI model gave a different reading of this entry.</p>
+{% endif %}
+</section>
+{% for other in elsewhere %}
+<section class="group">
+<h2 class="section-title">Same Plain Spelling in {{ other.name }}</h2>
+{{ rows(other.rows) }}
+</section>
+{% endfor %}
+<section class="group">
+<h2 class="section-title">Citation</h2>
+<p class="cite">{{ cite.author }} ({{ book.year }}). {% if headword %}<span class="book">{{ headword.plain }} [{{ headword.script }}]</span>{% else %}[Entry with an unread headword]{% endif %}. In <cite class="book">{{ book.title }}</cite>{% if cite.page %} (p. {{ cite.page }}){% endif %}.{% if book.publisher != book.author %} {{ book.publisher }}.{% endif %} Transcribed at kutchi.org. {{ cite.address }}</p>
+<p><a href="{{ correction }}">Suggest a Correction</a></p>
+</section>
+</article>
+{% endblock %}

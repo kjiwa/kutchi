@@ -1,0 +1,113 @@
+{
+ "leaf": 22,
+ "model": "openrouter:google/gemini-helium",
+ "reasoning": "low",
+ "printed_page": "૧૬",
+ "entries": [
+  {
+   "headword": "ગોટ",
+   "pos": "ના પૂ.",
+   "gloss": "વર, [બહુવચનમાં પણ “ગોઠ” બોલાયછે]",
+   "uncertain": false
+  },
+  {
+   "headword": "ગોઠ",
+   "pos": "ના. પૂ.",
+   "gloss": "ગામ, ગોઠઈ, ગામતરૂં ગામતરાં [કાઠિયાવાડમાં આ શબ્દને એક કેહેવતમાં વાપર્યોછે. જેમકે “માધિયો મૂઓ ને ગોઠડી પરવારી”] ગામડા ગોઠડા પણ કહેવાયછે.",
+   "uncertain": false
+  },
+  {
+   "headword": "ગોઠી",
+   "pos": "ના. પૂ.",
+   "gloss": "જૈન દેરાનો પૂજારી, બીજે રૂપે એક ગામના રેહેનારા.",
+   "uncertain": false
+  },
+  {
+   "headword": "ગોણિયો",
+   "pos": "ના. પૂ.",
+   "gloss": "ધડા, ગોણિયા, ઘડા",
+   "uncertain": true
+  },
+  {
+   "headword": "ગોપી",
+   "pos": "ના સ્ત્રી.",
+   "gloss": "ગડબડાટ, ગોકીરો.",
+   "uncertain": false
+  },
+  {
+   "headword": "ગોળચ્યી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ખલેચી, કોથળી [બહુવચનમાં ગોળચ્યું.]",
+   "uncertain": false
+  },
+  {
+   "headword": "ગોબ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ઘોબો, ખાડો [વાસણ પછડાયાથી ખાડો પડે તે.]",
+   "uncertain": false
+  },
+  {
+   "headword": "ગોવાઈ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "સાક્ષી, શાહેદી.",
+   "uncertain": false
+  },
+  {
+   "headword": "ગૈધર",
+   "pos": "ના. પૂ.",
+   "gloss": "મિસ્ત્રી.",
+   "uncertain": false
+  },
+  {
+   "headword": "ગંધી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "પછેડી, ગંધિયું પછેડિયા.",
+   "uncertain": false
+  },
+  {
+   "headword": "ગંજો",
+   "pos": "ના. પૂ.",
+   "gloss": "ગામ, ગંજા, ગામો.",
+   "uncertain": false
+  },
+  {
+   "headword": "ગંઢો",
+   "pos": "ના. પૂ.",
+   "gloss": "ગાંગડા, ગાંઠા ગંઢી, અથવા ગંઢ, ગાંઠ ગંઢા, ગાંગડા ગાંઠા.",
+   "uncertain": false
+  },
+  {
+   "headword": "ઘટકી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "હેડકી.",
+   "uncertain": false
+  },
+  {
+   "headword": "ઘુંકો",
+   "pos": "ના. પૂ.",
+   "gloss": "ગોદો, ધોદો, ઘોંકો.",
+   "uncertain": false
+  },
+  {
+   "headword": "ઘા",
+   "pos": "ના. પૂ.",
+   "gloss": "ઘાસ, ખડ, બીજે રૂપે જખમ.",
+   "uncertain": false
+  },
+  {
+   "headword": "ઘુંઘટ",
+   "pos": "ના. પૂ.",
+   "gloss": "ઘૂમટો, લાજ. [મોં આડો છેડો કરવો તે.]",
+   "uncertain": false
+  },
+  {
+   "headword": "ઘુમ",
+   "pos": "ક્રિ.",
+   "gloss": "ફરય.",
+   "uncertain": true
+  }
+ ],
+ "input_tokens": 2295,
+ "output_tokens": 2852,
+ "cost_usd": 0.0248325
+}

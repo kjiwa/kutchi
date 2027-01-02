@@ -1,0 +1,131 @@
+{
+ "leaf": 16,
+ "model": "openrouter:google/gemini-3.8-flash",
+ "reasoning": "low",
+ "printed_page": "૧૦",
+ "entries": [
+  {
+   "headword": "કેંજો",
+   "pos": "સ.",
+   "gloss": "કેનો, કોનો. [જો છઠીનો પ્રત્યય]",
+   "uncertain": false
+  },
+  {
+   "headword": "કેડાફડી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "કેળાં, કેળાફળી..",
+   "uncertain": false
+  },
+  {
+   "headword": "કેડો",
+   "pos": "ના. પૂ.",
+   "gloss": "કાકીડો, કાચંડો.",
+   "uncertain": false
+  },
+  {
+   "headword": "કેડો",
+   "pos": "વિ.",
+   "gloss": "કેવો, કેડી, કેવી.",
+   "uncertain": false
+  },
+  {
+   "headword": "કેર",
+   "pos": "ના. પૂ.",
+   "gloss": "કેરડો, [કેરડાનું ઝાડ]",
+   "uncertain": false
+  },
+  {
+   "headword": "કોઈવારો",
+   "pos": "ના. પૂ.",
+   "gloss": "કરોળિયો.",
+   "uncertain": false
+  },
+  {
+   "headword": "કોઓ",
+   "pos": "અ.",
+   "gloss": "કેમ.",
+   "uncertain": false
+  },
+  {
+   "headword": "કોચોર",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ગરીયો, [છોકરાંને રમવાનો.]",
+   "uncertain": false
+  },
+  {
+   "headword": "કોં",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "કસ, કોચું કસો. [અંગરખાને બાંધવાની]",
+   "uncertain": false
+  },
+  {
+   "headword": "કોધરો",
+   "pos": "ના. પૂ.",
+   "gloss": "કાગડો.",
+   "uncertain": false
+  },
+  {
+   "headword": "કોચલા",
+   "pos": "ના. પૂ.",
+   "gloss": "કડકા, ફોડવા. [શાકને મેળવીને કડકા કરે છે તે.] કોચલો કડકો, ફોડવું.",
+   "uncertain": false
+  },
+  {
+   "headword": "કોટડી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ભીંત, વંડી. કોટડીયું ભીંતો વંડીઓ.",
+   "uncertain": false
+  },
+  {
+   "headword": "કોઠ્ય",
+   "pos": "ક્રિ.",
+   "gloss": "તેડ્ય. કોઠિયાંતો તેડુંછું. કોઠિયાં તેડું. કોઠી તેડી. કોઠણુ તેડવા. કોઠને તેડીશ.",
+   "uncertain": false
+  },
+  {
+   "headword": "કોડ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "કોઠોડ. [લૂહાર, સૂતારની પેઢી] કોડ લાવ હરખ.",
+   "uncertain": false
+  },
+  {
+   "headword": "કોયડ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ગઠ.",
+   "uncertain": false
+  },
+  {
+   "headword": "કોલ",
+   "pos": "ના. પૂ.",
+   "gloss": "વચન, બોલ.",
+   "uncertain": false
+  },
+  {
+   "headword": "કોસાણી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ઉનામણો, ઊનુપાણી કરવાનું વાસણ.",
+   "uncertain": false
+  },
+  {
+   "headword": "કોસિયા",
+   "pos": "ના. પૂ.",
+   "gloss": "સકાલાં, ડાલીયાં [કાલામાંથી કપાસ કાઢી લેતાં બાકી જે ડાલીઆં રહેછે તે]",
+   "uncertain": false
+  },
+  {
+   "headword": "કોસો",
+   "pos": "વિ.પૂ.",
+   "gloss": "ઊનો, ઉનું. કોસા ઊના, ઊનાં. કોસી ઊની.",
+   "uncertain": false
+  },
+  {
+   "headword": "કંજરી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "કાંચળી, કાપડું. કંજરીયું કાંચળીઓ કાપડાં.",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 2166,
+ "output_tokens": 1115,
+ "cost_usd": 0.00580575
+}

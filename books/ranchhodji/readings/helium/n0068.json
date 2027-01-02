@@ -1,0 +1,89 @@
+{
+ "leaf": 68,
+ "model": "openrouter:google/gemini-helium",
+ "reasoning": "low",
+ "printed_page": "૬૨",
+ "entries": [
+  {
+   "headword": "હેંસુધેં",
+   "pos": "અ.",
+   "gloss": "આંહીં સુધી.",
+   "uncertain": false
+  },
+  {
+   "headword": "હેકાર",
+   "pos": "વિ.",
+   "gloss": "એકવાર.",
+   "uncertain": false
+  },
+  {
+   "headword": "હેંડિયા",
+   "pos": "ના. પૂ.",
+   "gloss": "એરંડીઆ.",
+   "uncertain": false
+  },
+  {
+   "headword": "હેડિયાં",
+   "pos": "અ.",
+   "gloss": "આંહીંયાં. હેડાં, આંહીં.",
+   "uncertain": false
+  },
+  {
+   "headword": "હેણુ",
+   "pos": "ના. પૂ.",
+   "gloss": "હરણ.",
+   "uncertain": false
+  },
+  {
+   "headword": "હેતરો",
+   "pos": "વિ. પૂ.",
+   "gloss": "એટલો. હેતરી, એટલી.",
+   "uncertain": false
+  },
+  {
+   "headword": "હેન્ડ",
+   "pos": "ના. પૂ.",
+   "gloss": "એરંડો, એરંડા.",
+   "uncertain": false
+  },
+  {
+   "headword": "હેવર અથવા હેર",
+   "pos": "અ.",
+   "gloss": "હમણાં.",
+   "uncertain": false
+  },
+  {
+   "headword": "હોડછી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ધક્કો. હોડીછિયું, ધક્કા.",
+   "uncertain": false
+  },
+  {
+   "headword": "હોડો",
+   "pos": "વિ.",
+   "gloss": "આવો. હોડી, આવી.",
+   "uncertain": false
+  },
+  {
+   "headword": "હૈયા",
+   "pos": "અ.",
+   "gloss": "જલદી, તરત.",
+   "uncertain": false
+  },
+  {
+   "headword": "હૈયો",
+   "pos": "અ.",
+   "gloss": "બસ. [હઊં.]",
+   "uncertain": false
+  },
+  {
+   "headword": "હંજ",
+   "pos": "ના. પૂ.",
+   "gloss": "આગવણ, ચૂલાની આગળ ફરતી પાળ કરીને રાખ કાઢવાની જગા કરી રાખેલી હોય તે.",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 2295,
+ "output_tokens": 1518,
+ "cost_usd": 0.0148275
+}

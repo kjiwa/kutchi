@@ -1,0 +1,28 @@
+author = "Parbhudas Ranchhodji"
+cited_as = "Ranchhodji"
+title = "Kachchhi Shabdavali"
+title_english = "Kutchi Vocabulary"
+year = 1886
+publisher = "Kutch Darbari Press"
+place = "Bhuj"
+rights = "Public domain in the United States"
+publish = true
+page_images = false
+repeats = {}
+last_id = 1206
+withdrawn = []
+scan_note = "Two scanned pages of Ranchhodji's book are damaged, and some headwords on them could not be read."
+rights_note = "Parbhudas Ranchhodji's dictionary is in the public domain in the United States, so in the United States its Gujarati text may be copied. The scan of it is at rekhtagujarati.org, whose terms do not allow copies, so this site shows no picture of its pages and each entry links to the scan there."
+word_types_note = "The book prints no key to its word types, so each mark has its usual meaning."
+
+[word_types]
+"ના. પૂ" = "masculine noun"
+"ના. સ્ત્રી" = "feminine noun"
+"ના" = "noun"
+"પૂ" = "masculine"
+"સ્ત્રી" = "feminine"
+"વિ" = "adjective"
+"ક્રિ" = "verb"
+"કૃ" = "participle"
+"સ" = "pronoun"
+"અ" = "indeclinable (a word that does not change form)"

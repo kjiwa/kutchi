@@ -1,0 +1,131 @@
+{
+ "leaf": 13,
+ "model": "openrouter:google/gemini-3.8-flash",
+ "reasoning": "low",
+ "printed_page": "૭",
+ "entries": [
+  {
+   "headword": "અંગારીઓ",
+   "pos": "ના. પૂ.",
+   "gloss": "કોયલો. અંગારીઆ કોયલા, અંગારો.",
+   "uncertain": false
+  },
+  {
+   "headword": "અંતો",
+   "pos": "વિ.",
+   "gloss": "અતિ, ઘણું.",
+   "uncertain": false
+  },
+  {
+   "headword": "અંધર",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "લાજ, ઘુંઘટ, ઘૂમટો.",
+   "uncertain": false
+  },
+  {
+   "headword": "અંધીચીચી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ગરોળી.",
+   "uncertain": false
+  },
+  {
+   "headword": "અંધીછુછ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "છછુંદર.",
+   "uncertain": false
+  },
+  {
+   "headword": "કકાટીયો",
+   "pos": "ના. પૂ,",
+   "gloss": "ચકમક. [બહુવચનમાં કકાટીયા.]",
+   "uncertain": false
+  },
+  {
+   "headword": "કખ",
+   "pos": "ના સ્ત્રી.",
+   "gloss": "સળી, કખુ સળીઓ.",
+   "uncertain": false
+  },
+  {
+   "headword": "કચડો",
+   "pos": "વિ. પૂ.",
+   "gloss": "કુમળો, કચડા કૂમળા, કચડી કુમળી.",
+   "uncertain": false
+  },
+  {
+   "headword": "કછલાડી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "બાંબલાઈ. [કાખમાં ગુંબડું થાય તે.",
+   "uncertain": false
+  },
+  {
+   "headword": "કછી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "કાખ, બગલ.",
+   "uncertain": false
+  },
+  {
+   "headword": "કછો",
+   "pos": "ના, પૂ.",
+   "gloss": "કાચબો.",
+   "uncertain": false
+  },
+  {
+   "headword": "કડી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "સાંકળ. કડીયું સાંકળો. કડી કલ્લું કડીયું કલ્લાં.",
+   "uncertain": false
+  },
+  {
+   "headword": "કડી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "છીપ, છીપની.",
+   "uncertain": false
+  },
+  {
+   "headword": "કડેં",
+   "pos": "અ.",
+   "gloss": "ક્યારે.",
+   "uncertain": false
+  },
+  {
+   "headword": "કડોકફ઼",
+   "pos": "ના. પૂ.",
+   "gloss": "ચકમકથી દેવતા પાડવાનું કડું તથા જામગરી. [કડો કડું, કફ઼ જામગરી.]",
+   "uncertain": false
+  },
+  {
+   "headword": "કડો",
+   "pos": "ના. પૂ.",
+   "gloss": "કડું. કડા કડાં.",
+   "uncertain": false
+  },
+  {
+   "headword": "કડયો",
+   "pos": "ક્રિ. પૂ.",
+   "gloss": "તપ્યો. કડેતો તપેછે.",
+   "uncertain": false
+  },
+  {
+   "headword": "કણિયાર",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "કરેણ.",
+   "uncertain": false
+  },
+  {
+   "headword": "કણ્યો",
+   "pos": "ક્રિ. પૂ.",
+   "gloss": "ફૂલ્યો. કણ્યા ફૂલ્યા. કણઈ ફૂલી. કણેતો ફૂલેછે",
+   "uncertain": false
+  },
+  {
+   "headword": "કતી",
+   "pos": "ના. પૂ.",
+   "gloss": "કારતક મહિનો.",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 2139,
+ "output_tokens": 1055,
+ "cost_usd": 0.0055605
+}

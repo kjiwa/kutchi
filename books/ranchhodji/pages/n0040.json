@@ -1,0 +1,581 @@
+{
+ "leaf": 40,
+ "printed_page": "૩૪",
+ "printed_pages": {
+  "sonnet": "૩૪",
+  "helium": "૩૪",
+  "flash": "૩૪"
+ },
+ "entries": [
+  {
+   "id": 653,
+   "status": "agreed",
+   "headword": "પગર",
+   "pos": "ના. પૂ.",
+   "gloss": "પરસેવો.",
+   "variants": {
+    "sonnet": {
+     "headword": "પગર",
+     "pos": "ના. પૂ.",
+     "gloss": "પરસેવો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પગર",
+     "pos": "ના. પૂ.",
+     "gloss": "પરસેવો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પગર",
+     "pos": "ના. પૂ.",
+     "gloss": "પરસેવો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 654,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "પગર",
+     "pos": "ના. પૂ.",
+     "gloss": "ડુંડાંની વલ્ય, [અનાજ ડુંડામાંથી કાઢવા ઊપર બળદ ફેરવવા માટે ગોળ કુંડાળાં રૂપે પાથરવામાં આવેછે તે.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પુગર",
+     "pos": "ના. પૂ.",
+     "gloss": "કુંડાંની વલ્ય, [ અનાજ ડુંડામાંથી કાઢવા ઊપર બળદ ફેરવવા માટે ગોળ કુંડાળાં રૂપે પાથરવામાં આવે છે. તે. ]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પગર",
+     "pos": "ના. પૂ.",
+     "gloss": "કુંડાંની વલ્ય, [અનાજ કુંડામાંથી કાઢવા ઉપર બળદ ફેરવવા માટે ગોળ કુંડાળાં રૂપે પાથરવામાં આવે છે તે.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 655,
+   "status": "agreed",
+   "headword": "પછોટી, અથવા પીછોટી.",
+   "pos": "ના.સ્ત્રી.",
+   "gloss": "લંગોટી. પછોટો,લંગોટો.",
+   "variants": {
+    "sonnet": {
+     "headword": "પછોટી, અથવા પીછોટી.",
+     "pos": "ના.સ્ત્રી.",
+     "gloss": "લંગોટી. પછોટો,લંગોટો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પછોટી, અથવા પીછોટી.",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "લંગોટી. પછોટો, લંગોટો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પછોટી, અથવા પીછોટી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "લંગોટી. પછોટો, લંગોટો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 656,
+   "status": "agreed",
+   "headword": "પટ્ટ",
+   "pos": "ના. પૂ.",
+   "gloss": "ભોંય.",
+   "variants": {
+    "sonnet": {
+     "headword": "પટ્ટ",
+     "pos": "ના. પૂ.",
+     "gloss": "ભોંય.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પટ્ટ",
+     "pos": "ના. પૂ.",
+     "gloss": "ભોંય.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પટ્ટ",
+     "pos": "ના. પૂ.",
+     "gloss": "ભોંય.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 657,
+   "status": "agreed",
+   "headword": "પટ",
+   "pos": "ના. પૂ.",
+   "gloss": "હીર.",
+   "variants": {
+    "sonnet": {
+     "headword": "પટ",
+     "pos": "ના. પૂ.",
+     "gloss": "હીર.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પટ",
+     "pos": "ના. પૂ.",
+     "gloss": "હીર.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પટ્ટ",
+     "pos": "ના. પૂ.",
+     "gloss": "હીર.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 658,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "પઠ્ઠું",
+     "pos": "ના.પૂ.",
+     "gloss": "બકરીનું મોટું,બચ્ચું. પઠ્ઠ,બકરીનાં મોટાં બચાં.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પઠું",
+     "pos": "ના. પૂ.",
+     "gloss": "બકરીનું મોટું, બચ્ચું. પઠુ, બકરીનાં મોટાં બચાં.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પઠ્ઠો",
+     "pos": "ના. પૂ.",
+     "gloss": "બકરીનું મોટું, બચ્ચું. પઠ્ઠુ, બકરીનાં મોટાં બચ્ચાં.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 659,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "પઠંદો",
+     "pos": "ના.પૂ.",
+     "gloss": "ઓથ,આરારો.કોઇ એને પઠંજો પણ કહેછે.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પઠંદો",
+     "pos": "ના. પૂ.",
+     "gloss": "ઓથ, આરા રો. કોઈ એને પઠંજો પણ કહે છે.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પઠંડો",
+     "pos": "ના. પૂ.",
+     "gloss": "ઓથ, આરોરો. કોઇ એને પઠંજો પણ કહે છે.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 660,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "પન્યે અથવા પનઈ",
+     "pos": "ના. પૂ.",
+     "gloss": "પંડે.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પન્યે અથવા પુનઈ",
+     "pos": "ના. પૂ.",
+     "gloss": "પંડે.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પન્થે અથવા પન્થઇ",
+     "pos": "ના. પૂ.",
+     "gloss": "પંડે.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 661,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "પન્યઉ",
+     "pos": "વિ.",
+     "gloss": "પાંચમો, પાચમું. પન્યઈ, પાચમી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પન્યઉ",
+     "pos": "વિ.",
+     "gloss": "પાંચમો, પાંચમું. પન્યઈ, પાચમી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પન્થઉં",
+     "pos": "વિ.",
+     "gloss": "પાંચમો, પાંચમું. પન્થઇ, પાંચમી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 662,
+   "status": "agreed",
+   "headword": "પન્ન",
+   "pos": "ના. પૂ.",
+   "gloss": "પાન, પાંદડાં, પાંદડું.",
+   "variants": {
+    "sonnet": {
+     "headword": "પન્ન",
+     "pos": "ના. પૂ.",
+     "gloss": "પાન, પાંદડાં, પાંદડું.",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "પન્ન",
+     "pos": "ના. પૂ.",
+     "gloss": "પાન, પાંદડાં, પાંદડું.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પન્ન",
+     "pos": "ના. પૂ.",
+     "gloss": "પાન, પાંદડાં, પાંદડું.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 663,
+   "status": "agreed",
+   "headword": "પનો",
+   "pos": "ના. પૂ.",
+   "gloss": "પાનું, એક આખો કાગળ અથવા તા.",
+   "variants": {
+    "sonnet": {
+     "headword": "પનો",
+     "pos": "ના. પૂ.",
+     "gloss": "પાનું, એક આખો કાગળ અથવા તા.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પનો",
+     "pos": "ના. પૂ.",
+     "gloss": "પાનું, એક આખો કાગળ અથવા તા.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પન્નો",
+     "pos": "ના. પૂ.",
+     "gloss": "પાનું, એક આખો કાગળ અથવા તા.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 664,
+   "status": "agreed",
+   "headword": "પત્તર",
+   "pos": "ના. પૂ.",
+   "gloss": "જવાબ, [પત્ર ઊપરથી]",
+   "variants": {
+    "sonnet": {
+     "headword": "પત્તર",
+     "pos": "ના. પૂ.",
+     "gloss": "જવાબ, [પત્ર ઊપરથી]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પત્તર",
+     "pos": "ના. પૂ.",
+     "gloss": "જવાબ, [પત્ર ઊપરથી ]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પત્તર",
+     "pos": "ના. પૂ.",
+     "gloss": "જવાબ, [પત્ર ઉપરથી]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 665,
+   "status": "agreed",
+   "headword": "પત્તી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "પાંતી, ભાગ. પત્તીયું, પાંતીઓ.",
+   "variants": {
+    "sonnet": {
+     "headword": "પત્તી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "પાંતી, ભાગ. પત્તીયું, પાંતીઓ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પત્તી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "પાંતી, ભાગ. પત્તીયું, પાંતીઓ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પત્તી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "પાંતી, ભાગ. પત્તીયું, પાંતીઓ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 666,
+   "status": "agreed",
+   "headword": "પતંગ",
+   "pos": "ના. પૂ.",
+   "gloss": "તણખો, દેવતાનો ઝેર.",
+   "variants": {
+    "sonnet": {
+     "headword": "પતંગ",
+     "pos": "ના. પૂ.",
+     "gloss": "તણખો, દેવતાનો ઝેર.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પતંગ",
+     "pos": "ના. પૂ.",
+     "gloss": "તણખો, દેવતાનો ઝેર.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પતંગ",
+     "pos": "ના. પૂ.",
+     "gloss": "તણખો, દેવતાનો ઝેર.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 667,
+   "status": "agreed",
+   "headword": "પતંગ",
+   "pos": "ના. પૂ.",
+   "gloss": "એક જાતનું લાકડું જેને ખત્રીલોકો રંગમાં વાપરે છે તે,",
+   "variants": {
+    "sonnet": {
+     "headword": "પતંગ",
+     "pos": "ના. પૂ.",
+     "gloss": "એક જાતનું લાકડું જેને ખત્રીલોકો રંગમાં વાપરે છે તે,",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પતંગ",
+     "pos": "ના. પૂ.",
+     "gloss": "એક જાતનું લાકડું જેને ખત્રીલોકો રંગમાં વાપરે છે તે,",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પતંગ",
+     "pos": "ના. પૂ.",
+     "gloss": "એક જાતનું લાકડું જેને ખત્રી લોકો રંગમાં વાપરે છે તે,",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 668,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "પપ્પ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "પેપડી, પપ્પું, પેપડિયો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પપ્ય",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "પેપડી, પપ્યું, પેપડિયો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પપ્ય",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "પેપડી, પપ્યું, પેપડિયો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 669,
+   "status": "agreed",
+   "headword": "પર્યાં",
+   "pos": "અવ્યય",
+   "gloss": "છેટે, આઘે. [ત્રણે જાતીમાં રૂપ બદલાતું નથી.]",
+   "variants": {
+    "sonnet": {
+     "headword": "પર્યાં",
+     "pos": "અવ્યય",
+     "gloss": "છેટે, આઘે. [ત્રણે જાતીમાં રૂપ બદલાતું નથી.]",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "પર્યાં",
+     "pos": "અવ્યય",
+     "gloss": "છેટે, આઘે. [ ત્રણે જાતીમાં રૂપ બદલાતું નથી. ]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પર્યાં",
+     "pos": "અવ્યય",
+     "gloss": "છેટે, આઘે. [ત્રણે જાતીમાં રૂપ બદલાતું નથી.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 670,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "પરિએં",
+     "pos": "અ.",
+     "gloss": "પરમ દહાડે, ત્રીજે દિવસે.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પરિઓ",
+     "pos": "અ.",
+     "gloss": "પરમ દહાડે, ત્રીજે દિવસે.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પરિયે",
+     "pos": "અ.",
+     "gloss": "પરમ દહાડે, ત્રીજે દિવસે.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 671,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "પલ્લી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "બોરડીનાં પાંદડાં. [કાડિયાાવાડમાં “પાલો” કહેછે]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પલ્લી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "બોરડીનાં પાંદડાં. [કાઠિયાવાડમાં “પાલો” [કહેછે]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પલ્લી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "બોરડીનાં પાંદડાં. [કાઠિયાવાડમાં “પાલો” કહે છે]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 672,
+   "status": "agreed",
+   "headword": "પાં",
+   "pos": "ક્રિ.",
+   "gloss": "પડું.",
+   "variants": {
+    "sonnet": {
+     "headword": "પાં",
+     "pos": "ક્રિ.",
+     "gloss": "પડું.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પાં",
+     "pos": "ક્રિ.",
+     "gloss": "પડું.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પાં",
+     "pos": "ક્રિ.",
+     "gloss": "પડું.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 673,
+   "status": "agreed",
+   "headword": "પાઈ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ફાંસી.",
+   "variants": {
+    "sonnet": {
+     "headword": "પાઈ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ફાંસી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પાઈ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ફાંસી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પાઈ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ફાંસી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 674,
+   "status": "agreed",
+   "headword": "પાંકે",
+   "pos": "સ.",
+   "gloss": "આપણને. “કે” બીજીનો પ્રત્યય.",
+   "variants": {
+    "sonnet": {
+     "headword": "પાંકે",
+     "pos": "સ.",
+     "gloss": "આપણને. “કે” બીજીનો પ્રત્યય.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પાંકે",
+     "pos": "સ.",
+     "gloss": "આપણને, “કે” બીજીનો પ્રત્યય.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પાંકે",
+     "pos": "સ.",
+     "gloss": "આપણને, “કે” બીજીનો પ્રત્યય.",
+     "uncertain": false
+    }
+   }
+  }
+ ]
+}

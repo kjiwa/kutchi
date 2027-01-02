@@ -1,0 +1,137 @@
+{
+ "leaf": 48,
+ "model": "openrouter:anthropic/claude-sonnet-5.6",
+ "reasoning": null,
+ "printed_page": "૪૨",
+ "entries": [
+  {
+   "headword": "ભભુલો",
+   "pos": "ના. પૂ.",
+   "gloss": "તપખીર ભરવાની નાની માટીની કુલી.",
+   "uncertain": true
+  },
+  {
+   "headword": "ભમરકોર",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ભમરગરિયો.",
+   "uncertain": false
+  },
+  {
+   "headword": "ભરા",
+   "pos": "અ.",
+   "gloss": "તરફ. જેમકે “હીનભરા” [આ તરફ.]",
+   "uncertain": false
+  },
+  {
+   "headword": "ભરી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ભરોટું, ભારો.",
+   "uncertain": false
+  },
+  {
+   "headword": "ભર્ભો",
+   "pos": "ના. પૂ.",
+   "gloss": "વાસ્તુ, [નવા ઘરમાં રેહેવાઅગાઉ વિધિપૂર્વક ક્રિયા કરીને બ્રહ્મભોજન કરાવેછે તે.]",
+   "uncertain": true
+  },
+  {
+   "headword": "ભલા",
+   "pos": "અ.",
+   "gloss": "ઠીક, વારૂ.",
+   "uncertain": false
+  },
+  {
+   "headword": "ભવ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "મજા.",
+   "uncertain": false
+  },
+  {
+   "headword": "ભવાડો",
+   "pos": "ના. પૂ.",
+   "gloss": "ફજેતી. [બહુવચનમાં ભવાડા.]",
+   "uncertain": false
+  },
+  {
+   "headword": "ભા",
+   "pos": "ના. પૂ.",
+   "gloss": "ભાઇ.",
+   "uncertain": false
+  },
+  {
+   "headword": "ભાંખ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "પ્રાગડ, પરોડિયે જરા ઉજાસ થાયતે.",
+   "uncertain": false
+  },
+  {
+   "headword": "ભાગુ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "મગર, [નદિ તળાવમાં નાની નાના થાય છે તે.]",
+   "uncertain": false
+  },
+  {
+   "headword": "ભાઠો",
+   "pos": "ના. પૂ.",
+   "gloss": "થોરનો સોટો. ભાઠા, થોરના સોટા.",
+   "uncertain": false
+  },
+  {
+   "headword": "ભાણુ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ઘારી, [ચોટલી, ફરતી વાળની વાડ કાતરીને કરે તે.]",
+   "uncertain": false
+  },
+  {
+   "headword": "ભાંભરકો",
+   "pos": "ના. પૂ.",
+   "gloss": "ભળકડું, મળસકું. ભાંભરકે, ભળકડે.",
+   "uncertain": false
+  },
+  {
+   "headword": "ભાભ",
+   "pos": "ના. પૂ.",
+   "gloss": "બાબ, જણસ.",
+   "uncertain": false
+  },
+  {
+   "headword": "ભાભી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "મા, જનેતા. [માને ભાભી કહેછે તેમજ ભાઈની વહુને પણ કહેછે.]",
+   "uncertain": false
+  },
+  {
+   "headword": "ભાની",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "હજામની કોથળી.",
+   "uncertain": false
+  },
+  {
+   "headword": "ભાવ",
+   "pos": "ના. પૂ",
+   "gloss": "પ્રસાદી.",
+   "uncertain": false
+  },
+  {
+   "headword": "ભાસે",
+   "pos": "ક્રિ.",
+   "gloss": "દિસે, જણાય.",
+   "uncertain": false
+  },
+  {
+   "headword": "ભીંગારો",
+   "pos": "ના. પૂ.",
+   "gloss": "ભમરો. ભીંગારી, ભમરી.",
+   "uncertain": false
+  },
+  {
+   "headword": "ભોંજણુ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ભમરા. [આંખ ઉપરની કમાન.]",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 4202,
+ "output_tokens": 2391,
+ "cost_usd": 0.032314
+}

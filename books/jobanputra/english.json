@@ -1,0 +1,1695 @@
+{
+ "model": "google/gemini-3.8-flash",
+ "meanings": {
+  "1": {
+   "gloss": "નામ",
+   "meaning": "noun",
+   "unrecognised": []
+  },
+  "2": {
+   "gloss": "સર્વનામ",
+   "meaning": "pronoun",
+   "unrecognised": []
+  },
+  "3": {
+   "gloss": "વિશેષણ",
+   "meaning": "adjective",
+   "unrecognised": []
+  },
+  "4": {
+   "gloss": "ક્રિયાપદ",
+   "meaning": "verb",
+   "unrecognised": []
+  },
+  "5": {
+   "gloss": "અવ્યય",
+   "meaning": "indeclinable particle",
+   "unrecognised": []
+  },
+  "6": {
+   "gloss": "માણુસ",
+   "meaning": "human being, person",
+   "unrecognised": []
+  },
+  "7": {
+   "gloss": "બાયડી",
+   "meaning": "woman, wife",
+   "unrecognised": []
+  },
+  "8": {
+   "gloss": "ગાય",
+   "meaning": "cow",
+   "unrecognised": []
+  },
+  "9": {
+   "gloss": "ભેંસ",
+   "meaning": "buffalo",
+   "unrecognised": []
+  },
+  "10": {
+   "gloss": "ઉંટ",
+   "meaning": "camel",
+   "unrecognised": []
+  },
+  "11": {
+   "gloss": "બળદ",
+   "meaning": "ox, bullock",
+   "unrecognised": []
+  },
+  "12": {
+   "gloss": "દૂધ",
+   "meaning": "milk",
+   "unrecognised": []
+  },
+  "13": {
+   "gloss": "ખાંડ",
+   "meaning": "sugar",
+   "unrecognised": []
+  },
+  "14": {
+   "gloss": "શાકર",
+   "meaning": "sugar",
+   "unrecognised": []
+  },
+  "15": {
+   "gloss": "છાસ",
+   "meaning": "buttermilk",
+   "unrecognised": []
+  },
+  "16": {
+   "gloss": "માખણુ",
+   "meaning": "butter",
+   "unrecognised": []
+  },
+  "17": {
+   "gloss": "દહીં",
+   "meaning": "curd, yogurt",
+   "unrecognised": []
+  },
+  "18": {
+   "gloss": "મીઠું",
+   "meaning": "salt",
+   "unrecognised": []
+  },
+  "19": {
+   "gloss": "દીવો",
+   "meaning": "lamp",
+   "unrecognised": []
+  },
+  "20": {
+   "gloss": "ઉનામણો",
+   "meaning": "potholder",
+   "unrecognised": []
+  },
+  "21": {
+   "gloss": "સોય",
+   "meaning": "needle",
+   "unrecognised": []
+  },
+  "22": {
+   "gloss": "રાતો",
+   "meaning": "red",
+   "unrecognised": []
+  },
+  "23": {
+   "gloss": "પીળો",
+   "meaning": "yellow",
+   "unrecognised": []
+  },
+  "24": {
+   "gloss": "કાળો",
+   "meaning": "black",
+   "unrecognised": []
+  },
+  "25": {
+   "gloss": "ધોળો",
+   "meaning": "white",
+   "unrecognised": []
+  },
+  "26": {
+   "gloss": "લીલો",
+   "meaning": "green",
+   "unrecognised": []
+  },
+  "27": {
+   "gloss": "કાબરચિતરું",
+   "meaning": "variegated, pied",
+   "unrecognised": []
+  },
+  "28": {
+   "gloss": "આસમાની",
+   "meaning": "sky-blue",
+   "unrecognised": []
+  },
+  "29": {
+   "gloss": "પીપળો",
+   "meaning": "pipal tree",
+   "unrecognised": []
+  },
+  "30": {
+   "gloss": "લીંબડો",
+   "meaning": "neem tree",
+   "unrecognised": []
+  },
+  "31": {
+   "gloss": "આકડો",
+   "meaning": "swallow-wort (Calotropis)",
+   "unrecognised": []
+  },
+  "32": {
+   "gloss": "બોરડી",
+   "meaning": "jujube tree",
+   "unrecognised": []
+  },
+  "33": {
+   "gloss": "આંબલી",
+   "meaning": "tamarind tree",
+   "unrecognised": []
+  },
+  "34": {
+   "gloss": "ખીજડો",
+   "meaning": "Prosopis cineraria tree",
+   "unrecognised": []
+  },
+  "35": {
+   "gloss": "આંબો",
+   "meaning": "mango tree",
+   "unrecognised": []
+  },
+  "36": {
+   "gloss": "વરસાદ",
+   "meaning": "rain",
+   "unrecognised": []
+  },
+  "37": {
+   "gloss": "અગ્નિ",
+   "meaning": "fire",
+   "unrecognised": []
+  },
+  "38": {
+   "gloss": "પવન",
+   "meaning": "wind",
+   "unrecognised": []
+  },
+  "39": {
+   "gloss": "સુરજ",
+   "meaning": "sun",
+   "unrecognised": []
+  },
+  "40": {
+   "gloss": "ચંદ્ર",
+   "meaning": "moon",
+   "unrecognised": []
+  },
+  "41": {
+   "gloss": "વીજળી",
+   "meaning": "lightning",
+   "unrecognised": []
+  },
+  "42": {
+   "gloss": "ટાઢ",
+   "meaning": "cold",
+   "unrecognised": []
+  },
+  "43": {
+   "gloss": "વાદળાં",
+   "meaning": "clouds",
+   "unrecognised": []
+  },
+  "44": {
+   "gloss": "આકાસ",
+   "meaning": "sky",
+   "unrecognised": []
+  },
+  "45": {
+   "gloss": "ઘઉં",
+   "meaning": "wheat",
+   "unrecognised": []
+  },
+  "46": {
+   "gloss": "બાજરો",
+   "meaning": "pearl millet",
+   "unrecognised": []
+  },
+  "47": {
+   "gloss": "મગ",
+   "meaning": "mung bean",
+   "unrecognised": []
+  },
+  "48": {
+   "gloss": "અડદ",
+   "meaning": "black gram",
+   "unrecognised": []
+  },
+  "49": {
+   "gloss": "મઠ",
+   "meaning": "moth bean",
+   "unrecognised": []
+  },
+  "50": {
+   "gloss": "નાગલી",
+   "meaning": "finger millet",
+   "unrecognised": []
+  },
+  "51": {
+   "gloss": "જાર",
+   "meaning": "sorghum",
+   "unrecognised": []
+  },
+  "52": {
+   "gloss": "બદામ",
+   "meaning": "almond",
+   "unrecognised": []
+  },
+  "53": {
+   "gloss": "દ્રાક્ષ",
+   "meaning": "grape",
+   "unrecognised": []
+  },
+  "54": {
+   "gloss": "બોર",
+   "meaning": "jujube fruit",
+   "unrecognised": []
+  },
+  "55": {
+   "gloss": "પોપૈયું",
+   "meaning": "papaya",
+   "unrecognised": []
+  },
+  "56": {
+   "gloss": "લીંબુ",
+   "meaning": "lemon",
+   "unrecognised": []
+  },
+  "57": {
+   "gloss": "જામફળ",
+   "meaning": "guava",
+   "unrecognised": []
+  },
+  "58": {
+   "gloss": "ગાજર",
+   "meaning": "carrot",
+   "unrecognised": []
+  },
+  "59": {
+   "gloss": "રતાળુ ગાજર",
+   "meaning": "red carrot",
+   "unrecognised": []
+  },
+  "60": {
+   "gloss": "મુળા",
+   "meaning": "radish",
+   "unrecognised": []
+  },
+  "61": {
+   "gloss": "બટેટા",
+   "meaning": "potato",
+   "unrecognised": []
+  },
+  "62": {
+   "gloss": "તુરિયાં",
+   "meaning": "ridge gourd",
+   "unrecognised": []
+  },
+  "63": {
+   "gloss": "વંત્યાક",
+   "meaning": "eggplant",
+   "unrecognised": []
+  },
+  "64": {
+   "gloss": "ભીંડા",
+   "meaning": "okra",
+   "unrecognised": []
+  },
+  "65": {
+   "gloss": "ચીભડાં",
+   "meaning": "small musk-melon",
+   "unrecognised": []
+  },
+  "66": {
+   "gloss": "તરબુચ",
+   "meaning": "watermelon",
+   "unrecognised": []
+  },
+  "67": {
+   "gloss": "મરચાં",
+   "meaning": "chillies",
+   "unrecognised": []
+  },
+  "68": {
+   "gloss": "ધાણા",
+   "meaning": "coriander seeds",
+   "unrecognised": []
+  },
+  "69": {
+   "gloss": "હળદર",
+   "meaning": "turmeric",
+   "unrecognised": []
+  },
+  "70": {
+   "gloss": "જીરૂં",
+   "meaning": "cumin seed",
+   "unrecognised": []
+  },
+  "71": {
+   "gloss": "હીંગ",
+   "meaning": "asafoetida",
+   "unrecognised": []
+  },
+  "72": {
+   "gloss": "અંગરખું",
+   "meaning": "a tunic, a coat",
+   "unrecognised": []
+  },
+  "73": {
+   "gloss": "પહેરાણુ",
+   "meaning": "shirt",
+   "unrecognised": []
+  },
+  "74": {
+   "gloss": "(ચેંણી) ઇજાર",
+   "meaning": "[ચેંણી] trousers",
+   "unrecognised": []
+  },
+  "75": {
+   "gloss": "પાઘડી",
+   "meaning": "turban",
+   "unrecognised": []
+  },
+  "76": {
+   "gloss": "ઓઢણી",
+   "meaning": "woman's head-cloth",
+   "unrecognised": []
+  },
+  "77": {
+   "gloss": "કાપડું",
+   "meaning": "bodice",
+   "unrecognised": []
+  },
+  "78": {
+   "gloss": "માથું",
+   "meaning": "head",
+   "unrecognised": []
+  },
+  "79": {
+   "gloss": "કાન",
+   "meaning": "ear",
+   "unrecognised": []
+  },
+  "80": {
+   "gloss": "આંખો, (એક વચનમાં અખ્ખ)",
+   "meaning": "eyes, [in singular અખ્ખ]",
+   "unrecognised": []
+  },
+  "81": {
+   "gloss": "નાક",
+   "meaning": "nose",
+   "unrecognised": []
+  },
+  "82": {
+   "gloss": "મોહોડું",
+   "meaning": "face, mouth",
+   "unrecognised": []
+  },
+  "83": {
+   "gloss": "હોઠ",
+   "meaning": "lip",
+   "unrecognised": []
+  },
+  "84": {
+   "gloss": "દાંત",
+   "meaning": "tooth",
+   "unrecognised": []
+  },
+  "85": {
+   "gloss": "મા",
+   "meaning": "mother",
+   "unrecognised": []
+  },
+  "86": {
+   "gloss": "બાપ, અથવા અધા, બાવા",
+   "meaning": "father, or અધા, બાવા",
+   "unrecognised": []
+  },
+  "87": {
+   "gloss": "ભાઇ",
+   "meaning": "brother",
+   "unrecognised": []
+  },
+  "88": {
+   "gloss": "બેન",
+   "meaning": "sister",
+   "unrecognised": []
+  },
+  "89": {
+   "gloss": "સ્ત્રી, (બહુ વચનમાં બાયડયું)",
+   "meaning": "woman, [in plural બાયડયું]",
+   "unrecognised": []
+  },
+  "90": {
+   "gloss": "છોકરાની સ્ત્રી",
+   "meaning": "son's wife",
+   "unrecognised": []
+  },
+  "91": {
+   "gloss": "સાસુ",
+   "meaning": "mother-in-law",
+   "unrecognised": []
+  },
+  "92": {
+   "gloss": "બાળક",
+   "meaning": "child",
+   "unrecognised": []
+  },
+  "93": {
+   "gloss": "કાકા",
+   "meaning": "paternal uncle",
+   "unrecognised": []
+  },
+  "94": {
+   "gloss": "મામા",
+   "meaning": "maternal uncle",
+   "unrecognised": []
+  },
+  "95": {
+   "gloss": "રોટલો કે રોટલી",
+   "meaning": "loaf or flatbread",
+   "unrecognised": []
+  },
+  "96": {
+   "gloss": "લાડુ",
+   "meaning": "laddu",
+   "unrecognised": []
+  },
+  "97": {
+   "gloss": "લાપસી",
+   "meaning": "lapsi (a sweet dish of broken wheat)",
+   "unrecognised": []
+  },
+  "98": {
+   "gloss": "દાળ",
+   "meaning": "dal",
+   "unrecognised": []
+  },
+  "99": {
+   "gloss": "રાબ",
+   "meaning": "gruel",
+   "unrecognised": []
+  },
+  "100": {
+   "gloss": "જલેબી",
+   "meaning": "jalebi",
+   "unrecognised": []
+  },
+  "101": {
+   "gloss": "મોનથાળ",
+   "meaning": "mohanthal (a sweet gram-flour fudge)",
+   "unrecognised": []
+  },
+  "102": {
+   "gloss": "સાટા",
+   "meaning": "sata (a type of sweet pastry)",
+   "unrecognised": []
+  },
+  "103": {
+   "gloss": "અસાડ",
+   "meaning": "Ashadha (the ninth Hindu month)",
+   "unrecognised": []
+  },
+  "104": {
+   "gloss": "શ્રાવણ",
+   "meaning": "Shravana (the tenth Hindu month)",
+   "unrecognised": []
+  },
+  "105": {
+   "gloss": "ભાદરવો",
+   "meaning": "Bhadrapada (the eleventh Hindu month)",
+   "unrecognised": []
+  },
+  "106": {
+   "gloss": "આસુ",
+   "meaning": "Ashvina (the twelfth Hindu month)",
+   "unrecognised": []
+  },
+  "107": {
+   "gloss": "કારતક",
+   "meaning": "Kartika (the first Hindu month)",
+   "unrecognised": []
+  },
+  "108": {
+   "gloss": "માગસર",
+   "meaning": "Margashirsha (the second Hindu month)",
+   "unrecognised": []
+  },
+  "109": {
+   "gloss": "પોસ",
+   "meaning": "Pausha (the third Hindu month)",
+   "unrecognised": []
+  },
+  "110": {
+   "gloss": "મહા",
+   "meaning": "Magha (the fourth Hindu month)",
+   "unrecognised": []
+  },
+  "111": {
+   "gloss": "ફાગણ",
+   "meaning": "Phalguna (the fifth Hindu month)",
+   "unrecognised": []
+  },
+  "112": {
+   "gloss": "ચૈત્ર",
+   "meaning": "Chaitra (the sixth Hindu month)",
+   "unrecognised": []
+  },
+  "113": {
+   "gloss": "વૈશાખ",
+   "meaning": "Vaishakha (the seventh Hindu month)",
+   "unrecognised": []
+  },
+  "114": {
+   "gloss": "જેઠ",
+   "meaning": "Jyeshtha (the eighth Hindu month)",
+   "unrecognised": []
+  },
+  "115": {
+   "gloss": "રવિવાર",
+   "meaning": "Sunday",
+   "unrecognised": []
+  },
+  "116": {
+   "gloss": "સોમવાર",
+   "meaning": "Monday",
+   "unrecognised": []
+  },
+  "117": {
+   "gloss": "ભોમવાર",
+   "meaning": "Tuesday",
+   "unrecognised": []
+  },
+  "118": {
+   "gloss": "બુધવાર",
+   "meaning": "Wednesday",
+   "unrecognised": []
+  },
+  "119": {
+   "gloss": "ગુરૂવાર",
+   "meaning": "Thursday",
+   "unrecognised": []
+  },
+  "120": {
+   "gloss": "સુક્રવાર",
+   "meaning": "Friday",
+   "unrecognised": []
+  },
+  "121": {
+   "gloss": "(છણછરવાર) શનિવાર",
+   "meaning": "[Saturday] Saturday",
+   "unrecognised": []
+  },
+  "122": {
+   "gloss": "વિજયાદશમ",
+   "meaning": "Vijayadashami",
+   "unrecognised": []
+  },
+  "123": {
+   "gloss": "ધનતેરસ",
+   "meaning": "Dhanteras",
+   "unrecognised": []
+  },
+  "124": {
+   "gloss": "કાળીચૌદશ",
+   "meaning": "Kali Chaudas",
+   "unrecognised": []
+  },
+  "125": {
+   "gloss": "દીવાળી",
+   "meaning": "Diwali",
+   "unrecognised": []
+  },
+  "126": {
+   "gloss": "હુતાસની",
+   "meaning": "Holi festival",
+   "unrecognised": []
+  },
+  "127": {
+   "gloss": "હોળી",
+   "meaning": "Holi",
+   "unrecognised": []
+  },
+  "128": {
+   "gloss": "રામનવમી",
+   "meaning": "Rama Navami",
+   "unrecognised": []
+  },
+  "129": {
+   "gloss": "દીવાસા",
+   "meaning": "Divaso (festival)",
+   "unrecognised": []
+  },
+  "130": {
+   "gloss": "ગોકુળઅષ્ટમી",
+   "meaning": "Janmashtami (Gokulashtami)",
+   "unrecognised": []
+  },
+  "131": {
+   "gloss": "હાડો",
+   "meaning": "large earthen pot",
+   "unrecognised": []
+  },
+  "132": {
+   "gloss": "કળસો",
+   "meaning": "small metal water-pot",
+   "unrecognised": []
+  },
+  "133": {
+   "gloss": "કળસિયો",
+   "meaning": "small metal water-pot with a spout or narrow neck",
+   "unrecognised": []
+  },
+  "134": {
+   "gloss": "કરસલી",
+   "meaning": "small metal pot",
+   "unrecognised": []
+  },
+  "135": {
+   "gloss": "કળસલી",
+   "meaning": "small metal pot",
+   "unrecognised": []
+  },
+  "136": {
+   "gloss": "થાળી",
+   "meaning": "metal dining plate",
+   "unrecognised": []
+  },
+  "137": {
+   "gloss": "માટલું",
+   "meaning": "large earthen water-pot",
+   "unrecognised": []
+  },
+  "138": {
+   "gloss": "માટલી",
+   "meaning": "small earthen pot",
+   "unrecognised": []
+  },
+  "139": {
+   "gloss": "ઘડો",
+   "meaning": "earthen water-pot",
+   "unrecognised": []
+  },
+  "140": {
+   "gloss": "હાંડલું",
+   "meaning": "small earthen cooking pot",
+   "unrecognised": []
+  },
+  "141": {
+   "gloss": "તાવડી",
+   "meaning": "earthen griddle",
+   "unrecognised": []
+  },
+  "142": {
+   "gloss": "ઢાંકણી",
+   "meaning": "lid, cover",
+   "unrecognised": []
+  },
+  "143": {
+   "gloss": "હું આવવા વાળો હતો",
+   "meaning": "I was going to come",
+   "unrecognised": []
+  },
+  "144": {
+   "gloss": "તું પોતે આવ્યો",
+   "meaning": "you came yourself",
+   "unrecognised": []
+  },
+  "145": {
+   "gloss": "તમે મને કહ્યું",
+   "meaning": "you told me",
+   "unrecognised": []
+  },
+  "146": {
+   "gloss": "પછી આપણને સગવડતા થશે",
+   "meaning": "afterwards we will have convenience",
+   "unrecognised": []
+  },
+  "147": {
+   "gloss": "તે ગયો",
+   "meaning": "he went",
+   "unrecognised": []
+  },
+  "148": {
+   "gloss": "તેઓ ગયા",
+   "meaning": "they went",
+   "unrecognised": []
+  },
+  "149": {
+   "gloss": "કોણ જશે ?",
+   "meaning": "who will go?",
+   "unrecognised": []
+  },
+  "150": {
+   "gloss": "હરકોઇ આવશે તે જશે",
+   "meaning": "whoever comes will go",
+   "unrecognised": []
+  },
+  "151": {
+   "gloss": "પોતે આવશે",
+   "meaning": "he/she will come personally",
+   "unrecognised": []
+  },
+  "152": {
+   "gloss": "ડાહ્યો",
+   "meaning": "wise, sensible",
+   "unrecognised": []
+  },
+  "153": {
+   "gloss": "ગાંડો",
+   "meaning": "crazy, mad",
+   "unrecognised": []
+  },
+  "154": {
+   "gloss": "બેશરમ",
+   "meaning": "shameless",
+   "unrecognised": []
+  },
+  "155": {
+   "gloss": "સુનો",
+   "meaning": "empty, desolate",
+   "unrecognised": []
+  },
+  "156": {
+   "gloss": "ખરાબ",
+   "meaning": "bad, spoiled",
+   "unrecognised": []
+  },
+  "157": {
+   "gloss": "આચાર વગરનો ગંદો",
+   "meaning": "dirty without morals or manners",
+   "unrecognised": []
+  },
+  "158": {
+   "gloss": "અયોગ્યો",
+   "meaning": "unfit, improper",
+   "unrecognised": []
+  },
+  "159": {
+   "gloss": "સાચો",
+   "meaning": "true, honest",
+   "unrecognised": []
+  },
+  "160": {
+   "gloss": "ઠીંગણો",
+   "meaning": "short, dwarfish",
+   "unrecognised": []
+  },
+  "161": {
+   "gloss": "લાંબો",
+   "meaning": "long, tall",
+   "unrecognised": []
+  },
+  "162": {
+   "gloss": "મોટો",
+   "meaning": "big, large",
+   "unrecognised": []
+  },
+  "163": {
+   "gloss": "પોહોળો",
+   "meaning": "broad, wide",
+   "unrecognised": []
+  },
+  "164": {
+   "gloss": "ગોળ",
+   "meaning": "round",
+   "unrecognised": []
+  },
+  "165": {
+   "gloss": "બરાબર",
+   "meaning": "all right, correct",
+   "unrecognised": []
+  },
+  "166": {
+   "gloss": "લાલ",
+   "meaning": "red",
+   "unrecognised": []
+  },
+  "167": {
+   "gloss": "ધોળો",
+   "meaning": "white",
+   "unrecognised": []
+  },
+  "168": {
+   "gloss": "પીળો",
+   "meaning": "yellow",
+   "unrecognised": []
+  },
+  "169": {
+   "gloss": "માકડો",
+   "meaning": "monkey",
+   "unrecognised": []
+  },
+  "170": {
+   "gloss": "કેસરીઓ",
+   "meaning": "saffron-coloured",
+   "unrecognised": []
+  },
+  "171": {
+   "gloss": "કેસરીઓ",
+   "meaning": "saffron-coloured",
+   "unrecognised": []
+  },
+  "172": {
+   "gloss": "મિઠો",
+   "meaning": "sweet",
+   "unrecognised": []
+  },
+  "173": {
+   "gloss": "ખારો",
+   "meaning": "salty",
+   "unrecognised": []
+  },
+  "174": {
+   "gloss": "તીખું",
+   "meaning": "spicy, pungent",
+   "unrecognised": []
+  },
+  "175": {
+   "gloss": "મોળો",
+   "meaning": "insipid, bland",
+   "unrecognised": []
+  },
+  "176": {
+   "gloss": "ખાટું",
+   "meaning": "sour",
+   "unrecognised": []
+  },
+  "177": {
+   "gloss": "દુર્ગંધ, સુગંધ",
+   "meaning": "bad smell, fragrance",
+   "unrecognised": []
+  },
+  "178": {
+   "gloss": "એક, બે, ત્રણ",
+   "meaning": "one, two, three",
+   "unrecognised": []
+  },
+  "179": {
+   "gloss": "હસે છે",
+   "meaning": "laughs",
+   "unrecognised": []
+  },
+  "180": {
+   "gloss": "કુદે છે",
+   "meaning": "jumps, leaps",
+   "unrecognised": []
+  },
+  "181": {
+   "gloss": "ચાલે છે",
+   "meaning": "walks",
+   "unrecognised": []
+  },
+  "182": {
+   "gloss": "જા",
+   "meaning": "go",
+   "unrecognised": []
+  },
+  "183": {
+   "gloss": "ચાલું ?",
+   "meaning": "shall I walk? / shall I leave?",
+   "unrecognised": []
+  },
+  "184": {
+   "gloss": "આવીશ",
+   "meaning": "I will come",
+   "unrecognised": []
+  },
+  "185": {
+   "gloss": "નાચે છે",
+   "meaning": "dances",
+   "unrecognised": []
+  },
+  "186": {
+   "gloss": "નાસે છે",
+   "meaning": "runs away, flees",
+   "unrecognised": []
+  },
+  "187": {
+   "gloss": "કાતે છે",
+   "meaning": "spins (thread)",
+   "unrecognised": []
+  },
+  "188": {
+   "gloss": "સીવે છે. (નારીજાતીમાં સીબેતી)",
+   "meaning": "sews; [in the feminine સીબેતી]",
+   "unrecognised": []
+  },
+  "189": {
+   "gloss": "લખતો",
+   "meaning": "writing (masc.)",
+   "unrecognised": []
+  },
+  "190": {
+   "gloss": "લખતી",
+   "meaning": "writing (fem.)",
+   "unrecognised": []
+  },
+  "191": {
+   "gloss": "લખતા",
+   "meaning": "writing (pl.)",
+   "unrecognised": []
+  },
+  "192": {
+   "gloss": "લખવું",
+   "meaning": "to write",
+   "unrecognised": []
+  },
+  "193": {
+   "gloss": "લખાણું",
+   "meaning": "was written",
+   "unrecognised": []
+  },
+  "194": {
+   "gloss": "લખાવાયો",
+   "meaning": "caused to be written",
+   "unrecognised": []
+  },
+  "195": {
+   "gloss": "લખવાનો",
+   "meaning": "to be written",
+   "unrecognised": []
+  },
+  "196": {
+   "gloss": "લખ્યો",
+   "meaning": "wrote",
+   "unrecognised": []
+  },
+  "197": {
+   "gloss": "લખેલો",
+   "meaning": "written",
+   "unrecognised": []
+  },
+  "198": {
+   "gloss": "લખેલ",
+   "meaning": "written",
+   "unrecognised": []
+  },
+  "199": {
+   "gloss": "લખી",
+   "meaning": "wrote (fem.)",
+   "unrecognised": []
+  },
+  "200": {
+   "gloss": "ધીમો",
+   "meaning": "slow",
+   "unrecognised": []
+  },
+  "201": {
+   "gloss": "મેં યત્ન કર્યો પણ કાંઇ ફાયદો થયો નહીં",
+   "meaning": "I tried, but there was no benefit.",
+   "unrecognised": []
+  },
+  "202": {
+   "gloss": "પાંચને પાંચ દશ થાય",
+   "meaning": "Five and five make ten.",
+   "unrecognised": []
+  },
+  "203": {
+   "gloss": "નારાયણજી અને રામજી આવ્યા છે",
+   "meaning": "Narayanji and Ramji have come.",
+   "unrecognised": []
+  },
+  "204": {
+   "gloss": "તથા",
+   "meaning": "and; as well as",
+   "unrecognised": []
+  },
+  "205": {
+   "gloss": "કે",
+   "meaning": "that; or",
+   "unrecognised": []
+  },
+  "206": {
+   "gloss": "તો",
+   "meaning": "then",
+   "unrecognised": []
+  },
+  "207": {
+   "gloss": "કેમકે",
+   "meaning": "because",
+   "unrecognised": []
+  },
+  "208": {
+   "gloss": "જો",
+   "meaning": "if",
+   "unrecognised": []
+  },
+  "209": {
+   "gloss": "માટે",
+   "meaning": "for; therefore",
+   "unrecognised": []
+  },
+  "210": {
+   "gloss": "એટલે",
+   "meaning": "meaning; that is to say",
+   "unrecognised": []
+  },
+  "211": {
+   "gloss": "કેમજે",
+   "meaning": "because; for",
+   "unrecognised": []
+  },
+  "212": {
+   "gloss": "તોપણ",
+   "meaning": "even then; still",
+   "unrecognised": []
+  },
+  "213": {
+   "gloss": "કદાચ",
+   "meaning": "perhaps",
+   "unrecognised": []
+  },
+  "214": {
+   "gloss": "કદાચિત્",
+   "meaning": "perhaps; peradventure",
+   "unrecognised": []
+  },
+  "215": {
+   "gloss": "વળી",
+   "meaning": "again; moreover",
+   "unrecognised": []
+  },
+  "216": {
+   "gloss": "વાહ !",
+   "meaning": "bravo! wonderful!",
+   "unrecognised": []
+  },
+  "217": {
+   "gloss": "અડેડે !",
+   "meaning": "alas! oh dear!",
+   "unrecognised": []
+  },
+  "218": {
+   "gloss": "અડે !",
+   "meaning": "oh! ah!",
+   "unrecognised": []
+  },
+  "219": {
+   "gloss": "વોયરે !",
+   "meaning": "alas! woe!",
+   "unrecognised": []
+  },
+  "220": {
+   "gloss": "કાં !",
+   "meaning": "why! what!",
+   "unrecognised": []
+  },
+  "221": {
+   "gloss": "ચુપ !",
+   "meaning": "quiet! hush!",
+   "unrecognised": []
+  },
+  "222": {
+   "gloss": "ખસ!",
+   "meaning": "move away! out of the way!",
+   "unrecognised": []
+  },
+  "223": {
+   "gloss": "વાહવાહ !",
+   "meaning": "bravo! well done!",
+   "unrecognised": []
+  },
+  "224": {
+   "gloss": "ખરે!",
+   "meaning": "truly! really!",
+   "unrecognised": []
+  },
+  "225": {
+   "gloss": "ખરેખરા",
+   "meaning": "truly; really",
+   "unrecognised": []
+  },
+  "226": {
+   "gloss": "ભલે !",
+   "meaning": "all right! well and good!",
+   "unrecognised": []
+  },
+  "227": {
+   "gloss": "સાબાશ !",
+   "meaning": "bravo! well done!",
+   "unrecognised": []
+  },
+  "228": {
+   "gloss": "વારૂ !",
+   "meaning": "fine! all right!",
+   "unrecognised": []
+  },
+  "229": {
+   "gloss": "દુર !",
+   "meaning": "away! begone!",
+   "unrecognised": []
+  },
+  "230": {
+   "gloss": "અહિંયા !",
+   "meaning": "here!",
+   "unrecognised": []
+  },
+  "231": {
+   "gloss": "બસ બસ !",
+   "meaning": "enough, enough!",
+   "unrecognised": []
+  },
+  "232": {
+   "gloss": "તે પોતાના ભાઇની સાથે આવ્યો.",
+   "meaning": "He came with his brother.",
+   "unrecognised": []
+  },
+  "233": {
+   "gloss": "પાટલા આગળ કલમ પડેલી છે",
+   "meaning": "The pen is lying in front of the low stool.",
+   "unrecognised": []
+  },
+  "234": {
+   "gloss": "લખવાને માટે કલમ આપો",
+   "meaning": "Give a pen for writing.",
+   "unrecognised": []
+  },
+  "235": {
+   "gloss": "અગાઉ",
+   "meaning": "before; earlier",
+   "unrecognised": []
+  },
+  "236": {
+   "gloss": "અંદર",
+   "meaning": "inside; in",
+   "unrecognised": []
+  },
+  "237": {
+   "gloss": "આરપાર",
+   "meaning": "through and through; across",
+   "unrecognised": []
+  },
+  "238": {
+   "gloss": "આસપાસ",
+   "meaning": "around; round about",
+   "unrecognised": []
+  },
+  "239": {
+   "gloss": "પાસે",
+   "meaning": "near; beside",
+   "unrecognised": []
+  },
+  "240": {
+   "gloss": "ઉપરાંત",
+   "meaning": "besides; in addition to",
+   "unrecognised": []
+  },
+  "241": {
+   "gloss": "કને",
+   "meaning": "near; with",
+   "unrecognised": []
+  },
+  "242": {
+   "gloss": "નીચે",
+   "meaning": "below; under",
+   "unrecognised": []
+  },
+  "243": {
+   "gloss": "પુઠે",
+   "meaning": "behind; after",
+   "unrecognised": []
+  },
+  "244": {
+   "gloss": "પછી",
+   "meaning": "after; later",
+   "unrecognised": []
+  },
+  "245": {
+   "gloss": "પેઠે",
+   "meaning": "like; in the manner of",
+   "unrecognised": []
+  },
+  "246": {
+   "gloss": "વિના",
+   "meaning": "without",
+   "unrecognised": []
+  },
+  "247": {
+   "gloss": "બહાર",
+   "meaning": "outside; out",
+   "unrecognised": []
+  },
+  "248": {
+   "gloss": "વચ્ચે",
+   "meaning": "between; in the middle",
+   "unrecognised": []
+  },
+  "249": {
+   "gloss": "વતી",
+   "meaning": "on behalf of",
+   "unrecognised": []
+  },
+  "250": {
+   "gloss": "મધ્યે",
+   "meaning": "in the middle; amidst",
+   "unrecognised": []
+  },
+  "251": {
+   "gloss": "સનમુખ",
+   "meaning": "facing; in front of",
+   "unrecognised": []
+  },
+  "252": {
+   "gloss": "સામા",
+   "meaning": "opposite; facing",
+   "unrecognised": []
+  },
+  "253": {
+   "gloss": "સાથે",
+   "meaning": "with; together with",
+   "unrecognised": []
+  },
+  "254": {
+   "gloss": "શિવાય",
+   "meaning": "except; without",
+   "unrecognised": []
+  },
+  "255": {
+   "gloss": "સુદ્ધાં",
+   "meaning": "including; along with",
+   "unrecognised": []
+  },
+  "256": {
+   "gloss": "હેઠે",
+   "meaning": "below; underneath",
+   "unrecognised": []
+  },
+  "257": {
+   "gloss": "કરતાં",
+   "meaning": "than",
+   "unrecognised": []
+  },
+  "258": {
+   "gloss": "વડે",
+   "meaning": "by; by means of",
+   "unrecognised": []
+  },
+  "259": {
+   "gloss": "સહિત",
+   "meaning": "with; together with",
+   "unrecognised": []
+  },
+  "260": {
+   "gloss": "હમણા",
+   "meaning": "now; at present",
+   "unrecognised": []
+  },
+  "261": {
+   "gloss": "અત્યારે",
+   "meaning": "now; at this moment",
+   "unrecognised": []
+  },
+  "262": {
+   "gloss": "ક્યારે",
+   "meaning": "when",
+   "unrecognised": []
+  },
+  "263": {
+   "gloss": "જ્યારે",
+   "meaning": "when; at which time",
+   "unrecognised": []
+  },
+  "264": {
+   "gloss": "ત્યારે",
+   "meaning": "then; at that time",
+   "unrecognised": []
+  },
+  "265": {
+   "gloss": "તત્કાળ",
+   "meaning": "immediately; instantly",
+   "unrecognised": []
+  },
+  "266": {
+   "gloss": "પલકમાં",
+   "meaning": "in a twinkling; in a moment",
+   "unrecognised": []
+  },
+  "267": {
+   "gloss": "હમેશાં",
+   "meaning": "always; continuously",
+   "unrecognised": []
+  },
+  "268": {
+   "gloss": "આજ",
+   "meaning": "today",
+   "unrecognised": []
+  },
+  "269": {
+   "gloss": "કાલે",
+   "meaning": "tomorrow; yesterday",
+   "unrecognised": []
+  },
+  "270": {
+   "gloss": "ઓણ",
+   "meaning": "this year",
+   "unrecognised": []
+  },
+  "271": {
+   "gloss": "પોહોર",
+   "meaning": "last year",
+   "unrecognised": []
+  },
+  "272": {
+   "gloss": "પરાર",
+   "meaning": "the year before last",
+   "unrecognised": []
+  },
+  "273": {
+   "gloss": "હાલ",
+   "meaning": "now; presently",
+   "unrecognised": []
+  },
+  "274": {
+   "gloss": "કદિ",
+   "meaning": "ever; sometimes",
+   "unrecognised": []
+  },
+  "275": {
+   "gloss": "વળતી",
+   "meaning": "next; following; then",
+   "unrecognised": []
+  },
+  "276": {
+   "gloss": "હજી",
+   "meaning": "yet; still",
+   "unrecognised": []
+  },
+  "277": {
+   "gloss": "તરત",
+   "meaning": "immediately; at once",
+   "unrecognised": []
+  },
+  "278": {
+   "gloss": "પ્રથમ",
+   "meaning": "first; at first",
+   "unrecognised": []
+  },
+  "279": {
+   "gloss": "અંતે",
+   "meaning": "at last; in the end",
+   "unrecognised": []
+  },
+  "280": {
+   "gloss": "તેવામા",
+   "meaning": "meanwhile; in the meantime",
+   "unrecognised": []
+  },
+  "281": {
+   "gloss": "પછી",
+   "meaning": "afterwards; then",
+   "unrecognised": []
+  },
+  "282": {
+   "gloss": "અંતરે",
+   "meaning": "at a distance",
+   "unrecognised": []
+  },
+  "283": {
+   "gloss": "હમેશા",
+   "meaning": "always; perpetually",
+   "unrecognised": []
+  },
+  "284": {
+   "gloss": "રોજ રોજ",
+   "meaning": "every day; daily",
+   "unrecognised": []
+  },
+  "285": {
+   "gloss": "ઘડીઘડી",
+   "meaning": "frequently; repeatedly",
+   "unrecognised": []
+  },
+  "286": {
+   "gloss": "જલધી જલધી",
+   "meaning": "very quickly; in a hurry",
+   "unrecognised": []
+  },
+  "287": {
+   "gloss": "ત્યાં",
+   "meaning": "there",
+   "unrecognised": []
+  },
+  "288": {
+   "gloss": "જ્યાં",
+   "meaning": "where",
+   "unrecognised": []
+  },
+  "289": {
+   "gloss": "ક્યાં",
+   "meaning": "where",
+   "unrecognised": []
+  },
+  "290": {
+   "gloss": "પાસે",
+   "meaning": "near; by",
+   "unrecognised": []
+  },
+  "291": {
+   "gloss": "નજીક",
+   "meaning": "near; close",
+   "unrecognised": []
+  },
+  "292": {
+   "gloss": "લગભગ",
+   "meaning": "approximately; nearly; closely",
+   "unrecognised": []
+  },
+  "293": {
+   "gloss": "દૂર",
+   "meaning": "far; distant",
+   "unrecognised": []
+  },
+  "294": {
+   "gloss": "પાછળ",
+   "meaning": "behind; in back of",
+   "unrecognised": []
+  },
+  "295": {
+   "gloss": "ઊંચે",
+   "meaning": "above; high up",
+   "unrecognised": []
+  },
+  "296": {
+   "gloss": "હેઠળ",
+   "meaning": "under; underneath",
+   "unrecognised": []
+  },
+  "297": {
+   "gloss": "મધ્ય",
+   "meaning": "middle; center",
+   "unrecognised": []
+  },
+  "298": {
+   "gloss": "માંહે",
+   "meaning": "in; inside",
+   "unrecognised": []
+  },
+  "299": {
+   "gloss": "પેહેલો",
+   "meaning": "first",
+   "unrecognised": []
+  },
+  "300": {
+   "gloss": "છેલ્લો",
+   "meaning": "last",
+   "unrecognised": []
+  },
+  "301": {
+   "gloss": "આમ",
+   "meaning": "thus, in this manner",
+   "unrecognised": []
+  },
+  "302": {
+   "gloss": "તેમ",
+   "meaning": "in that manner, so",
+   "unrecognised": []
+  },
+  "303": {
+   "gloss": "જેમ",
+   "meaning": "as, in the manner which",
+   "unrecognised": []
+  },
+  "304": {
+   "gloss": "કેમ",
+   "meaning": "how, in what manner",
+   "unrecognised": []
+  },
+  "305": {
+   "gloss": "હળવે",
+   "meaning": "slowly, gently",
+   "unrecognised": []
+  },
+  "306": {
+   "gloss": "ના",
+   "meaning": "no, not",
+   "unrecognised": []
+  },
+  "307": {
+   "gloss": "નથી",
+   "meaning": "is not",
+   "unrecognised": []
+  },
+  "308": {
+   "gloss": "થોડું",
+   "meaning": "a little",
+   "unrecognised": []
+  },
+  "309": {
+   "gloss": "લગાર",
+   "meaning": "a little, slightly",
+   "unrecognised": []
+  },
+  "310": {
+   "gloss": "થોડું ઘણું",
+   "meaning": "somewhat, more or less",
+   "unrecognised": []
+  },
+  "311": {
+   "gloss": "અધિક",
+   "meaning": "more, much, excessive",
+   "unrecognised": []
+  },
+  "312": {
+   "gloss": "અધિક",
+   "meaning": "more, much, excessive",
+   "unrecognised": []
+  },
+  "313": {
+   "gloss": "બરાબર",
+   "meaning": "equal, proper, right",
+   "unrecognised": []
+  },
+  "314": {
+   "gloss": "ભલું",
+   "meaning": "good, well",
+   "unrecognised": []
+  },
+  "315": {
+   "gloss": "ખરૂ",
+   "meaning": "true, correct",
+   "unrecognised": []
+  },
+  "316": {
+   "gloss": "ઓછું",
+   "meaning": "less, deficient",
+   "unrecognised": []
+  },
+  "317": {
+   "gloss": "નક્કી",
+   "meaning": "certainly, definitely",
+   "unrecognised": []
+  },
+  "318": {
+   "gloss": "બેશક",
+   "meaning": "undoubtedly, of course",
+   "unrecognised": []
+  },
+  "319": {
+   "gloss": "ઘણુંકરીને",
+   "meaning": "mostly, probably",
+   "unrecognised": []
+  },
+  "320": {
+   "gloss": "તો",
+   "meaning": "then",
+   "unrecognised": []
+  },
+  "321": {
+   "gloss": "એ",
+   "meaning": "that, he, this",
+   "unrecognised": []
+  },
+  "322": {
+   "gloss": "ઠીક",
+   "meaning": "proper, all right",
+   "unrecognised": []
+  },
+  "323": {
+   "gloss": "રવાને",
+   "meaning": "departed, set off",
+   "unrecognised": []
+  },
+  "324": {
+   "gloss": "પ્રગટ",
+   "meaning": "apparent, manifest, evident",
+   "unrecognised": []
+  },
+  "325": {
+   "gloss": "ધમોધમ",
+   "meaning": "with a loud thumping noise, tumultuously",
+   "unrecognised": []
+  },
+  "326": {
+   "gloss": "કેવો",
+   "meaning": "of what kind, how",
+   "unrecognised": []
+  },
+  "327": {
+   "gloss": "ઘેટો",
+   "meaning": "ram, sheep",
+   "unrecognised": []
+  },
+  "328": {
+   "gloss": "બળધ",
+   "meaning": "ox, bullock",
+   "unrecognised": []
+  },
+  "329": {
+   "gloss": "સિંહ",
+   "meaning": "lion",
+   "unrecognised": []
+  },
+  "330": {
+   "gloss": "છોકરો",
+   "meaning": "boy",
+   "unrecognised": []
+  },
+  "331": {
+   "gloss": "ગધેડો",
+   "meaning": "donkey",
+   "unrecognised": []
+  },
+  "332": {
+   "gloss": "દીપળો",
+   "meaning": "leopard, panther",
+   "unrecognised": []
+  },
+  "333": {
+   "gloss": "ચોપડી",
+   "meaning": "book",
+   "unrecognised": []
+  },
+  "334": {
+   "gloss": "ઘોડી",
+   "meaning": "mare",
+   "unrecognised": []
+  },
+  "335": {
+   "gloss": "ગાય",
+   "meaning": "cow",
+   "unrecognised": []
+  },
+  "336": {
+   "gloss": "તાપી",
+   "meaning": "Tapi (river)",
+   "unrecognised": []
+  },
+  "337": {
+   "gloss": "ગોમતી",
+   "meaning": "Gomti (river)",
+   "unrecognised": []
+  },
+  "338": {
+   "gloss": "તલવાર",
+   "meaning": "sword",
+   "unrecognised": []
+  }
+ }
+}

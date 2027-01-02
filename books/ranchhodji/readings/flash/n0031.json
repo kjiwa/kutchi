@@ -1,0 +1,143 @@
+{
+ "leaf": 31,
+ "model": "openrouter:google/gemini-3.8-flash",
+ "reasoning": "low",
+ "printed_page": "૨૫",
+ "entries": [
+  {
+   "headword": "ડારો",
+   "pos": "ના. પૂ.",
+   "gloss": "જાડો લોટ.",
+   "uncertain": false
+  },
+  {
+   "headword": "ડિયણ",
+   "pos": "ક્રિ.",
+   "gloss": "દેવા.",
+   "uncertain": false
+  },
+  {
+   "headword": "ડીંધા",
+   "pos": "ક્રિ.",
+   "gloss": "દેશો.",
+   "uncertain": false
+  },
+  {
+   "headword": "ડીયાં",
+   "pos": "ક્રિ.",
+   "gloss": "દઉં. ડીયાંતો દઉંછું.",
+   "uncertain": false
+  },
+  {
+   "headword": "ડુંગતી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "નાની લાકડી.",
+   "uncertain": false
+  },
+  {
+   "headword": "ડુન્ઢ",
+   "pos": "ના. પૂ.",
+   "gloss": "ડીંટ.",
+   "uncertain": false
+  },
+  {
+   "headword": "ડુનો",
+   "pos": "ના પૂ.",
+   "gloss": "દડિઓ અથવા પડિઓ. [પાંદડાંનો વાટકો.]",
+   "uncertain": false
+  },
+  {
+   "headword": "ડે",
+   "pos": "ક્રિ.",
+   "gloss": "દે. [આપ શબ્દને ઠેકાણે ડે બોલાયછે] ડયો આપો [દિઓ. ડયસ દે.",
+   "uncertain": false
+  },
+  {
+   "headword": "ડેખો",
+   "pos": "ક્રિ.",
+   "gloss": "દઈશ.",
+   "uncertain": false
+  },
+  {
+   "headword": "ડેડર",
+   "pos": "ના. પૂ.",
+   "gloss": "દેડકું. [બહુવચનમાં પણ એમજ.]",
+   "uncertain": false
+  },
+  {
+   "headword": "ડેડર",
+   "pos": "ના. પૂ.",
+   "gloss": "હાથનો ઉપલો અર્ધ ભાગ.",
+   "uncertain": false
+  },
+  {
+   "headword": "ડેડો",
+   "pos": "ના. પૂ.",
+   "gloss": "જીંડવું, કપાસનું લીલું કાલું. ડેડા કાલાં.",
+   "uncertain": false
+  },
+  {
+   "headword": "ડોચ્યો",
+   "pos": "વિ.",
+   "gloss": "દસ.",
+   "uncertain": false
+  },
+  {
+   "headword": "ડોડો",
+   "pos": "ના. પૂ.",
+   "gloss": "ડોળો. ડોડા ડોળા. [આંખના ડોડા.]",
+   "uncertain": false
+  },
+  {
+   "headword": "ડોવાઈ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "દોવા જવું, ગાયો, ભેંસો દોવા જવી તે.",
+   "uncertain": false
+  },
+  {
+   "headword": "ડોવાયરો",
+   "pos": "ના. પૂ.",
+   "gloss": "દોહોણું, દોહોણી. [દોવાનું વાસણ.]",
+   "uncertain": false
+  },
+  {
+   "headword": "ડોરા",
+   "pos": "ના. પૂ.",
+   "gloss": "કેરાં, કેરડાં.",
+   "uncertain": false
+  },
+  {
+   "headword": "ડંગ",
+   "pos": "ના. પૂ.",
+   "gloss": "ડંખ, ચટકો.",
+   "uncertain": false
+  },
+  {
+   "headword": "ડંગ",
+   "pos": "ના. પૂ.",
+   "gloss": "ડાંડર, [મધમાખીના જેવી એક જાતની માખી થાય છે અને તે મધના સુકા પૂડા જેવા પૂડામાં રહે છે તે.]",
+   "uncertain": false
+  },
+  {
+   "headword": "ડંણણુ",
+   "pos": "ના. પૂ.",
+   "gloss": "દાતણ. [બહુ વચનમાં રૂપ ફરતું નથી.]",
+   "uncertain": false
+  },
+  {
+   "headword": "ડંભ",
+   "pos": "ના. પૂ.",
+   "gloss": "ડાંભ, ટાઢા.",
+   "uncertain": false
+  },
+  {
+   "headword": "ઢક",
+   "pos": "ના. પૂ.",
+   "gloss": "ઢાંકણું, ઢાંકણી [ઢાંકવાનું] ઢકણ ઢાંકણું.",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 2139,
+ "output_tokens": 1167,
+ "cost_usd": 0.0059805
+}

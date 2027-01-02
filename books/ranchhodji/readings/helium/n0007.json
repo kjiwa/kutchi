@@ -1,0 +1,101 @@
+{
+ "leaf": 7,
+ "model": "openrouter:google/gemini-helium",
+ "reasoning": "low",
+ "printed_page": "",
+ "entries": [
+  {
+   "headword": "",
+   "pos": "ના. પૂ.",
+   "gloss": "આકડો.",
+   "uncertain": true
+  },
+  {
+   "headword": "ઈ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "તેહામત, આળ.",
+   "uncertain": true
+  },
+  {
+   "headword": "તો",
+   "pos": "ના. પૂ.",
+   "gloss": "અક્રાંતિયો, માણવગરનો, [બહુખાનારો] નારીજાતીમાં અકેતી.",
+   "uncertain": true
+  },
+  {
+   "headword": "",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "આંખ અખિયું આંખો.",
+   "uncertain": true
+  },
+  {
+   "headword": "",
+   "pos": "ના. પૂ.",
+   "gloss": "દાણા, કણ, આખાદાણા.",
+   "uncertain": true
+  },
+  {
+   "headword": "ડી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ઘાગડી. અગડિયું ઘાગડિયો.",
+   "uncertain": true
+  },
+  {
+   "headword": "રી",
+   "pos": "વિ, સ્ત્રી.",
+   "gloss": "મેલી. અગલાશ મેલાઈ અગલો મેલો.",
+   "uncertain": true
+  },
+  {
+   "headword": "",
+   "pos": "ક્રિ",
+   "gloss": "આવ. અચો આવો. અચંને આવીશ અચાં આવું અચાંતો, અચાંતી આવુંછું.",
+   "uncertain": true
+  },
+  {
+   "headword": "વિંજ",
+   "pos": "ક્રિ",
+   "gloss": "આવ જાવ.",
+   "uncertain": true
+  },
+  {
+   "headword": "અચો",
+   "pos": "ના. પૂ.",
+   "gloss": "કચરો.",
+   "uncertain": true
+  },
+  {
+   "headword": "અછો",
+   "pos": "વિ. પૂ.",
+   "gloss": "ધોળો. અછી ધોળી. અછા ધોળા.",
+   "uncertain": false
+  },
+  {
+   "headword": "અજબી",
+   "pos": "ના, સ્ત્રી.",
+   "gloss": "આંગલી, જમો.",
+   "uncertain": false
+  },
+  {
+   "headword": "અજોર",
+   "pos": "ના. પૂ.",
+   "gloss": "ગામની વસ્તીની નજદીકનું ખેતર.",
+   "uncertain": false
+  },
+  {
+   "headword": "અટેછણું",
+   "pos": "ના. પૂ,",
+   "gloss": "ચાળણી. [આટો ચાળવાનું વાસણ]",
+   "uncertain": false
+  },
+  {
+   "headword": "અઠું",
+   "pos": "વિ.",
+   "gloss": "આઠ.",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 2283,
+ "output_tokens": 2708,
+ "cost_usd": 0.0237345
+}

@@ -1,0 +1,509 @@
+{
+ "leaf": 46,
+ "printed_page": "૪૦",
+ "printed_pages": {
+  "sonnet": "૪૦",
+  "helium": "૪૦",
+  "flash": "૪૦"
+ },
+ "entries": [
+  {
+   "id": 766,
+   "status": "agreed",
+   "headword": "બ",
+   "pos": "વિ.",
+   "gloss": "બે, બિયાર, બીજીવાર.",
+   "variants": {
+    "sonnet": {
+     "headword": "બ",
+     "pos": "વિ.",
+     "gloss": "બે, બિયાર, બીજીવાર.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "બ",
+     "pos": "વિ.",
+     "gloss": "બે, બિયાર, બીજીવાર.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "બ્ય",
+     "pos": "વિ.",
+     "gloss": "બે, બિયાર, બીજીવાર.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 767,
+   "status": "agreed",
+   "headword": "બરો",
+   "pos": "ના. પૂ.",
+   "gloss": "તાવ, જ્વર.",
+   "variants": {
+    "sonnet": {
+     "headword": "બરો",
+     "pos": "ના. પૂ.",
+     "gloss": "તાવ, જ્વર.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "બરો",
+     "pos": "ના. પૂ.",
+     "gloss": "તાવ, જ્વર.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "બ્યરો",
+     "pos": "ના. પૂ.",
+     "gloss": "તાવ, જ્વર.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 768,
+   "status": "agreed",
+   "headword": "બખ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "બથ, બાથ. બખોબખ, બથોબથ.",
+   "variants": {
+    "sonnet": {
+     "headword": "બખ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "બથ, બાથ. બખોબખ, બથોબથ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "બખ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "બથ, બાથ. બખોબખ, બથોબથ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "બ્યખ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "બથ, બાથ. બ્યખોબ્યખ, બથોબથ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 769,
+   "status": "agreed",
+   "headword": "બાંકોડો",
+   "pos": "ના. પૂ.",
+   "gloss": "માથેથી વાંકીવળેલી લાકડી.",
+   "variants": {
+    "sonnet": {
+     "headword": "બાંકોડો",
+     "pos": "ના. પૂ.",
+     "gloss": "માથેથી વાંકીવળેલી લાકડી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "બાંકોડો",
+     "pos": "ના. પૂ.",
+     "gloss": "માથેથી વાંકીવળેલી લાકડી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "બાંકોડો",
+     "pos": "ના. પૂ.",
+     "gloss": "માથેથી વાંકીવળેલી લાકડી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 770,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "બાટર્ડો",
+     "pos": "ના. પૂ.",
+     "gloss": "જાડા લોટનો શીરો.",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "બાટડો",
+     "pos": "ના. પૂ.",
+     "gloss": "જડા લોટનો શીરો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "બાટોર્કો",
+     "pos": "ના. પૂ.",
+     "gloss": "જાડા લોટનો શીરો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 771,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "બાંબલ",
+     "pos": "ના. પૂ.",
+     "gloss": "બાપજી, [ગુજરાત, કાઠિયાવાડમાં ઘરડાને રૂવેછે ત્યારે “વોય રે બાપજીને વોય” કરીને કુટેછે અને કચ્છમાં “વોય રે બાંબલને વોય” એમ કહેછે.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "બાંભલ",
+     "pos": "ના. પૂ.",
+     "gloss": "બાપજી, [ગુજરાત, કાઠિયાવાડમાં ઘરડાને રૂવેછે ત્યારે “વોયરે બાપજીને વોય” કરીને કુટેછે અને કચ્છમાં “વોયરે બાંભલને વોય” એમ કહેછે.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "બાંબલ",
+     "pos": "ના. પૂ.",
+     "gloss": "બાપજી, [ગુજરાત, કાઠિયાવાડમાં ઘરડાને રૂવેછે ત્યારે “વાય રે બાપજીને વાય” કરીને કુટેછે અને કચ્છમાં “વાય રે બાંબલને વાય” એમ કહેછે.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 772,
+   "status": "agreed",
+   "headword": "બારાંસ",
+   "pos": "ના. પૂ.",
+   "gloss": "કપુર.",
+   "variants": {
+    "sonnet": {
+     "headword": "બારાંસ",
+     "pos": "ના. પૂ.",
+     "gloss": "કપુર.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "બારાંસ",
+     "pos": "ના. પૂ.",
+     "gloss": "કપુર.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "બારાંસ",
+     "pos": "ના. પૂ.",
+     "gloss": "કપુર.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 773,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "બાળધી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "કંતાનની બોખ, અને લોઢાનો ડાંઘ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "બાળધી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "કંતાનની બોખ, અને લોઢાનો ડાંધ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "બાળધી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "કંતાનની ગોખ, અને લોઢાનો ડાંધ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 774,
+   "status": "agreed",
+   "headword": "બિયો",
+   "pos": "ના. પૂ.",
+   "gloss": "બીજો, બઈ, બીજી.",
+   "variants": {
+    "sonnet": {
+     "headword": "બિયો",
+     "pos": "ના. પૂ.",
+     "gloss": "બીજો, બઈ, બીજી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "બિયો",
+     "pos": "ના. પૂ.",
+     "gloss": "બીજો, બઈ, બીજી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "બિયો",
+     "pos": "ના. પૂ.",
+     "gloss": "બીજો, બ્યઈ, બીજી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 775,
+   "status": "agreed",
+   "headword": "બિરોલી",
+   "pos": "ના. પૂ.",
+   "gloss": "ફોલ્લી.",
+   "variants": {
+    "sonnet": {
+     "headword": "બિરોલી",
+     "pos": "ના. પૂ.",
+     "gloss": "ફોલ્લી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "બિરોલી",
+     "pos": "ના. પૂ.",
+     "gloss": "ફોલ્લી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "બિરોલી",
+     "pos": "ના. પૂ.",
+     "gloss": "ફોલ્લી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 776,
+   "status": "agreed",
+   "headword": "બુઆર",
+   "pos": "ના. પૂ.",
+   "gloss": "પુંજો, કચરો. [બુહાર ઉપરથી]",
+   "variants": {
+    "sonnet": {
+     "headword": "બુઆર",
+     "pos": "ના. પૂ.",
+     "gloss": "પુંજો, કચરો. [બુહાર ઉપરથી]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "બુઆર",
+     "pos": "ના. પૂ.",
+     "gloss": "પુંજો, કચરો. [બુહાર ઉપરથી]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "બુઆર",
+     "pos": "ના. પૂ.",
+     "gloss": "પુંજો, કચરો. [બુહાર ઉપરથી]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 777,
+   "status": "agreed",
+   "headword": "બુઆરી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "સાવરણી.",
+   "variants": {
+    "sonnet": {
+     "headword": "બુઆરી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "સાવરણી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "બુઆરી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "સાવરણી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "બુઆરી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "સાવરણી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 778,
+   "status": "agreed",
+   "headword": "બુચકો",
+   "pos": "ના.પૂ.",
+   "gloss": "બચકો, ગાંસડો. બુજકી, બચકી.[લુગડાં ની પોટકી]",
+   "variants": {
+    "sonnet": {
+     "headword": "બુચકો",
+     "pos": "ના.પૂ.",
+     "gloss": "બચકો, ગાંસડો. બુજકી, બચકી.[લુગડાં ની પોટકી]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "બુચકો",
+     "pos": "ના. પૂ.",
+     "gloss": "બચકો, ગાંસડો. બુજકી, બચકી. [લુગડાંની પોટકી]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "બુચકો",
+     "pos": "ના.પૂ.",
+     "gloss": "બચકો, ગાંસડો. બુજકી, બચકી. [લુગડાંની પોટકી]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 779,
+   "status": "agreed",
+   "headword": "બુજે",
+   "pos": "ક્રિ",
+   "gloss": "આવડે. બુજાંતો, બુજાંતી, આવડેછે. બુજાં, જાણું. બુજો, જાણો.",
+   "variants": {
+    "sonnet": {
+     "headword": "બુજે",
+     "pos": "ક્રિ",
+     "gloss": "આવડે. બુજાંતો, બુજાંતી, આવડેછે. બુજાં, જાણું. બુજો, જાણો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "બુજે",
+     "pos": "ક્રિ",
+     "gloss": "આવડે. બુજાંતો, બુજાંતી, આવડેછે. બુજાં, જાણું. બુજો, જાણો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "બુજે",
+     "pos": "ક્રિ",
+     "gloss": "આવડે. બુજાંતો, બુજાંતી, આવડે છે. બુજાં, જાણું. બુજો, જાણો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 780,
+   "status": "agreed",
+   "headword": "બુટો",
+   "pos": "ના. પૂ.",
+   "gloss": "ખડીનો ખડીઓ.",
+   "variants": {
+    "sonnet": {
+     "headword": "બુટો",
+     "pos": "ના. પૂ.",
+     "gloss": "ખડીનો ખડીઓ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "બુટો",
+     "pos": "ના. પૂ.",
+     "gloss": "ખડીનો ખડીઓ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "બુટો",
+     "pos": "ના. પૂ.",
+     "gloss": "ખડીનો ખડીઓ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 781,
+   "status": "agreed",
+   "headword": "બુથ",
+   "pos": "ના, પૂ.",
+   "gloss": "ડાચું, મોઢું.",
+   "variants": {
+    "sonnet": {
+     "headword": "બુથ",
+     "pos": "ના, પૂ.",
+     "gloss": "ડાચું, મોઢું.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "બુથ",
+     "pos": "ના. પૂ.",
+     "gloss": "ડાચું, મોઢું.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "બુથ",
+     "pos": "ના, પૂ.",
+     "gloss": "ડાચું, મોઢું.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 782,
+   "status": "agreed",
+   "headword": "બેગાર",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "વેઠ, મફત કામ કરવું તે.",
+   "variants": {
+    "sonnet": {
+     "headword": "બેગાર",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "વેઠ, મફત કામ કરવું તે.",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "બેગાર",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "વેઠ, મફત કામ કરવું તે.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "બેગાર",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "વેઠ, મફત કામ કરવું તે.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 783,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "બેર",
+     "pos": "ના.પૂ.",
+     "gloss": "બોર, બોરાં. [બોરનાં ઝાડનેપણુ બેર કહેછે]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "બેર",
+     "pos": "ના. પૂ.",
+     "gloss": "બોર, બોરાં. [બોરનાં ઝાડનેપણ બેર કહેછે]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "બેર",
+     "pos": "ના.પૂ.",
+     "gloss": "બોર, બોરાં. [બોરનાં ઝાડને પણ બેર કહે છે]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 784,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "બોક",
+     "pos": "ના. સ્ત્રો.",
+     "gloss": "ખોબો, પસલી.",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "બોક",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "બોબો, પસલી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "બોક",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ખોબો, પસલી.",
+     "uncertain": false
+    }
+   }
+  }
+ ]
+}

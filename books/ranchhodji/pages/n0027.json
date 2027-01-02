@@ -1,0 +1,515 @@
+{
+ "leaf": 27,
+ "printed_page": "૨૧",
+ "printed_pages": {
+  "sonnet": "૨૧",
+  "helium": "૨૧",
+  "flash": "૨૧"
+ },
+ "entries": [
+  {
+   "id": 394,
+   "status": "agreed",
+   "headword": "છેણુ",
+   "pos": "ના. પૂ.",
+   "gloss": "છાણ.",
+   "variants": {
+    "sonnet": {
+     "headword": "છેણુ",
+     "pos": "ના. પૂ.",
+     "gloss": "છાણ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "છેણુ",
+     "pos": "ના. પૂ.",
+     "gloss": "છાણ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "છેણુ",
+     "pos": "ના. પૂ.",
+     "gloss": "છાણ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 395,
+   "status": "agreed",
+   "headword": "છેલ",
+   "pos": "વિ.",
+   "gloss": "ચોખો, ચોખી, ચોખું.",
+   "variants": {
+    "sonnet": {
+     "headword": "છેલ",
+     "pos": "વિ.",
+     "gloss": "ચોખો, ચોખી, ચોખું.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "છેલ",
+     "pos": "વિ.",
+     "gloss": "ચોખો, ચોખી, ચોખું.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "છેલ",
+     "pos": "વિ.",
+     "gloss": "ચોખો, ચોખી, ચોખું.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 396,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "છેલો",
+     "pos": "ના. પૂ.",
+     "gloss": "નેહેરૂં, નાળું.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "છેલો",
+     "pos": "ના. પૂ.",
+     "gloss": "નેહેરું, નાળું.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "છેલો",
+     "pos": "ના. પૂ.",
+     "gloss": "નેહેર, નાળું.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 397,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "છંઢો અથવા છંડો",
+     "pos": "ના. પૂ.",
+     "gloss": "છાંટો. છંઢા છાંટા. છંઢ છાંટ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "છંઢોઅથવા છંડો",
+     "pos": "ના. પૂ.",
+     "gloss": "છાટા. છંઢા છાંટા. છંઢ છાંટ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "છંઢો અથવા છંડો",
+     "pos": "ના. પૂ.",
+     "gloss": "છાટો. છંઢા છાંટા. છંઢ છાંટ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 398,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "છંઢ",
+     "pos": "ક્રિ.",
+     "gloss": "છાંટ્ય, ખંખેર. છંઢિયાંતો ખંખેરૂંછું. છંઢિયાં ખંખેરૂં. છંઢો ખંખેરો. છંઢઈ ખંખેરી. છંઢને ખંખેરીશ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "છંઢ",
+     "pos": "ક્રિ.",
+     "gloss": "છાંટય, ખંખેર. છંઢિયાંતો ખંખેરૂંછું. છંઢિયાં ખંખેરૂં. છંઢો ખંખેરો. છંઢઇ ખંખેરી. છંઢને ખંખેરીરા.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "છંઢ",
+     "pos": "ક્રિ.",
+     "gloss": "છાંટોય, ખંખેર. છંઢિયાંતો ખંખેરું છું. છંઢિયાં ખંખેરું. છંઢો ખંખેરો. છંઢઈ ખંખેરી. છંઢને ખંખેરીશ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 399,
+   "status": "agreed",
+   "headword": "જન્ય",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "જાન. પરણવા માટે ગાડાં જોડીને જાયતે.",
+   "variants": {
+    "sonnet": {
+     "headword": "જન્ય",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "જાન. પરણવા માટે ગાડાં જોડીને જાયતે.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "જન્ય",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "જાન. પરણવા માટે ગાડાં જોડીને જાયતે.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "જન્ય",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "જાન. પરણવા માટે ગાડાં જોડીને જાયતે.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 400,
+   "status": "agreed",
+   "headword": "જમયું",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "જાંબુઓ.[આ શબ્દનું એકવચનમાં રૂપ નથી.]",
+   "variants": {
+    "sonnet": {
+     "headword": "જમયું",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "જાંબુઓ.[આ શબ્દનું એકવચનમાં રૂપ નથી.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "જમયું",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "જાંબુઓ.[આ શબ્દનું એકવચનમાં રૂપ નથી.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "જમચું",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "જાંબુઓ. [આ શબ્દનું એકવચનમાં રૂપ નથી.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 401,
+   "status": "agreed",
+   "headword": "જર",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ઓર. વીઆણાપછી જે માટી નીકળેછે તે.",
+   "variants": {
+    "sonnet": {
+     "headword": "જર",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ઓર. વીઆણાપછી જે માટી નીકળેછે તે.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "જર",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ઓર. વીઆણપછી જે માટી નીકળેછે તે.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "જર",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ઓર. વીઆણાપછી જે માટી નીકળેછે તે.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 402,
+   "status": "agreed",
+   "headword": "જરકલી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ચકલી. જરકલો ચકલો. જરકલીયું [ચકલિયો.",
+   "variants": {
+    "sonnet": {
+     "headword": "જરકલી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ચકલી. જરકલો ચકલો. જરકલીયું [ચકલિયો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "જરકલી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ચકલી. જરકલો ચકલો. જરકલીયું [ચકલિયો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "જરકલી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ચકલી. જરકલો ચકલો. જરકલીયું ચકલિયો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 403,
+   "status": "agreed",
+   "headword": "જાંગડ",
+   "pos": "અ.",
+   "gloss": "ઉબળેક.",
+   "variants": {
+    "sonnet": {
+     "headword": "જાંગડ",
+     "pos": "અ.",
+     "gloss": "ઉબળેક.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "જાંગડ",
+     "pos": "અ.",
+     "gloss": "ઉબળેક.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "જાંગડ",
+     "pos": "અ.",
+     "gloss": "ઉબગેડ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 404,
+   "status": "agreed",
+   "headword": "જાદ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ખબર, [યાદ ઉપરથી.]",
+   "variants": {
+    "sonnet": {
+     "headword": "જાદ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ખબર, [યાદ ઉપરથી.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "જાદ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ખબર, [યાદ ઉપરથી.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "જાદ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ખબર, [યાદ ઉપરથી.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 405,
+   "status": "agreed",
+   "headword": "જાદી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "યાદગીરી. [માનતા સબબે માથામાં નાની [ચોટલી રાખેછે તે.",
+   "variants": {
+    "sonnet": {
+     "headword": "જાદી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "યાદગીરી. [માનતા સબબે માથામાં નાની [ચોટલી રાખેછે તે.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "જાદી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "યાદગીરી. [માનતા સબબે માથામાં નાની [ચોટલી રાખેછે તે.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "જાદી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "યાદગીરી. [માનતા સબબે માથામાં નાની ચોટલી રાખેછે તે.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 406,
+   "status": "agreed",
+   "headword": "જાતર",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "જાત્રા, મેળો.",
+   "variants": {
+    "sonnet": {
+     "headword": "જાતર",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "જાત્રા, મેળો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "જાતર",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "જાત્રા, મેળો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "જાતર",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "જાત્રા, મેળો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 407,
+   "status": "agreed",
+   "headword": "જિત્તેતિત્તે",
+   "pos": "અ.",
+   "gloss": "જ્યાં ત્યાં.",
+   "variants": {
+    "sonnet": {
+     "headword": "જિત્તેતિત્તે",
+     "pos": "અ.",
+     "gloss": "જ્યાં ત્યાં.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "જિત્તેતિત્તે",
+     "pos": "અ.",
+     "gloss": "જ્યાં ત્યાં.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "જિતેતિતે",
+     "pos": "અ.",
+     "gloss": "જ્યાં ત્યાં.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 408,
+   "status": "agreed",
+   "headword": "જભ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "જીભ.",
+   "variants": {
+    "sonnet": {
+     "headword": "જભ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "જીભ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "જભ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "જીભ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "જભ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "જીભ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 409,
+   "status": "agreed",
+   "headword": "જિભિ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ઉલ. [દાતણ કરતી વખતે જીભઉપરથી મેલ કાઢવામાં આવેછે તે.]",
+   "variants": {
+    "sonnet": {
+     "headword": "જિભિ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ઉલ. [દાતણ કરતી વખતે જીભઉપરથી મેલ કાઢવામાં આવેછે તે.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "જિભિ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ઉલ. [દાતણ કરતી વખતે જીભઉપરથી મેલ કાઢવામાં આવેછે, તે.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "જિભિ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ઉલ. [દાતણ કરતી વખતે જીભઉપરથી મેલ કાઢવામાં આવેછે તે.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 410,
+   "status": "agreed",
+   "headword": "જૂઆ",
+   "pos": "ના. પૂ.",
+   "gloss": "જુગાર. જૂઆરી જુગારી.",
+   "variants": {
+    "sonnet": {
+     "headword": "જૂઆ",
+     "pos": "ના. પૂ.",
+     "gloss": "જુગાર. જૂઆરી જુગારી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "જૂઆ",
+     "pos": "ના. પૂ.",
+     "gloss": "જુગાર. જૂઆરી જુગારી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "જૂઆ",
+     "pos": "ના. પૂ.",
+     "gloss": "જુગાર. જૂઆરી જુગારી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 411,
+   "status": "agreed",
+   "headword": "જુડિ",
+   "pos": "ના. પૂ.",
+   "gloss": "જડી,હાથલાગી. જુડયો જડયો,હાથલાગ્યો.",
+   "variants": {
+    "sonnet": {
+     "headword": "જુડિ",
+     "pos": "ના. પૂ.",
+     "gloss": "જડી,હાથલાગી. જુડયો જડયો,હાથલાગ્યો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "જુડિ",
+     "pos": "ના. પૂ.",
+     "gloss": "જડી, હાથલાગી. જુડ્યો જડ્યો, હાથલાગ્યો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "જુડિ",
+     "pos": "ના. પૂ.",
+     "gloss": "જડી, હાથલાગી. જુડયો જડયો, હાથલાગ્યો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 412,
+   "status": "agreed",
+   "headword": "જૂડ્ડો",
+   "pos": "વિ. પૂ.",
+   "gloss": "ત્રાંસો, ત્રાંસી આંખવાળો, ફાંગો. જૂડ્ડી ત્રાંશી, ફાંગી,",
+   "variants": {
+    "sonnet": {
+     "headword": "જૂડ્ડો",
+     "pos": "વિ. પૂ.",
+     "gloss": "ત્રાંસો, ત્રાંસી આંખવાળો, ફાંગો. જૂડ્ડી ત્રાંશી, ફાંગી,",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "જૂડ્ડો",
+     "pos": "વિ. પૂ.",
+     "gloss": "ત્રાંસો, ત્રાંસી આંખવાળો, ફાંગો. જૂડ્ડી ત્રાંશી, ફાંગી,",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "જૂડો",
+     "pos": "વિ. પૂ.",
+     "gloss": "ત્રાંસો, ત્રાંસી આંખવાળો, ફાંગો. જૂડી ત્રાંશી, ફાંગી,",
+     "uncertain": false
+    }
+   }
+  }
+ ]
+}

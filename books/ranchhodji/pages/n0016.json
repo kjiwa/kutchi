@@ -1,0 +1,536 @@
+{
+ "leaf": 16,
+ "printed_page": "૧૦",
+ "printed_pages": {
+  "sonnet": "૧૦",
+  "helium": "૧૦",
+  "flash": "૧૦"
+ },
+ "entries": [
+  {
+   "id": 185,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "કૈંજો",
+     "pos": "સ.",
+     "gloss": "કેનો, કોનો. [જો છઠીનો પ્રત્યય]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "કેંજો",
+     "pos": "સ.",
+     "gloss": "કેના, કોનો. [જો છઠીનો પ્રત્યય]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "કેંજો",
+     "pos": "સ.",
+     "gloss": "કેનો, કોનો. [જો છઠીનો પ્રત્યય]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 186,
+   "status": "agreed",
+   "headword": "કેડાફડી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "કેળાં, કેળાફળી..",
+   "variants": {
+    "sonnet": {
+     "headword": "કેડાફડી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "કેળાં, કેળાફળી..",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "કેડાફડી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "કેળાં, કેળાફળી..",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "કેડાફડી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "કેળાં, કેળાફળી..",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 187,
+   "status": "agreed",
+   "headword": "કેડો",
+   "pos": "ના. પૂ.",
+   "gloss": "કાકીડો, કાચંડો.",
+   "variants": {
+    "sonnet": {
+     "headword": "કેડો",
+     "pos": "ના. પૂ.",
+     "gloss": "કાકીડો, કાચંડો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "કેડો",
+     "pos": "ના. પૂ.",
+     "gloss": "કાકીડો, કાચંડો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "કેડો",
+     "pos": "ના. પૂ.",
+     "gloss": "કાકીડો, કાચંડો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 188,
+   "status": "agreed",
+   "headword": "કેડો",
+   "pos": "વિ.",
+   "gloss": "કેવો, કેડી, કેવી.",
+   "variants": {
+    "sonnet": {
+     "headword": "કેડો",
+     "pos": "વિ.",
+     "gloss": "કેવો, કેડી, કેવી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "કેડો",
+     "pos": "વિ.",
+     "gloss": "કેવો, કેડી, કેવી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "કેડો",
+     "pos": "વિ.",
+     "gloss": "કેવો, કેડી, કેવી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 189,
+   "status": "agreed",
+   "headword": "કેર",
+   "pos": "ના. પૂ.",
+   "gloss": "કેરડો, [કેરડાનું ઝાડ]",
+   "variants": {
+    "sonnet": {
+     "headword": "કેર",
+     "pos": "ના. પૂ.",
+     "gloss": "કેરડો, [કેરડાનું ઝાડ]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "કેર",
+     "pos": "ના. પૂ.",
+     "gloss": "કેરડો, [કેરડાનું ઝાડ]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "કેર",
+     "pos": "ના. પૂ.",
+     "gloss": "કેરડો, [કેરડાનું ઝાડ]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 190,
+   "status": "agreed",
+   "headword": "કોઈવારો",
+   "pos": "ના. પૂ.",
+   "gloss": "કરોળિઓ.",
+   "variants": {
+    "sonnet": {
+     "headword": "કોઈવારો",
+     "pos": "ના. પૂ.",
+     "gloss": "કરોળિઓ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "કોઈવારો",
+     "pos": "ના. પૂ.",
+     "gloss": "કરોળિઓ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "કોઈવારો",
+     "pos": "ના. પૂ.",
+     "gloss": "કરોળિયો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 191,
+   "status": "agreed",
+   "headword": "કોચ્યો",
+   "pos": "અ.",
+   "gloss": "કેમ.",
+   "variants": {
+    "sonnet": {
+     "headword": "કોચ્યો",
+     "pos": "અ.",
+     "gloss": "કેમ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "કોચ્યો",
+     "pos": "અ.",
+     "gloss": "કેમ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "કોઓ",
+     "pos": "અ.",
+     "gloss": "કેમ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 192,
+   "status": "agreed",
+   "headword": "કોચ્યોર",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ગરીયો, [છોકરાંને રમવાનો.]",
+   "variants": {
+    "sonnet": {
+     "headword": "કોચ્યોર",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ગરીયો, [છોકરાંને રમવાનો.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "કોચ્યોર",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ગરીયો, [છોકરાંને રમવાનો.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "કોચોર",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ગરીયો, [છોકરાંને રમવાનો.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 193,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "કોં",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "કસ, કોયું કસો. [અંગરખાને બાંધવાની]",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "કેં.",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "કસ, કોયું કસો. [અંગરખાને બાંધવાની]",
+     "uncertain": true
+    },
+    "flash": {
+     "headword": "કોં",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "કસ, કોચું કસો. [અંગરખાને બાંધવાની]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 194,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "કોધરો",
+     "pos": "ના. પૂ.",
+     "gloss": "કોગળો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "કોઘરો",
+     "pos": "ના. પૂ.",
+     "gloss": "કોગળો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "કોધરો",
+     "pos": "ના. પૂ.",
+     "gloss": "કાગડો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 195,
+   "status": "agreed",
+   "headword": "કોચલા",
+   "pos": "ના. પૂ.",
+   "gloss": "કડકા, ફોડવા. [શાકને મોળીને કડકા કરે છે તે.] કોચલો કડકો, ફોડવું.",
+   "variants": {
+    "sonnet": {
+     "headword": "કોચલા",
+     "pos": "ના. પૂ.",
+     "gloss": "કડકા, ફોડવા. [શાકને મોળીને કડકા કરે છે તે.] કોચલો કડકો, ફોડવું.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "કોચલા",
+     "pos": "ના. પૂ.",
+     "gloss": "કડકા, ફોડવા. [શાકને મોળીને કડકા કરે છે તે.] કોચલો કડકો, ફોડવું.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "કોચલા",
+     "pos": "ના. પૂ.",
+     "gloss": "કડકા, ફોડવા. [શાકને મેળવીને કડકા કરે છે તે.] કોચલો કડકો, ફોડવું.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 196,
+   "status": "agreed",
+   "headword": "કોટડી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ભીંત, વંડી. કોટડીયું ભીંતો વંડીઓ.",
+   "variants": {
+    "sonnet": {
+     "headword": "કોટડી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ભીંત, વંડી. કોટડીયું ભીંતો વંડીઓ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "કોટડી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ભીંત, વંડી. કોટડીયું ભીંતો વંડીઓ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "કોટડી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ભીંત, વંડી. કોટડીયું ભીંતો વંડીઓ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 197,
+   "status": "agreed",
+   "headword": "કોઠય",
+   "pos": "ક્રિ.",
+   "gloss": "તેડય. કોઠિયાંતો તેડુંછું. કોઠિયાં તેડું. કોઠી તેડી. કોઠણુ તેડવા. કોઠને તેડીશ.",
+   "variants": {
+    "sonnet": {
+     "headword": "કોઠય",
+     "pos": "ક્રિ.",
+     "gloss": "તેડય. કોઠિયાંતો તેડુંછું. કોઠિયાં તેડું. કોઠી તેડી. કોઠણુ તેડવા. કોઠને તેડીશ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "કોઠય",
+     "pos": "ક્રિ.",
+     "gloss": "તેડય. કોઠિયાં તો તેડું છું. કોઠિયાં તેડું. કોઠી તેડી. કોઠણુ તેડવા. કોઠને તેડીશ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "કોઠ્ય",
+     "pos": "ક્રિ.",
+     "gloss": "તેડ્ય. કોઠિયાંતો તેડુંછું. કોઠિયાં તેડું. કોઠી તેડી. કોઠણુ તેડવા. કોઠને તેડીશ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 198,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "કોડ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "કોહોડ. [લુહાર, સુતારની પેઢી] કોડ લાવ હરખ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "કોડ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "કોહોડ. [લૂહાર, સૂતારની પેઠી] કોડ લાવ હરખ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "કોડ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "કોઠોડ. [લૂહાર, સૂતારની પેઢી] કોડ લાવ હરખ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 199,
+   "status": "agreed",
+   "headword": "કોયડ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ગઠ.",
+   "variants": {
+    "sonnet": {
+     "headword": "કોયડ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ગઠ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "કોયડ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "મઠ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "કોયડ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ગઠ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 200,
+   "status": "agreed",
+   "headword": "કોલ",
+   "pos": "ના. પૂ.",
+   "gloss": "વચન, બોલ.",
+   "variants": {
+    "sonnet": {
+     "headword": "કોલ",
+     "pos": "ના. પૂ.",
+     "gloss": "વચન, બોલ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "કોલ",
+     "pos": "ના. પૂ.",
+     "gloss": "વચન, બોલ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "કોલ",
+     "pos": "ના. પૂ.",
+     "gloss": "વચન, બોલ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 201,
+   "status": "agreed",
+   "headword": "કોસાણી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ઉનામણો, ઊનુપાણી કરવાનું વાસણ.",
+   "variants": {
+    "sonnet": {
+     "headword": "કોસાણી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ઉનામણો, ઊનુપાણી કરવાનું વાસણ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "કોસાણી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ઉનામણો, ઊનુ પાણી કરવાનું વાસણ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "કોસાણી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ઉનામણો, ઊનુપાણી કરવાનું વાસણ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 202,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "કોંસિયા",
+     "pos": "ના. પૂ.",
+     "gloss": "સકાલાં, ઠાલીયાં [કાલામાંથી કપાસ કાઢી લેતાં બાકી જે ઠાલીઆં રહેછે તે]",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "કોસિયા",
+     "pos": "ના. પૂ.",
+     "gloss": "સકાલાં, ઠાલીયાં [કાલામાંથી કપાસ કાઢી લેતાં બાકી જે ઠાલીઆં રહેછે તે]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "કોસિયા",
+     "pos": "ના. પૂ.",
+     "gloss": "સકાલાં, ડાલીયાં [કાલામાંથી કપાસ કાઢી લેતાં બાકી જે ડાલીઆં રહેછે તે]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 203,
+   "status": "agreed",
+   "headword": "કોસો",
+   "pos": "વિ.પૂ.",
+   "gloss": "ઊનો, ઊનું. કોસા ઊના, ઊનાં. કોસી ઊની.",
+   "variants": {
+    "sonnet": {
+     "headword": "કોસો",
+     "pos": "વિ.પૂ.",
+     "gloss": "ઊનો, ઊનું. કોસા ઊના, ઊનાં. કોસી ઊની.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "કોસો",
+     "pos": "વિ. પૂ.",
+     "gloss": "ઊનો, ઊનું. કોસા ઊના, ઊનાં. કોસી ઊની.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "કોસો",
+     "pos": "વિ.પૂ.",
+     "gloss": "ઊનો, ઉનું. કોસા ઊના, ઊનાં. કોસી ઊની.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 204,
+   "status": "agreed",
+   "headword": "કંજરી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "કાંચળી, કાપડું. કંજરીયું કાંચળીઓ કાપડાં.",
+   "variants": {
+    "sonnet": {
+     "headword": "કંજરી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "કાંચળી, કાપડું. કંજરીયું કાંચળીઓ કાપડાં.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "કંજરી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "કાંચળી, કાપડું. કંજરીયું કાંચળીઓ કાપડાં.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "કંજરી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "કાંચળી, કાપડું. કંજરીયું કાંચળીઓ કાપડાં.",
+     "uncertain": false
+    }
+   }
+  }
+ ]
+}

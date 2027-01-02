@@ -1,0 +1,505 @@
+{
+ "leaf": 52,
+ "printed_page": "૪૬",
+ "printed_pages": {
+  "sonnet": "૪૬",
+  "helium": "૪૬",
+  "flash": "૪૬"
+ },
+ "entries": [
+  {
+   "status": "agreed",
+   "headword": "",
+   "pos": "",
+   "gloss": "અપશબ્દ ગણાયછે. પણ કચ્છમાં હજામતને ઠેકાણે બોલવામાં [આ શબ્દ સાધારણછે.]",
+   "variants": {
+    "sonnet": {
+     "headword": "",
+     "pos": "",
+     "gloss": "અપશબ્દ ગણાયછે. પણ કચ્છમાં હજામતને ઠેકાણે બોલવામાં [આ શબ્દ સાધારણછે.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "",
+     "pos": "",
+     "gloss": "અપશબ્દ ગણાયછે. પણ કચ્છમાં હજામતને ઠેકાણે બોલવામાં [ આ શબ્દ સાધારણછે. ]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "",
+     "pos": "",
+     "gloss": "અપશબ્દ ગણાયછે. પણ કચ્છમાં હજામતને ઠેકાણે બોલવામાં [આ શબ્દ સાધારણછે.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 889,
+   "status": "agreed",
+   "headword": "મુડસાઈ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "મગરૂરી, અહંકાર.",
+   "variants": {
+    "sonnet": {
+     "headword": "મુડસાઈ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "મગરૂરી, અહંકાર.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "મુડસાઈ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "મગરૂરી, અહંકાર.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "મુડસાઈ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "મગરૂરી, અહંકાર.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 890,
+   "status": "agreed",
+   "headword": "મુડસ",
+   "pos": "ના. પૂ.",
+   "gloss": "બહાદુર.",
+   "variants": {
+    "sonnet": {
+     "headword": "મુડસ",
+     "pos": "ના. પૂ.",
+     "gloss": "બહાદુર.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "મુડસ",
+     "pos": "ના. પૂ.",
+     "gloss": "બહાદુર.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "મુડસ",
+     "pos": "ના. પૂ.",
+     "gloss": "બહાદુર.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 891,
+   "status": "agreed",
+   "headword": "મુઠ્ઠી",
+   "pos": "વિ.",
+   "gloss": "અભાગણી. મુઠો, અભાગીઓ.",
+   "variants": {
+    "sonnet": {
+     "headword": "મુઠ્ઠી",
+     "pos": "વિ.",
+     "gloss": "અભાગણી. મુઠો, અભાગીઓ.",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "મુઠ્ઠી",
+     "pos": "વિ.",
+     "gloss": "અભાગણી. મુઠો, અભાગીઓ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "મુઠ્ઠી",
+     "pos": "વિ.",
+     "gloss": "અભાગણી. મુઠ્ઠો, અભાગીઓ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 892,
+   "status": "agreed",
+   "headword": "મુસલો",
+   "pos": "ના. પૂ.",
+   "gloss": "મૂસલમાન. [હલકું લગાડવા બોલવું હોય ત્યારે.)",
+   "variants": {
+    "sonnet": {
+     "headword": "મુસલો",
+     "pos": "ના. પૂ.",
+     "gloss": "મૂસલમાન. [હલકું લગાડવા બોલવું હોય ત્યારે.)",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "મુસલો",
+     "pos": "ના. પૂ.",
+     "gloss": "મૂસલમાન. [હલકું લગાડવા બોલવું હોય ત્યારે.)",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "મુસલો",
+     "pos": "ના. પૂ.",
+     "gloss": "મૂસલમાન. [હલકું લગાડવા બોલવું હોય ત્યારે.)",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 893,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "મે",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "વાધરી થોરી વગેરે નીચ જાત.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "મે",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "વાઘરી થોરી વગેરે નીચ જાત.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "મે",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "વાઘરી થોરી વગેરે નીચ જાત.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 894,
+   "status": "agreed",
+   "headword": "મેઘવાળ",
+   "pos": "ના. પૂ.",
+   "gloss": "ઢેઢ.",
+   "variants": {
+    "sonnet": {
+     "headword": "મેઘવાળ",
+     "pos": "ના. પૂ.",
+     "gloss": "ઢેઢ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "મેઘવાળ",
+     "pos": "ના. પૂ.",
+     "gloss": "ઢેઢ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "મેઘવાળ",
+     "pos": "ના. પૂ.",
+     "gloss": "ઢેઢ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 895,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "મેઘો",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "વડની પાકેલી મોટી પેપડીઓ. [એ વિશે છોકરાં બોલેછે કે, “ કાગડા કાગડા મેઘો હલાય, તોકે મખ્ખણ માની ડીયાં ”]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "મેધો",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "વડની પાકેલી મોટી પેપડીઓ. [એ વિરો છોકરાં બોલેછે. કે, “ કાગડા કાગડા મેધો હલાય, તોકે મખ્ખણ માની ડીયાં ”]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "મેધો",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "વડની પાકેલી મોટી પેપડીઓ. [એ વિશે છોકરાં બોલેછે કે, “ કાગડા કાગડા મેધો હલાય, તોકે મખ્ખણ માની ડીયાં”]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 896,
+   "status": "agreed",
+   "headword": "મેડો",
+   "pos": "ના. પૂ.",
+   "gloss": "મેળાપ.",
+   "variants": {
+    "sonnet": {
+     "headword": "મેડો",
+     "pos": "ના. પૂ.",
+     "gloss": "મેળાપ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "મેડો",
+     "pos": "ના. પૂ.",
+     "gloss": "મેળાપ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "મેડો",
+     "pos": "ના. પૂ.",
+     "gloss": "મેળાપ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 897,
+   "status": "agreed",
+   "headword": "મેય",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ભેંસ. મેયું, ભેંસો.",
+   "variants": {
+    "sonnet": {
+     "headword": "મેય",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ભેંસ. મેયું, ભેંસો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "મેય",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ભેંસ. મેયું, ભેંસો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "મેંય",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ભેંસ. મેંયું, ભેંસો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 898,
+   "status": "agreed",
+   "headword": "મેળાવો",
+   "pos": "ના. પૂ.",
+   "gloss": "મેળાપ.",
+   "variants": {
+    "sonnet": {
+     "headword": "મેળાવો",
+     "pos": "ના. પૂ.",
+     "gloss": "મેળાપ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "મેળાવો",
+     "pos": "ના. પૂ.",
+     "gloss": "મેળાપ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "મેળાવો",
+     "pos": "ના. પૂ.",
+     "gloss": "મેળાપ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 899,
+   "status": "agreed",
+   "headword": "મોકામ અથવા મુકામ",
+   "pos": "ના.પૂ.",
+   "gloss": "કબરસ્તાન,મુસલમાનનું સ્મશાન.",
+   "variants": {
+    "sonnet": {
+     "headword": "મોકામ અથવા મુકામ",
+     "pos": "ના.પૂ.",
+     "gloss": "કબરસ્તાન,મુસલમાનનું સ્મશાન.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "મોકામ અથવા મુકામ",
+     "pos": "ના.પૂ.",
+     "gloss": "કબરસ્તાન, મુસલમાનનું સ્મશાન.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "મોકામ અથવા મુકામ",
+     "pos": "ના. પૂ.",
+     "gloss": "કબરસ્તાન, મુસલમાનનું સ્મશાન.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 900,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "મોન્ય.",
+     "pos": "ક્રી.",
+     "gloss": "ગણ્ય. મોનિઆંતો, ગણુંછું. મોનિયાં, ગણું. મોના, ગણો. મોજી, ગણી.",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "મોજ્ય.",
+     "pos": "ક્રિ.",
+     "gloss": "ગણ્ય. મોજિઆંતો, ગણું છું. મોજિયાં, ગણું. મોજા, ગણો. મોજી, ગણી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "મોજ્ય.",
+     "pos": "ક્રી.",
+     "gloss": "ગણ્ય. મોજિઆંતો, ગણું છું. મોજિયાં, ગણ્યું. મોજા, ગણે. મોજી, ગણી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 901,
+   "status": "agreed",
+   "headword": "મોટ્ટો",
+   "pos": "ના. પૂ.",
+   "gloss": "જાડો ભાખરો, મોટો રોટલો.",
+   "variants": {
+    "sonnet": {
+     "headword": "મોટ્ટો",
+     "pos": "ના. પૂ.",
+     "gloss": "જાડો ભાખરો, મોટો રોટલો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "મોટ્ટો",
+     "pos": "ના. પૂ.",
+     "gloss": "જાડો ભાખરો, મોટો રોટલો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "મોઠ્ઠો",
+     "pos": "ના. પૂ.",
+     "gloss": "જાડો ભાખરો, મોટો રોટલો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 902,
+   "status": "agreed",
+   "headword": "મોઢૈયો.",
+   "pos": "ના. પૂ.",
+   "gloss": "મોઢવું, [છાણાં ખડકીને ગંજ કરેલો [હોય તે.]",
+   "variants": {
+    "sonnet": {
+     "headword": "મોઢૈયો.",
+     "pos": "ના. પૂ.",
+     "gloss": "મોઢવું, [છાણાં ખડકીને ગંજ કરેલો [હોય તે.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "મોઢૈયો.",
+     "pos": "ના. પૂ.",
+     "gloss": "મોઢવું, [છાણાં ખડકીને ગંજ કરેલો [હોય તે.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "મોઢૈયો.",
+     "pos": "ના. પૂ.",
+     "gloss": "મોઢવું, [છાણાં ખડકીને ગંજ કરેલો હોય તે.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 903,
+   "status": "agreed",
+   "headword": "મોંદ",
+   "pos": "અ.",
+   "gloss": "મોર, આગળ.",
+   "variants": {
+    "sonnet": {
+     "headword": "મોંદ",
+     "pos": "અ.",
+     "gloss": "મોર, આગળ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "મોંદ",
+     "pos": "અ.",
+     "gloss": "મોર, આગળ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "મોંદ",
+     "pos": "અ.",
+     "gloss": "મોર, આગળ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 904,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "મોયડી",
+     "pos": "ના. સ્ત્રો.",
+     "gloss": "મોરી, [ગાય ભેંસનું બંધન.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "મોયડી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "મોરી, [ગાય ભેંસનું બંધન.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "મોયડી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "મોરી, [ગાય ભેંસનું બાંધન.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 905,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "મોયડો",
+     "pos": "ના. પૂં.",
+     "gloss": "ખીલ, [બહુવચનમાં મોયડો, જૂવાનીમાં મો ઉપર ફોલ્લા થાયછે તે.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "મોયડો",
+     "pos": "ના. પૂ.",
+     "gloss": "ખીલ્લ, [બહુવચનમાં મોયડો, જુવાનીમાં મો ઉપર ફોલ્લા થાયછે તે.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "મોયડો",
+     "pos": "ના. પૂ.",
+     "gloss": "ખીલ્લ, [બહુવચનમાં મોયડો, જૂવાનીમાં મો ઉપર ફોલ્લા થાયછે તે.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 906,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "મોર",
+     "pos": "ના. પૂ.",
+     "gloss": "સાંબેલું મુસળ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "મોર",
+     "pos": "ના. પૂ.",
+     "gloss": "સાંભેલું મુસળ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "મોર",
+     "pos": "ના. પૂ.",
+     "gloss": "સાંભેલું મુસળ.",
+     "uncertain": false
+    }
+   }
+  }
+ ]
+}

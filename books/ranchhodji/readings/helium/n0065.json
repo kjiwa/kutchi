@@ -1,0 +1,143 @@
+{
+ "leaf": 65,
+ "model": "openrouter:google/gemini-helium",
+ "reasoning": "low",
+ "printed_page": "૫૯",
+ "entries": [
+  {
+   "headword": "સૂવો",
+   "pos": "ના. પૂ.",
+   "gloss": "સુયો, જાડી સોય.",
+   "uncertain": false
+  },
+  {
+   "headword": "સે",
+   "pos": "અ.",
+   "gloss": "તે.",
+   "uncertain": false
+  },
+  {
+   "headword": "સેંથો.",
+   "pos": "ના. પૂ.",
+   "gloss": "સળેથો. સેંથી, સળેંથી. [કાંટા ઉપાડવાનું બે પાંખડાંવાળું લાકડું.]",
+   "uncertain": false
+  },
+  {
+   "headword": "સેભો",
+   "pos": "ના. પૂ.",
+   "gloss": "ટેભો, ટાંકો. સેભા, ટેભા. [લૂગડું ફાટવાથી દોરો ભરવો તે.]",
+   "uncertain": false
+  },
+  {
+   "headword": "સેરો",
+   "pos": "ના. પૂ.",
+   "gloss": "ડુંડું, સેરા, ડુંડાં. ગુજરાતમાં “તલસરા” કહેવાય છે. એટલે તેનો અર્થ પણ આને મળતો આવે છે જેમકે તલના “સેરા.”",
+   "uncertain": false
+  },
+  {
+   "headword": "સેલોર",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "વાવ. સેલોરવાવ, પગથીઆં વાળો કૂવો.",
+   "uncertain": false
+  },
+  {
+   "headword": "સેવ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "શુન્ય, મીંડું. “જેમકે દસની સેવ.”",
+   "uncertain": false
+  },
+  {
+   "headword": "સો",
+   "pos": "ના. પૂ.",
+   "gloss": "સસલો, સોવ્યો, પણ કહેછે.",
+   "uncertain": false
+  },
+  {
+   "headword": "સોં",
+   "pos": "ના. પૂ.",
+   "gloss": "સમ, સોગન.",
+   "uncertain": false
+  },
+  {
+   "headword": "સોખો",
+   "pos": "ના. પૂ.",
+   "gloss": "સુલભ. [નારીજાતીમાં સોખી.]",
+   "uncertain": false
+  },
+  {
+   "headword": "સોંજ",
+   "pos": "ના. પૂ.",
+   "gloss": "ત્રેવડ, સગવડ.",
+   "uncertain": false
+  },
+  {
+   "headword": "સોંજો",
+   "pos": "વિ. પૂ.",
+   "gloss": "સમો, દુરસ્ત. સોંજી, સમી.",
+   "uncertain": false
+  },
+  {
+   "headword": "સોડૅ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "સંકડાશ.",
+   "uncertain": true
+  },
+  {
+   "headword": "સોડાયો",
+   "pos": "ક્રિ.",
+   "gloss": "દબાણો, સંકડાણો.",
+   "uncertain": false
+  },
+  {
+   "headword": "સોડો",
+   "pos": "વિ. પૂ.",
+   "gloss": "સાંકડો. સોડી, સાંકડી.",
+   "uncertain": false
+  },
+  {
+   "headword": "સોયો",
+   "pos": "ક્રિ.",
+   "gloss": "સૂણ્યો, સાંભલ્યો. સોયેં, સાંભલ્યું.",
+   "uncertain": false
+  },
+  {
+   "headword": "સોરો",
+   "pos": "ના. પૂ.",
+   "gloss": "સાસરો.",
+   "uncertain": false
+  },
+  {
+   "headword": "સંધર",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "સાંકળ. સંગરુ, સાંકળો.",
+   "uncertain": false
+  },
+  {
+   "headword": "સંચાર",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "નળિયાં ચાળવાં. સંચારો, નળિયાં ચાળનારો.",
+   "uncertain": false
+  },
+  {
+   "headword": "સંજા",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "દિવો.",
+   "uncertain": false
+  },
+  {
+   "headword": "સંઢુ",
+   "pos": "ના. પૂ",
+   "gloss": "સાઢુ, સાળીનો વર.",
+   "uncertain": false
+  },
+  {
+   "headword": "સંભાઈ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "તૈયારી.",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 2283,
+ "output_tokens": 3188,
+ "cost_usd": 0.0273345
+}

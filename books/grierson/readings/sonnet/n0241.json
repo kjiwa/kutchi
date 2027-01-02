@@ -1,0 +1,173 @@
+{
+ "leaf": 241,
+ "model": "openrouter:anthropic/claude-sonnet-5.6",
+ "reasoning": null,
+ "printed_page": "221",
+ "entries": [
+  {
+   "headword": "Ach",
+   "pos": "",
+   "gloss": "Come",
+   "uncertain": false
+  },
+  {
+   "headword": "Mār, piṭ, haṇ",
+   "pos": "",
+   "gloss": "Beat",
+   "uncertain": false
+  },
+  {
+   "headword": "Ubh",
+   "pos": "",
+   "gloss": "Stand",
+   "uncertain": false
+  },
+  {
+   "headword": "Mar",
+   "pos": "",
+   "gloss": "Die",
+   "uncertain": false
+  },
+  {
+   "headword": "Ḍē",
+   "pos": "",
+   "gloss": "Give",
+   "uncertain": false
+  },
+  {
+   "headword": "Dhōḍ",
+   "pos": "",
+   "gloss": "Run",
+   "uncertain": false
+  },
+  {
+   "headword": "Mathē",
+   "pos": "",
+   "gloss": "Up",
+   "uncertain": false
+  },
+  {
+   "headword": "Waṭ",
+   "pos": "",
+   "gloss": "Near",
+   "uncertain": false
+  },
+  {
+   "headword": "Hēṭh",
+   "pos": "",
+   "gloss": "Down",
+   "uncertain": false
+  },
+  {
+   "headword": "Chhēṭē",
+   "pos": "",
+   "gloss": "Far",
+   "uncertain": false
+  },
+  {
+   "headword": "Agiyā̃",
+   "pos": "",
+   "gloss": "Before",
+   "uncertain": false
+  },
+  {
+   "headword": "Puṭhiyā̃",
+   "pos": "",
+   "gloss": "Behind",
+   "uncertain": false
+  },
+  {
+   "headword": "Kēr",
+   "pos": "",
+   "gloss": "Who",
+   "uncertain": false
+  },
+  {
+   "headword": "Kurō",
+   "pos": "",
+   "gloss": "What",
+   "uncertain": false
+  },
+  {
+   "headword": "Ku-lāe, kurē-lāe",
+   "pos": "",
+   "gloss": "Why",
+   "uncertain": true
+  },
+  {
+   "headword": "Nē",
+   "pos": "",
+   "gloss": "And",
+   "uncertain": false
+  },
+  {
+   "headword": "Paṇ",
+   "pos": "",
+   "gloss": "But",
+   "uncertain": false
+  },
+  {
+   "headword": "Jō",
+   "pos": "",
+   "gloss": "If",
+   "uncertain": true
+  },
+  {
+   "headword": "Bhō, hā",
+   "pos": "",
+   "gloss": "Yes",
+   "uncertain": false
+  },
+  {
+   "headword": "Na",
+   "pos": "",
+   "gloss": "No",
+   "uncertain": false
+  },
+  {
+   "headword": "Wōy, hāy",
+   "pos": "",
+   "gloss": "Alas",
+   "uncertain": false
+  },
+  {
+   "headword": "Pē, pēa",
+   "pos": "",
+   "gloss": "A father",
+   "uncertain": false
+  },
+  {
+   "headword": "Pē-jō, pēy-jō",
+   "pos": "",
+   "gloss": "Of a father",
+   "uncertain": false
+  },
+  {
+   "headword": "Pē-kē, pēy-kē",
+   "pos": "",
+   "gloss": "To a father",
+   "uncertain": false
+  },
+  {
+   "headword": "Pē-waṭā̃, pēy-waṭā̃, -nū̃, -thī",
+   "pos": "",
+   "gloss": "From a father",
+   "uncertain": false
+  },
+  {
+   "headword": "Ba pē, ba pēa",
+   "pos": "",
+   "gloss": "Two fathers",
+   "uncertain": false
+  },
+  {
+   "headword": "Pē, pēa, pēy",
+   "pos": "",
+   "gloss": "Fathers",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 6019,
+ "output_tokens": 1407,
+ "cost_usd": 0.026108
+}

@@ -1,0 +1,125 @@
+{
+ "leaf": 50,
+ "model": "openrouter:anthropic/claude-sonnet-5.6",
+ "reasoning": null,
+ "printed_page": "૪૪",
+ "entries": [
+  {
+   "headword": "મખ્ય",
+   "pos": "ક્રિ.",
+   "gloss": "ચોપડય. મખિઆંતો, ચોપડુંછું.મખિઆં, ચોપડું. મખ્યને, ચોપડીશ. મખો,ચોપડો. મખી, ચોપડી.",
+   "uncertain": false
+  },
+  {
+   "headword": "મચ",
+   "pos": "ના. પૂ.",
+   "gloss": "ભડકો, તાપ. [કાઠિઆવાડમાં છેટે તાપ બળ તો હોય તેને “મટકું” કહેછે.]",
+   "uncertain": false
+  },
+  {
+   "headword": "મજા",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ગોઠય. [છોકરાંને ખાવામાટે મેવો વગેરે આપવો તેને “મજા” કહેછે.] જેમકે “તોકે મજા ડિયાં”તેને કાઠિઆવાડમાં ગોઠય કહેછે.",
+   "uncertain": false
+  },
+  {
+   "headword": "મટ",
+   "pos": "ના.પૂ.",
+   "gloss": "ગોળો,માટલું. [પાણી ભરવાનું માટીનું વાસણ.]",
+   "uncertain": false
+  },
+  {
+   "headword": "મટ",
+   "pos": "ના. પૂ.",
+   "gloss": "ભાવ, મૂલ, કિમત.",
+   "uncertain": false
+  },
+  {
+   "headword": "મડૅ મડૅ",
+   "pos": "અ",
+   "gloss": "માંડ માંડ.",
+   "uncertain": true
+  },
+  {
+   "headword": "મત્રઈ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ઓરમાઈ, સાવકી.",
+   "uncertain": false
+  },
+  {
+   "headword": "મન",
+   "pos": "ક્રિ.",
+   "gloss": "દાબ. મને, દાબે. મન્યો, દાબો. મનિઆંતો, દાબુંછું. મનિઆં, દાબું. મનેલ, દાબેલ.",
+   "uncertain": false
+  },
+  {
+   "headword": "મરવો",
+   "pos": "ના. પૂ.",
+   "gloss": "મરવાનાં બીજ, તુકમરીઆં.",
+   "uncertain": false
+  },
+  {
+   "headword": "મરૂ",
+   "pos": "વિ.",
+   "gloss": "ધીંગો, ધીંગી.",
+   "uncertain": false
+  },
+  {
+   "headword": "મલ્લી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "રૂની ગાંસડી, ધોકડું.",
+   "uncertain": true
+  },
+  {
+   "headword": "મલુક",
+   "pos": "વિ.",
+   "gloss": "સારો, સારી વગેરે.",
+   "uncertain": false
+  },
+  {
+   "headword": "મલ",
+   "pos": "અ.",
+   "gloss": "પાસે. [જેમકે “મૂમલ અથવા તોમલ.”]",
+   "uncertain": false
+  },
+  {
+   "headword": "માક",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ઠાર, ઝાકળ.",
+   "uncertain": false
+  },
+  {
+   "headword": "માકુડી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "કીડી. માકુડિયું, કીડિઓ.",
+   "uncertain": false
+  },
+  {
+   "headword": "માકુડી",
+   "pos": "ના. પૂ.",
+   "gloss": "મંકોડો. માકુડા, મંકોડા.",
+   "uncertain": true
+  },
+  {
+   "headword": "માંગ",
+   "pos": "ના. પૂ",
+   "gloss": "માર્ગ, જગ્યા.",
+   "uncertain": false
+  },
+  {
+   "headword": "માંધે",
+   "pos": "અ.",
+   "gloss": "ઉતાવળે.",
+   "uncertain": false
+  },
+  {
+   "headword": "માટી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "માટલી. [માટીનું એક વાસણ.]",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 4202,
+ "output_tokens": 2315,
+ "cost_usd": 0.031554
+}

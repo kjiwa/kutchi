@@ -1,0 +1,137 @@
+{
+ "leaf": 47,
+ "model": "openrouter:anthropic/claude-sonnet-5.6",
+ "reasoning": null,
+ "printed_page": "૪૧",
+ "entries": [
+  {
+   "headword": "બોખો",
+   "pos": "ના. પૂ.",
+   "gloss": "અડવો, [કઢંગો] અડવું. બોખી અડવી.",
+   "uncertain": false
+  },
+  {
+   "headword": "બોધરી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "સાવરણી. બોગરો, સાવરણો.",
+   "uncertain": false
+  },
+  {
+   "headword": "બોડો",
+   "pos": "ના. પૂ.",
+   "gloss": "બેહેરો, બોડી, બેહેરી.",
+   "uncertain": false
+  },
+  {
+   "headword": "બોઢો",
+   "pos": "ના. પૂ.",
+   "gloss": "બૂઢો.",
+   "uncertain": false
+  },
+  {
+   "headword": "બોય",
+   "pos": "વિ.",
+   "gloss": "બેઊ.",
+   "uncertain": false
+  },
+  {
+   "headword": "બોરો",
+   "pos": "વિ. પૂ.",
+   "gloss": "બોહોળો, ઝાઝો. બોરી, બોહોળી.",
+   "uncertain": false
+  },
+  {
+   "headword": "બંભ",
+   "pos": "ના. પૂ.",
+   "gloss": "બારણું, બારણાં.",
+   "uncertain": false
+  },
+  {
+   "headword": "ભખિયો",
+   "pos": "ના. પૂ.",
+   "gloss": "પેટપીડ, [ખાતાં કોઈની નજર લાગ વાનો વેહેમ.]",
+   "uncertain": false
+  },
+  {
+   "headword": "ભગાડ",
+   "pos": "ના. પૂ.",
+   "gloss": "વરૂ, નહાર.",
+   "uncertain": false
+  },
+  {
+   "headword": "ભચા",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "બચાવ.",
+   "uncertain": false
+  },
+  {
+   "headword": "ભજ્જ",
+   "pos": "ક્રિ.",
+   "gloss": "ભાગ, નાશ. ભજાંતો, ભજાંતી, ભાગુછું. ભજાં, ભાગું. ભજો, ભાગો, નાશો. ભજી, [ભાગી.ભજને, ભાગીશ ]",
+   "uncertain": false
+  },
+  {
+   "headword": "ભટકી",
+   "pos": "કૃ.",
+   "gloss": "તરડાઇ, ફાટી.",
+   "uncertain": false
+  },
+  {
+   "headword": "ભટાકા",
+   "pos": "ના. પૂ.",
+   "gloss": "બટાટાં.",
+   "uncertain": false
+  },
+  {
+   "headword": "ભઠ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ચરક, હગાર. [ગુઆનો.] ભઠયું, ચરક.",
+   "uncertain": false
+  },
+  {
+   "headword": "ભઠો",
+   "pos": "ના. પૂ.",
+   "gloss": "ચાઠું. ભઠા, ચાઠાં.",
+   "uncertain": false
+  },
+  {
+   "headword": "ભત્ત",
+   "pos": "ના. પૂ.",
+   "gloss": "ભાત, રાંધેલા ચોખા. [ભકતં.]",
+   "uncertain": false
+  },
+  {
+   "headword": "ભત્ત",
+   "pos": "ના. પૂ.",
+   "gloss": "ભાત, [ખેતરમાં ખાવા ભાતું લઈજવું તે.]",
+   "uncertain": false
+  },
+  {
+   "headword": "ભતાર",
+   "pos": "કૃ.",
+   "gloss": "ખેડુને ખેતરમાં ભાતું આપવા જનાર.",
+   "uncertain": false
+  },
+  {
+   "headword": "ભધક",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ભોટવો, કુંપી.",
+   "uncertain": false
+  },
+  {
+   "headword": "ભધ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "બદ, આળ.",
+   "uncertain": false
+  },
+  {
+   "headword": "ભભુ",
+   "pos": "ના. પૂ.",
+   "gloss": "ભોટવો, કુંપી. [ભભુ, આતશબાજીમાં દારૂ નાં દાડમ થાયછે તે.]",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 4086,
+ "output_tokens": 2052,
+ "cost_usd": 0.028692
+}

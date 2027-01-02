@@ -1,0 +1,536 @@
+{
+ "leaf": 13,
+ "printed_page": "૭",
+ "printed_pages": {
+  "sonnet": "૭",
+  "helium": "૭",
+  "flash": "૭"
+ },
+ "entries": [
+  {
+   "id": 118,
+   "status": "agreed",
+   "headword": "અંગારીઓ",
+   "pos": "ના. પૂ.",
+   "gloss": "કોયલો. અંગારીઆ કોયલા, અંગારો.",
+   "variants": {
+    "sonnet": {
+     "headword": "અંગારીઓ",
+     "pos": "ના. પૂ.",
+     "gloss": "કોયલો. અંગારીઆ કોયલા, અંગારો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "અંગારીયો",
+     "pos": "ના. પૂ.",
+     "gloss": "કોયલો. અંગારીઆ કોયલા, અંગારો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "અંગારીઓ",
+     "pos": "ના. પૂ.",
+     "gloss": "કોયલો. અંગારીઆ કોયલા, અંગારો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 119,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "અંતી",
+     "pos": "વિ.",
+     "gloss": "અતિ, ઘણું.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "અંતો",
+     "pos": "વિ.",
+     "gloss": "અતિ, ઘણું.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "અંતો",
+     "pos": "વિ.",
+     "gloss": "અતિ, ઘણું.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 120,
+   "status": "agreed",
+   "headword": "અંધર",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "લાજ, ઘુંઘટ, ઘૂમટો.",
+   "variants": {
+    "sonnet": {
+     "headword": "અંધર",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "લાજ, ઘુંઘટ, ઘૂમટો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "અંધર",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "લાજ, ઘુંઘટ, ઘૂમટો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "અંધર",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "લાજ, ઘુંઘટ, ઘૂમટો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 121,
+   "status": "agreed",
+   "headword": "અંધીચીચી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ગરોળી.",
+   "variants": {
+    "sonnet": {
+     "headword": "અંધીચીચી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ગરોળી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "અંધીચીંધી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ગરોળી.",
+     "uncertain": true
+    },
+    "flash": {
+     "headword": "અંધીચીચી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ગરોળી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 122,
+   "status": "agreed",
+   "headword": "અંધીછુછ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "છછુંદર.",
+   "variants": {
+    "sonnet": {
+     "headword": "અંધીછુછ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "છછુંદર.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "અંધીછુછ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "છછુંદર.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "અંધીછુછ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "છછુંદર.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 123,
+   "status": "agreed",
+   "headword": "કકાટીયો",
+   "pos": "ના. પૂ.",
+   "gloss": "ચકમક. [બહુવચનમાં કકાટીયા.]",
+   "variants": {
+    "sonnet": {
+     "headword": "કકાટીયો",
+     "pos": "ના. પૂ.",
+     "gloss": "ચકમક. [બહુવચનમાં કકાટીયા.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "કકાટીયો",
+     "pos": "ના. પૂ.",
+     "gloss": "ચકમક. [બહુવચનમાં કકાટીયા.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "કકાટીયો",
+     "pos": "ના. પૂ,",
+     "gloss": "ચકમક. [બહુવચનમાં કકાટીયા.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 124,
+   "status": "agreed",
+   "headword": "કખ",
+   "pos": "ના સ્ત્રી.",
+   "gloss": "સળી, કખુ સળીઓ.",
+   "variants": {
+    "sonnet": {
+     "headword": "કખ",
+     "pos": "ના સ્ત્રી.",
+     "gloss": "સળી, કખુ સળીઓ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "કખ",
+     "pos": "ના સ્ત્રી.",
+     "gloss": "સળી, કખુ સળીઓ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "કખ",
+     "pos": "ના સ્ત્રી.",
+     "gloss": "સળી, કખુ સળીઓ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 125,
+   "status": "agreed",
+   "headword": "કચડો",
+   "pos": "વિ. પૂ.",
+   "gloss": "કુમળો, કચડા કૂમળા, કચડી કુમળી.",
+   "variants": {
+    "sonnet": {
+     "headword": "કચડો",
+     "pos": "વિ. પૂ.",
+     "gloss": "કુમળો, કચડા કૂમળા, કચડી કુમળી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "કચડો",
+     "pos": "વિ. પૂ.",
+     "gloss": "કુમળો, કચડા કૂમળા, કચડી કુમળી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "કચડો",
+     "pos": "વિ. પૂ.",
+     "gloss": "કુમળો, કચડા કૂમળા, કચડી કુમળી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 126,
+   "status": "agreed",
+   "headword": "કછલાડી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "બાંબલાઈ. [કાખમાં ગુંબડું થાય તે.",
+   "variants": {
+    "sonnet": {
+     "headword": "કછલાડી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "બાંબલાઈ. [કાખમાં ગુંબડું થાય તે.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "કછલાડી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "બાંબલાઈ. [કાખમાં ગુંબડું થાય તે.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "કછલાડી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "બાંબલાઈ. [કાખમાં ગુંબડું થાય તે.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 127,
+   "status": "agreed",
+   "headword": "કછી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "કાખ, બગલ.",
+   "variants": {
+    "sonnet": {
+     "headword": "કછી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "કાખ, બગલ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "કછી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "કાખ, બગલ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "કછી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "કાખ, બગલ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 128,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "કછૌ",
+     "pos": "ના, પૂ.",
+     "gloss": "કાચબો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "કછો",
+     "pos": "ના, પૂ.",
+     "gloss": "કાચબો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "કછો",
+     "pos": "ના, પૂ.",
+     "gloss": "કાચબો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 129,
+   "status": "agreed",
+   "headword": "કડી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "સાંકળ. કડીયું સાંકળો. કડી કલ્લું કડીયું કલ્લાં.",
+   "variants": {
+    "sonnet": {
+     "headword": "કડી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "સાંકળ. કડીયું સાંકળો. કડી કલ્લું કડીયું કલ્લાં.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "કડી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "સાંકળ. કડીયું સાંકળો. કડી કલ્લું કડીયું કલ્લાં.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "કડી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "સાંકળ. કડીયું સાંકળો. કડી કલ્લું કડીયું કલ્લાં.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 130,
+   "status": "agreed",
+   "headword": "કડી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "છીપ, છીપની.",
+   "variants": {
+    "sonnet": {
+     "headword": "કડી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "છીપ, છીપની.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "કડી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "છીપ, છીપની.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "કડી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "છીપ, છીપની.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 131,
+   "status": "agreed",
+   "headword": "કડેં",
+   "pos": "અ.",
+   "gloss": "ક્યારે.",
+   "variants": {
+    "sonnet": {
+     "headword": "કડેં",
+     "pos": "અ.",
+     "gloss": "ક્યારે.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "કડે",
+     "pos": "અ.",
+     "gloss": "ક્યારે.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "કડેં",
+     "pos": "અ.",
+     "gloss": "ક્યારે.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 132,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "કડોકફ",
+     "pos": "ના. પૂ.",
+     "gloss": "ચકમકથી દેવતા પાડવાનું કડું તથા જામગરી. [કડો કડું, કફ જામગરી.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "કડોકફ",
+     "pos": "ના. પૂ.",
+     "gloss": "ચકમકથી દેવતા પાડવાનું કડું તથા જમગરી. [કડો કડું, કફ જમગરી.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "કડોકફ઼",
+     "pos": "ના. પૂ.",
+     "gloss": "ચકમકથી દેવતા પાડવાનું કડું તથા જામગરી. [કડો કડું, કફ઼ જામગરી.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 133,
+   "status": "agreed",
+   "headword": "કડો",
+   "pos": "ના. પૂ.",
+   "gloss": "કડું. કડા કડાં.",
+   "variants": {
+    "sonnet": {
+     "headword": "કડો",
+     "pos": "ના. પૂ.",
+     "gloss": "કડું. કડા કડાં.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "કડો",
+     "pos": "ના. પૂ.",
+     "gloss": "કડું. કડા કડાં.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "કડો",
+     "pos": "ના. પૂ.",
+     "gloss": "કડું. કડા કડાં.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 134,
+   "status": "agreed",
+   "headword": "કડયો",
+   "pos": "ક્રિ. પૂ.",
+   "gloss": "તપ્યો. કડેતો તપેછે.",
+   "variants": {
+    "sonnet": {
+     "headword": "કડયો",
+     "pos": "ક્રિ. પૂ.",
+     "gloss": "તપ્યો. કડેતો તપેછે.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "કડયો",
+     "pos": "ક્રિ. પૂ.",
+     "gloss": "તપ્યો. કડેતો તપેછે.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "કડયો",
+     "pos": "ક્રિ. પૂ.",
+     "gloss": "તપ્યો. કડેતો તપેછે.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 135,
+   "status": "agreed",
+   "headword": "કણિયાર",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "કરેણ.",
+   "variants": {
+    "sonnet": {
+     "headword": "કણિયાર",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "કરેણ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "કણિયાર",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "કરેણ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "કણિયાર",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "કરેણ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 136,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "કણ્યો",
+     "pos": "ક્રિ.પૂ.",
+     "gloss": "ફલ્યો. કણ્યા ફલ્યા. કણુઈ ફળી. કણેતો ફળેછે",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "કણયો",
+     "pos": "ક્રિ. પૂ.",
+     "gloss": "ફલ્યો. કણ્યા ફલ્યા. કણઈ ફળી. કણેતો ફળેછે",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "કણ્યો",
+     "pos": "ક્રિ. પૂ.",
+     "gloss": "ફૂલ્યો. કણ્યા ફૂલ્યા. કણઈ ફૂલી. કણેતો ફૂલેછે",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 137,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "કત્તી",
+     "pos": "ના. પૂ.",
+     "gloss": "કારતક મહિનો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "કતી",
+     "pos": "ના. પૂ.",
+     "gloss": "કારતક મહિનો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "કતી",
+     "pos": "ના. પૂ.",
+     "gloss": "કારતક મહિનો.",
+     "uncertain": false
+    }
+   }
+  }
+ ]
+}

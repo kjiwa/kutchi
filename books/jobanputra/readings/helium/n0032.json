@@ -1,0 +1,107 @@
+{
+ "leaf": 32,
+ "model": "openrouter:google/gemini-helium",
+ "reasoning": "low",
+ "printed_page": "૧૫",
+ "entries": [
+  {
+   "headword": "હરેં",
+   "pos": "",
+   "gloss": "ધીમો",
+   "uncertain": false
+  },
+  {
+   "headword": "મું ઇલાજ કિયોપણ, કીં ફાયધો થ્યોન",
+   "pos": "",
+   "gloss": "મેં યત્ન કર્યો પણ કાંઇ ફાયદો થયો નહીં",
+   "uncertain": false
+  },
+  {
+   "headword": "પંજનેં પંજ ડો થિન",
+   "pos": "",
+   "gloss": "પાંચને પાંચ દશ થાય",
+   "uncertain": true
+  },
+  {
+   "headword": "નારાયણજી અને રામજી આયા અૈન",
+   "pos": "",
+   "gloss": "નારાયણજી અને રામજી આવ્યા છે",
+   "uncertain": false
+  },
+  {
+   "headword": "ત",
+   "pos": "",
+   "gloss": "તથા",
+   "uncertain": false
+  },
+  {
+   "headword": "ક",
+   "pos": "",
+   "gloss": "કે",
+   "uncertain": false
+  },
+  {
+   "headword": "ત",
+   "pos": "",
+   "gloss": "તો",
+   "uncertain": false
+  },
+  {
+   "headword": "કીંક",
+   "pos": "",
+   "gloss": "કેમકે",
+   "uncertain": false
+  },
+  {
+   "headword": "જ",
+   "pos": "",
+   "gloss": "જો",
+   "uncertain": false
+  },
+  {
+   "headword": "લાય",
+   "pos": "",
+   "gloss": "માટે",
+   "uncertain": false
+  },
+  {
+   "headword": "ઇત્રે",
+   "pos": "",
+   "gloss": "એટલે",
+   "uncertain": false
+  },
+  {
+   "headword": "કીંજ",
+   "pos": "",
+   "gloss": "કેમજે",
+   "uncertain": true
+  },
+  {
+   "headword": "તપણ",
+   "pos": "",
+   "gloss": "તોપણ",
+   "uncertain": false
+  },
+  {
+   "headword": "કડેંક",
+   "pos": "",
+   "gloss": "કદાચ",
+   "uncertain": false
+  },
+  {
+   "headword": "કેનીંક",
+   "pos": "",
+   "gloss": "કદાચિત્",
+   "uncertain": false
+  },
+  {
+   "headword": "વરી",
+   "pos": "",
+   "gloss": "વળી",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 2106,
+ "output_tokens": 2367,
+ "cost_usd": 0.0209115
+}

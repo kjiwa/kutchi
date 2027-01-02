@@ -1,0 +1,101 @@
+{
+ "leaf": 66,
+ "model": "openrouter:google/gemini-helium",
+ "reasoning": "low",
+ "printed_page": "૬૦",
+ "entries": [
+  {
+   "headword": "હટ્ટ‡",
+   "pos": "ના. પૂ.",
+   "gloss": "હાટ.",
+   "uncertain": false
+  },
+  {
+   "headword": "હડા",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "લીખો, જૂનાં ઇંડાં.",
+   "uncertain": false
+  },
+  {
+   "headword": "હડો",
+   "pos": "ના. પૂ.",
+   "gloss": "હાડકું. હડા, હાડકાં.",
+   "uncertain": false
+  },
+  {
+   "headword": "હણે",
+   "pos": "ક્રિ.",
+   "gloss": "મારે. હણેતો, હણેતી, મારે છે. હણાં, મારૂં. હણુને, મારીશ. [બી. પૂ. ૧ વચન.] હણુંદોસ, મારીશ. [પે. પૂ. ૧ વચન.] હણો, મારો. હણી, મારી.",
+   "uncertain": false
+  },
+  {
+   "headword": "હણોહણ",
+   "pos": "અ.",
+   "gloss": "ઉતાવળ, તાકીદ.",
+   "uncertain": false
+  },
+  {
+   "headword": "હત્ત",
+   "pos": "ક્રિ.",
+   "gloss": "હઠય.",
+   "uncertain": false
+  },
+  {
+   "headword": "હત્થ",
+   "pos": "ના. પૂ.",
+   "gloss": "હાથ.",
+   "uncertain": false
+  },
+  {
+   "headword": "હયો",
+   "pos": "ક્રિ.",
+   "gloss": "માર્યો. હઈ, મારી. [હણ્યા, હણી તેને ઉતાવળથી બોલતાં ઉપર પ્રમાણે બોલી જાય છે.",
+   "uncertain": false
+  },
+  {
+   "headword": "હરેં",
+   "pos": "અ.",
+   "gloss": "હળવે.",
+   "uncertain": false
+  },
+  {
+   "headword": "હલાયો",
+   "pos": "ક્રિ.",
+   "gloss": "મોકલ્યો. હલાઈ, મોકલી. હલાયાં, મોકલું. હલાયાંતો, હલાયાંતી, મોકલું છું.",
+   "uncertain": false
+  },
+  {
+   "headword": "હલ્યો",
+   "pos": "ક્રિ.",
+   "gloss": "ચાલ, હાલ. [નારી જાતિમાં હલઈ.]",
+   "uncertain": false
+  },
+  {
+   "headword": "હાકલ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "સાદ.",
+   "uncertain": false
+  },
+  {
+   "headword": "હાકલ્ય",
+   "pos": "ક્રિ.",
+   "gloss": "હાંક્ય. હાકલો, હાંકો. હાકલી, હાંકી. હાકલ્યો, હાંક્યો. હાકલિયાં, હાંકું.",
+   "uncertain": false
+  },
+  {
+   "headword": "હાજ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "કામ.",
+   "uncertain": false
+  },
+  {
+   "headword": "હાણે",
+   "pos": "અ.",
+   "gloss": "હવે.",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 2295,
+ "output_tokens": 2138,
+ "cost_usd": 0.0194775
+}

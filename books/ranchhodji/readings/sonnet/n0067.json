@@ -1,0 +1,119 @@
+{
+ "leaf": 67,
+ "model": "openrouter:anthropic/claude-sonnet-5.6",
+ "reasoning": null,
+ "printed_page": "૬૧",
+ "entries": [
+  {
+   "headword": "હાબડ",
+   "pos": "વિ.",
+   "gloss": "અડબાઉ, અણવાવેલ. [આ શબ્દ ગાળ રૂપ છે. એટલે એવે પ્રસંગે બોલાય છે. જેમ ફલાણો “હાબડ” આય. એટલે પોતાના બાપના પેટનો નથી. બીજાના પેટનો છે.]",
+   "uncertain": false
+  },
+  {
+   "headword": "હાર્ય",
+   "pos": "ક્રિ.",
+   "gloss": "ઢોલ્ય, વેર્ય. હારિયાં, ઢોળું હારિયાંતો, હારિયાંતી, ઢોળુંછું. હારો, ઢોળો. હાર્યો, ઢોલ્યો. હારઈ, ઢોળી. હારને, ઢોળોશ. [બી. પૂ. ૧ વચન]",
+   "uncertain": true
+  },
+  {
+   "headword": "હારી",
+   "pos": "ના. પૂ.",
+   "gloss": "સાથી.",
+   "uncertain": false
+  },
+  {
+   "headword": "હાંસલી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "હાંસડી. છોકરાં કોટમાં પેહેરે છે તે.",
+   "uncertain": false
+  },
+  {
+   "headword": "હિકડો",
+   "pos": "વિ.",
+   "gloss": "એક.",
+   "uncertain": false
+  },
+  {
+   "headword": "હિત્તા",
+   "pos": "અ.",
+   "gloss": "આંહી. હિત્તાનું, આંહીથી “નું” પાંચમી નો પ્રત્યય છે.",
+   "uncertain": false
+  },
+  {
+   "headword": "હીન્યાંસાર",
+   "pos": "અ.",
+   "gloss": "અત્યારમાં, આથીમોર.",
+   "uncertain": false
+  },
+  {
+   "headword": "હીન્યાં",
+   "pos": "અ.",
+   "gloss": "હજી. અન્યાં, પણ કહેછે.",
+   "uncertain": false
+  },
+  {
+   "headword": "હી,અથવા હિય",
+   "pos": "વિ.",
+   "gloss": "આ, એ. હીનનું અથવા ઈનનું, આથી, અથવા એથી. ઈનમેં, એમાં.",
+   "uncertain": false
+  },
+  {
+   "headword": "હીંય",
+   "pos": "અ.",
+   "gloss": "એમ.",
+   "uncertain": false
+  },
+  {
+   "headword": "હુ",
+   "pos": "સ.",
+   "gloss": "તે.",
+   "uncertain": false
+  },
+  {
+   "headword": "હુંઈ",
+   "pos": "વિ. અ.",
+   "gloss": "અમથો, અમથી. [ખાલી.]",
+   "uncertain": false
+  },
+  {
+   "headword": "હુડાં",
+   "pos": "અ.",
+   "gloss": "પણે.",
+   "uncertain": false
+  },
+  {
+   "headword": "હુંદો",
+   "pos": "ક્રિ.",
+   "gloss": "હશે. [નારીજાતીમાં હુંદી.",
+   "uncertain": true
+  },
+  {
+   "headword": "હુન",
+   "pos": "વિ.",
+   "gloss": "ઓલી, પેલી, પેલો.",
+   "uncertain": false
+  },
+  {
+   "headword": "લામણો",
+   "pos": "ના. પૂ.",
+   "gloss": "હાલરડું. હુલામણાં, હાલરડાં.",
+   "uncertain": true
+  },
+  {
+   "headword": "હુવો",
+   "pos": "ક્રિ.",
+   "gloss": "હતો. હુવા, હતા. હુઈ, હતી.",
+   "uncertain": false
+  },
+  {
+   "headword": "હુસકારતો",
+   "pos": "ક્રિ.",
+   "gloss": "ભસાવતો.",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 4086,
+ "output_tokens": 2210,
+ "cost_usd": 0.030272
+}

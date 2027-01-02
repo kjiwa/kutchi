@@ -1,0 +1,215 @@
+{
+ "leaf": 30,
+ "model": "openrouter:google/gemini-3.8-flash",
+ "reasoning": "low",
+ "printed_page": "૧૩",
+ "entries": [
+  {
+   "headword": "આંઉં આવેવારો હુવેાસ",
+   "pos": "",
+   "gloss": "હું આવવા વાળો હતો.",
+   "uncertain": false
+  },
+  {
+   "headword": "તું અથવા પિંઢ આવેં",
+   "pos": "",
+   "gloss": "તું પોતે આવ્યો.",
+   "uncertain": false
+  },
+  {
+   "headword": "આંઈ મુકે ચ્યાં",
+   "pos": "",
+   "gloss": "તમે મને કહ્યું.",
+   "uncertain": false
+  },
+  {
+   "headword": "પોય પાકે સોંજ થાંધે",
+   "pos": "",
+   "gloss": "પછી આપણને સગવડતા થશે.",
+   "uncertain": false
+  },
+  {
+   "headword": "ઇ વિયે",
+   "pos": "",
+   "gloss": "તે ગયો.",
+   "uncertain": false
+  },
+  {
+   "headword": "ઉ ઉસ્યા",
+   "pos": "",
+   "gloss": "તેઓ ગયા.",
+   "uncertain": false
+  },
+  {
+   "headword": "કેર વેંધો ?",
+   "pos": "",
+   "gloss": "કોણ જશે ?",
+   "uncertain": false
+  },
+  {
+   "headword": "જીકો આચિંધો સેવેંધો",
+   "pos": "",
+   "gloss": "હરકોઇ આવશે તે જશે.",
+   "uncertain": false
+  },
+  {
+   "headword": "પિંઢ (અચિંધો) અચિંધા ?",
+   "pos": "",
+   "gloss": "પોતે આવશે",
+   "uncertain": false
+  },
+  {
+   "headword": "ડાઓ",
+   "pos": "",
+   "gloss": "ડાહ્યો",
+   "uncertain": false
+  },
+  {
+   "headword": "ચયોં",
+   "pos": "",
+   "gloss": "ગાંડો",
+   "uncertain": false
+  },
+  {
+   "headword": "લજવેણો",
+   "pos": "",
+   "gloss": "બેશરમ",
+   "uncertain": false
+  },
+  {
+   "headword": "મુંઝો",
+   "pos": "",
+   "gloss": "મુઝો",
+   "uncertain": true
+  },
+  {
+   "headword": "જીછડો",
+   "pos": "",
+   "gloss": "ખરાબ",
+   "uncertain": false
+  },
+  {
+   "headword": "રેજાલો",
+   "pos": "",
+   "gloss": "આચાર વગરનો ગંદો",
+   "uncertain": false
+  },
+  {
+   "headword": "લબાડ",
+   "pos": "",
+   "gloss": "અપોચ્યો",
+   "uncertain": false
+  },
+  {
+   "headword": "સચ્યો",
+   "pos": "",
+   "gloss": "સાચો",
+   "uncertain": false
+  },
+  {
+   "headword": "મંધરો",
+   "pos": "",
+   "gloss": "ઠીંગણો",
+   "uncertain": false
+  },
+  {
+   "headword": "દ્રિગો",
+   "pos": "",
+   "gloss": "લાંબો",
+   "uncertain": false
+  },
+  {
+   "headword": "વડો",
+   "pos": "",
+   "gloss": "મોટો",
+   "uncertain": false
+  },
+  {
+   "headword": "પુખતો",
+   "pos": "",
+   "gloss": "પોહોળો",
+   "uncertain": false
+  },
+  {
+   "headword": "ગોર",
+   "pos": "",
+   "gloss": "ગોળ",
+   "uncertain": false
+  },
+  {
+   "headword": "ઠીક",
+   "pos": "",
+   "gloss": "બરાબર",
+   "uncertain": false
+  },
+  {
+   "headword": "રતો",
+   "pos": "",
+   "gloss": "લાલ",
+   "uncertain": false
+  },
+  {
+   "headword": "ધોરો",
+   "pos": "",
+   "gloss": "ધોળો",
+   "uncertain": false
+  },
+  {
+   "headword": "પીરો",
+   "pos": "",
+   "gloss": "પીળો.",
+   "uncertain": false
+  },
+  {
+   "headword": "મકડો",
+   "pos": "",
+   "gloss": "માકડો",
+   "uncertain": false
+  },
+  {
+   "headword": "અછમકડો",
+   "pos": "",
+   "gloss": "ટિકેલસાઓ",
+   "uncertain": false
+  },
+  {
+   "headword": "કેસરીઓ",
+   "pos": "",
+   "gloss": "",
+   "uncertain": false
+  },
+  {
+   "headword": "મઠો",
+   "pos": "",
+   "gloss": "મિઠો",
+   "uncertain": false
+  },
+  {
+   "headword": "તીખો",
+   "pos": "",
+   "gloss": "ખારો",
+   "uncertain": false
+  },
+  {
+   "headword": "તીખું",
+   "pos": "",
+   "gloss": "",
+   "uncertain": false
+  },
+  {
+   "headword": "મોરો",
+   "pos": "",
+   "gloss": "મોળો",
+   "uncertain": false
+  },
+  {
+   "headword": "ખટો",
+   "pos": "",
+   "gloss": "ખાટું",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 1959,
+ "output_tokens": 1401,
+ "cost_usd": 0.013446
+}

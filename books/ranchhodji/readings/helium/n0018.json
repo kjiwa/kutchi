@@ -1,0 +1,107 @@
+{
+ "leaf": 18,
+ "model": "openrouter:google/gemini-helium",
+ "reasoning": "low",
+ "printed_page": "૧૨",
+ "entries": [
+  {
+   "headword": "ખાડી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "હડપચી, દાઢી.",
+   "uncertain": false
+  },
+  {
+   "headword": "ખાંપ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "દડબું, ચોસલું. ખાંપુ દડવાં, ચોસલાં.",
+   "uncertain": false
+  },
+  {
+   "headword": "ખાબો",
+   "pos": "ક્રિ.",
+   "gloss": "ખાઇશું.",
+   "uncertain": false
+  },
+  {
+   "headword": "ખામણો",
+   "pos": "ના. પૂ.",
+   "gloss": "ખાનું. ખામણાં ખાનાં [પેટી વગેરેમાં ખાનાં (ખંડ) જૂદાં જૂદાં હોય તે]",
+   "uncertain": false
+  },
+  {
+   "headword": "ખાર",
+   "pos": "ના. પૂ.",
+   "gloss": "દ્વેષ [આ શબ્દ બહુવચનમાંજ બોલાય છે જેસ કે “મુકે એડા ખાર વિયાકે હૈયો”]",
+   "uncertain": false
+  },
+  {
+   "headword": "ખારેકિવ્યાલ.",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ખારેકનું ઝાડ.",
+   "uncertain": true
+  },
+  {
+   "headword": "ખારો",
+   "pos": "વિ. પૂ.",
+   "gloss": "કડવું, તીખું મોળું, વગેરે. [મધુર સ્વાદ વગરની બધી ચીજોને ખારો ખારી કહેછે]",
+   "uncertain": false
+  },
+  {
+   "headword": "ખાર્યો",
+   "pos": "ક્રિ. પૂ.",
+   "gloss": "ખીજ્યો રીસે ભરાયો.",
+   "uncertain": false
+  },
+  {
+   "headword": "ખારો'લો",
+   "pos": "ના. પૂ.",
+   "gloss": "મોળું લોઢું.",
+   "uncertain": false
+  },
+  {
+   "headword": "ખીં",
+   "pos": "ના. પૂ.",
+   "gloss": "ક્ષેમ. ખીંકાફ ક્ષેમ કહેવું. [ગુજરાત કાઠિયાવાડમાં બાયડિયો એક બીજીને મળતી વખતે “સાઈ” કહેછે તેને આ દેશમાં “ખીં” કહેછે.]",
+   "uncertain": false
+  },
+  {
+   "headword": "ખીર",
+   "pos": "ના. પૂ.",
+   "gloss": "ક્ષીર, દૂધ.",
+   "uncertain": false
+  },
+  {
+   "headword": "ખીરજ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ખીર [દૂધમાં ચોખા નાંખી તથા ગળામણ નાંખીને ખાવાનું કરે તે]",
+   "uncertain": false
+  },
+  {
+   "headword": "ખિલ",
+   "pos": "ક્રિ",
+   "gloss": "હસ્ય, દાંત કાઢ્ય. ખિલાતો હસું છું ખિલાં હસું, ખિલ્યો હસ્યો, ખિલી, હસી ખિલને હસીશ.",
+   "uncertain": false
+  },
+  {
+   "headword": "ખિલોડી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ખિસકોલી.",
+   "uncertain": false
+  },
+  {
+   "headword": "ખિલો",
+   "pos": "ના. પૂ.",
+   "gloss": "ચત્તો, ખિલી ચત્તી.",
+   "uncertain": false
+  },
+  {
+   "headword": "ખુઓ",
+   "pos": "ના. પૂ.",
+   "gloss": "કોસ.",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 2295,
+ "output_tokens": 2473,
+ "cost_usd": 0.02199
+}

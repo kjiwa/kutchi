@@ -1,0 +1,509 @@
+{
+ "leaf": 35,
+ "printed_page": "૨૯",
+ "printed_pages": {
+  "sonnet": "૨૯",
+  "helium": "૨૯",
+  "flash": "૨૯"
+ },
+ "entries": [
+  {
+   "id": 555,
+   "status": "agreed",
+   "headword": "દાજો, દાયજો,દેજ",
+   "pos": "ના. પૂ.",
+   "gloss": "કરિઆવર. [દીકરીને આણું વળાવતીવખતે જે કરિઆવર અપાય છે તે.]",
+   "variants": {
+    "sonnet": {
+     "headword": "દાજો, દાયજો,દેજ",
+     "pos": "ના. પૂ.",
+     "gloss": "કરિઆવર. [દીકરીને આણું વળાવતીવખતે જે કરિઆવર અપાય છે તે.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "દાજો, દાયજો, દેજ",
+     "pos": "ના. પૂ.",
+     "gloss": "કરિઆવર. [દીકરીને આણું વળાવતીવખતે જે કરિઆવર અપાય છે તે.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "દાજો, દાયજો, દેજ",
+     "pos": "ના. પૂ.",
+     "gloss": "કરિઆવર. [દીકરીને આણું વળાવતીવખતે જે કરિઆવર અપાય છે તે.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 556,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "દાણુ",
+     "pos": "ના. સ્ત્રો.",
+     "gloss": "ઊંદરી, માથામાં ગડ ગુમડાં થાયછે તે.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "દાણ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ઊંદરી, માથામાં ગડ ગુમડાં થાયછે તે.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "દાણ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ઊંદરી, માથામાં ગડ ગુમડાં થાયછે તે.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 557,
+   "status": "agreed",
+   "headword": "દાંતરો અથવા દાધરો",
+   "pos": "ના. પૂ.",
+   "gloss": "દાતરડું. દાંતરા દાતરડાં. દાંતરી દાતરડી.",
+   "variants": {
+    "sonnet": {
+     "headword": "દાંતરો અથવા દાધરો",
+     "pos": "ના. પૂ.",
+     "gloss": "દાતરડું. દાંતરા દાતરડાં. દાંતરી દાતરડી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "દાંતરો અથવા દાધરો",
+     "pos": "ના. પૂ.",
+     "gloss": "દાતરડું. દાંતરા દાતરડાં. દાંતરી દાતરડી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "દાંતરો અથવા દાધરો",
+     "pos": "ના. પૂ.",
+     "gloss": "દાતરડું. દાંતરા દાતરડાં. દાંતરી દાતરડી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 558,
+   "status": "agreed",
+   "headword": "દ્વાર",
+   "pos": "ના. પૂ.",
+   "gloss": "દરબાર, રાજાને રેહેવાનું ઘર. [બારણું]",
+   "variants": {
+    "sonnet": {
+     "headword": "દ્વાર",
+     "pos": "ના. પૂ.",
+     "gloss": "દરબાર, રાજાને રેહેવાનું ઘર. [બારણું]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "દ્વાર",
+     "pos": "ના. પૂ.",
+     "gloss": "દરબાર, રાજાને રેહેવાનું ઘર. [બારણું]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "દાર",
+     "pos": "ના. પૂ.",
+     "gloss": "દરબાર, રાજાને રહેવાનું ઘર. [બારણું]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 559,
+   "status": "agreed",
+   "headword": "દિયાડો",
+   "pos": "ના. પૂ.",
+   "gloss": "દાડો, ઉત્તરકારજ.",
+   "variants": {
+    "sonnet": {
+     "headword": "દિયાડો",
+     "pos": "ના. પૂ.",
+     "gloss": "દાડો, ઉત્તરકારજ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "દિયાડો",
+     "pos": "ના. પૂ.",
+     "gloss": "દાડા, ઉત્તરકારજ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "દિયાડો",
+     "pos": "ના. પૂ.",
+     "gloss": "દાડો, ઉત્તરકારજ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 560,
+   "status": "agreed",
+   "headword": "દિયાણી",
+   "pos": "અ.",
+   "gloss": "રોજ, દાહાડી.",
+   "variants": {
+    "sonnet": {
+     "headword": "દિયાણી",
+     "pos": "અ.",
+     "gloss": "રોજ, દાહાડી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "દિયાણી",
+     "pos": "અ.",
+     "gloss": "રોજ, દાહાડી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "દિયાણી",
+     "pos": "અ.",
+     "gloss": "રોજ, દાહાડી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 561,
+   "status": "agreed",
+   "headword": "દિયારી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "દિવાળી.",
+   "variants": {
+    "sonnet": {
+     "headword": "દિયારી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "દિવાળી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "દિયારી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "દિવાળી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "દિયારી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "દિવાળી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 562,
+   "status": "agreed",
+   "headword": "દિલ્લી",
+   "pos": "ના.સ્ત્રી,",
+   "gloss": "કુલ્લાના ચામડાનો પીવાનો હુક્કો.",
+   "variants": {
+    "sonnet": {
+     "headword": "દિલ્લી",
+     "pos": "ના.સ્ત્રી,",
+     "gloss": "કુલ્લાના ચામડાનો પીવાનો હુક્કો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "દિલ્લી",
+     "pos": "ના. સ્ત્રી,",
+     "gloss": "કુલ્લાના ચામડાનો પીવાનો હુક્કો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "દિલ્લી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "કુલ્લાના ચામડાનો પીવાનો હુક્કો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 563,
+   "status": "agreed",
+   "headword": "દીવો",
+   "pos": "ના.પૂ.",
+   "gloss": "કોડીઊં, દીવા કરવાનું માટીનું કોડીઊં. દીવા કોડિયાં.",
+   "variants": {
+    "sonnet": {
+     "headword": "દીવો",
+     "pos": "ના.પૂ.",
+     "gloss": "કોડીઊં, દીવા કરવાનું માટીનું કોડીઊં. દીવા કોડિયાં.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "દીવો",
+     "pos": "ના. પૂ.",
+     "gloss": "કોડીઊં, દીવા કરવાનું માટીનું કોડીઊં. દીવા [કોડિયાં.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "દીવો",
+     "pos": "ના. પૂ.",
+     "gloss": "કોડીયું, દીવા કરવાનું માટીનું કોડીયું. દીવા [કોડિયાં.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 564,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "દેવરી",
+     "pos": "ના. સ્ત્રી",
+     "gloss": "દેરી. દેવરો દેહેરૂં.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "દેવરી",
+     "pos": "ના. સ્ત્રી",
+     "gloss": "દેરી. દેવરો દેહેરું.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "દેવરી",
+     "pos": "ના. સ્ત્રી",
+     "gloss": "દેરી. દેવરો દેહેરું.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 565,
+   "status": "agreed",
+   "headword": "દંધ",
+   "pos": "ના. પૂ.",
+   "gloss": "દાંત, [બહુવચનમાં રૂપ બદલાતું નથી.]",
+   "variants": {
+    "sonnet": {
+     "headword": "દંધ",
+     "pos": "ના. પૂ.",
+     "gloss": "દાંત, [બહુવચનમાં રૂપ બદલાતું નથી.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "દંધ",
+     "pos": "ના. પૂ.",
+     "gloss": "દાંત, [બહુવચનમાં રૂપ બદલાતું નથી.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "દંધ",
+     "pos": "ના. પૂ.",
+     "gloss": "દાંત, [બહુવચનમાં રૂપ બદલાતું નથી.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 566,
+   "status": "agreed",
+   "headword": "દંધરો",
+   "pos": "વિ. પૂ.",
+   "gloss": "લાંબા દાતવાળો.",
+   "variants": {
+    "sonnet": {
+     "headword": "દંધરો",
+     "pos": "વિ. પૂ.",
+     "gloss": "લાંબા દાતવાળો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "દંધરો",
+     "pos": "વિ. પૂ.",
+     "gloss": "લાંબા દાતવાળો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "દંધરો",
+     "pos": "વિ. પૂ.",
+     "gloss": "લાંબા દાતવાળો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 567,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "ધજ",
+     "pos": "વિ.",
+     "gloss": "સરસ, સારૂં. [ધ્વજ ઉપરથી.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ધજ",
+     "pos": "વિ.",
+     "gloss": "સરસ, સારું. [ધ્વજ ઉપરથી.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ધજ",
+     "pos": "વિ.",
+     "gloss": "સરસ, સારું. [ધ્વજ ઉપરથી.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 568,
+   "status": "agreed",
+   "headword": "ધડકી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ગોદડું, ગોદડી. ધડકિયું ગોદડાં.",
+   "variants": {
+    "sonnet": {
+     "headword": "ધડકી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ગોદડું, ગોદડી. ધડકિયું ગોદડાં.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ધડકી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ગોદડું, ગોદડી. ધડકિયું ગોદડાં.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ધડકી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ગોદડું, ગોદડી. ધડકિયું ગોદડાં.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 569,
+   "status": "agreed",
+   "headword": "ધડો",
+   "pos": "ના. પૂ.",
+   "gloss": "શરવાળો, ટોટલ. ધડા શરવાળા.",
+   "variants": {
+    "sonnet": {
+     "headword": "ધડો",
+     "pos": "ના. પૂ.",
+     "gloss": "શરવાળો, ટોટલ. ધડા શરવાળા.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ધડો",
+     "pos": "ના. પૂ.",
+     "gloss": "શરવાળો, ટોટલ. ધડા શરવાળા.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ધડો",
+     "pos": "ના. પૂ.",
+     "gloss": "શરવાળો, ટોટલ. ધડા શરવાળા.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 570,
+   "status": "agreed",
+   "headword": "ધધડ",
+   "pos": "ના.પૂ.",
+   "gloss": "કાતરા, આંબલી, આંબલીની શીંગો.",
+   "variants": {
+    "sonnet": {
+     "headword": "ધધડ",
+     "pos": "ના.પૂ.",
+     "gloss": "કાતરા, આંબલી, આંબલીની શીંગો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ધધડ",
+     "pos": "ના. પૂ.",
+     "gloss": "કાતરા, આંબલી, આંબલીની શીંગો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ધધડ",
+     "pos": "ના. પૂ.",
+     "gloss": "કાતરા, આંબલી, આંબલીની શીંગો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 571,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "ધભો",
+     "pos": "વિ. પૂ.",
+     "gloss": "જાડો, ધફડો. [કાઠિયાવાડમાં જાડા માણુસને ધફડો કહેછે.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ધભો",
+     "pos": "વિ. પૂ.",
+     "gloss": "જાડો, ધફડો. [કાઠિયાવાડમાં જાડા માણસને ધફડો કહેછે.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ધભો",
+     "pos": "વિ. પૂ.",
+     "gloss": "જાડો, ધકડો. [કાઠિયાવાડમાં જાડા માણસને ધકડો કહેછે.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 572,
+   "status": "agreed",
+   "headword": "ધભો",
+   "pos": "ના.પૂ.",
+   "gloss": "ઘીતેલ ભરવાનું કુલ્લું, ધભા કુલ્લાં ધભી કુલ્લી.",
+   "variants": {
+    "sonnet": {
+     "headword": "ધભો",
+     "pos": "ના.પૂ.",
+     "gloss": "ઘીતેલ ભરવાનું કુલ્લું, ધભા કુલ્લાં ધભી કુલ્લી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ધભો",
+     "pos": "ના. પૂ.",
+     "gloss": "ઘી તેલ ભરવાનું કુલ્લું, ધભા કુલ્લાં ધભી કુલ્લી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ધભો",
+     "pos": "ના. પૂ.",
+     "gloss": "ઘીતેલ ભરવાનું કુલ્લું, ધભા કુલ્લાં ધભી કુલ્લી,",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 573,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "ધરજ",
+     "pos": "ક્રિ.",
+     "gloss": "બ્હી, ડર્ય ધરજાં બીઊં, ડરૂં ધરજાંતો, બીઊંછું, ધરજો બીઓ, ડરો ધરજી, બીની, ડરી ધરજ્યો, બીનો ડરો ધરજન બીહીશ, ડરીશ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ધરજ",
+     "pos": "ક્રિ.",
+     "gloss": "બ્હી, ડર્ય ધરજાં બીઊં, ડરૂં ધરજાં તો, બીઊંછું, ધરજો બીઓ, ડરો ધરજી, બીની, ડરી ધરજ્યો, બાનો ડરો ધરજને બીહીરા, ડરીરા.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ધરજ",
+     "pos": "ક્રિ.",
+     "gloss": "બહી, ડર્ય ધરજાં બીઊં, ડરૂં ધરજાંતો, બીઊંછું, ધરજો બીઓ, ડરો ધરજી, બીની, ડરી ધરજ્યો, બીનો ડરો ધરજને બીહીરા, ડરીશ.",
+     "uncertain": false
+    }
+   }
+  }
+ ]
+}

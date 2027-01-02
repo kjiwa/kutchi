@@ -1,0 +1,191 @@
+{
+ "leaf": 27,
+ "model": "openrouter:google/gemini-3.8-flash",
+ "reasoning": "low",
+ "printed_page": "૧૦",
+ "entries": [
+  {
+   "headword": "નાં",
+   "pos": "",
+   "gloss": "નામ",
+   "uncertain": false
+  },
+  {
+   "headword": "નાં બદલે",
+   "pos": "",
+   "gloss": "સર્વનામ",
+   "uncertain": false
+  },
+  {
+   "headword": "વશેષણુ",
+   "pos": "",
+   "gloss": "વિશેષણ",
+   "uncertain": false
+  },
+  {
+   "headword": "ક્રિયાપધ",
+   "pos": "",
+   "gloss": "ક્રિયાપદ",
+   "uncertain": false
+  },
+  {
+   "headword": "અવ્યય",
+   "pos": "",
+   "gloss": "અવ્યય",
+   "uncertain": false
+  },
+  {
+   "headword": "માડુ",
+   "pos": "",
+   "gloss": "માણુસ",
+   "uncertain": false
+  },
+  {
+   "headword": "બાયડી",
+   "pos": "",
+   "gloss": "બાયડી",
+   "uncertain": false
+  },
+  {
+   "headword": "ગોં",
+   "pos": "",
+   "gloss": "ગાય",
+   "uncertain": false
+  },
+  {
+   "headword": "મે",
+   "pos": "",
+   "gloss": "ભેંસ",
+   "uncertain": false
+  },
+  {
+   "headword": "ઊઠ",
+   "pos": "",
+   "gloss": "ઊંટ",
+   "uncertain": false
+  },
+  {
+   "headword": "ઢગો",
+   "pos": "",
+   "gloss": "બળદ",
+   "uncertain": false
+  },
+  {
+   "headword": "ખીર",
+   "pos": "",
+   "gloss": "દૂધ",
+   "uncertain": false
+  },
+  {
+   "headword": "ખંડ",
+   "pos": "",
+   "gloss": "ખાંડ",
+   "uncertain": false
+  },
+  {
+   "headword": "સકર",
+   "pos": "",
+   "gloss": "શાકર",
+   "uncertain": false
+  },
+  {
+   "headword": "છાવ",
+   "pos": "",
+   "gloss": "છાશ",
+   "uncertain": false
+  },
+  {
+   "headword": "મખણુ",
+   "pos": "",
+   "gloss": "માખણુ",
+   "uncertain": false
+  },
+  {
+   "headword": "ડેં",
+   "pos": "",
+   "gloss": "દહીં",
+   "uncertain": false
+  },
+  {
+   "headword": "મિઠો",
+   "pos": "",
+   "gloss": "મીઠું",
+   "uncertain": false
+  },
+  {
+   "headword": "ડીયો",
+   "pos": "",
+   "gloss": "દીવો",
+   "uncertain": false
+  },
+  {
+   "headword": "કાસારી",
+   "pos": "",
+   "gloss": "દૈનામણો",
+   "uncertain": false
+  },
+  {
+   "headword": "સુઇ",
+   "pos": "",
+   "gloss": "સોય",
+   "uncertain": false
+  },
+  {
+   "headword": "રતો",
+   "pos": "",
+   "gloss": "રાતો",
+   "uncertain": false
+  },
+  {
+   "headword": "પીરો",
+   "pos": "",
+   "gloss": "પીળો",
+   "uncertain": false
+  },
+  {
+   "headword": "કારો",
+   "pos": "",
+   "gloss": "કાળો",
+   "uncertain": false
+  },
+  {
+   "headword": "ધોરો (અથવા અછો)",
+   "pos": "",
+   "gloss": "ધોળો",
+   "uncertain": false
+  },
+  {
+   "headword": "નીલો",
+   "pos": "",
+   "gloss": "લીલો",
+   "uncertain": false
+  },
+  {
+   "headword": "કબરચિત્રો",
+   "pos": "",
+   "gloss": "કાબરચિતરું",
+   "uncertain": false
+  },
+  {
+   "headword": "આસમાની",
+   "pos": "",
+   "gloss": "આસમાની",
+   "uncertain": false
+  },
+  {
+   "headword": "પિપર",
+   "pos": "",
+   "gloss": "પીપળો",
+   "uncertain": false
+  },
+  {
+   "headword": "નિમ",
+   "pos": "",
+   "gloss": "લીંબડો",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 1959,
+ "output_tokens": 1186,
+ "cost_usd": 0.0118335
+}

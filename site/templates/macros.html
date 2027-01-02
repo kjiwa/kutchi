@@ -1,0 +1,57 @@
+{% macro lookup(size, query) %}
+<form class="lookup lookup-{{ size }}" role="search" action="/search/" method="get">
+{% if size == "small" %}
+<label class="unseen" for="q">Look Up a Word</label>
+{% endif %}
+<input class="lookup-field" id="q" name="q" type="search" value="{{ query }}" autocomplete="off" autocapitalize="none" spellcheck="false"{% if size == "large" %} aria-describedby="lookup-hint"{% endif %}>
+<button class="button">Search</button>
+</form>
+{% endmacro %}
+
+{% macro word(found) %}
+{% if found %}<span class="book" lang="kfr-Latn">{{ found.plain }}</span> <span class="book" lang="{{ found.lang }}">{{ found.script }}</span>{% else %}Headword not read{% endif %}
+{% endmacro %}
+
+{# English that quotes Gujarati script: each quotation in the book's voice, with its plain spelling after it. #}
+{% macro mixed(stretches) %}
+{% for script, text in stretches %}{% if script %}<span class="book" lang="gu">{{ script }}</span> <span class="book" lang="gu-Latn">({{ text }})</span>{% else %}{{ text }}{% endif %}{% endfor %}
+{% endmacro %}
+
+{% macro row(found) %}
+<li><a class="row" href="{{ found.href }}">
+<span class="row-word">{{ word(found.word) }}</span>
+{% if found.meaning %}<span class="row-meaning">{{ mixed(found.meaning) }}</span>{% endif %}
+{% if found.source %}<span class="row-source">{{ found.source }}</span>{% endif %}
+</a></li>
+{% endmacro %}
+
+{% macro rows(found) %}
+<ol class="rows">
+{% for each in found %}
+{{ row(each) -}}
+{% endfor %}
+</ol>
+{% endmacro %}
+
+{% macro guide(label, before, middle, after) %}
+<nav class="guide" aria-label="{{ label }}">
+<a class="guide-link guide-middle" href="{{ middle.href }}">{{ middle.name }}</a>
+{% if before %}<a class="guide-link guide-before" href="{{ before.href }}"><span class="guide-label">Before</span> {{ caller(before) }}</a>{% endif %}
+{% if after %}<a class="guide-link guide-after" href="{{ after.href }}"><span class="guide-label">After</span> {{ caller(after) }}</a>{% endif %}
+</nav>
+{% endmacro %}
+
+{# A letter: as the book prints it, then letter for letter; none for entries that have no first letter. #}
+{% macro letter(found) %}
+{% if found %}<span class="book" lang="{{ found.lang }}">{{ found.script }}</span>{% if found.exact %} <span lang="kfr-Latn">{{ found.exact }}</span>{% endif %}{% else %}No first letter read{% endif %}
+{% endmacro %}
+
+{# The way to every entry that needs no search. #}
+{% macro browse(lead) %}
+{{ lead }}{% for book in books %} <a href="/{{ book.key }}/">{{ book.cited_as }}, {{ book.year }}</a>{{ "," if not loop.last else "." }}{% endfor %}
+{% endmacro %}
+
+{# A page of one book states its rights; any other page leads to every book's. #}
+{% macro licence(book) %}
+The Latin spellings and the English that this site made, apart from any Gujarati quoted in the English, may be copied with credit to kutchi.org, under the CC BY 4.0 licence. More on <a href="/about/#licence">what the licence covers</a>. {% if book %}{{ book.cited_as }}'s text: {{ book.rights }}.{% else %}Each book's text is under <a href="/about/#copyright">its own rights</a>.{% endif %}
+{% endmacro %}

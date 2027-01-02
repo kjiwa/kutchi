@@ -1,0 +1,125 @@
+{
+ "leaf": 35,
+ "model": "openrouter:google/gemini-helium",
+ "reasoning": "low",
+ "printed_page": "૨૯",
+ "entries": [
+  {
+   "headword": "દાજો, દાયજો, દેજ",
+   "pos": "ના. પૂ.",
+   "gloss": "કરિઆવર. [દીકરીને આણું વળાવતીવખતે જે કરિઆવર અપાય છે તે.]",
+   "uncertain": false
+  },
+  {
+   "headword": "દાણ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ઊંદરી, માથામાં ગડ ગુમડાં થાયછે તે.",
+   "uncertain": false
+  },
+  {
+   "headword": "દાંતરો અથવા દાધરો",
+   "pos": "ના. પૂ.",
+   "gloss": "દાતરડું. દાંતરા દાતરડાં. દાંતરી દાતરડી.",
+   "uncertain": false
+  },
+  {
+   "headword": "દ્વાર",
+   "pos": "ના. પૂ.",
+   "gloss": "દરબાર, રાજાને રેહેવાનું ઘર. [બારણું]",
+   "uncertain": false
+  },
+  {
+   "headword": "દિયાડો",
+   "pos": "ના. પૂ.",
+   "gloss": "દાડા, ઉત્તરકારજ.",
+   "uncertain": false
+  },
+  {
+   "headword": "દિયાણી",
+   "pos": "અ.",
+   "gloss": "રોજ, દાહાડી.",
+   "uncertain": false
+  },
+  {
+   "headword": "દિયારી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "દિવાળી.",
+   "uncertain": false
+  },
+  {
+   "headword": "દિલ્લી",
+   "pos": "ના. સ્ત્રી,",
+   "gloss": "કુલ્લાના ચામડાનો પીવાનો હુક્કો.",
+   "uncertain": false
+  },
+  {
+   "headword": "દીવો",
+   "pos": "ના. પૂ.",
+   "gloss": "કોડીઊં, દીવા કરવાનું માટીનું કોડીઊં. દીવા [કોડિયાં.",
+   "uncertain": false
+  },
+  {
+   "headword": "દેવરી",
+   "pos": "ના. સ્ત્રી",
+   "gloss": "દેરી. દેવરો દેહેરું.",
+   "uncertain": false
+  },
+  {
+   "headword": "દંધ",
+   "pos": "ના. પૂ.",
+   "gloss": "દાંત, [બહુવચનમાં રૂપ બદલાતું નથી.]",
+   "uncertain": false
+  },
+  {
+   "headword": "દંધરો",
+   "pos": "વિ. પૂ.",
+   "gloss": "લાંબા દાતવાળો.",
+   "uncertain": false
+  },
+  {
+   "headword": "ધજ",
+   "pos": "વિ.",
+   "gloss": "સરસ, સારું. [ધ્વજ ઉપરથી.]",
+   "uncertain": false
+  },
+  {
+   "headword": "ધડકી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ગોદડું, ગોદડી. ધડકિયું ગોદડાં.",
+   "uncertain": false
+  },
+  {
+   "headword": "ધડો",
+   "pos": "ના. પૂ.",
+   "gloss": "શરવાળો, ટોટલ. ધડા શરવાળા.",
+   "uncertain": false
+  },
+  {
+   "headword": "ધધડ",
+   "pos": "ના. પૂ.",
+   "gloss": "કાતરા, આંબલી, આંબલીની શીંગો.",
+   "uncertain": false
+  },
+  {
+   "headword": "ધભો",
+   "pos": "વિ. પૂ.",
+   "gloss": "જાડો, ધફડો. [કાઠિયાવાડમાં જાડા માણસને ધફડો કહેછે.]",
+   "uncertain": false
+  },
+  {
+   "headword": "ધભો",
+   "pos": "ના. પૂ.",
+   "gloss": "ઘી તેલ ભરવાનું કુલ્લું, ધભા કુલ્લાં ધભી કુલ્લી.",
+   "uncertain": false
+  },
+  {
+   "headword": "ધરજ",
+   "pos": "ક્રિ.",
+   "gloss": "બ્હી, ડર્ય ધરજાં બીઊં, ડરૂં ધરજાં તો, બીઊંછું, ધરજો બીઓ, ડરો ધરજી, બીની, ડરી ધરજ્યો, બાનો ડરો ધરજને બીહીરા, ડરીરા.",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 2283,
+ "output_tokens": 3036,
+ "cost_usd": 0.0261945
+}

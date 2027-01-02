@@ -1,0 +1,107 @@
+{
+ "leaf": 41,
+ "model": "openrouter:anthropic/claude-sonnet-5.6",
+ "reasoning": null,
+ "printed_page": "૩૫",
+ "entries": [
+  {
+   "headword": "પાઘ અથવા પાગ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "પાઘડી. પાઘું, પાઘડીઓ.",
+   "uncertain": false
+  },
+  {
+   "headword": "પાચ",
+   "pos": "ના. પૂ.",
+   "gloss": "પરૂ, રસી. [ ગુમડામાંથી પાકીને બિગાડ નિકળે છે તે.]",
+   "uncertain": false
+  },
+  {
+   "headword": "પાંચાડો",
+   "pos": "ના. પૂ.",
+   "gloss": "આસપાસનાં પાંચ પાંચ ગાઊ દુરનાં ગામોનો એકંદર જથો.",
+   "uncertain": false
+  },
+  {
+   "headword": "પાછિયા",
+   "pos": "ના. પૂ.",
+   "gloss": "ટાંગા.",
+   "uncertain": false
+  },
+  {
+   "headword": "પ્રાજો",
+   "pos": "ના પૂ.",
+   "gloss": "૨૪ વિંધાનું ભરપ. બહુવચનમાં પ્રાજા.",
+   "uncertain": false
+  },
+  {
+   "headword": "પાંટિઓ",
+   "pos": "ના પૂ",
+   "gloss": "કોટવાળ. [હાલમાં કાઠિયાવાડમાં દરેક ગામ દીઠ એક એક માણસ દરબારી મેમાનોને ગાદલાં, ગોદડાં વગેરે ગામમાંથી લાવી આપવા માણસ રાખેલો હોયછે, તેને કોટવાળ કહેછે. કચ્છમાં “પાંટીઆ” નું પણ એવુંજ કામ હોયછે, તેથી તેનો અર્થ કોટવાળ લખ્યોછે]",
+   "uncertain": false
+  },
+  {
+   "headword": "પાટવી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "પાલી, [અનાજ માપવાનું ભરપ.]",
+   "uncertain": false
+  },
+  {
+   "headword": "પાડય",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "મૂળ [પાદ ઉપરથી] પાડયું, મૂળિઆં.",
+   "uncertain": false
+  },
+  {
+   "headword": "પાડ",
+   "pos": "ના. પૂ.",
+   "gloss": "ભાવ, મૂલ.",
+   "uncertain": false
+  },
+  {
+   "headword": "પાડો",
+   "pos": "ના. પૂ.",
+   "gloss": "પાડોશ.",
+   "uncertain": false
+  },
+  {
+   "headword": "પાઢય",
+   "pos": "ક્રિ.",
+   "gloss": "દોર્ય. પાઢવું, દોરવું. પાઢિયાંતો, દોરૂંછું. પાઢિયાં, દોરૂં.",
+   "uncertain": true
+  },
+  {
+   "headword": "પાણ",
+   "pos": "સ.",
+   "gloss": "આપણ, આપણે. (પ્રાણ) પિંડે, સ્વયં.",
+   "uncertain": false
+  },
+  {
+   "headword": "પાણ",
+   "pos": "ના. પૂ.",
+   "gloss": "પાણો, પથ્થરો.",
+   "uncertain": false
+  },
+  {
+   "headword": "પાતર",
+   "pos": "ના. પૂ.",
+   "gloss": "કથરોટ.",
+   "uncertain": false
+  },
+  {
+   "headword": "પાંત",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "પંગત, હાર. પાત્યું, હારો.",
+   "uncertain": false
+  },
+  {
+   "headword": "પાંતી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ભાગ. પાંતિયું, ભાગ.",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 4086,
+ "output_tokens": 2156,
+ "cost_usd": 0.029732
+}

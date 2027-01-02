@@ -1,0 +1,834 @@
+{
+ "leaf": 35,
+ "printed_page": "૧૮",
+ "printed_pages": {
+  "sonnet": "૧૮",
+  "helium": "૧૮",
+  "flash": "૧૮"
+ },
+ "entries": [
+  {
+   "id": 308,
+   "status": "agreed",
+   "headword": "જરા",
+   "pos": "",
+   "gloss": "થોડું",
+   "variants": {
+    "sonnet": {
+     "headword": "જરા",
+     "pos": "",
+     "gloss": "થોડું",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "જરા",
+     "pos": "",
+     "gloss": "થોડું",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "જરા",
+     "pos": "",
+     "gloss": "થોડું",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 309,
+   "status": "agreed",
+   "headword": "સાવથોડો",
+   "pos": "",
+   "gloss": "લગાર",
+   "variants": {
+    "sonnet": {
+     "headword": "સાવથોડો",
+     "pos": "",
+     "gloss": "લગાર",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "સાવચેડો",
+     "pos": "",
+     "gloss": "ત્રમાર",
+     "uncertain": true
+    },
+    "flash": {
+     "headword": "સાવથોડો",
+     "pos": "",
+     "gloss": "લગાર",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 310,
+   "status": "agreed",
+   "headword": "થોડો",
+   "pos": "",
+   "gloss": "થોડું ઘણું",
+   "variants": {
+    "sonnet": {
+     "headword": "થોડો",
+     "pos": "",
+     "gloss": "થોડું ઘણું",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "થોડો",
+     "pos": "",
+     "gloss": "થોડું ઘણું",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "થોડો",
+     "pos": "",
+     "gloss": "થોડું ઘણું",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 311,
+   "status": "agreed",
+   "variants": {
+    "sonnet": {
+     "headword": "બઉ",
+     "pos": "",
+     "gloss": "જિજો",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "બરૂ",
+     "pos": "",
+     "gloss": "જિજો",
+     "uncertain": true
+    },
+    "flash": {
+     "headword": "બડે",
+     "pos": "",
+     "gloss": "જિન્ને=અધિક",
+     "uncertain": false
+    }
+   },
+   "headword": "બઉ",
+   "pos": "",
+   "gloss": "અધિક"
+  },
+  {
+   "id": 312,
+   "status": "agreed",
+   "headword": "જિજો",
+   "pos": "",
+   "gloss": "અધિક",
+   "variants": {
+    "sonnet": {
+     "headword": "જિજો",
+     "pos": "",
+     "gloss": "અધિક",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "જિજો",
+     "pos": "",
+     "gloss": "અધિક",
+     "uncertain": true
+    },
+    "flash": null
+   }
+  },
+  {
+   "id": 313,
+   "status": "agreed",
+   "headword": "બરાબર",
+   "pos": "",
+   "gloss": "બરાબર",
+   "variants": {
+    "sonnet": {
+     "headword": "બરાબર",
+     "pos": "",
+     "gloss": "બરાબર",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "બરાબર",
+     "pos": "",
+     "gloss": "બરાબર",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ભરાભર",
+     "pos": "",
+     "gloss": "બરાબર",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 314,
+   "status": "agreed",
+   "headword": "ભલો",
+   "pos": "",
+   "gloss": "ભલું",
+   "variants": {
+    "sonnet": {
+     "headword": "ભલો",
+     "pos": "",
+     "gloss": "ભલું",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ભલો",
+     "pos": "",
+     "gloss": "ભલું",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ભલો",
+     "pos": "",
+     "gloss": "ભલું",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 315,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "ખરો",
+     "pos": "",
+     "gloss": "ખરૂ",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ખરો",
+     "pos": "",
+     "gloss": "ખરૂં",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ખરો",
+     "pos": "",
+     "gloss": "ખરું",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 316,
+   "status": "agreed",
+   "headword": "ઓછો",
+   "pos": "",
+   "gloss": "ઓછું",
+   "variants": {
+    "sonnet": {
+     "headword": "ઓછો",
+     "pos": "",
+     "gloss": "ઓછું",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ઓછો",
+     "pos": "",
+     "gloss": "ઓછું",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ઓછો",
+     "pos": "",
+     "gloss": "ઓછું",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 317,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "નિકી",
+     "pos": "",
+     "gloss": "નક્કી",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "નિકી",
+     "pos": "",
+     "gloss": "નક્કી",
+     "uncertain": true
+    },
+    "flash": {
+     "headword": "નિષ્કી",
+     "pos": "",
+     "gloss": "નક્કી",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 318,
+   "status": "agreed",
+   "headword": "બેસક",
+   "pos": "",
+   "gloss": "બેશક",
+   "variants": {
+    "sonnet": {
+     "headword": "બેસક",
+     "pos": "",
+     "gloss": "બેશક",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "બેસક",
+     "pos": "",
+     "gloss": "બેશક",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "બેસક",
+     "pos": "",
+     "gloss": "બેશક",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 319,
+   "status": "agreed",
+   "headword": "જજેકરેને",
+   "pos": "",
+   "gloss": "ઘણુંકરીને",
+   "variants": {
+    "sonnet": {
+     "headword": "જજેકરેને",
+     "pos": "",
+     "gloss": "ઘણુંકરીને",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "જજેકરેને",
+     "pos": "",
+     "gloss": "ઘણુંકરીને",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "જજેકરૅતે",
+     "pos": "",
+     "gloss": "ઘણુંકરીને",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 320,
+   "status": "agreed",
+   "headword": "ત",
+   "pos": "",
+   "gloss": "તો",
+   "variants": {
+    "sonnet": {
+     "headword": "ત",
+     "pos": "",
+     "gloss": "તો",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ત",
+     "pos": "",
+     "gloss": "તો",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ત",
+     "pos": "",
+     "gloss": "તો",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 321,
+   "status": "agreed",
+   "headword": "હે",
+   "pos": "",
+   "gloss": "એ",
+   "variants": {
+    "sonnet": {
+     "headword": "હે",
+     "pos": "",
+     "gloss": "એ",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "હે",
+     "pos": "",
+     "gloss": "એ",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "હે",
+     "pos": "",
+     "gloss": "એ",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 322,
+   "status": "agreed",
+   "headword": "ઠીક",
+   "pos": "",
+   "gloss": "ઠીક",
+   "variants": {
+    "sonnet": {
+     "headword": "ઠીક",
+     "pos": "",
+     "gloss": "ઠીક",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ઠીક",
+     "pos": "",
+     "gloss": "ઠીક",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ઠીક",
+     "pos": "",
+     "gloss": "ઠીક",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 323,
+   "status": "agreed",
+   "headword": "રવાનો",
+   "pos": "",
+   "gloss": "રવાને",
+   "variants": {
+    "sonnet": {
+     "headword": "રવાનો",
+     "pos": "",
+     "gloss": "રવાને",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "રવાનો",
+     "pos": "",
+     "gloss": "રવાને",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "રવાનો",
+     "pos": "",
+     "gloss": "રવાને",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 324,
+   "status": "agreed",
+   "headword": "પધરો",
+   "pos": "",
+   "gloss": "પ્રગટ",
+   "variants": {
+    "sonnet": {
+     "headword": "પધરો",
+     "pos": "",
+     "gloss": "પ્રગટ",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પઘરો",
+     "pos": "",
+     "gloss": "પગટ",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પધરો",
+     "pos": "",
+     "gloss": "પ્રગટ",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 325,
+   "status": "agreed",
+   "headword": "ધમધમ",
+   "pos": "",
+   "gloss": "ધમોધમ",
+   "variants": {
+    "sonnet": {
+     "headword": "ધમધમ",
+     "pos": "",
+     "gloss": "ધમોધમ",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ઘમઘમ",
+     "pos": "",
+     "gloss": "ઘમોઘમ",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ધમધમ",
+     "pos": "",
+     "gloss": "ધમોધમ",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 326,
+   "status": "agreed",
+   "headword": "કેડો",
+   "pos": "",
+   "gloss": "કેવો",
+   "variants": {
+    "sonnet": {
+     "headword": "કેડો",
+     "pos": "",
+     "gloss": "કેવો",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "કેડો",
+     "pos": "",
+     "gloss": "કેવો",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "કેડો",
+     "pos": "",
+     "gloss": "કેવો",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 327,
+   "status": "agreed",
+   "headword": "ઘેટો",
+   "pos": "",
+   "gloss": "ઘેટો",
+   "variants": {
+    "sonnet": {
+     "headword": "ઘેટો",
+     "pos": "",
+     "gloss": "ઘેટો",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "ઘેટો",
+     "pos": "",
+     "gloss": "ઘેટો",
+     "uncertain": true
+    },
+    "flash": {
+     "headword": "ઘેટો",
+     "pos": "",
+     "gloss": "ઘેટો",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 328,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "ઢગો",
+     "pos": "",
+     "gloss": "બળધ",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "ઢગો",
+     "pos": "",
+     "gloss": "બળો",
+     "uncertain": true
+    },
+    "flash": {
+     "headword": "ઢગો",
+     "pos": "",
+     "gloss": "બળદ",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 329,
+   "status": "agreed",
+   "headword": "સીં",
+   "pos": "",
+   "gloss": "સિંહ",
+   "variants": {
+    "sonnet": {
+     "headword": "સીં",
+     "pos": "",
+     "gloss": "સિંહ",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "સીં",
+     "pos": "",
+     "gloss": "સિંહ",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સીં",
+     "pos": "",
+     "gloss": "સિંહ",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 330,
+   "status": "agreed",
+   "headword": "છોકરો",
+   "pos": "",
+   "gloss": "છોકરો",
+   "variants": {
+    "sonnet": {
+     "headword": "છોકરો",
+     "pos": "",
+     "gloss": "છોકરો",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "છોકરો",
+     "pos": "",
+     "gloss": "છોકરો",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "છોકરો",
+     "pos": "",
+     "gloss": "છોકરો",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 331,
+   "status": "agreed",
+   "headword": "ગડોડો",
+   "pos": "",
+   "gloss": "ગધેડો",
+   "variants": {
+    "sonnet": {
+     "headword": "ગડોડો",
+     "pos": "",
+     "gloss": "ગધેડો",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ગડોડો",
+     "pos": "",
+     "gloss": "ગધેડો",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ગડોડો",
+     "pos": "",
+     "gloss": "ગધેડો",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 332,
+   "status": "agreed",
+   "headword": "ચિત્રો",
+   "pos": "",
+   "gloss": "દીપળો",
+   "variants": {
+    "sonnet": {
+     "headword": "ચિત્રો",
+     "pos": "",
+     "gloss": "દીપળો",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ચિત્રો",
+     "pos": "",
+     "gloss": "દીપળો",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ચિત્રો",
+     "pos": "",
+     "gloss": "દીપડો",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 333,
+   "status": "agreed",
+   "headword": "ચોપડી",
+   "pos": "",
+   "gloss": "ચોપડી",
+   "variants": {
+    "sonnet": {
+     "headword": "ચોપડી",
+     "pos": "",
+     "gloss": "ચોપડી",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ચોપડી",
+     "pos": "",
+     "gloss": "ચોપડી",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ચોપડી",
+     "pos": "",
+     "gloss": "ચોપડી",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 334,
+   "status": "agreed",
+   "headword": "ઘોડી",
+   "pos": "",
+   "gloss": "ઘોડી",
+   "variants": {
+    "sonnet": {
+     "headword": "ઘોડી",
+     "pos": "",
+     "gloss": "ઘોડી",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ઘોડી",
+     "pos": "",
+     "gloss": "ઘોડી",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ઘોડી",
+     "pos": "",
+     "gloss": "ઘોડી",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 335,
+   "status": "agreed",
+   "headword": "ગોં",
+   "pos": "",
+   "gloss": "ગાય",
+   "variants": {
+    "sonnet": {
+     "headword": "ગોં",
+     "pos": "",
+     "gloss": "ગાય",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "ગો",
+     "pos": "",
+     "gloss": "ગાય",
+     "uncertain": true
+    },
+    "flash": {
+     "headword": "ગોં",
+     "pos": "",
+     "gloss": "ગાય",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 336,
+   "status": "agreed",
+   "headword": "તાપી",
+   "pos": "",
+   "gloss": "તાપી",
+   "variants": {
+    "sonnet": {
+     "headword": "તાપી",
+     "pos": "",
+     "gloss": "તાપી",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "તાપી",
+     "pos": "",
+     "gloss": "તાપી",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "તાપી",
+     "pos": "",
+     "gloss": "તાપી",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 337,
+   "status": "agreed",
+   "headword": "ગોમતી",
+   "pos": "",
+   "gloss": "ગોમતી",
+   "variants": {
+    "sonnet": {
+     "headword": "ગોમતી",
+     "pos": "",
+     "gloss": "ગોમતી",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ગોમતી",
+     "pos": "",
+     "gloss": "ગોમતી",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ગોમતી",
+     "pos": "",
+     "gloss": "ગોમતી",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 338,
+   "status": "agreed",
+   "headword": "તરાર",
+   "pos": "",
+   "gloss": "તલવાર",
+   "variants": {
+    "sonnet": {
+     "headword": "તરાર",
+     "pos": "",
+     "gloss": "તલવાર",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "તરાર",
+     "pos": "",
+     "gloss": "તલવાર",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "તરાર",
+     "pos": "",
+     "gloss": "તલવાર",
+     "uncertain": false
+    }
+   }
+  }
+ ]
+}

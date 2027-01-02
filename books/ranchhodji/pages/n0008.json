@@ -1,0 +1,533 @@
+{
+ "leaf": 8,
+ "printed_page": "૨",
+ "printed_pages": {
+  "sonnet": "૨",
+  "helium": "૨",
+  "flash": "૨"
+ },
+ "entries": [
+  {
+   "id": 17,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "અઠાક",
+     "pos": "ના. પૂ.",
+     "gloss": "નાડી. [ચોરણા તથા ધાઘરાની",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "અઠાક",
+     "pos": "ના. પૂ.",
+     "gloss": "નાડી. [ચોરણા તથા ઘાઘરાની",
+     "uncertain": true
+    },
+    "flash": {
+     "headword": "અઠાક",
+     "pos": "ના. પૂ.",
+     "gloss": "નાડી. [ચોરણ તથા ઘાઘરાની",
+     "uncertain": true
+    }
+   }
+  },
+  {
+   "id": 18,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "અડ",
+     "pos": "ક્રિ",
+     "gloss": "ચણ્ય. અડે ચણે. અડાબી ચણાવી. ચણીશ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "અડ",
+     "pos": "ક્રિ",
+     "gloss": "ચણવ. અડે ચણે. અડાખી ચણાવી. ચણીશ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "અડ",
+     "pos": "ક્રિ",
+     "gloss": "ચણ્ય. અડે ચણે. અડાણી ચણાણી. ચણીરા.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 19,
+   "status": "agreed",
+   "headword": "અતાલો",
+   "pos": "વિ. પૂ.",
+   "gloss": "મુઝાએલો, અટકચાળો. અતાલ એલી અટકચાળી.",
+   "variants": {
+    "sonnet": {
+     "headword": "અતાલો",
+     "pos": "વિ. પૂ.",
+     "gloss": "મુઝાએલો, અટકચાળો. અતાલ એલી અટકચાળી.",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "અતાલો",
+     "pos": "વિ. પૂ.",
+     "gloss": "મુઝાએલો, અટકચાળો. અતાલ એલી અટકચાળી.",
+     "uncertain": true
+    },
+    "flash": {
+     "headword": "અતાલો",
+     "pos": "વિ. પૂ.",
+     "gloss": "મુકાએલો, અટક્યાણો. અતાલી મુકાએલી અટક્યાણી.",
+     "uncertain": true
+    }
+   }
+  },
+  {
+   "id": 20,
+   "status": "agreed",
+   "headword": "અધડો",
+   "pos": "ના. પૂ.",
+   "gloss": "અરધો ત્રાંબીઓ. [અરધી પાઇ",
+   "variants": {
+    "sonnet": {
+     "headword": "અધડો",
+     "pos": "ના. પૂ.",
+     "gloss": "અરધો ત્રાંબીઓ. [અરધી પાઇ",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "અધડો",
+     "pos": "ના. પૂ.",
+     "gloss": "અરધી ત્રાંબીઓ. [અરધી પાઇ",
+     "uncertain": true
+    },
+    "flash": {
+     "headword": "અધડો",
+     "pos": "ના. પૂ.",
+     "gloss": "અરધો ત્રાંબીઓ. [અરધી પાઇ",
+     "uncertain": true
+    }
+   }
+  },
+  {
+   "id": 21,
+   "status": "agreed",
+   "headword": "અધા",
+   "pos": "ના. પૂ.",
+   "gloss": "બાપ. [મોટાભાઇને પણ કહેછે]",
+   "variants": {
+    "sonnet": {
+     "headword": "અધા",
+     "pos": "ના. પૂ.",
+     "gloss": "બાપ. [મોટાભાઇને પણ કહેછે]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "અધા",
+     "pos": "ના. પૂ.",
+     "gloss": "બાપ. [મોટાભાઇને પણ કહેછે]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "અધા",
+     "pos": "ના. પૂ.",
+     "gloss": "બાપ. [મોટાભાઇને પણ કહેછે]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 22,
+   "status": "agreed",
+   "headword": "અપાકે",
+   "pos": "ક્રિ.",
+   "gloss": "અજાણતાં.",
+   "variants": {
+    "sonnet": {
+     "headword": "અપાકે",
+     "pos": "ક્રિ.",
+     "gloss": "અજાણતાં.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "અપાકે",
+     "pos": "ક્રિ.",
+     "gloss": "અજાણતાં.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "અપાકે",
+     "pos": "ક્રિ.",
+     "gloss": "અજાણતાં.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 23,
+   "status": "agreed",
+   "headword": "અભરો",
+   "pos": "વિ. પૂ.",
+   "gloss": "નઠારો, નબળો. અભરી નઠારી",
+   "variants": {
+    "sonnet": {
+     "headword": "અભરો",
+     "pos": "વિ. પૂ.",
+     "gloss": "નઠારો, નબળો. અભરી નઠારી",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "અભરો",
+     "pos": "વિ. પૂ.",
+     "gloss": "નઠારો, નબળો. અભરી નઠારી",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "અભરો",
+     "pos": "વિ. પૂ.",
+     "gloss": "નઠારો, નબળો. અભરી નઠારી",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 24,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "અભરોસભરો",
+     "pos": "વિ. પૂ.",
+     "gloss": "સારોનરતો. અભરીસભ રીનરતી.",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "અભરોસભરો",
+     "pos": "વિ. પૂ.",
+     "gloss": "સારોનરસો. અભરીસભ રીનરતી.",
+     "uncertain": true
+    },
+    "flash": {
+     "headword": "અભરોસભરો",
+     "pos": "વિ. પૂ.",
+     "gloss": "સારોનરતો. અભરી સભરી સારોનરતી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 25,
+   "status": "agreed",
+   "headword": "અભા",
+   "pos": "ના. પૂ.",
+   "gloss": "ડોસલ. [માણસનું નામ પણ પડે",
+   "variants": {
+    "sonnet": {
+     "headword": "અભા",
+     "pos": "ના. પૂ.",
+     "gloss": "ડોસલ. [માણસનું નામ પણ પડે",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "અભા",
+     "pos": "ના. પૂ.",
+     "gloss": "ડોસલ. [માણસનું નામ પણ પડે",
+     "uncertain": true
+    },
+    "flash": {
+     "headword": "અભા",
+     "pos": "ના. પૂ.",
+     "gloss": "ડોસો. [માણસનું નામ પણ પડે",
+     "uncertain": true
+    }
+   }
+  },
+  {
+   "id": 26,
+   "status": "agreed",
+   "headword": "અમા",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ડોશીમા.",
+   "variants": {
+    "sonnet": {
+     "headword": "અમા",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ડોશીમા.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "અમા",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ડોશીમા.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "અમી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ડોશીમા.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 27,
+   "status": "agreed",
+   "headword": "અરટ, અરોટ",
+   "pos": "ના. પૂ.",
+   "gloss": "રેંટીયો, ચરખો.",
+   "variants": {
+    "sonnet": {
+     "headword": "અરટ, અરોટ",
+     "pos": "ના. પૂ.",
+     "gloss": "રેંટીયો, ચરખો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "અરટ, અરોટ",
+     "pos": "ના. પૂ.",
+     "gloss": "રેંટીયો, ચરખો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "અરટ, અરટો",
+     "pos": "ના. પૂ.",
+     "gloss": "રેંટીયો, ચરખો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 28,
+   "status": "agreed",
+   "headword": "અલાયો",
+   "pos": "ના. પૂ.",
+   "gloss": "આંખલો. [ગોધાને ત્રિશુળ જેવ કાઢેલો હોય તે)",
+   "variants": {
+    "sonnet": {
+     "headword": "અલાયો",
+     "pos": "ના. પૂ.",
+     "gloss": "આંખલો. [ગોધાને ત્રિશુળ જેવ કાઢેલો હોય તે)",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "અલાયો",
+     "pos": "ના. પૂ.",
+     "gloss": "આંખલો. [ગોધાને ત્રિશુળ જેવ કાઢેલો હોય તે)",
+     "uncertain": true
+    },
+    "flash": {
+     "headword": "અલાયો",
+     "pos": "ના. પૂ.",
+     "gloss": "આંખલો. [ગોધાને ત્રિશૂળ જેવું કાઢેલો હોય તે)",
+     "uncertain": true
+    }
+   }
+  },
+  {
+   "id": 29,
+   "status": "agreed",
+   "headword": "અવેર",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "અસુર મોડું. [વખતજતાં મોડું",
+   "variants": {
+    "sonnet": {
+     "headword": "અવેર",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "અસુર મોડું. [વખતજતાં મોડું",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "અવેર",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "અસુર મોડું. [વખતજતાં મોડું",
+     "uncertain": true
+    },
+    "flash": {
+     "headword": "અવેર",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "અસુર મોડું. [વખતજતાં મોડું",
+     "uncertain": true
+    }
+   }
+  },
+  {
+   "id": 30,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "અસાંજો",
+     "pos": "સ. પૂં.",
+     "gloss": "અમારો “જો” છઠી વિભક્તિનો",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "અસાંજો",
+     "pos": "સ. પૂ.",
+     "gloss": "અમારો “જો” છઠી વિભક્તિનો",
+     "uncertain": true
+    },
+    "flash": {
+     "headword": "અસાંજો",
+     "pos": "સ. પૂ.",
+     "gloss": "અમારો “જો” છઠ્ઠી વિભક્તિનો",
+     "uncertain": true
+    }
+   }
+  },
+  {
+   "id": 31,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "અસાંકે",
+     "pos": "સ.",
+     "gloss": "અમને “કે” બીજી વિભકિતનો પ્ર",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "અસાંકે",
+     "pos": "સ.",
+     "gloss": "અમને “કે” બીજી વિભક્તિનો પ્ર",
+     "uncertain": true
+    },
+    "flash": {
+     "headword": "અસાંકે",
+     "pos": "સ.",
+     "gloss": "અમને “કે” બીજી વિભક્તિનો પ્ર",
+     "uncertain": true
+    }
+   }
+  },
+  {
+   "id": 32,
+   "status": "agreed",
+   "headword": "અસીં",
+   "pos": "સ.",
+   "gloss": "અમે. [પેહેલા પૂરૂષનું બહુ વચન]",
+   "variants": {
+    "sonnet": {
+     "headword": "અસીં",
+     "pos": "સ.",
+     "gloss": "અમે. [પેહેલા પૂરૂષનું બહુ વચન]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "અસીં",
+     "pos": "સ.",
+     "gloss": "અમે. [પેહેલા પૂરૂષનું બહુ વચન]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "અસીં",
+     "pos": "સ.",
+     "gloss": "અમે. [પેહેલા પૂરૂષનું બહુ વચન]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 33,
+   "status": "agreed",
+   "headword": "અસો",
+   "pos": "ના. પૂ.",
+   "gloss": "મસ. અસા મસા.",
+   "variants": {
+    "sonnet": {
+     "headword": "અસો",
+     "pos": "ના. પૂ.",
+     "gloss": "મસ. અસા મસા.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "અસો",
+     "pos": "ના. પૂ.",
+     "gloss": "મસ. અસા મસા.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "અસો",
+     "pos": "ના. પૂ.",
+     "gloss": "મસ. અસા મસા.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 34,
+   "status": "agreed",
+   "headword": "અસોસ",
+   "pos": "અ.",
+   "gloss": "ખાંચ આવ્યા વગર.",
+   "variants": {
+    "sonnet": {
+     "headword": "અસોસ",
+     "pos": "અ.",
+     "gloss": "ખાંચ આવ્યા વગર.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "અસોસ",
+     "pos": "અ.",
+     "gloss": "ખાંચ આવ્યા વગર.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "અસોસ",
+     "pos": "અ.",
+     "gloss": "ખાંચ આવ્યા વગર.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 35,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "આંઇ",
+     "pos": "સ.",
+     "gloss": "તમે. [બીજા પુરૂષનું બહુ વચન]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "આંઇં",
+     "pos": "સ.",
+     "gloss": "તમે. [બીજા પુરૂષનું બહુ વચન]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "આંઇં",
+     "pos": "સ.",
+     "gloss": "તમે. [બીજા પૂરૂષનું બહુ વચન]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 36,
+   "status": "agreed",
+   "headword": "આંઉં",
+   "pos": "સ.",
+   "gloss": "હું. [પેહેલા પુરૂષનું એક વચન]",
+   "variants": {
+    "sonnet": {
+     "headword": "આંઉં",
+     "pos": "સ.",
+     "gloss": "હું. [પેહેલા પુરૂષનું એક વચન]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "આંઉં",
+     "pos": "સ.",
+     "gloss": "હું. [પહેલા પુરૂષનું એક વચન]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "આંઉં",
+     "pos": "સ.",
+     "gloss": "હું. [પેહેલા પુરૂષનું એક વચન]",
+     "uncertain": false
+    }
+   }
+  }
+ ]
+}

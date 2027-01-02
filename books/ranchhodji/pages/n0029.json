@@ -1,0 +1,488 @@
+{
+ "leaf": 29,
+ "printed_page": "૨૩",
+ "printed_pages": {
+  "sonnet": "૨૩",
+  "helium": "૨૩",
+  "flash": "૨૩"
+ },
+ "entries": [
+  {
+   "id": 432,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "ઝુર",
+     "pos": "ક્રિ.",
+     "gloss": "માંચ, ભાગીનાંખ. ઝૂરિયાંતો ભાંગુંછું, ઝુરિયાં ભાંગું. ઝુડો ભાંગો. ઝુરી ભાંગી, ઝુરને ભાંગીશ. ઝુર્યો ભાંગ્યો.",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "ઝુર",
+     "pos": "ક્રિ.",
+     "gloss": "ભાંગ્ય, ભાગીનાંખ. ઝુરિયાંતો ભાંગુંછું, ઝુરિયાં ભાંગું. ઝુડો ભાંગો. ઝુરી ભાંગી, ઝુરને ભાંગીશ. ઝુર્યો ભાંગ્યો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ઝુર",
+     "pos": "ક્રિ.",
+     "gloss": "ભાંગ્ય, ભાગીનાંખ. ઝૂરિયાંતો ભાંગું છું, ઝુરિયાં ભાંગ્યું. ઝુડો ભાંગો. ઝુરી ભાંગી, ઝુરને ભાંગીશ. ઝુર્યો ભાંગ્યો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 433,
+   "status": "agreed",
+   "headword": "ઝોપ",
+   "pos": "અ.",
+   "gloss": "બરોબર. ઝોપે બરોબર રીતે.",
+   "variants": {
+    "sonnet": {
+     "headword": "ઝોપ",
+     "pos": "અ.",
+     "gloss": "બરોબર. ઝોપે બરોબર રીતે.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ઝોપ",
+     "pos": "અ.",
+     "gloss": "બરોબર. ઝોપે બરોબર રીતે.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ઝોપ",
+     "pos": "અ.",
+     "gloss": "બરાબર. ઝોપે બરાબર રીતે.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 434,
+   "status": "agreed",
+   "headword": "ઝંડા",
+   "pos": "ના. પૂ.",
+   "gloss": "બાળમોવાળા.",
+   "variants": {
+    "sonnet": {
+     "headword": "ઝંડા",
+     "pos": "ના. પૂ.",
+     "gloss": "બાળમોવાળા.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ઝંડા",
+     "pos": "ના. પૂ.",
+     "gloss": "બાળમોવાળા.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ઝંડા",
+     "pos": "ના. પૂ.",
+     "gloss": "બાળમોવાળા.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 435,
+   "status": "agreed",
+   "headword": "ટક",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ટંક, વેળા.",
+   "variants": {
+    "sonnet": {
+     "headword": "ટક",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ટંક, વેળા.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ટક",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ટંક, વેળા.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ટક",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ટંક, વેળા.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 436,
+   "status": "agreed",
+   "headword": "ટકી",
+   "pos": "ના. સ્ત્રી",
+   "gloss": "પૂરી ગોળવાળી. અથવા ગળી પૂરી. ટકિયું પૂરિઓ.",
+   "variants": {
+    "sonnet": {
+     "headword": "ટકી",
+     "pos": "ના. સ્ત્રી",
+     "gloss": "પૂરી ગોળવાળી. અથવા ગળી પૂરી. ટકિયું પૂરિઓ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ટકી",
+     "pos": "ના. સ્ત્રી",
+     "gloss": "પૂરી ગોળવાળી. અથવા ગળી પૂરી. ટકિયું પૂરિઓ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ટકી",
+     "pos": "ના. સ્ત્રી",
+     "gloss": "પૂરી ગોળવાળી. અથવા ગળી પૂરી. ટકિયું પૂરિઓ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 437,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "ટર",
+     "pos": "ક્રિ.",
+     "gloss": "ટીંગા. ટરે અથવા ટેરે ટીંગાય. ટરિયાંતો ટીંગાંઉછું. ટરિયાં ટીંગાંઉં. ટરો ટીંગાઓ. ટર્યો ટીંગાણો. ટરે ટીંગાણી. ટરને ટીંગાઇશ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ટર",
+     "pos": "ક્રિ.",
+     "gloss": "ટીંગા. ટરે અથવા ટેરે ટીંગાય. ટરિયાંતો ટીંગાઉંછું. ટરિયાં ટીંગાઉં. ટરો ટીંગાઓ. ટર્યો ટીંગાણો. ટરૈ ટીંગાણી. ટરને ટીંગાઇશ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ટર",
+     "pos": "ક્રિ.",
+     "gloss": "ટીંગા. ટરે અથવા ટેરે ટીંગાય. ટરિયાંતો ટીંગાઉં છું. ટરિયાં ટીંગાઊં. ટરો ટીંગાઓ. ટર્યો ટીંગાણો. ટરે ટીંગાણી. ટરને ટીંગાઇશ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 438,
+   "status": "agreed",
+   "headword": "ટાંડી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "દિવાસળી.",
+   "variants": {
+    "sonnet": {
+     "headword": "ટાંડી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "દિવાસળી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ટાંડી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "દિવાસળી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ટાંડી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "દિવાસળી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 439,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "ટાંડો",
+     "pos": "ના. પૂં.",
+     "gloss": "દેવતા.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ટાંડો",
+     "pos": "ના. પૂ.",
+     "gloss": "દેવતા.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ટાંડો",
+     "pos": "ના. પૂ.",
+     "gloss": "દેવતા.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 440,
+   "status": "agreed",
+   "headword": "ટાય",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "મેહેનત, તસ્તી.",
+   "variants": {
+    "sonnet": {
+     "headword": "ટાય",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "મેહેનત, તસ્તી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ટાય",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "મેહેનત, તસ્તી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ટાય",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "મેહેનત, ત્રસ્તી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 441,
+   "status": "agreed",
+   "headword": "ટિક",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "કાચનો તખ્તો.",
+   "variants": {
+    "sonnet": {
+     "headword": "ટિક",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "કાચનો તખ્તો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ટિક",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "કાચનો તખ્તો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ટિક",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "કાચનો તખ્તો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 442,
+   "status": "agreed",
+   "headword": "ટિકો",
+   "pos": "ના. પૂ.",
+   "gloss": "ચાંદલો, ટીલું. ટકા ચાંદલા. ટીકી ટિલડી.",
+   "variants": {
+    "sonnet": {
+     "headword": "ટિકો",
+     "pos": "ના. પૂ.",
+     "gloss": "ચાંદલો, ટીલું. ટકા ચાંદલા. ટીકી ટિલડી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ટિકો",
+     "pos": "ના. પૂ.",
+     "gloss": "ચાંદલો, ટીલું. ટકા ચાંદલા. ટીકી ટિલડી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ટિકો",
+     "pos": "ના. પૂ.",
+     "gloss": "ચાંદલો, ટીલું. ટકા ચાંદલા. ટીકી ટિલડી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 443,
+   "status": "agreed",
+   "headword": "ટિપૂ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "વાયદો.",
+   "variants": {
+    "sonnet": {
+     "headword": "ટિપૂ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "વાયદો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ટિયૂ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "વાયદો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ટિપૂ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "વાયદો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 444,
+   "status": "agreed",
+   "headword": "ટિપર",
+   "pos": "ના. સ્ત્રી",
+   "gloss": "મૂંડ, માથું.",
+   "variants": {
+    "sonnet": {
+     "headword": "ટિપર",
+     "pos": "ના. સ્ત્રી",
+     "gloss": "મૂંડ, માથું.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ટિપર",
+     "pos": "ના. સ્ત્રી",
+     "gloss": "મૂંડ, માથું.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ટિપર",
+     "pos": "ના. સ્ત્રી",
+     "gloss": "મૂંડ, માથું.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 445,
+   "status": "agreed",
+   "headword": "ટુક્કર",
+   "pos": "વિ.",
+   "gloss": "કકડો. ટુકરી કડકી.",
+   "variants": {
+    "sonnet": {
+     "headword": "ટુક્કર",
+     "pos": "વિ.",
+     "gloss": "કકડો. ટુકરી કડકી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ટુક્કર",
+     "pos": "વિ.",
+     "gloss": "કકડો. ટુકરી કડકી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ટુકર",
+     "pos": "વિ.",
+     "gloss": "કડકો. ટુકરી કડકી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 446,
+   "status": "agreed",
+   "headword": "ટુંટડા",
+   "pos": "ના. પૂ",
+   "gloss": "ટુંટીઆં. [પગ વાળીને સૂવું તે.]",
+   "variants": {
+    "sonnet": {
+     "headword": "ટુંટડા",
+     "pos": "ના. પૂ",
+     "gloss": "ટુંટીઆં. [પગ વાળીને સૂવું તે.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ટુંટડા",
+     "pos": "ના. પૂ",
+     "gloss": "ટુંટીઆં. [પગ વાળીને સૂવું તે.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ટુંટડા",
+     "pos": "ના. પૂ",
+     "gloss": "કુંટીઆં. [પગ વાળીને સૂવું તે.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 447,
+   "status": "agreed",
+   "headword": "ટોબી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ડુબકી ટોબિયું ડુબકિઓ.",
+   "variants": {
+    "sonnet": {
+     "headword": "ટોબી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ડુબકી ટોબિયું ડુબકિઓ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ટોબી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ડુબકી ટોબિયું ડુબકિઓ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ટોખી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ડુબકી ટોખિયું ડુબકિઓ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 448,
+   "status": "agreed",
+   "headword": "ટોડી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "વાંસની લાકડી.",
+   "variants": {
+    "sonnet": {
+     "headword": "ટોડી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "વાંસની લાકડી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ટોડી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "વાંસની લાકડી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ટોડી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "વાંસની લાકડી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 449,
+   "status": "agreed",
+   "headword": "ટોપી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "હુક્કાની ચલમ. ટોપિયું ચલમો.",
+   "variants": {
+    "sonnet": {
+     "headword": "ટોપી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "હુક્કાની ચલમ. ટોપિયું ચલમો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ટોપી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "હુક્કાની ચલમ. ટોપિયું ચલમો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ટોપી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "હુક્કાની ચલમ. ટોપિયું ચલમો.",
+     "uncertain": false
+    }
+   }
+  }
+ ]
+}

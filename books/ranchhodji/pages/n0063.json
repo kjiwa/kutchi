@@ -1,0 +1,647 @@
+{
+ "leaf": 63,
+ "printed_page": "૫૭",
+ "printed_pages": {
+  "sonnet": "૫૭",
+  "helium": "૫૭",
+  "flash": "૫૭"
+ },
+ "entries": [
+  {
+   "id": 1093,
+   "status": "agreed",
+   "headword": "સપ્પ",
+   "pos": "ના. પૂ.",
+   "gloss": "સાપ, સર્પ.",
+   "variants": {
+    "sonnet": {
+     "headword": "સપ્પ",
+     "pos": "ના. પૂ.",
+     "gloss": "સાપ, સર્પ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "સપ્પ",
+     "pos": "ના. પૂ.",
+     "gloss": "સાપ, સર્પ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સપ્પ",
+     "pos": "ના. પૂ.",
+     "gloss": "સાપ, સર્પ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1094,
+   "status": "agreed",
+   "headword": "સભન",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "બોલી, વચન.",
+   "variants": {
+    "sonnet": {
+     "headword": "સભન",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "બોલી, વચન.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "સભન",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "બોલી, વચન.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સભન",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "બોલી, વચન.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1095,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "સર",
+     "pos": "ના.પૂ.",
+     "gloss": "સળ, હાંશિયો, ઘડ્ય. જેમકે “કાગળ કે સર [પીયોઆંઇ”",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "સર",
+     "pos": "ના.પૂ.",
+     "gloss": "સળ, હાંશિયો, ધડય. જેમકે “કાગળ કે સર [પીયોઆંઇ”",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સર",
+     "pos": "ના.પૂ.",
+     "gloss": "સળ, હાંશિયો, ઘડચ. જેમકે “કાગળ કે સર [પીયોઆંઇ”",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1096,
+   "status": "agreed",
+   "headword": "સર",
+   "pos": "ના.પૂ.",
+   "gloss": "દોરાની પરોણી.",
+   "variants": {
+    "sonnet": {
+     "headword": "સર",
+     "pos": "ના.પૂ.",
+     "gloss": "દોરાની પરોણી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "સર",
+     "pos": "ના.પૂ.",
+     "gloss": "દોરાની પરોણી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સર",
+     "pos": "ના.પૂ.",
+     "gloss": "દોરાની પરોણી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1097,
+   "status": "agreed",
+   "headword": "સર",
+   "pos": "ના. પૂ.",
+   "gloss": "કાંઠું, બરૂ.",
+   "variants": {
+    "sonnet": {
+     "headword": "સર",
+     "pos": "ના. પૂ.",
+     "gloss": "કાંઠું, બરૂ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "સર",
+     "pos": "ના. પૂ.",
+     "gloss": "કાંઠું, બરૂ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સર",
+     "pos": "ના. પૂ.",
+     "gloss": "કાંઠું, બરૂ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1098,
+   "status": "agreed",
+   "headword": "સરગુ",
+   "pos": "ના. પૂ.",
+   "gloss": "સરગુઓ, સેકટો.",
+   "variants": {
+    "sonnet": {
+     "headword": "સરગુ",
+     "pos": "ના. પૂ.",
+     "gloss": "સરગુઓ, સેકટો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "સરગુ",
+     "pos": "ના. પૂ.",
+     "gloss": "સરગુઓ, સેકટો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સરગુ",
+     "pos": "ના. પૂ.",
+     "gloss": "સરગુઓ, સેકટો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1099,
+   "status": "agreed",
+   "headword": "સરપણાં",
+   "pos": "ના. પૂ.",
+   "gloss": "બાળવાનાં લાકડાં.",
+   "variants": {
+    "sonnet": {
+     "headword": "સરપણાં",
+     "pos": "ના. પૂ.",
+     "gloss": "બાળવાનાં લાકડાં.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "સરપણાં",
+     "pos": "ના. પૂ.",
+     "gloss": "બાળવાનાં લાકડાં.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સરપણું",
+     "pos": "ના. પૂ.",
+     "gloss": "બાળવાનાં લાકડાં.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1100,
+   "status": "agreed",
+   "headword": "સર",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "આભડવું, તળાવ.",
+   "variants": {
+    "sonnet": {
+     "headword": "સર",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "આભડવું, તળાવ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "સર",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "આભડવું, તળાવ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સર",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "આભડવું, તળાવ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1101,
+   "status": "agreed",
+   "headword": "સવત્રો",
+   "pos": "વિ. પૂ.",
+   "gloss": "વેહેલો. સવત્રી, વેહેલી.",
+   "variants": {
+    "sonnet": {
+     "headword": "સવત્રો",
+     "pos": "વિ. પૂ.",
+     "gloss": "વેહેલો. સવત્રી, વેહેલી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "સવત્રો",
+     "pos": "વિ. પૂ.",
+     "gloss": "વેહેલો. સવત્રી, વેહેલી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સવત્રો",
+     "pos": "વિ. પૂ.",
+     "gloss": "વેહેલો. સવત્રી, વેહેલી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1102,
+   "status": "agreed",
+   "headword": "સસ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "સાસુ.",
+   "variants": {
+    "sonnet": {
+     "headword": "સસ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "સાસુ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "સસ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "સાસુ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સસ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "સાસુ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1103,
+   "status": "agreed",
+   "headword": "સા",
+   "pos": "ના. પૂ",
+   "gloss": "શ્વાસ, સાસ.",
+   "variants": {
+    "sonnet": {
+     "headword": "સા",
+     "pos": "ના. પૂ",
+     "gloss": "શ્વાસ, સાસ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "સા",
+     "pos": "ના. પૂ",
+     "gloss": "શ્વાસ, સાસ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સા",
+     "pos": "ના. પૂ",
+     "gloss": "શ્વાસ, સાસ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1104,
+   "status": "agreed",
+   "headword": "સાઇમી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ત્રાજવું, કાંટો.",
+   "variants": {
+    "sonnet": {
+     "headword": "સાઇમી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ત્રાજવું, કાંટો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "સાઈમી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ત્રાજવું, કાંટા.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સાઇમી",
+     "pos": "ના. સ્ત્રી. ",
+     "gloss": "ત્રાજવું, કાંટો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1105,
+   "status": "agreed",
+   "headword": "સાંઉ",
+   "pos": "ના.પૂ",
+   "gloss": "સામો. [ફરાળમાં એકજાતના દાણા રાંધીને ખવા [યછે તે.]",
+   "variants": {
+    "sonnet": {
+     "headword": "સાંઉ",
+     "pos": "ના.પૂ",
+     "gloss": "સામો. [ફરાળમાં એકજાતના દાણા રાંધીને ખવા [યછે તે.]",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "સાંઉ",
+     "pos": "ના.પૂ",
+     "gloss": "સામો.[ફરાળમાં એકજાતના દાણા રાંધીને ખવા [યછે તે.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સાંઉ",
+     "pos": "ના.પૂ.",
+     "gloss": "સામો.[ફરાળમાં એક જાતના દાણા રાંધીને ખવાય છે તે.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1106,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "સાઓ",
+     "pos": "વિ. પૂ.",
+     "gloss": "ધોળા. સાઈ, ધોળી.",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "સાચ્યો",
+     "pos": "વિ. પૂ.",
+     "gloss": "ધોળો. સાઈ, ધોળી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સાચ્ચો",
+     "pos": "વિ. પૂ.",
+     "gloss": "ધોળો. સાઈ, ધોળી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1107,
+   "status": "agreed",
+   "headword": "સાંખ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "કિરણ. સાંખું, કિરણો.",
+   "variants": {
+    "sonnet": {
+     "headword": "સાંખ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "કિરણ. સાંખું, કિરણો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "સાંખ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "કિરણ. સાંખું, કિરણો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સાંખ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "કિરણ. સાંખુ, કિરણો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1108,
+   "status": "agreed",
+   "headword": "સાજો",
+   "pos": "વિ. પૂ.",
+   "gloss": "આખો. સાજી, આખી.",
+   "variants": {
+    "sonnet": {
+     "headword": "સાજો",
+     "pos": "વિ. પૂ.",
+     "gloss": "આખો. સાજી, આખી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "સાજો",
+     "pos": "વિ. પૂ.",
+     "gloss": "આખો. સાજી, આખી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સાજો",
+     "pos": "વિ. પૂ.",
+     "gloss": "આખો. સાજી, આખી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1109,
+   "status": "agreed",
+   "headword": "સાટકો",
+   "pos": "ના પૂ.",
+   "gloss": "ચાસકો. સાટકા, ચાસકા.",
+   "variants": {
+    "sonnet": {
+     "headword": "સાટકો",
+     "pos": "ના પૂ.",
+     "gloss": "ચાસકો. સાટકા, ચાસકા.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "સાટકો",
+     "pos": "ના. પૂ.",
+     "gloss": "ચાસકો. સાટકા, ચાસકા.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સાટકો",
+     "pos": "ના પૂ. ",
+     "gloss": "ચાસકો. સાટકા, ચાસકા.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1110,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "સાંઢયો",
+     "pos": "ક્રિ.",
+     "gloss": "પાલ્યો. સાંઢીઆં, પાળું. સાંઢઈ, પાળી. સાંઢિઆંતો, સાંઢિઆંતી, પાળુંછું. સાંઢો, પાળો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "સાંઢ્યો",
+     "pos": "ક્રિ.",
+     "gloss": "પાલ્યો. સાંઢીઆં, પાળું. સાંઢઈ, પાળી. સાંઢિઆંતો, સાંઢિઆંતી, પાળુંછું. સાંઢો, પાળો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સાંઢચો",
+     "pos": "ક્રિ.",
+     "gloss": "પાળ્યો. સાંઢીઆં, પાળ્યું. સાંઢઇ, પાળી. સાંઢિઆંતો, સાંઢિઆંતી, પાળું છું. સાંઢો, પાળો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1111,
+   "status": "agreed",
+   "headword": "સાન",
+   "pos": "ના. પૂ.",
+   "gloss": "સાંઢ, આંખલો.",
+   "variants": {
+    "sonnet": {
+     "headword": "સાન",
+     "pos": "ના. પૂ.",
+     "gloss": "સાંઢ, આંખલો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "સાન",
+     "pos": "ના. પૂ.",
+     "gloss": "સાંઢ, આંખલો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સાન",
+     "pos": "ના. પૂ.",
+     "gloss": "સાંઢ, આંખલો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1112,
+   "status": "agreed",
+   "headword": "સાન",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "સમજણ.",
+   "variants": {
+    "sonnet": {
+     "headword": "સાન",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "સમજણ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "સાન",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "સમજણ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સાન",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "સમજણ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1113,
+   "status": "agreed",
+   "headword": "સાન્યાય",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ભાન, સમજણ.",
+   "variants": {
+    "sonnet": {
+     "headword": "સાન્યાય",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ભાન, સમજણ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "સાન્યાય",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ભાન, સમજણ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સાન્વાય",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ભાન, સમજણ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1114,
+   "status": "agreed",
+   "headword": "સાર",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ખબર, જાણ. સારી, જાણી. સાર્યો, જાણ્યો. [સારો, જાણો.",
+   "variants": {
+    "sonnet": {
+     "headword": "સાર",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ખબર, જાણ. સારી, જાણી. સાર્યો, જાણ્યો. [સારો, જાણો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "સાર",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ખબર, જાણ. સારી, જણી. સાર્યો, જાણ્યો. [સારો, જણે.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સાર",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ખબર, જાણ. સારી, જાણી. સાર્યો, જાણ્યો. [સારો, જાણો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1115,
+   "status": "agreed",
+   "headword": "સાર",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ગાય ભેંસની યોની.",
+   "variants": {
+    "sonnet": {
+     "headword": "સાર",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ગાય ભેંસની યોની.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "સાર",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ગાય ભેંસની યોની.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સાર",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ગાય ભેંસની યોનિ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1116,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "સારાણુ",
+     "pos": "ક્રિ.",
+     "gloss": "સરાવા. સરાંઈધો, સરાવીરા.",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "સારાણું",
+     "pos": "ક્રિ.",
+     "gloss": "સરાવા. સરાંઈધો, સરાવીરા.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સારાણુ",
+     "pos": "ક્રિ.",
+     "gloss": "સરાવો. સરાંઇધો, સરાવીશ.",
+     "uncertain": false
+    }
+   }
+  }
+ ]
+}

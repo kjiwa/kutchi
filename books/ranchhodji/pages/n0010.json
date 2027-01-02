@@ -1,0 +1,542 @@
+{
+ "leaf": 10,
+ "printed_page": "૪",
+ "printed_pages": {
+  "sonnet": "૪",
+  "helium": "૪",
+  "flash": "૪"
+ },
+ "entries": [
+  {
+   "id": 59,
+   "status": "agreed",
+   "headword": "આલ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ઈજા. [લાંબા ફળને પણ આલ કહેછે]",
+   "variants": {
+    "sonnet": {
+     "headword": "આલ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ઈજા. [લાંબા ફળને પણ આલ કહેછે]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "આલ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ઈજા. [ લાંબા ફળને પણ આલ કહેછે ]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "આલ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ઈજ. [લાંબા ફળને પણ આલ કહે છે]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 60,
+   "status": "agreed",
+   "headword": "આંલા",
+   "pos": "સ.",
+   "gloss": "તમારે માટે. “લાય” [ચોથીનો પ્રત્યય છે.]",
+   "variants": {
+    "sonnet": {
+     "headword": "આંલા",
+     "pos": "સ.",
+     "gloss": "તમારે માટે. “લાય” [ચોથીનો પ્રત્યય છે.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "આંલા",
+     "pos": "સ.",
+     "gloss": "તમારે માટે. “લાય” [ચોથીનો પ્રત્યય છે.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "આંલા",
+     "pos": "સ.",
+     "gloss": "તમારે માટે. “લાય” [ચોથીનો પ્રત્યય છે.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 61,
+   "status": "agreed",
+   "headword": "આસુરા",
+   "pos": "ના. પૂ.",
+   "gloss": "દાસુરા. [તાબુતના દહાડા]",
+   "variants": {
+    "sonnet": {
+     "headword": "આસુરા",
+     "pos": "ના. પૂ.",
+     "gloss": "દાસુરા. [તાબુતના દહાડા]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "આસુરા",
+     "pos": "ના. પૂ.",
+     "gloss": "દાસુરા. [ તાબુતના દહાડા]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "આસુરા",
+     "pos": "ના. પૂ.",
+     "gloss": "દાસુરા. [તાબુતના દહાડા]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 62,
+   "status": "agreed",
+   "headword": "ઉકરે",
+   "pos": "ક્રિ.",
+   "gloss": "ઊતરે. ઉકર્યો ઊતર્યો. ઉકરી ઊતરી.",
+   "variants": {
+    "sonnet": {
+     "headword": "ઉકરે",
+     "pos": "ક્રિ.",
+     "gloss": "ઊતરે. ઉકર્યો ઊતર્યો. ઉકરી ઊતરી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ઉકરે",
+     "pos": "ક્રિ.",
+     "gloss": "ઊતરે. ઉકર્યો ઊતર્યો. ઉકરી ઊતરી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ઉકરે",
+     "pos": "ક્રિ.",
+     "gloss": "ઊતરે. ઉકર્યો ઊતર્યો. ઉકરી ઊતરી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 63,
+   "status": "agreed",
+   "headword": "ઉખ",
+   "pos": "ક્રિ.",
+   "gloss": "નાંખ. ઉખિયાંતો નાંખુંછું. ઉખિયાં નાંખું. ઉખતે નાંખ્યું. ઉખને નાંખીશ.",
+   "variants": {
+    "sonnet": {
+     "headword": "ઉખ",
+     "pos": "ક્રિ.",
+     "gloss": "નાંખ. ઉખિયાંતો નાંખુંછું. ઉખિયાં નાંખું. ઉખતે નાંખ્યું. ઉખને નાંખીશ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ઉખ",
+     "pos": "ક્રિ.",
+     "gloss": "નાંખ. ઉખિયાંતો નાંખુંછું. ઉખિયાં નાંખું. ઉખતે નાંખ્યું. ઉખને નાંખીશ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ઉખ",
+     "pos": "ક્રિ.",
+     "gloss": "નાંખ. ઉખિયાંતો નાંખુંછું. ઉખિયાં નાંખ્યું. ઉખતે નાંખ્યું. ઉખને નાંખીશ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 64,
+   "status": "agreed",
+   "headword": "ઉખણુ",
+   "pos": "",
+   "gloss": "કેડે તેડવું, કેડે ઉપર બેસારવું.",
+   "variants": {
+    "sonnet": {
+     "headword": "ઉખણુ",
+     "pos": "",
+     "gloss": "કેડે તેડવું, કેડે ઉપર બેસારવું.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ઉખણુ",
+     "pos": "",
+     "gloss": "કેડ તેડવું, કેડે ઉપર બેસારવું.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ઉખણુ",
+     "pos": "",
+     "gloss": "કેડે તેડવું, કેડે ઉપર બેસારવું.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 65,
+   "status": "agreed",
+   "headword": "ઉખર",
+   "pos": "ના. પૂ.",
+   "gloss": "ખાંડણીઓ, ઉખરી, ખાંડણી.",
+   "variants": {
+    "sonnet": {
+     "headword": "ઉખર",
+     "pos": "ના. પૂ.",
+     "gloss": "ખાંડણીઓ, ઉખરી, ખાંડણી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ઉખર",
+     "pos": "ના. પૂ.",
+     "gloss": "ખાંડણીઓ, ઉખરી, ખાંડણી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ઉખર",
+     "pos": "ના. પૂ.",
+     "gloss": "ખાંડણીઓ, ઉખરી, ખાંડણી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 66,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "ઉગ",
+     "pos": "ક્રિ.",
+     "gloss": "લૂછ, ઉગીયાંતો, લુઊંછું ઉગીયાં, લુછું, ઉગુઠો લુછ્યો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ઉગ",
+     "pos": "ક્રિ.",
+     "gloss": "લૂછ, ઉગીયાંતો, લુણુંછું ઉગીયાં, લુછું, ઉગુઠો લુછયો.",
+     "uncertain": true
+    },
+    "flash": {
+     "headword": "ઉગ",
+     "pos": "ક્રિ.",
+     "gloss": "લૂછ, ઉગીયાંતો, લુછુંછું ઉગીયાં, લુછ્યું, ઉગુઠો લુછ્યો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 67,
+   "status": "agreed",
+   "headword": "ઉગાડ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ઉગરાણી.",
+   "variants": {
+    "sonnet": {
+     "headword": "ઉગાડ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ઉગરાણી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ઉગાડ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ઉગરાણી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ઉગાડ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ઉઘરાણી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 68,
+   "status": "agreed",
+   "headword": "ઉગ્યે",
+   "pos": "ક્રિ.",
+   "gloss": "સવારે. પ્રભાતે.",
+   "variants": {
+    "sonnet": {
+     "headword": "ઉગ્યે",
+     "pos": "ક્રિ.",
+     "gloss": "સવારે. પ્રભાતે.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ઉગ્યે",
+     "pos": "ક્રિ.",
+     "gloss": "સવારે. પ્રભાતે.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ઉગ્યે",
+     "pos": "ક્રિ.",
+     "gloss": "સવારે. પ્રભાતે.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 69,
+   "status": "agreed",
+   "headword": "ઉજારી",
+   "pos": "ના. સ્ત્રી",
+   "gloss": "અજવાળી. ઉજારો અજવાળું.",
+   "variants": {
+    "sonnet": {
+     "headword": "ઉજારી",
+     "pos": "ના. સ્ત્રી",
+     "gloss": "અજવાળી. ઉજારો અજવાળું.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ઉજારી",
+     "pos": "ના. સ્ત્રી",
+     "gloss": "અજવાળી. ઉજારો અજવાળું.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ઉજારી",
+     "pos": "ના. સ્ત્રી",
+     "gloss": "અજવાળી. ઉજારો અજવાળું.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 70,
+   "status": "agreed",
+   "headword": "ઉડે",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ઉધે.",
+   "variants": {
+    "sonnet": {
+     "headword": "ઉડે",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ઉધે.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ઉડે",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ઉધૈ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ઉડે",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ઉધે.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 71,
+   "status": "agreed",
+   "headword": "ઉઠો",
+   "pos": "ક્રિ.",
+   "gloss": "ગયો. ઉઠા ગયા. ઉઠી ગઇ.",
+   "variants": {
+    "sonnet": {
+     "headword": "ઉઠો",
+     "pos": "ક્રિ.",
+     "gloss": "ગયો. ઉઠા ગયા. ઉઠી ગઇ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ઉઠો",
+     "pos": "ક્રિ.",
+     "gloss": "ગયો. ઉઠા ગયા. ઉઠી ગઈ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ઉઠો",
+     "pos": "ક્રિ.",
+     "gloss": "ગયો. ઉઠા ગયા. ઉઠી ગઇ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 72,
+   "status": "agreed",
+   "headword": "ઉતરી",
+   "pos": "વિ.",
+   "gloss": "એવીનેએવી.",
+   "variants": {
+    "sonnet": {
+     "headword": "ઉતરી",
+     "pos": "વિ.",
+     "gloss": "એવીનેએવી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ઉતરી",
+     "pos": "વિ.",
+     "gloss": "એવીનેએવી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ઉતરી",
+     "pos": "વિ.",
+     "gloss": "એવીનેએવી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 73,
+   "status": "agreed",
+   "headword": "ઉતકડે",
+   "pos": "અ.",
+   "gloss": "પણે.",
+   "variants": {
+    "sonnet": {
+     "headword": "ઉતકડે",
+     "pos": "અ.",
+     "gloss": "પણે.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ઉતકડે",
+     "pos": "અ.",
+     "gloss": "પણે.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ઉતકડે",
+     "pos": "અ.",
+     "gloss": "પણે.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 74,
+   "status": "agreed",
+   "headword": "ઉત્તે",
+   "pos": "અ.",
+   "gloss": "પણે.",
+   "variants": {
+    "sonnet": {
+     "headword": "ઉત્તે",
+     "pos": "અ.",
+     "gloss": "પણે.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ઉત્તે",
+     "pos": "અ.",
+     "gloss": "પણે.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ઉત્તે",
+     "pos": "અ.",
+     "gloss": "પણે.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 75,
+   "status": "agreed",
+   "headword": "ઉથલો",
+   "pos": "ના. પૂ.",
+   "gloss": "ફરી ફેરો, ફરીને. ઉથલી. ફરી.",
+   "variants": {
+    "sonnet": {
+     "headword": "ઉથલો",
+     "pos": "ના. પૂ.",
+     "gloss": "ફરી ફેરો, ફરીને. ઉથલી. ફરી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ઉથલો",
+     "pos": "ના. પૂ.",
+     "gloss": "ફરી ફેરો, ફરીને. ઉથલી. ફરી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ઉથલો",
+     "pos": "ના. પૂ.",
+     "gloss": "ફેરી ફેરો, ફરીને. ઉથલી ફરી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 76,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "ઉથી",
+     "pos": "ક્રિ.",
+     "gloss": "ઉઠ. [પૂરૂષને ઉઠવાનું કહેવું હોયતો તેને પણ “ઉથી” કહેછે] ઉથીઓ. ઉઠો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ઉથી",
+     "pos": "ક્રિ.",
+     "gloss": "ઉઠ. [પૂરૂષને ઉઠવાનું કહેવું હોયતો તેને પણ “ઉથી” કહેછે ] ઉથીવ્યો. ઉઠો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ઉથી",
+     "pos": "ક્રિ.",
+     "gloss": "ઊઠ. [પુરૂષને ઉઠવાનું કહેવું હોયતો તેને પણ “ઉથી” કહે છે] ઉથીઓ ઊઠો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 77,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "ઉંધણે",
+     "pos": "ક્રિ",
+     "gloss": "ઉપણે. [પવનમાં અનાજ ઉડાડીને ચોખું કરે તે] ઉધણીયાં ઉપણુ ઉંધણીયાંતો ઉપણુંછું.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ઉંધણે",
+     "pos": "ક્રિ",
+     "gloss": "ઉપણે. [પવનમાં અનાજ ઉડાડીને ચોખું કરે તે] ઉધણીયાં ઉપણું ઉંધણીયાંતો ઉપણુંછું.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ઉધણે",
+     "pos": "ક્રિ",
+     "gloss": "ઉપણૅ. [પવનમાં અનાજ ઉડાડીને ચોખ્ખું કરે તે] ઉધણીયાં ઉપણ્યું ઉધણીયાંતો ઉપણુંછું.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 78,
+   "status": "agreed",
+   "headword": "ઉન્ય",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "તરશ, ઉન્યઈ તરશી, ઉન્યો તરશ્યો.",
+   "variants": {
+    "sonnet": {
+     "headword": "ઉન્ય",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "તરશ, ઉન્યઈ તરશી, ઉન્યો તરશ્યો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ઉન્ય",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "તરશ, ઉન્યઈ તરશી, ઉન્યો તરશ્યો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ઉન્ય",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "તરશ, ઉન્યઇ તરશી, ઉન્યો તરસ્યો.",
+     "uncertain": false
+    }
+   }
+  }
+ ]
+}

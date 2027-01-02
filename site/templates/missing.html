@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% from "macros.html" import browse, lookup %}
+{% block title %}No Page at This Address{% endblock %}
+{% block masthead %}{% endblock %}
+{% block robots %}<meta name="robots" content="noindex">{% endblock %}
+{% block main %}
+<h1 class="page-title">No Page at This Address</h1>
+<h2 class="section-title"><label for="q">Look Up a Word</label></h2>
+{{ lookup("large", "") }}
+<p class="hint" id="lookup-hint">A Kutchi word in any spelling, or an English word.</p>
+<p>{{ browse("Or browse a book by letter:") }}</p>
+<p><a href="/english/">Browse by English Word</a></p>
+{% endblock %}

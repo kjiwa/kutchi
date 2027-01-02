@@ -1,0 +1,137 @@
+{
+ "leaf": 49,
+ "model": "openrouter:google/gemini-3.8-flash",
+ "reasoning": "low",
+ "printed_page": "૪૩",
+ "entries": [
+  {
+   "headword": "ભિલો",
+   "pos": "ના. પૂ",
+   "gloss": "બાબત. ભિલા, બાબતો.",
+   "uncertain": false
+  },
+  {
+   "headword": "ભિસિઆળ.",
+   "pos": "અ.",
+   "gloss": "બહુ.",
+   "uncertain": false
+  },
+  {
+   "headword": "ભુઈ",
+   "pos": "ના. પૂ.",
+   "gloss": "ઘરડો શિયાળ.",
+   "uncertain": false
+  },
+  {
+   "headword": "ભુક્કી.",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "પગની પીંડી.",
+   "uncertain": false
+  },
+  {
+   "headword": "ભુંગી.",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ઝૂંપડી, પર્ણ કુટી. ભુંગો. ઝૂંપડું. ભુંગા. ઝૂંપડાં.",
+   "uncertain": false
+  },
+  {
+   "headword": "ભુછડો",
+   "pos": "વિ. પૂ.",
+   "gloss": "ભૂંડો. ભુછડી, ભૂંડી. [આને ઉતાવળથી કેટલાક “ભુચ્છો ભુચ્છી” પણ કહે છે.]",
+   "uncertain": false
+  },
+  {
+   "headword": "ભૂતડા",
+   "pos": "ના. પૂ.",
+   "gloss": "મગફળી, શીંગો. [ભોંયની અંદર નીપજે તેથી “ભૂતળા”.]",
+   "uncertain": false
+  },
+  {
+   "headword": "ભૂધ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ફાંદ.",
+   "uncertain": false
+  },
+  {
+   "headword": "ભૂવા",
+   "pos": "ના. પૂ.",
+   "gloss": "પાણી, ભૂ. [નાનાં છોકરાં ભૂ કહે છે તે.]",
+   "uncertain": false
+  },
+  {
+   "headword": "ભભો",
+   "pos": "ના. પૂ.",
+   "gloss": "સ્તન, ધાઈ. ભોભા, ધાયાં, સ્તનો.",
+   "uncertain": false
+  },
+  {
+   "headword": "ભો",
+   "pos": "અ.",
+   "gloss": "હા.",
+   "uncertain": false
+  },
+  {
+   "headword": "ભોગ",
+   "pos": "ના. પૂ.",
+   "gloss": "વજેભાગ.",
+   "uncertain": false
+  },
+  {
+   "headword": "ભોગે",
+   "pos": "કૃ.",
+   "gloss": "કવરાવે, અકળાવે. ભોગે તો, કવરાવે છે. ભોગિયાં, કવરાવ્યું. ભોગેતે, કવરાવીશ.",
+   "uncertain": false
+  },
+  {
+   "headword": "ભોટો",
+   "pos": "ના. પૂ",
+   "gloss": "મકાઇનો ડોડો. ભોટા, ડોડા.",
+   "uncertain": false
+  },
+  {
+   "headword": "ભોથો",
+   "pos": "ના. પૂ.",
+   "gloss": "ચોટલો, ચોટલી.",
+   "uncertain": false
+  },
+  {
+   "headword": "ભોધલો",
+   "pos": "ના. પૂ.",
+   "gloss": "પતંગ, પડાદા, કાગડિયો.",
+   "uncertain": false
+  },
+  {
+   "headword": "ભોરીમૂંગ",
+   "pos": "ના. પૂ.",
+   "gloss": "ભોંયશીંગ, મગફળી.",
+   "uncertain": false
+  },
+  {
+   "headword": "ભંગ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ભાંગ. [લીલાગર ભાંગ્ય ]",
+   "uncertain": false
+  },
+  {
+   "headword": "મ",
+   "pos": "અ.",
+   "gloss": "માં, ના.",
+   "uncertain": false
+  },
+  {
+   "headword": "મક્કડ",
+   "pos": "ના. પૂ.",
+   "gloss": "તીડ. [બહુવચનમાં રૂપ બદલાતું નથી.]",
+   "uncertain": false
+  },
+  {
+   "headword": "મખ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "માંખ, માખી. [બહુવચનમાં પણ “મખ”.]",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 2139,
+ "output_tokens": 1154,
+ "cost_usd": 0.00593175
+}

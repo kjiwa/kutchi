@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+{% block title %}Data{% endblock %}
+{% block main %}
+<h1 class="page-title">Data</h1>
+<p>Every entry of each book is in two files that hold the same entries: a JSON Lines file, for a program to read, and a CSV file, a table that opens in a spreadsheet. The files are as of {{ dated }}.</p>
+{% for book in files %}
+<section class="group">
+<h2 class="section-title">{{ book.name }}</h2>
+<p>{{ book.count }} entries in each file.</p>
+<ul class="doors">
+{% for file in book.files %}
+<li><a class="door" href="{{ file.href }}" download>{{ file.kind }} File, {{ file.size }}</a></li>
+{% endfor %}
+</ul>
+</section>
+{% endfor %}
+<section class="group">
+<h2 class="section-title">Fields</h2>
+<p>Each entry has these fields. All but the last are the columns of the CSV file.</p>
+<dl class="facts">
+<dt>book</dt><dd>The book's short name: {{ keys|listed("or") }}.</dd>
+<dt>id</dt><dd>The entry's number in its book, which never changes and is never given to another entry.</dd>
+<dt>address</dt><dd>The web address of the entry on kutchi.org, in full.</dd>
+<dt>headword</dt><dd>The headword as read, in Gujarati script, or in Latin letters where the book prints it so. Empty where no headword was read.</dd>
+<dt>headword_latin</dt><dd>The headword in plain Latin spelling, made by rule.</dd>
+<dt>headword_iso</dt><dd>The headword letter for letter in ISO 15919, a standard for writing Indian scripts in Latin letters. Empty where the book prints the headword in Latin letters.</dd>
+<dt>mark</dt><dd>The book's abbreviation for the word type, as read.</dd>
+<dt>word_type</dt><dd>The word type in English. A mark of several parts gives the English of each, joined by semicolons: <span class="book" lang="gu">{{ example.mark }}</span> becomes "{{ example.english }}". Empty where this site has no English for the mark.</dd>
+<dt>definition</dt><dd>The definition as read, in Gujarati, or in English where the book prints it so.</dd>
+<dt>english</dt><dd>The machine translation of a Gujarati definition, or the book's own English.</dd>
+<dt>unrecognised</dt><dd>Gujarati words of the definition that the translating model said it did not recognise, so the English may be wrong at them. A list in JSON Lines; joined by semicolons in CSV.</dd>
+<dt>printed_page</dt><dd>The printed page number. Empty where the page prints none.</dd>
+<dt>scan</dt><dd>The number of the scanned image that holds the entry.</dd>
+<dt>agreed</dt><dd>True where two AI models from different makers gave the same reading, and false elsewhere. A third model may still have read an agreed entry differently: see other_readings.</dd>
+<dt>other_readings</dt><dd>Not in the CSV file. The readings that differ from the entry's own by more than spacing or punctuation, each with its headword, mark and definition.</dd>
+</dl>
+</section>
+<section class="group">
+<h2 class="section-title">Licence</h2>
+<p>The files may be copied with credit to kutchi.org, under the CC BY 4.0 licence, except for the books' own Gujarati text as the AI models read it: the fields headword, mark, definition, unrecognised and other_readings, and any Gujarati quoted inside english. That text is not under the licence{% if english_books %}, and nor is the english of {% for each in english_books %}{{ each.cited_as }}'s{{ " and " if not loop.last else "" }}{% endfor %} entries, which is the book's own{% endif %}. Each book's rights are its own:</p>
+<dl class="facts">
+{% for book in owned %}
+<dt>{{ book.name }}</dt><dd>{{ book.rights }}</dd>
+{% endfor %}
+</dl>
+<p>More on <a href="/about/#copyright">what may be copied</a>.</p>
+</section>
+{% endblock %}

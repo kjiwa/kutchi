@@ -1,0 +1,107 @@
+{
+ "leaf": 39,
+ "model": "openrouter:anthropic/claude-sonnet-5.6",
+ "reasoning": null,
+ "printed_page": "૩૩",
+ "entries": [
+  {
+   "headword": "નેએડ",
+   "pos": "ના. પૂ.",
+   "gloss": "નાળ, પાણીની નીક પ્રવાહ.",
+   "uncertain": false
+  },
+  {
+   "headword": "નેઠુ",
+   "pos": "વિ.",
+   "gloss": "નક્કી, મજબુત.",
+   "uncertain": true
+  },
+  {
+   "headword": "નેંણુ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "નેરણી [નખ ઉતારવાનું હથિયાર.]",
+   "uncertain": false
+  },
+  {
+   "headword": "નેસ",
+   "pos": "કૃ.",
+   "gloss": "આભડવા. જવાણ",
+   "uncertain": true
+  },
+  {
+   "headword": "નોં",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "વહુવારૂ [દિકરાની વહુ તે સાસુ સસરાની પણ વહુ કહેવાયછે તેને કચ્છમાં નોં કહેછે.]",
+   "uncertain": false
+  },
+  {
+   "headword": "નોં",
+   "pos": "ના. પૂ.",
+   "gloss": "નખ.",
+   "uncertain": false
+  },
+  {
+   "headword": "નોં",
+   "pos": "વિ.",
+   "gloss": "નવ, [સંખ્યા.]",
+   "uncertain": false
+  },
+  {
+   "headword": "નોડી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "શીંદરી.",
+   "uncertain": false
+  },
+  {
+   "headword": "નોલો",
+   "pos": "વિ. પૂ.",
+   "gloss": "નવો, [નવલા ઉપરથી] નોલા, નવા. નોલી, નવી. ] ગુજરાત, કાઠિયાવાડમાં ગીત વગેરે ગાવામાં નવો, નવા, નવીને, નવલો, નવલા, નવલી વગેરે બોલવાની છૂટછે.કવિતામાં પણ એવી છૂટછે.",
+   "uncertain": false
+  },
+  {
+   "headword": "પઈયો",
+   "pos": "ના. પૂ.",
+   "gloss": "પૂણી પઈયા, પુણીઓ. [રૂની]",
+   "uncertain": false
+  },
+  {
+   "headword": "પખ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "પાંખ. પખું, પાંખો.",
+   "uncertain": false
+  },
+  {
+   "headword": "પખ",
+   "pos": "ના. પૂ.",
+   "gloss": "પિંછ, પિંછાં.",
+   "uncertain": false
+  },
+  {
+   "headword": "પખાર",
+   "pos": "ના. પૂ.",
+   "gloss": "જુલાબ, રેચ.",
+   "uncertain": false
+  },
+  {
+   "headword": "પગર",
+   "pos": "ના. પૂ.",
+   "gloss": "પરસેવો, ધામ.",
+   "uncertain": false
+  },
+  {
+   "headword": "પગર",
+   "pos": "ના. પૂ.",
+   "gloss": "ડુંડાની વલ્ય. [ડુંડામાંથી અનાજ કાઢવા માટે ભોંય ઉપર પાથરવામાં આવેછે તે]",
+   "uncertain": false
+  },
+  {
+   "headword": "પખેડ",
+   "pos": "ક્રિ.",
+   "gloss": "પોલ્ય,છૂટા છૂટા કર, પાથરી દે. પખેડિયાંતો, પોળુંછું. પખડિયાં,ફોળું.પખેડો, પોહોળો, પાથરો. પખેડી, પાથરી.",
+   "uncertain": true
+  }
+ ],
+ "input_tokens": 4086,
+ "output_tokens": 1838,
+ "cost_usd": 0.026552
+}

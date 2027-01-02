@@ -1,0 +1,143 @@
+{
+ "leaf": 64,
+ "model": "openrouter:google/gemini-helium",
+ "reasoning": "low",
+ "printed_page": "૫૯",
+ "entries": [
+  {
+   "headword": "સારૂ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ધાર, અણી. [કોઇ હથિઆરને અણી કાઢવી હોય ત્યારે તેને સોના વગેરે કારીગર “સારૂ” કહેછે.]",
+   "uncertain": false
+  },
+  {
+   "headword": "સાલ",
+   "pos": "ના.પૂ.",
+   "gloss": "સાળો, વહુનો ભાઇ. [સાળીને પણ “સાલ” કહેછે.",
+   "uncertain": false
+  },
+  {
+   "headword": "સાવરો",
+   "pos": "ના. પૂ.",
+   "gloss": "સાસરું.",
+   "uncertain": false
+  },
+  {
+   "headword": "સીં",
+   "pos": "ના. પૂ.",
+   "gloss": "ટાઢ, ઠંડ. [શિત ઉપરથી.]",
+   "uncertain": false
+  },
+  {
+   "headword": "સિઓ",
+   "pos": "ના. પૂ.",
+   "gloss": "સોસું.",
+   "uncertain": false
+  },
+  {
+   "headword": "સિકણું",
+   "pos": "વિ.",
+   "gloss": "બભુક્ષત, ભિખારી. [બીજાની પાસે ખાવાની જાણસ દેખી ખાવાની લાલચ કરનાર.]",
+   "uncertain": false
+  },
+  {
+   "headword": "સીચેંણી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "હાથલો, શીરો ગસવાનો લાકડાનો તાવેથો.",
+   "uncertain": false
+  },
+  {
+   "headword": "સીંધર",
+   "pos": "ના. પૂ.",
+   "gloss": "સિંદૂર.",
+   "uncertain": false
+  },
+  {
+   "headword": "સિયો",
+   "pos": "વિ. પૂ.",
+   "gloss": "ટાઢો. [નારી જાતીમાં “થધી”.]",
+   "uncertain": false
+  },
+  {
+   "headword": "સિયાસાગવા",
+   "pos": "ના. પૂ.",
+   "gloss": "સગાવહાલા.",
+   "uncertain": false
+  },
+  {
+   "headword": "સિરા",
+   "pos": "ના. પૂ.",
+   "gloss": "શીળી.",
+   "uncertain": false
+  },
+  {
+   "headword": "સુઇ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "સોય. સુયું, સોયો.",
+   "uncertain": false
+  },
+  {
+   "headword": "સૂકણ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "સૂકવણી.",
+   "uncertain": false
+  },
+  {
+   "headword": "સૂખા",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "માનતા.",
+   "uncertain": false
+  },
+  {
+   "headword": "સૂજી",
+   "pos": "ના. પૂ.",
+   "gloss": "દરજી. સૂજણ, દરજણ.",
+   "uncertain": false
+  },
+  {
+   "headword": "સુણાઇ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "સરણાઇ.",
+   "uncertain": false
+  },
+  {
+   "headword": "સૂતણી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "સૂતળી.",
+   "uncertain": false
+  },
+  {
+   "headword": "સૂતરાઉ",
+   "pos": "ના.પૂ.",
+   "gloss": "સૂતાર.",
+   "uncertain": false
+  },
+  {
+   "headword": "સૂથણ",
+   "pos": "ના.પૂ.",
+   "gloss": "ચોરણો. સુથણી, ચોરણી.",
+   "uncertain": false
+  },
+  {
+   "headword": "સૂપ્ય",
+   "pos": "ના.પૂ.",
+   "gloss": "સુપડું. [આ શબ્દ બહુવચનમાં પણ એમજ બોલાયછે.]",
+   "uncertain": false
+  },
+  {
+   "headword": "સૂરો અથવા સરો",
+   "pos": "",
+   "gloss": "સુગંધદાર. સૂરોતેલ, ધૂપેલ તેલ. સૂરાણ, સુગંધદાર પદાર્થ. [કપુરકાચલી, વાળો, મોથ, પડી વગેરે એકઠા પદાર્થને “સુરાણ” કહેછે.]",
+   "uncertain": false
+  },
+  {
+   "headword": "સૂરંગલી",
+   "pos": "ના.સ્ત્રી.",
+   "gloss": "સુધરી.",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 2295,
+ "output_tokens": 2583,
+ "cost_usd": 0.022815
+}

@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}{{ said }}{% endblock %}
+{% block robots %}<meta name="robots" content="noindex">{% endblock %}
+{% block main %}
+<h1 class="page-title">{{ said }}</h1>
+<p>An entry is withdrawn when its row of the page turns out not to be an entry of the book. Its number is not given to another entry.</p>
+<ul class="doors">
+<li><a class="door" href="/{{ book.key }}/">{{ book.cited_as }}, {{ book.year }}</a></li>
+<li><a class="door" href="/search/">Search All Sources</a></li>
+</ul>
+{% endblock %}

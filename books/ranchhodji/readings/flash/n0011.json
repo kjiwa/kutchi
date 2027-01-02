@@ -1,0 +1,125 @@
+{
+ "leaf": 11,
+ "model": "openrouter:google/gemini-3.8-flash",
+ "reasoning": "low",
+ "printed_page": "૫",
+ "entries": [
+  {
+   "headword": "ઉંનઈ",
+   "pos": "વિ.",
+   "gloss": "ઓગણીશ.",
+   "uncertain": false
+  },
+  {
+   "headword": "ઉંનુ",
+   "pos": "વિ.",
+   "gloss": "પેલો, પેલી.",
+   "uncertain": false
+  },
+  {
+   "headword": "ઉનું",
+   "pos": "વિ.",
+   "gloss": "ઊંડું ઉંડો, ઉની ઉંડી.",
+   "uncertain": false
+  },
+  {
+   "headword": "ઉપટ",
+   "pos": "ક્રિ.",
+   "gloss": "ઉઘાડ, ઉપટો ઉઘાડો, ઉપટી ઉઘાડી, ઉપટે ઉઘડી. ઉપટીયાંતો ઉઘાડુંછું, ઉપટીયાં ઉઘાડું, ઉપટને ઉઘાડીશ.",
+   "uncertain": false
+  },
+  {
+   "headword": "ઉપસશે",
+   "pos": "ના. પૂ.",
+   "gloss": "ઉગાડ. [આભ ચોખ્ખો થાય તે]",
+   "uncertain": false
+  },
+  {
+   "headword": "ઉબ્બર્યો",
+   "pos": "ક્રિ.",
+   "gloss": "રૂઝાણો, ઉબ્બરી રૂઝાણી.",
+   "uncertain": false
+  },
+  {
+   "headword": "ઉબ્બારો",
+   "pos": "ના. પૂ.",
+   "gloss": "ઓબાળ. [ચુલામાં બળતું કરવું તે]",
+   "uncertain": false
+  },
+  {
+   "headword": "ઉભેરો",
+   "pos": "ના. પૂ.",
+   "gloss": "ચાંદાંપર ભરભરાવવાની ભૂકી.",
+   "uncertain": false
+  },
+  {
+   "headword": "ઉબ્ભાકી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "બગાસું, ઉબ્ભાકીયું બગાસાં.",
+   "uncertain": false
+  },
+  {
+   "headword": "ઉભો.",
+   "pos": "ક્રિ.",
+   "gloss": "ઉભરાહે.",
+   "uncertain": false
+  },
+  {
+   "headword": "ઉભાલોં",
+   "pos": "ના. પૂ.",
+   "gloss": "ઠપકો.",
+   "uncertain": false
+  },
+  {
+   "headword": "ઉલથો",
+   "pos": "ના. પૂ.",
+   "gloss": "સાંજ.",
+   "uncertain": false
+  },
+  {
+   "headword": "ઉસો",
+   "pos": "ક્રિ.",
+   "gloss": "જાઓ. ઉસઇ, ગઇ.",
+   "uncertain": false
+  },
+  {
+   "headword": "એણુ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "એરણ.",
+   "uncertain": false
+  },
+  {
+   "headword": "ઓકારી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ઉલટી, વામેટ.",
+   "uncertain": false
+  },
+  {
+   "headword": "ઓકાર",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ઓટ. [પાણી ઉતરી જાય તે]",
+   "uncertain": false
+  },
+  {
+   "headword": "ઓખ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "અડચણ.",
+   "uncertain": false
+  },
+  {
+   "headword": "ઓખડ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ઓગઠ. [ઢોરને ઘાસ ખાતાં વધે તે]",
+   "uncertain": false
+  },
+  {
+   "headword": "ઓખો",
+   "pos": "ના. પૂ.",
+   "gloss": "કઠણ, મુશ્કેલ. [બહુવચનમાં ઓખા નારીજાતીમાં ઓખી]",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 2139,
+ "output_tokens": 998,
+ "cost_usd": 0.00534675
+}

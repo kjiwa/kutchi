@@ -1,0 +1,584 @@
+{
+ "leaf": 24,
+ "printed_page": "૧૮",
+ "printed_pages": {
+  "sonnet": "૧૯",
+  "helium": "૧૮",
+  "flash": "૧૯"
+ },
+ "entries": [
+  {
+   "id": 335,
+   "status": "agreed",
+   "headword": "ચાડીકો",
+   "pos": "ના. પૂ.",
+   "gloss": "વાહન. ચડવાનું.",
+   "variants": {
+    "sonnet": {
+     "headword": "ચાડીકો",
+     "pos": "ના. પૂ.",
+     "gloss": "વાહન. ચડવાનું.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ચાડીકો",
+     "pos": "ના. પૂ.",
+     "gloss": "વાહન. ચડવાનું.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ચાડીકો",
+     "pos": "ના. પૂ.",
+     "gloss": "વાહન. ચડવાનું.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 336,
+   "status": "agreed",
+   "headword": "ચાંચીચુગલી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ચાડી, આધીપાછી વાત.",
+   "variants": {
+    "sonnet": {
+     "headword": "ચાંચીચુગલી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ચાડી, આધીપાછી વાત.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ચાંચીચુગલી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ચાડી, આધીપાછી વાત.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ચાંચીચુગલી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ચાડી, આઘીપાછી વાત.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 337,
+   "status": "agreed",
+   "headword": "ચાંવત અથવા ચાંત",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ચિવટ.",
+   "variants": {
+    "sonnet": {
+     "headword": "ચાંવત અથવા ચાંત",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ચિવટ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ચાંવત અથવા ચાંત",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ચિવટ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ચાંવત અથવા ચાંત",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ચિવટ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 338,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "ચાસટીઓ અથવા છાસટીઓ",
+     "pos": "ના. પૂ.",
+     "gloss": "ઉનાલુ જુવાર, [એ મોલ છાસઠ દિવસે પાકેછે તેથી એને છાસટીઓ કહેછે.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ચાસટીઓ અથવા છાસટીઓ",
+     "pos": "ના. પૂ.",
+     "gloss": "ઉનાળુ જુવાર, [એ મોલ છાસઠ દિવસે પાકેછે તેથા એને છાસટીઓ કહેછે.]",
+     "uncertain": true
+    },
+    "flash": {
+     "headword": "ચાસટીઓ અથવા છાસટીઓ",
+     "pos": "ના. પૂ.",
+     "gloss": "ઉનાલુ જુવાર, [એ માલ છાસઠ દિવસે પાકે છે તેથી એને છાસટીઓ કહે છે.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 339,
+   "status": "agreed",
+   "headword": "ચિડિયાં",
+   "pos": "ના. પૂ.",
+   "gloss": "એક જાતનાં કાચનાં મોતી.",
+   "variants": {
+    "sonnet": {
+     "headword": "ચિડિયાં",
+     "pos": "ના. પૂ.",
+     "gloss": "એક જાતનાં કાચનાં મોતી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ચિડિયાં",
+     "pos": "ના. પૂ.",
+     "gloss": "એક જાતનાં કાચનાં મોતી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ચિડિયાં",
+     "pos": "ના. પૂ.",
+     "gloss": "એક જાતનાં કાચનાં મોતી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 340,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "ચુઆક",
+     "pos": "ના. પૂ.",
+     "gloss": "ચુવા,[નળીઆમાંથી પાણી ઘરમાં પડેતે.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ચુન્યાક",
+     "pos": "ના. પૂ.",
+     "gloss": "ચુવા,[નળીઆમાંથી પાણી ઘરમાં પડતે.]",
+     "uncertain": true
+    },
+    "flash": {
+     "headword": "ચુવ્યાક",
+     "pos": "ના. પૂ.",
+     "gloss": "ચુવો, [નળીઆમાંથી પાણી ઘરમાં પડે તે.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 341,
+   "status": "agreed",
+   "headword": "ચૂકો",
+   "pos": "ક્રિ.",
+   "gloss": "થઇ રહ્યો, રહ્યું, પત્યું.",
+   "variants": {
+    "sonnet": {
+     "headword": "ચૂકો",
+     "pos": "ક્રિ.",
+     "gloss": "થઇ રહ્યો, રહ્યું, પત્યું.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ચૂકો",
+     "pos": "ક્રિ.",
+     "gloss": "થઇ રહ્યો, રહ્યું, પત્યું.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ચૂકો",
+     "pos": "ક્રિ.",
+     "gloss": "થઇ રહ્યો, રહ્યું, પત્યું.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 342,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "ચૂંજ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ચાંચ. ચૂજુ, ચાંચો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ચૂંજ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ચાંચ. ચૂંજુ, ચાંચો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ચૂંજ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ચાંચ. ચૂંજુ, ચાંચો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 343,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "ચૂંઢ",
+     "pos": "ક્રિ.",
+     "gloss": "ચુંટ,વિણ્ય,તોડુ.ચુંઢીઆંતો,વીણુંછું,તોડુંછું. ચુંઢને,વીણીશ,તોડીશ. ચુંઢણુ વીણવા,તોડવા.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ચૂંઢ",
+     "pos": "ક્રિ.",
+     "gloss": "ચુંટ,વિણય,તોડુ.ચુંઢીઆંતો,વીણુંછું,તોડુંછું. ચુંઢને,વીણીરા,તોડીરા. ચુંઢણુ વીણવા,તોડવા.",
+     "uncertain": true
+    },
+    "flash": {
+     "headword": "ચૂંઢ",
+     "pos": "ક્રિ.",
+     "gloss": "ચુંટ, વિણ્ય, તોડ. ચુંઢીઆંતો, વીણું છું, તોડું છું. ચુંઢને, વીણીશ, તોડીશ. ચુંઢણ વીણવા, તોડવા.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 344,
+   "status": "agreed",
+   "headword": "ચુધડો",
+   "pos": "ના.પૂ.",
+   "gloss": "બખીલ,કૃપણ,સૂમ.[નારીજાતીમાં ચુધડી.]",
+   "variants": {
+    "sonnet": {
+     "headword": "ચુધડો",
+     "pos": "ના.પૂ.",
+     "gloss": "બખીલ,કૃપણ,સૂમ.[નારીજાતીમાં ચુધડી.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ચુધડો",
+     "pos": "ના.પૂ.",
+     "gloss": "બખીલ,કૃપણ, સૂમ.[નારીજાતીમાં ચુધડી.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ચુધડો",
+     "pos": "ના. પૂ.",
+     "gloss": "બખીલ, કૃપણ, શૂમ. [નારીજાતિમાં ચુધડી.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 345,
+   "status": "agreed",
+   "headword": "ચૂન",
+   "pos": "ના. પૂ.",
+   "gloss": "ચૂનો.",
+   "variants": {
+    "sonnet": {
+     "headword": "ચૂન",
+     "pos": "ના. પૂ.",
+     "gloss": "ચૂનો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ચૂન",
+     "pos": "ના. પૂ.",
+     "gloss": "ચૂનો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ચૂન",
+     "pos": "ના. પૂ.",
+     "gloss": "ચૂનો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 346,
+   "status": "agreed",
+   "headword": "ચૂમખી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ચોંટિઓ. ચુમખિયું ચોંટિઆ.",
+   "variants": {
+    "sonnet": {
+     "headword": "ચૂમખી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ચોંટિઓ. ચુમખિયું ચોંટિઆ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ચૂમખી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ચોંટિઓ. ચુમખિયું ચોંટિઆ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ચૂમખી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ચોંટિઓ. ચુમખિયું ચોંટિઓ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 347,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "ચૂરો",
+     "pos": "ના. પૂ.",
+     "gloss": "નેહેરૂં, નાળું.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ચૂરો",
+     "pos": "ના. પૂ.",
+     "gloss": "નેહેરું, નાળું.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ચૂરો",
+     "pos": "ના. પૂ.",
+     "gloss": "નેહેરું, નાળું.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 348,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "ચેણી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ચોરણી. ચેણો, ચોરણો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ચેણી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ચોરણી. ચેણો, ચોરણા.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ચેણી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ચોરણી. ચેણ્યો, ચોરણો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 349,
+   "status": "agreed",
+   "headword": "ચેલ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "કેડ.",
+   "variants": {
+    "sonnet": {
+     "headword": "ચેલ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "કેડ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ચેલ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "કેડ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ચેલ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "કેડ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 350,
+   "status": "agreed",
+   "headword": "ચેલીઓ",
+   "pos": "ના. પૂ.",
+   "gloss": "સૂતરનો કેડે બાંધવાનો દોરો. [કંદોરો.]",
+   "variants": {
+    "sonnet": {
+     "headword": "ચેલીઓ",
+     "pos": "ના. પૂ.",
+     "gloss": "સૂતરનો કેડે બાંધવાનો દોરો. [કંદોરો.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ચેલીઓ",
+     "pos": "ના. પૂ.",
+     "gloss": "સૂતરનો કેડે બાંધવાનો દોરો.[કંદોરો.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ચેલીઓ",
+     "pos": "ના. પૂ.",
+     "gloss": "સૂતરનો કેડે બાંધવાનો દોરો. [કંદોરો.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 351,
+   "status": "agreed",
+   "headword": "ચોટીઓ",
+   "pos": "ના. પૂ.",
+   "gloss": "રાશ. [બળદને બાંધવાનું દોરડું.]",
+   "variants": {
+    "sonnet": {
+     "headword": "ચોટીઓ",
+     "pos": "ના. પૂ.",
+     "gloss": "રાશ. [બળદને બાંધવાનું દોરડું.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ચોટીઓ",
+     "pos": "ના. પૂ.",
+     "gloss": "રાશ. [બળદને બાંધવાનું દોરડું.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ચોટીઓ",
+     "pos": "ના. પૂ.",
+     "gloss": "રાશ. [બળદને બાંધવાનું દોરડું.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 352,
+   "status": "agreed",
+   "headword": "ચોણુ",
+   "pos": "ક્રિ.",
+   "gloss": "કહેવા.",
+   "variants": {
+    "sonnet": {
+     "headword": "ચોણુ",
+     "pos": "ક્રિ.",
+     "gloss": "કહેવા.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ચોણુ",
+     "pos": "ક્રિ.",
+     "gloss": "કહેવા.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ચોણુ",
+     "pos": "ક્રિ.",
+     "gloss": "કહેવા.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 353,
+   "status": "agreed",
+   "headword": "ચોપો",
+   "pos": "ના. પૂ.",
+   "gloss": "ઢોર. ચોપાં,ઢોરાં. [ચારપગાં.]",
+   "variants": {
+    "sonnet": {
+     "headword": "ચોપો",
+     "pos": "ના. પૂ.",
+     "gloss": "ઢોર. ચોપાં,ઢોરાં. [ચારપગાં.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ચોપો",
+     "pos": "ના. પૂ.",
+     "gloss": "ઢોર. ચોપાં,ઢોરાં. [ચારપગાં.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ચોપો",
+     "pos": "ના. પૂ.",
+     "gloss": "ઢોર. ચોપાં, ઢોરાં. [ચારપગાં.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 354,
+   "status": "agreed",
+   "headword": "ચોમલ",
+   "pos": "અ.",
+   "gloss": "ચોમેર, ચારેતરફ.",
+   "variants": {
+    "sonnet": {
+     "headword": "ચોમલ",
+     "pos": "અ.",
+     "gloss": "ચોમેર, ચારેતરફ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ચોમલ",
+     "pos": "અ.",
+     "gloss": "ચોમેર, ચારેતરફ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ચોમલ",
+     "pos": "અ.",
+     "gloss": "ચોમેર, ચારેતરફ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 355,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "ચોવાબો",
+     "pos": "ક્રિ.",
+     "gloss": "કહેવારો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ચોવાબો",
+     "pos": "ક્રિ.",
+     "gloss": "કહેવાશે.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ચોવાખો",
+     "pos": "ક્રિ.",
+     "gloss": "કહેવાશે.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 356,
+   "status": "agreed",
+   "headword": "ચોરાવ",
+   "pos": "ક્રિ.",
+   "gloss": "ખીજવ. ચોરાવે, ખીજવે. ચોરાવને",
+   "variants": {
+    "sonnet": {
+     "headword": "ચોરાવ",
+     "pos": "ક્રિ.",
+     "gloss": "ખીજવ. ચોરાવે, ખીજવે. ચોરાવને",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ચોરાવ",
+     "pos": "ક્રિ.",
+     "gloss": "ખીજવ. ચોરાવે, ખીજવે. ચોરાવને",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ચોરાવ",
+     "pos": "ક્રિ.",
+     "gloss": "ખીજવ. ચોરાવે, ખીજવે. ચોરાવને",
+     "uncertain": false
+    }
+   }
+  }
+ ]
+}

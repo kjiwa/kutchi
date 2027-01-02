@@ -1,0 +1,572 @@
+{
+ "leaf": 61,
+ "printed_page": "૫૫",
+ "printed_pages": {
+  "sonnet": "૫૫",
+  "helium": "૫૫",
+  "flash": "૫૫"
+ },
+ "entries": [
+  {
+   "id": 1056,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "વરેડ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "વેરો, કર, ખરોશબ્દ વેઠછે. [કચ્છમાં ગામ ધણી વેઠ બાબતનો વેરો ઊધરાવેછે તેને “વરેડ કહેછે.”]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "વરેડ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "વેરો, કર, ખરોશબ્દ વેઠછે. [કચ્છમાં ગામ ધણી વેઠ બાબતનો વેરો ઊઘરાવેછે તેને “વરેડ કહેછે.”]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "વરેડ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "વેરો, કર, ખરો શબ્દ વેઠછે. [કચ્છમાં ગામ ધણી વેઠ બાબતનો વેરો ઊઘરાવેછે તેને “વરેડ કહેછે.”]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1057,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "વેસા",
+     "pos": "ના. પૂ.",
+     "gloss": "વિશામો, વિશ્રામ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "વેસા",
+     "pos": "ના. પૂ.",
+     "gloss": "વિસામો, વિશ્રામ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "વેસો",
+     "pos": "ના. પૂ.",
+     "gloss": "વિસામો, વિશ્રામ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1058,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "વોણુ",
+     "pos": "ના.પૂ.",
+     "gloss": "વણુ, કપાસના છોડ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "વોણ",
+     "pos": "ના. પૂ.",
+     "gloss": "વણ, કપાસના છોડ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "વોણુ",
+     "pos": "ના.પૂ.",
+     "gloss": "વણ, કપાસના છોડ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1059,
+   "status": "agreed",
+   "headword": "વોદ",
+   "pos": "ના.પૂ.",
+   "gloss": "શરત, હોડ.",
+   "variants": {
+    "sonnet": {
+     "headword": "વોદ",
+     "pos": "ના.પૂ.",
+     "gloss": "શરત, હોડ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "વોદ",
+     "pos": "ના. પૂ.",
+     "gloss": "શરત, હોડ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "વોદ",
+     "pos": "ના.પૂ.",
+     "gloss": "શરત, હોડ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1060,
+   "status": "agreed",
+   "headword": "વંજણી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "વિંજણો, પંખો.",
+   "variants": {
+    "sonnet": {
+     "headword": "વંજણી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "વિંજણો, પંખો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "વંજણી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "વિંજણો, પંખો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "વંંજણી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "વિંજણો, પંખો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1061,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "વંજણુ",
+     "pos": "ક્રિ.",
+     "gloss": "જાવા.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "વંજણ",
+     "pos": "ક્રિ.",
+     "gloss": "જવા.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "વંજણુ",
+     "pos": "ક્રિ.",
+     "gloss": "જવા.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1062,
+   "status": "agreed",
+   "headword": "વંજાડી",
+   "pos": "ક્રિ.",
+   "gloss": "ખોઈ.",
+   "variants": {
+    "sonnet": {
+     "headword": "વંજાડી",
+     "pos": "ક્રિ.",
+     "gloss": "ખોઈ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "વંજાડી",
+     "pos": "ક્રિ.",
+     "gloss": "ખોઈ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "વંજડી",
+     "pos": "ક્રિ.",
+     "gloss": "ખોઈ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1063,
+   "status": "agreed",
+   "headword": "વંજી",
+   "pos": "ના.સ્ત્રી.",
+   "gloss": "વાંસની ચીપો. વંજિયું, ખપાટિઆં, વાંસલા.",
+   "variants": {
+    "sonnet": {
+     "headword": "વંજી",
+     "pos": "ના.સ્ત્રી.",
+     "gloss": "વાંસની ચીપો. વંજિયું, ખપાટિઆં, વાંસલા.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "વંજી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "વાંસની ચીપો. વંજિયું, ખપાટિઆં, વાંસલા.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "વંજી",
+     "pos": "ના.સ્ત્રી.",
+     "gloss": "વાંસની ચીપો. વંજિયું, ખપાટિઓં, વાંસલા.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1064,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "વંઢ",
+     "pos": "ના.સ્ત્રી.",
+     "gloss": "મધુરી, રાંધેલું અનાજ ભીખવું તે. [કચ્છમાં-સુલ્લાં રોટલા માગે છે તેને “વંઢ” કહે છે.]",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "વંઢ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "મધુરી, રાંધેલું અનાજ ભીખવું તે. [કચ્છમાં સુક્કાં રોટલા માગે છે તેને “વંઢ” કહે છે.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "વંઠ",
+     "pos": "ના.સ્ત્રી.",
+     "gloss": "મધુરી, રાંધેલું અનાજ ભીખવું તે.[કચ્છમાં મુલ્લાં રોટલા માગે છે તેને “વંઠ” કહે છે.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1065,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "શડબ્બો",
+     "pos": "ના. પૂ.",
+     "gloss": "શેડો. [નાક માંથી લીટ નીકળે છે તે.]",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "શડખો",
+     "pos": "ના. પૂ.",
+     "gloss": "શેડા. [નાક માંથી લીટ નીકળે છે તે.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "શડખ્ખો",
+     "pos": "ના. પૂ.",
+     "gloss": "શેડો. [નાક માંથી લીટ નીકળે છે તે.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1066,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "શણુ",
+     "pos": "ના. પૂ.",
+     "gloss": "સઢ, વહાણુનો વાવટો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "શણ",
+     "pos": "ના. પૂ.",
+     "gloss": "સઢ, વહાણનો વાવટો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "શણુ",
+     "pos": "ના. પૂ.",
+     "gloss": "સઢ, વહાણનો વાવટો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1067,
+   "status": "agreed",
+   "headword": "શવ",
+   "pos": "ના. પૂ.",
+   "gloss": "શિવ.",
+   "variants": {
+    "sonnet": {
+     "headword": "શવ",
+     "pos": "ના. પૂ.",
+     "gloss": "શિવ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "શવ",
+     "pos": "ના. પૂ.",
+     "gloss": "શિવ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "શવ",
+     "pos": "ના. પૂ.",
+     "gloss": "શિવ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1068,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "શાઉડો",
+     "pos": "વિ. પૂ.",
+     "gloss": "સુંવાળો, [બેઠારૂં]તરતી નહીં લીધેલી. શાઉડી, સુંવાળી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "શાઉડો",
+     "pos": "વિ. પૂ.",
+     "gloss": "સુંવાળો, [બેઠારૂં] તરસ્તી નહીં લીધેલી. શાઉડી, સુંવાળી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "શાઉડો",
+     "pos": "વિ. પૂ.",
+     "gloss": "સુંવાળો,[ખોડારૂં]તસ્તી નહીં લીધેલી. શાઉડી, સુંવાળી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1069,
+   "status": "agreed",
+   "headword": "શિક્કો",
+   "pos": "ના. પૂ.",
+   "gloss": "ડામર, રોગાન.",
+   "variants": {
+    "sonnet": {
+     "headword": "શિક્કો",
+     "pos": "ના. પૂ.",
+     "gloss": "ડામર, રોગાન.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "શિક્રો",
+     "pos": "ના. પૂ.",
+     "gloss": "ડામર, રોગાન.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "શિક્કો",
+     "pos": "ના. પૂ.",
+     "gloss": "ડામર, રોગાન.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1070,
+   "status": "agreed",
+   "headword": "શીંભે",
+   "pos": "કૃ.",
+   "gloss": "ગોઠે. સહન થાય.",
+   "variants": {
+    "sonnet": {
+     "headword": "શીંભે",
+     "pos": "કૃ.",
+     "gloss": "ગોઠે. સહન થાય.",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "શીંભે",
+     "pos": "ક્રિ.",
+     "gloss": "ગોઠે. સહન થાય.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "શીંભે",
+     "pos": "કૃ.",
+     "gloss": "ગોઠે. સહન થાય.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1071,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "શિઆડો",
+     "pos": "ના.પૂ.",
+     "gloss": "શિઆળ. શિઆડી, શિઆળની માદા.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "શિયાડો",
+     "pos": "ના. પૂ.",
+     "gloss": "શિઆળ. શિયાડી, શિઆળની માદા.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "શચ્ચિાડો",
+     "pos": "ના.પૂ.",
+     "gloss": "શિયાળ. શિચ્ચિાડી, શિયાળની માદા.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1072,
+   "status": "agreed",
+   "headword": "શિયાડો",
+   "pos": "ના. પૂ.",
+   "gloss": "શિઆળો.",
+   "variants": {
+    "sonnet": {
+     "headword": "શિયાડો",
+     "pos": "ના. પૂ.",
+     "gloss": "શિઆળો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "શિયાડો",
+     "pos": "ના. પૂ.",
+     "gloss": "શિઆળો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "શિયાડો",
+     "pos": "ના. પૂ.",
+     "gloss": "શિયાળો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1073,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "શિરાણુ",
+     "pos": "ના. પૂ.",
+     "gloss": "શીરામણુ, સવારનું જમણુ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "શિરાણ",
+     "pos": "ના. પૂ.",
+     "gloss": "શીરામણ, સવારનું જમણ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "શિરાણુ",
+     "pos": "ના. પૂ.",
+     "gloss": "શીરામણ, સવારનું જમણ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1074,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "શિંઆર",
+     "pos": "ના. પૂ.",
+     "gloss": "શેવાળ, પાણીમાં લીલ થાયછે તે.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "શિયાર",
+     "pos": "ના. પૂ.",
+     "gloss": "શેવાળ, પાણીમાં લીલ થાયછે તે.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "શિંચ્યાર",
+     "pos": "ના. પૂ.",
+     "gloss": "શેવાળ, પાણીમાં લીલ થાય છે તે.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1075,
+   "status": "agreed",
+   "headword": "શેડ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "શાહુડી. શેડયું, શાહુડીઓ.",
+   "variants": {
+    "sonnet": {
+     "headword": "શેડ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "શાહુડી. શેડયું, શાહુડીઓ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "શેડ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "શાહુડી. શેડ્યું, શાહુડીઓ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "શેડ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "શાહુડી. શેડયું, શાહુડીઓ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1076,
+   "status": "agreed",
+   "headword": "શેડી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ધોળી. શેડીમીટી, ધોળી માટી.",
+   "variants": {
+    "sonnet": {
+     "headword": "શેડી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ધોળી. શેડીમીટી, ધોળી માટી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "શેડી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ઘોળી. શેડીમીટી, ઘોળી માટી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "શેડી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ધોળી. શેડીમીટી, ધોળી માટી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1077,
+   "status": "agreed",
+   "headword": "શેણુ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "સમળી, સમડી. શેણ્યું, સમડિઓ.",
+   "variants": {
+    "sonnet": {
+     "headword": "શેણુ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "સમળી, સમડી. શેણ્યું, સમડિઓ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "શેણ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "સમળી, સમડી. શેણ્યું, સમડિઓ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "શેણુ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "સમળી, સમડી. શેણ્યું, સમડિઓ.",
+     "uncertain": false
+    }
+   }
+  }
+ ]
+}

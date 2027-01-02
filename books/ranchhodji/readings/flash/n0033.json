@@ -1,0 +1,155 @@
+{
+ "leaf": 33,
+ "model": "openrouter:google/gemini-3.8-flash",
+ "reasoning": "low",
+ "printed_page": "૨૭",
+ "entries": [
+  {
+   "headword": "તરખીયું",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "છુંદણાં. તરખી. છુંદણું.",
+   "uncertain": false
+  },
+  {
+   "headword": "તરાર",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "તરવાર.",
+   "uncertain": false
+  },
+  {
+   "headword": "તરા",
+   "pos": "ના. પૂ.",
+   "gloss": "તળાવ. તરાઈ તળાવડી.",
+   "uncertain": false
+  },
+  {
+   "headword": "તસ",
+   "pos": "ના. પૂ.",
+   "gloss": "માટલી. આને તસલો પણ કહેછે.",
+   "uncertain": false
+  },
+  {
+   "headword": "તળોટ",
+   "pos": "ના. પૂ.",
+   "gloss": "ખુરાકીની જકાત, માપું.",
+   "uncertain": false
+  },
+  {
+   "headword": "તળોટી",
+   "pos": "વિ. પૂ.",
+   "gloss": "માપાદાર, જકાત લેનાર.",
+   "uncertain": false
+  },
+  {
+   "headword": "ત્રાકડી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ત્રાજવું. ત્રાંકડિયું ત્રાજવાં.",
+   "uncertain": false
+  },
+  {
+   "headword": "તાંકડ",
+   "pos": "ના. પૂ.",
+   "gloss": "લૂગડું, લૂગડાં.",
+   "uncertain": false
+  },
+  {
+   "headword": "તાજાણુ",
+   "pos": "ના. પૂ.",
+   "gloss": "ચાબકો.",
+   "uncertain": false
+  },
+  {
+   "headword": "તાડી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "આગળી, આગળિયો. [કમાડ બંધ રાખવાનો સંચો.]",
+   "uncertain": false
+  },
+  {
+   "headword": "તિડો",
+   "pos": "ના. પૂ.",
+   "gloss": "વાંસો. તિડા વાંસાનાં હાડકાં.",
+   "uncertain": false
+  },
+  {
+   "headword": "તાબુસ",
+   "pos": "ના. પૂ.",
+   "gloss": "તાબુત, ડોલો, તાજિયો.",
+   "uncertain": false
+  },
+  {
+   "headword": "તારૂ",
+   "pos": "ના. પૂ.",
+   "gloss": "તરિયો, પાણીમાં તરનાર.",
+   "uncertain": false
+  },
+  {
+   "headword": "તારો",
+   "pos": "ના. પૂ.",
+   "gloss": "તાળું. તારા તાળાં.",
+   "uncertain": false
+  },
+  {
+   "headword": "ત્રાંસ",
+   "pos": "ના. પૂ",
+   "gloss": "તાસક, ત્રાંબા પીતળની કથરોટ.",
+   "uncertain": false
+  },
+  {
+   "headword": "તુરછી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "તુલશી [એક પવિત્ર છોડ.]",
+   "uncertain": false
+  },
+  {
+   "headword": "તેં",
+   "pos": "અ.",
+   "gloss": "ઉપર.",
+   "uncertain": false
+  },
+  {
+   "headword": "ત્રે",
+   "pos": "વિ.",
+   "gloss": "ત્રણ.",
+   "uncertain": false
+  },
+  {
+   "headword": "તેડો",
+   "pos": "વિ. પૂ.",
+   "gloss": "તેવો. તેડા તેવા. તેડી તેવી.",
+   "uncertain": false
+  },
+  {
+   "headword": "તેંકે",
+   "pos": "સ.",
+   "gloss": "તેને.",
+   "uncertain": false
+  },
+  {
+   "headword": "તેર",
+   "pos": "અ",
+   "gloss": "ત્યારે.",
+   "uncertain": false
+  },
+  {
+   "headword": "તોકે",
+   "pos": "સ.",
+   "gloss": "તારે, તને, [કે બીજીનો પ્રત્યય.]",
+   "uncertain": false
+  },
+  {
+   "headword": "તોંગલ",
+   "pos": "ના. પૂ.",
+   "gloss": "કુન્ડળ, [કાનમાં પેહેરવાનાં ચોકડાં.]",
+   "uncertain": false
+  },
+  {
+   "headword": "તોમ",
+   "pos": "ના. પૂ.",
+   "gloss": "તુંબડું. તોમા તુમડાં. તોમી તુમડી.",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 2139,
+ "output_tokens": 1217,
+ "cost_usd": 0.006168
+}

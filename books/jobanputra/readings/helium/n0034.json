@@ -1,0 +1,299 @@
+{
+ "leaf": 34,
+ "model": "openrouter:google/gemini-helium",
+ "reasoning": "low",
+ "printed_page": "૧૭",
+ "entries": [
+  {
+   "headword": "હેર",
+   "pos": "",
+   "gloss": "હમણા",
+   "uncertain": true
+  },
+  {
+   "headword": "હેવર",
+   "pos": "",
+   "gloss": "અત્યારે",
+   "uncertain": false
+  },
+  {
+   "headword": "કડેં",
+   "pos": "",
+   "gloss": "ક્યારે",
+   "uncertain": false
+  },
+  {
+   "headword": "જડે",
+   "pos": "",
+   "gloss": "જ્યારે",
+   "uncertain": true
+  },
+  {
+   "headword": "તડેં",
+   "pos": "",
+   "gloss": "ત્યારે",
+   "uncertain": false
+  },
+  {
+   "headword": "હેવર",
+   "pos": "",
+   "gloss": "તત્કાળ",
+   "uncertain": false
+  },
+  {
+   "headword": "પલમેં",
+   "pos": "",
+   "gloss": "પલકમાં",
+   "uncertain": false
+  },
+  {
+   "headword": "રોજ",
+   "pos": "",
+   "gloss": "હમેશાં",
+   "uncertain": false
+  },
+  {
+   "headword": "અજ",
+   "pos": "",
+   "gloss": "આજ",
+   "uncertain": false
+  },
+  {
+   "headword": "કાલ",
+   "pos": "",
+   "gloss": "કાલે",
+   "uncertain": false
+  },
+  {
+   "headword": "હિનસાલ",
+   "pos": "",
+   "gloss": "ઓણ",
+   "uncertain": false
+  },
+  {
+   "headword": "પર",
+   "pos": "",
+   "gloss": "પોહોર",
+   "uncertain": false
+  },
+  {
+   "headword": "ત્રેયાવરે",
+   "pos": "",
+   "gloss": "પરાર",
+   "uncertain": false
+  },
+  {
+   "headword": "હેવર",
+   "pos": "",
+   "gloss": "હાલ",
+   "uncertain": false
+  },
+  {
+   "headword": "કડેં",
+   "pos": "",
+   "gloss": "કદિ",
+   "uncertain": false
+  },
+  {
+   "headword": "વરંધે",
+   "pos": "",
+   "gloss": "વળતી",
+   "uncertain": false
+  },
+  {
+   "headword": "અઆ",
+   "pos": "",
+   "gloss": "હજી",
+   "uncertain": false
+  },
+  {
+   "headword": "જલદી",
+   "pos": "",
+   "gloss": "તરત",
+   "uncertain": false
+  },
+  {
+   "headword": "પેલા",
+   "pos": "",
+   "gloss": "પ્રથમ",
+   "uncertain": false
+  },
+  {
+   "headword": "આખર",
+   "pos": "",
+   "gloss": "અંતે",
+   "uncertain": false
+  },
+  {
+   "headword": "તેડેમેં",
+   "pos": "",
+   "gloss": "તેવામા",
+   "uncertain": false
+  },
+  {
+   "headword": "પોય",
+   "pos": "",
+   "gloss": "પછી",
+   "uncertain": false
+  },
+  {
+   "headword": "છેટે",
+   "pos": "",
+   "gloss": "અંતરે",
+   "uncertain": false
+  },
+  {
+   "headword": "ડાનકી",
+   "pos": "",
+   "gloss": "હમેશા",
+   "uncertain": false
+  },
+  {
+   "headword": "ડીંયાણી",
+   "pos": "",
+   "gloss": "રોજ રોજ",
+   "uncertain": false
+  },
+  {
+   "headword": "ફેરાફેરે",
+   "pos": "",
+   "gloss": "ઘડીઘડી",
+   "uncertain": false
+  },
+  {
+   "headword": "હૈયા હૈયા",
+   "pos": "",
+   "gloss": "જલદી જલદી",
+   "uncertain": false
+  },
+  {
+   "headword": "તિત",
+   "pos": "",
+   "gloss": "ત્યાં",
+   "uncertain": false
+  },
+  {
+   "headword": "જિત",
+   "pos": "",
+   "gloss": "જ્યાં",
+   "uncertain": false
+  },
+  {
+   "headword": "કિત",
+   "pos": "",
+   "gloss": "ક્યાં",
+   "uncertain": false
+  },
+  {
+   "headword": "વટ",
+   "pos": "",
+   "gloss": "પાસે",
+   "uncertain": false
+  },
+  {
+   "headword": "ઓડો",
+   "pos": "",
+   "gloss": "નજીક",
+   "uncertain": false
+  },
+  {
+   "headword": "લગોલગ",
+   "pos": "",
+   "gloss": "લગભગ",
+   "uncertain": false
+  },
+  {
+   "headword": "છેટે",
+   "pos": "",
+   "gloss": "દૂર",
+   "uncertain": false
+  },
+  {
+   "headword": "પુઠિયા",
+   "pos": "",
+   "gloss": "પાછળ",
+   "uncertain": false
+  },
+  {
+   "headword": "મથે",
+   "pos": "",
+   "gloss": "ઉંચે",
+   "uncertain": false
+  },
+  {
+   "headword": "હેઠ",
+   "pos": "",
+   "gloss": "હેઠળ",
+   "uncertain": false
+  },
+  {
+   "headword": "વચ્ચ",
+   "pos": "",
+   "gloss": "મધ્ય",
+   "uncertain": false
+  },
+  {
+   "headword": "મિંજ",
+   "pos": "",
+   "gloss": "માંહે",
+   "uncertain": false
+  },
+  {
+   "headword": "પેલો",
+   "pos": "",
+   "gloss": "પેહેલો",
+   "uncertain": false
+  },
+  {
+   "headword": "છેલો",
+   "pos": "",
+   "gloss": "છેલ્લો",
+   "uncertain": false
+  },
+  {
+   "headword": "ઈં",
+   "pos": "",
+   "gloss": "આમ",
+   "uncertain": false
+  },
+  {
+   "headword": "તીં",
+   "pos": "",
+   "gloss": "તેમ",
+   "uncertain": false
+  },
+  {
+   "headword": "જીં",
+   "pos": "",
+   "gloss": "જેમ",
+   "uncertain": false
+  },
+  {
+   "headword": "કીં",
+   "pos": "",
+   "gloss": "કેમ",
+   "uncertain": false
+  },
+  {
+   "headword": "હરેં",
+   "pos": "",
+   "gloss": "હળવે",
+   "uncertain": false
+  },
+  {
+   "headword": "મ",
+   "pos": "",
+   "gloss": "ના",
+   "uncertain": false
+  },
+  {
+   "headword": "નાંય",
+   "pos": "",
+   "gloss": "નથી",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 2106,
+ "output_tokens": 3190,
+ "cost_usd": 0.027084
+}

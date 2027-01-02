@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% from "macros.html" import letter, rows as entry_rows, guide %}
+{% block title %}{% if found %}Kutchi Words That Start With {{ found.script }}{% if found.exact %} ({{ found.exact }}){% endif %}{% else %}Kutchi Words With No First Letter Read{% endif %}, in {{ book.cited_as }}, {{ book.year }}{% endblock %}
+{% block main %}
+{% call(neighbour) guide("Letters before and after", before, {"href": "/" ~ book.key ~ "/", "name": book.cited_as ~ ", " ~ book.year}, after) %}{{ letter(neighbour.found) }}{% endcall %}
+<h1 class="page-title">{{ letter(found) }}</h1>
+{% if found %}
+<p>{{ counted }} whose headword starts with this letter, in the book's order.</p>
+{% else %}
+<p>{{ counted }}. No headword was read on them, or the headword as read starts with a vowel sign and not a letter.</p>
+{% endif %}
+{{ entry_rows(rows) }}
+{% endblock %}

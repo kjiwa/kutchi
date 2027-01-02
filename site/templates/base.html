@@ -1,0 +1,61 @@
+{% from "macros.html" import lookup, licence %}
+{% macro section_links() %}
+{% for name, href in sections %}
+<li><a class="door" href="{{ href }}"{% if canonical == origin ~ href %} aria-current="page"{% elif canonical.startswith(origin ~ href) %} aria-current="true"{% endif %}>{{ name }}</a></li>
+{% endfor %}
+{% endmacro %}
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; script-src 'self'; connect-src 'self'; form-action 'self'; base-uri 'none'">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="{{ canvas.light }}">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="{{ canvas.dark }}">
+{% set own %}{% block title %}{% endblock %}{% endset %}
+<title>{{ own }}{% block suffix %} | {{ site_name }}{% endblock %}</title>
+<meta name="description" content="{{ description }}">
+{% block robots %}{% endblock %}
+<link rel="canonical" href="{{ canonical }}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{ site_name }}">
+<meta property="og:title" content="{{ own }}">
+<meta property="og:description" content="{{ description }}">
+<meta property="og:url" content="{{ canonical }}">
+<meta property="og:image" content="{{ card }}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{{ site_name }}: Kutchi words from printed books, with meanings in English">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/icon.png" type="image/png" sizes="192x192">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/icon.png">
+<link rel="stylesheet" href="/tokens.css">
+<link rel="stylesheet" href="/site.css">
+{% block styles %}{% endblock %}
+</head>
+<body{% block width %}{% endblock %}>
+<a class="skip" href="#main">Skip to the Content</a>
+<header class="masthead">
+<a class="masthead-name" href="/">{{ site_name }}</a>
+<nav class="masthead-nav" aria-label="Site">
+<ul class="doors">
+{{ section_links() }}</ul>
+</nav>
+{% block masthead %}{{ lookup("small", "") }}{% endblock %}
+</header>
+<main class="page" id="main" tabindex="-1">
+{% block main %}{% endblock %}
+</main>
+<footer class="colophon">
+<nav aria-label="Footer">
+<ul class="doors">
+{{ section_links() }}<li><a class="door" href="/data/">Download the Data</a></li>
+<li><a class="door" href="mailto:{{ contact }}">{{ contact }}</a></li>
+</ul>
+</nav>
+<p>{{ licence(book if book is defined else none) }}</p>
+</footer>
+{% block scripts %}{% endblock %}
+</body>
+</html>

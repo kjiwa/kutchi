@@ -1,0 +1,584 @@
+{
+ "leaf": 20,
+ "printed_page": "૧૪",
+ "printed_pages": {
+  "sonnet": "૧૪",
+  "helium": "૧૪",
+  "flash": "૧૪"
+ },
+ "entries": [
+  {
+   "id": 256,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "ગજણુ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ગર્જના. [વરસાદ ગાજે તે]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ગજણ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ગર્જના. [વરસાદ ગાજે તે]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ગજણ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ગર્જના. [વરસાદ ગાજે તે]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 257,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "ગજણુ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ગરજણુ. [એક મોટી ચાંચવાળું પક્ષી]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ગજણ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ગરજણ. [એક મોટી ચાંચવાળું પક્ષી]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ગજણુ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ગરજણ. [એક મોટી ચાંચવાળું પક્ષી]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 258,
+   "status": "agreed",
+   "headword": "ગટક",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ખારેકનો ઠળિઓ. ગટકુ ઠળિઆ.",
+   "variants": {
+    "sonnet": {
+     "headword": "ગટક",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ખારેકનો ઠળિઓ. ગટકુ ઠળિઆ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ગટક",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ખારેકનો ઠળિઓ. ગટકુ ઠળિઆ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ગટક",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ખારેકના ઠળિઓ. ગટકું ઠળિઓ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 259,
+   "status": "agreed",
+   "headword": "ગટ્ટો",
+   "pos": "ના. પૂ.",
+   "gloss": "કોળિઓ. ગટ્ટા કોળિઆ.",
+   "variants": {
+    "sonnet": {
+     "headword": "ગટ્ટો",
+     "pos": "ના. પૂ.",
+     "gloss": "કોળિઓ. ગટ્ટા કોળિઆ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ગટ્ટો",
+     "pos": "ના. પૂ.",
+     "gloss": "કોળિઓ. ગટ્ટા કોળિઆ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ગટ્ટો",
+     "pos": "ના. પૂ.",
+     "gloss": "ઠળિઓ. ગટ્ટાગઠળિઓ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 260,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "ગડખી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ગોખલો. ગડખિયું ગોખલા [ગવાક્ષ ઊપરથી.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ગડખી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ગોખલો. ગડખિયું ગોખલા [ગવાક્ષ ઉપરથી.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ગડખી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ગોખલો. ગડખિયું ગોખલા [ગવાક્ષ ઉપરથી.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 261,
+   "status": "agreed",
+   "headword": "ગડર",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "એળ, કીડો. ગડરૂ એળ્યો, કીડા.",
+   "variants": {
+    "sonnet": {
+     "headword": "ગડર",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "એળ, કીડો. ગડરૂ એળ્યો, કીડા.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ગડર",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "એળ, કીડો. ગડરૂ એળ્યો, કીડા.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ગડર",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "એળ, કીડો. ગડરૂ એળો, કીડા.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 262,
+   "status": "agreed",
+   "headword": "ગડલ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "નાની ગાડી. [છોકરાંને રમવાની]",
+   "variants": {
+    "sonnet": {
+     "headword": "ગડલ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "નાની ગાડી. [છોકરાંને રમવાની]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ગડલ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "નાની ગાડી. [છોકરાંને રમવાની]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ગડલ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "નાની ગાડી. [છોકરાંને રમવાની]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 263,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "ગડોડૉ",
+     "pos": "ના. પૂ.",
+     "gloss": "ગધેડો ગડોડૉ ગધેડા ગડોડી અથવા ગડૅું ગધેડી.",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "ગડોડોં",
+     "pos": "ના. પૂ.",
+     "gloss": "ગધેડો ગડોડૉં ગધેડા ગડોડી અથવા ગડું ગધેડી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ગડોડોં",
+     "pos": "ના. પૂ.",
+     "gloss": "ગધેડો ગડોડાં ગધેડા ગડોડી અથવા ગડું ગધેડી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 264,
+   "status": "agreed",
+   "headword": "ગડ્ડો",
+   "pos": "ના. પૂ.",
+   "gloss": "ગાડું, ગડ્ડા ગાડાં.",
+   "variants": {
+    "sonnet": {
+     "headword": "ગડ્ડો",
+     "pos": "ના. પૂ.",
+     "gloss": "ગાડું, ગડ્ડા ગાડાં.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ગડ્ડો",
+     "pos": "ના. પૂ.",
+     "gloss": "ગાડું, ગડ્ડા ગાડાં.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ગડ્ડો",
+     "pos": "ના. પૂ.",
+     "gloss": "ગાડું, ગડ્ડા ગાડાં.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 265,
+   "status": "agreed",
+   "headword": "ગત્રી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "કાતળી [શેરડીના સાંઠા વગેરેની કાતળી.]",
+   "variants": {
+    "sonnet": {
+     "headword": "ગત્રી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "કાતળી [શેરડીના સાંઠા વગેરેની કાતળી.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ગત્રી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "કાતળી [શેરડીના સાંઠા વગેરેની કાતળી.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ગત્રી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "કાતળી [શેરડીના સાંઠા વગેરેની કાતળી.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 266,
+   "status": "agreed",
+   "headword": "ગન",
+   "pos": "ના. પૂ.",
+   "gloss": "હાથો. [કુહાડી, કોદાળી વગેરે હથિઆરોને લાકડાના હાથા હોય તે]",
+   "variants": {
+    "sonnet": {
+     "headword": "ગન",
+     "pos": "ના. પૂ.",
+     "gloss": "હાથો. [કુહાડી, કોદાળી વગેરે હથિઆરોને લાકડાના હાથા હોય તે]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ગન",
+     "pos": "ના. પૂ.",
+     "gloss": "હાથો. [કુહાડી, કોદાળી વગેરે હથિઆરોને લાકડાના હાથા હોય તે]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ગન",
+     "pos": "ના. પૂ.",
+     "gloss": "હાથો. [કુહાડી, કોદાળી વગેરે હથિઆરોને લાકડાના હાથો હોય તે]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 267,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "ગનુ અથવા ગનો",
+     "pos": "ના. પૂ.",
+     "gloss": "સાંઠો ગના સાંઠા [કનાઊપરથી]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ગનુ અથવા ગનો",
+     "pos": "ના. પૂ.",
+     "gloss": "સાંઠો ગના સાંઠા [કનાળિપરથી]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ગનુ અથવા ગનો",
+     "pos": "ના. પૂ.",
+     "gloss": "સાંઠો ગના સાંઠા [કનાઉપરથી]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 268,
+   "status": "agreed",
+   "headword": "ગભરૂ",
+   "pos": "ના. પૂ.",
+   "gloss": "બાળક, છોકરૂં.",
+   "variants": {
+    "sonnet": {
+     "headword": "ગભરૂ",
+     "pos": "ના. પૂ.",
+     "gloss": "બાળક, છોકરૂં.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ગભરૂ",
+     "pos": "ના. પૂ.",
+     "gloss": "બાળક, છોકરૂં.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ગભરૂ",
+     "pos": "ના. પૂ.",
+     "gloss": "બાળક, છોકરું.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 269,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "ગરત",
+     "pos": "ના, પૂ.",
+     "gloss": "ધી. [ધૃત ઉપરથી]",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "ગરત",
+     "pos": "ના, પૂ.",
+     "gloss": "ઘી. [ઘૃત ઉપરથી]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ગરત",
+     "pos": "ના, પૂ.",
+     "gloss": "ઘી. [ઘૃત ઉપરથી]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 270,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "ગરિઓ",
+     "pos": "ના. પૂ.",
+     "gloss": "ધુંટી.",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "ગરિયો",
+     "pos": "ના. પૂ.",
+     "gloss": "ઘુંટી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ગરિચ્યો",
+     "pos": "ના. પૂ.",
+     "gloss": "ઘૂંટી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 271,
+   "status": "agreed",
+   "headword": "ગલોલી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "બંદુકની ગોળી.",
+   "variants": {
+    "sonnet": {
+     "headword": "ગલોલી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "બંદુકની ગોળી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ગલોલી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "બંદુકની ગોળી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ગલોલી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "બંદુકની ગોળી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 272,
+   "status": "agreed",
+   "headword": "ગલ્લો",
+   "pos": "ના. પૂ.",
+   "gloss": "હડફો, ઇસ્કોતરો.",
+   "variants": {
+    "sonnet": {
+     "headword": "ગલ્લો",
+     "pos": "ના. પૂ.",
+     "gloss": "હડફો, ઇસ્કોતરો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ગલ્લો",
+     "pos": "ના. પૂ.",
+     "gloss": "હડફો, ઇસ્કોતરો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ગલ્લો",
+     "pos": "ના. પૂ.",
+     "gloss": "હડફો, ઇસ્કોતરો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 273,
+   "status": "agreed",
+   "headword": "ગાગલો",
+   "pos": "ના. પૂ.",
+   "gloss": "કાલો.",
+   "variants": {
+    "sonnet": {
+     "headword": "ગાગલો",
+     "pos": "ના. પૂ.",
+     "gloss": "કાલો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ગાગલો",
+     "pos": "ના. પૂ.",
+     "gloss": "કાલો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ગાગલો",
+     "pos": "ના. પૂ.",
+     "gloss": "કાગડો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 274,
+   "status": "agreed",
+   "headword": "ગ્વાત્રી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ગુવારનો ચરો.",
+   "variants": {
+    "sonnet": {
+     "headword": "ગ્વાત્રી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ગુવારનો ચરો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ગ્વાત્રી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ગુવારનો ચરો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ગ્વાત્રી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ગુવારનો ચરો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 275,
+   "status": "agreed",
+   "headword": "ગાભો",
+   "pos": "ના. પૂ.",
+   "gloss": "વાછડો. ગાભી વાછડી.",
+   "variants": {
+    "sonnet": {
+     "headword": "ગાભો",
+     "pos": "ના. પૂ.",
+     "gloss": "વાછડો. ગાભી વાછડી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ગાભો",
+     "pos": "ના. પૂ.",
+     "gloss": "વાછડો. ગાભી વાછડી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ગાભો",
+     "pos": "ના. પૂ.",
+     "gloss": "વાછડો. ગાભી વાછડી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 276,
+   "status": "agreed",
+   "headword": "ગાભોડ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "વાછરૂનાં ટોળાં.",
+   "variants": {
+    "sonnet": {
+     "headword": "ગાભોડ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "વાછરૂનાં ટોળાં.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ગાભોડ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "વાછરૂનાં ટોળાં.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ગાભોડ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "વાછરૂંનાં ટોળાં.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 277,
+   "status": "agreed",
+   "headword": "ગારયું",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ગાળો, ગાર ગાળ.",
+   "variants": {
+    "sonnet": {
+     "headword": "ગારયું",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ગાળો, ગાર ગાળ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ગારયું",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ગાળો, ગાર ગાળ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ગારચ્યું",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ગાળો, ગાર ગાળ.",
+     "uncertain": false
+    }
+   }
+  }
+ ]
+}

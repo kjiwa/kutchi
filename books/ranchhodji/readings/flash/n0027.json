@@ -1,0 +1,125 @@
+{
+ "leaf": 27,
+ "model": "openrouter:google/gemini-3.8-flash",
+ "reasoning": "low",
+ "printed_page": "૨૧",
+ "entries": [
+  {
+   "headword": "છેણુ",
+   "pos": "ના. પૂ.",
+   "gloss": "છાણ.",
+   "uncertain": false
+  },
+  {
+   "headword": "છેલ",
+   "pos": "વિ.",
+   "gloss": "ચોખો, ચોખી, ચોખું.",
+   "uncertain": false
+  },
+  {
+   "headword": "છેલો",
+   "pos": "ના. પૂ.",
+   "gloss": "નેહેર, નાળું.",
+   "uncertain": false
+  },
+  {
+   "headword": "છંઢો અથવા છંડો",
+   "pos": "ના. પૂ.",
+   "gloss": "છાટો. છંઢા છાંટા. છંઢ છાંટ.",
+   "uncertain": false
+  },
+  {
+   "headword": "છંઢ",
+   "pos": "ક્રિ.",
+   "gloss": "છાંટોય, ખંખેર. છંઢિયાંતો ખંખેરું છું. છંઢિયાં ખંખેરું. છંઢો ખંખેરો. છંઢઈ ખંખેરી. છંઢને ખંખેરીશ.",
+   "uncertain": false
+  },
+  {
+   "headword": "જન્ય",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "જાન. પરણવા માટે ગાડાં જોડીને જાયતે.",
+   "uncertain": false
+  },
+  {
+   "headword": "જમચું",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "જાંબુઓ. [આ શબ્દનું એકવચનમાં રૂપ નથી.]",
+   "uncertain": false
+  },
+  {
+   "headword": "જર",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ઓર. વીઆણાપછી જે માટી નીકળેછે તે.",
+   "uncertain": false
+  },
+  {
+   "headword": "જરકલી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ચકલી. જરકલો ચકલો. જરકલીયું ચકલિયો.",
+   "uncertain": false
+  },
+  {
+   "headword": "જાંગડ",
+   "pos": "અ.",
+   "gloss": "ઉબગેડ.",
+   "uncertain": false
+  },
+  {
+   "headword": "જાદ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ખબર, [યાદ ઉપરથી.]",
+   "uncertain": false
+  },
+  {
+   "headword": "જાદી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "યાદગીરી. [માનતા સબબે માથામાં નાની ચોટલી રાખેછે તે.",
+   "uncertain": false
+  },
+  {
+   "headword": "જાતર",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "જાત્રા, મેળો.",
+   "uncertain": false
+  },
+  {
+   "headword": "જિતેતિતે",
+   "pos": "અ.",
+   "gloss": "જ્યાં ત્યાં.",
+   "uncertain": false
+  },
+  {
+   "headword": "જભ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "જીભ.",
+   "uncertain": false
+  },
+  {
+   "headword": "જિભિ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ઉલ. [દાતણ કરતી વખતે જીભઉપરથી મેલ કાઢવામાં આવેછે તે.]",
+   "uncertain": false
+  },
+  {
+   "headword": "જૂઆ",
+   "pos": "ના. પૂ.",
+   "gloss": "જુગાર. જૂઆરી જુગારી.",
+   "uncertain": false
+  },
+  {
+   "headword": "જુડિ",
+   "pos": "ના. પૂ.",
+   "gloss": "જડી, હાથલાગી. જુડયો જડયો, હાથલાગ્યો.",
+   "uncertain": false
+  },
+  {
+   "headword": "જૂડો",
+   "pos": "વિ. પૂ.",
+   "gloss": "ત્રાંસો, ત્રાંસી આંખવાળો, ફાંગો. જૂડી ત્રાંશી, ફાંગી,",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 2139,
+ "output_tokens": 1084,
+ "cost_usd": 0.00566925
+}

@@ -1,0 +1,428 @@
+{
+ "leaf": 18,
+ "printed_page": "૧૨",
+ "printed_pages": {
+  "sonnet": "૧૨",
+  "helium": "૧૨",
+  "flash": "૧૨"
+ },
+ "entries": [
+  {
+   "id": 223,
+   "status": "agreed",
+   "headword": "ખાડી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "હડપચી, દાઢી.",
+   "variants": {
+    "sonnet": {
+     "headword": "ખાડી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "હડપચી, દાઢી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ખાડી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "હડપચી, દાઢી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ખાડી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "હડપચી, દાઢી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 224,
+   "status": "agreed",
+   "headword": "ખાંપ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "દડબું, ચોસલું. ખાંપુ દડવાં, ચોસલાં.",
+   "variants": {
+    "sonnet": {
+     "headword": "ખાંપ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "દડબું, ચોસલું. ખાંપુ દડવાં, ચોસલાં.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ખાંપ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "દડબું, ચોસલું. ખાંપુ દડવાં, ચોસલાં.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ખાંપ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "દડબું, ચોસલું. ખાંપુ દડવાં, ચોસલાં.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 225,
+   "status": "agreed",
+   "headword": "ખાબો",
+   "pos": "ક્રિ.",
+   "gloss": "ખાઇશું.",
+   "variants": {
+    "sonnet": {
+     "headword": "ખાબો",
+     "pos": "ક્રિ.",
+     "gloss": "ખાઇશું.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ખાબો",
+     "pos": "ક્રિ.",
+     "gloss": "ખાઇશું.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ખાખો",
+     "pos": "ક્રિ.",
+     "gloss": "ખાઇશું.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 226,
+   "status": "agreed",
+   "headword": "ખામણો",
+   "pos": "ના. પૂ.",
+   "gloss": "ખાનું. ખામણાં ખાનાં [પેટી વગેરે માં ખાનાં (ખંડ) જૂદાં જૂદાં હોય તે]",
+   "variants": {
+    "sonnet": {
+     "headword": "ખામણો",
+     "pos": "ના. પૂ.",
+     "gloss": "ખાનું. ખામણાં ખાનાં [પેટી વગેરે માં ખાનાં (ખંડ) જૂદાં જૂદાં હોય તે]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ખામણો",
+     "pos": "ના. પૂ.",
+     "gloss": "ખાનું. ખામણાં ખાનાં [પેટી વગેરેમાં ખાનાં (ખંડ) જૂદાં જૂદાં હોય તે]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ખામણો",
+     "pos": "ના. પૂ.",
+     "gloss": "ખાનું. ખામણાં ખાનાં [પેટી વગેરે માં ખાનાં (ખંડ) જૂદાં જૂદાં હોય તે]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 227,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "ખાર",
+     "pos": "ના. પૂ.",
+     "gloss": "દ્વેષ [આ શબ્દ બહુવચનમાંજ બોલાય છે જેમ કે “મુકે એડા ખાર વિયા કે હૈયો”]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ખાર",
+     "pos": "ના. પૂ.",
+     "gloss": "દ્વેષ [આ શબ્દ બહુવચનમાંજ બોલાય છે જેસ કે “મુકે એડા ખાર વિયાકે હૈયો”]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ખાર",
+     "pos": "ના. પૂ.",
+     "gloss": "દ્વેષ [આ શબ્દ બહુવચનમાંજ બોલાય છે જેસકે “મુકે એંડા ખાર વિયા કે હૈયા”]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 228,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "ખારેકિચ્યાલ.",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ખારેકનું ઝાડ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ખારેકિવ્યાલ.",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ખારેકનું ઝાડ.",
+     "uncertain": true
+    },
+    "flash": {
+     "headword": "ખારેકિચ્ચાલ.",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ખારેકનું ઝાડ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 229,
+   "status": "agreed",
+   "headword": "ખારો",
+   "pos": "વિ. પૂ.",
+   "gloss": "કડવું, તીખું મોળું, વગેરે. [મધુર સ્વાદ વગરની બધી ચીજોને ખારો ખારી કહે છે]",
+   "variants": {
+    "sonnet": {
+     "headword": "ખારો",
+     "pos": "વિ. પૂ.",
+     "gloss": "કડવું, તીખું મોળું, વગેરે. [મધુર સ્વાદ વગરની બધી ચીજોને ખારો ખારી કહે છે]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ખારો",
+     "pos": "વિ. પૂ.",
+     "gloss": "કડવું, તીખું મોળું, વગેરે. [મધુર સ્વાદ વગરની બધી ચીજોને ખારો ખારી કહેછે]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ખારો",
+     "pos": "વિ. પૂ.",
+     "gloss": "કડવું, તીખું મોળું, વગેરે. [મધુર સ્વાદ વગરની બધી ચીજોને ખારો ખારી કહે છે]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 230,
+   "status": "agreed",
+   "headword": "ખાર્યો",
+   "pos": "ક્રિ. પૂ.",
+   "gloss": "ખીજ્યો રીસે ભરાયો.",
+   "variants": {
+    "sonnet": {
+     "headword": "ખાર્યો",
+     "pos": "ક્રિ. પૂ.",
+     "gloss": "ખીજ્યો રીસે ભરાયો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ખાર્યો",
+     "pos": "ક્રિ. પૂ.",
+     "gloss": "ખીજ્યો રીસે ભરાયો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ખાર્યો",
+     "pos": "ક્રિ. પૂ.",
+     "gloss": "ખીજ્યો રીસે ભરાયો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 231,
+   "status": "agreed",
+   "headword": "ખારો’લો",
+   "pos": "ના. પૂ.",
+   "gloss": "મોળું લોઢું.",
+   "variants": {
+    "sonnet": {
+     "headword": "ખારો’લો",
+     "pos": "ના. પૂ.",
+     "gloss": "મોળું લોઢું.",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "ખારો'લો",
+     "pos": "ના. પૂ.",
+     "gloss": "મોળું લોઢું.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ખારોલો",
+     "pos": "ના. પૂ.",
+     "gloss": "મોળું લોઢું.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 232,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "ખીં",
+     "pos": "ના. પૂ",
+     "gloss": "ક્ષેમ. ખીંકારૂ ક્ષેમ કહેવું. [ગુજરાત કાઠિયાવાડમાં બાયડિયો એક બીજીને મળતી વખતે “સાઈ” કહેછે તેને આ દેશમાં “ખી” કહેછે.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ખીં",
+     "pos": "ના. પૂ.",
+     "gloss": "ક્ષેમ. ખીંકાફ ક્ષેમ કહેવું. [ગુજરાત કાઠિયાવાડમાં બાયડિયો એક બીજીને મળતી વખતે “સાઈ” કહેછે તેને આ દેશમાં “ખીં” કહેછે.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ખીં",
+     "pos": "ના. પૂ.",
+     "gloss": "ક્ષેમ. ખીંકારૂ ક્ષેમ કહેવું. [ગુજરાત કાઠિયાવાડમાં બાયડિયો એક બીજીને મળતી વખતે “સાઈ” કહેછે તેને આ દેશમાં “ખીં” કહેછે.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 233,
+   "status": "agreed",
+   "headword": "ખીર",
+   "pos": "ના. પૂ",
+   "gloss": "ક્ષીર, દૂધ.",
+   "variants": {
+    "sonnet": {
+     "headword": "ખીર",
+     "pos": "ના. પૂ",
+     "gloss": "ક્ષીર, દૂધ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ખીર",
+     "pos": "ના. પૂ.",
+     "gloss": "ક્ષીર, દૂધ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ખીરૂ",
+     "pos": "ના. પૂ.",
+     "gloss": "ક્ષીર, દૂધ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 234,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "ખીરજ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ખીર [દૂધમાં ચોખા નાંખી તથા ગળામણુ નાંખીને ખાધાનું કરે તે]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ખીરજ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ખીર [દૂધમાં ચોખા નાંખી તથા ગળામણ નાંખીને ખાવાનું કરે તે]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ખીરજ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ખીર [દૂધમાં ચોખા નાંખી તથા ગળામણ નાંખીને ખાવાનું કરે તે]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 235,
+   "status": "agreed",
+   "headword": "ખિલ",
+   "pos": "ક્રિ",
+   "gloss": "હસ્ય, દાંત કાઢ્ય. ખિલાતો હસું છું ખિલાં હસું, ખિલ્યો હસ્યો, ખિલી, હસી ખિલને હસીશ.",
+   "variants": {
+    "sonnet": {
+     "headword": "ખિલ",
+     "pos": "ક્રિ",
+     "gloss": "હસ્ય, દાંત કાઢ્ય. ખિલાતો હસું છું ખિલાં હસું, ખિલ્યો હસ્યો, ખિલી, હસી ખિલને હસીશ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ખિલ",
+     "pos": "ક્રિ",
+     "gloss": "હસ્ય, દાંત કાઢ્ય. ખિલાતો હસું છું ખિલાં હસું, ખિલ્યો હસ્યો, ખિલી, હસી ખિલને હસીશ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ખિલ",
+     "pos": "ક્રિ",
+     "gloss": "હસ્ય, દાંત કાઢ્ય. ખિલાતો હસું છું ખિલાં હસું, ખિલ્યો હસ્યો, ખિલી, હસી ખિલને હસીશ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 236,
+   "status": "agreed",
+   "headword": "ખિલોડી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ખિસકોલી.",
+   "variants": {
+    "sonnet": {
+     "headword": "ખિલોડી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ખિસકોલી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ખિલોડી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ખિસકોલી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ખિલોડી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ખિસકોલી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 237,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "ખિલી",
+     "pos": "ના. પૂ.",
+     "gloss": "ચત્તો, ખિલી ચત્તી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ખિલો",
+     "pos": "ના. પૂ.",
+     "gloss": "ચત્તો, ખિલી ચત્તી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ખિલો",
+     "pos": "ના. પૂ.",
+     "gloss": "ચત્તો, ખિલી ચત્તી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 238,
+   "status": "agreed",
+   "headword": "ખુઓ",
+   "pos": "ના. પૂ.",
+   "gloss": "કોસ.",
+   "variants": {
+    "sonnet": {
+     "headword": "ખુઓ",
+     "pos": "ના. પૂ.",
+     "gloss": "કોસ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ખુઓ",
+     "pos": "ના. પૂ.",
+     "gloss": "કોસ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ખુઓ",
+     "pos": "ના. પૂ.",
+     "gloss": "કોસ.",
+     "uncertain": false
+    }
+   }
+  }
+ ]
+}

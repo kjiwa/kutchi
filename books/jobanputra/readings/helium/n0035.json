@@ -1,0 +1,197 @@
+{
+ "leaf": 35,
+ "model": "openrouter:google/gemini-helium",
+ "reasoning": "low",
+ "printed_page": "૧૮",
+ "entries": [
+  {
+   "headword": "જરા",
+   "pos": "",
+   "gloss": "થોડું",
+   "uncertain": false
+  },
+  {
+   "headword": "સાવચેડો",
+   "pos": "",
+   "gloss": "ત્રમાર",
+   "uncertain": true
+  },
+  {
+   "headword": "થોડો",
+   "pos": "",
+   "gloss": "થોડું ઘણું",
+   "uncertain": false
+  },
+  {
+   "headword": "બરૂ",
+   "pos": "",
+   "gloss": "જિજો",
+   "uncertain": true
+  },
+  {
+   "headword": "જિજો",
+   "pos": "",
+   "gloss": "અધિક",
+   "uncertain": true
+  },
+  {
+   "headword": "બરાબર",
+   "pos": "",
+   "gloss": "બરાબર",
+   "uncertain": false
+  },
+  {
+   "headword": "ભલો",
+   "pos": "",
+   "gloss": "ભલું",
+   "uncertain": false
+  },
+  {
+   "headword": "ખરો",
+   "pos": "",
+   "gloss": "ખરૂં",
+   "uncertain": false
+  },
+  {
+   "headword": "ઓછો",
+   "pos": "",
+   "gloss": "ઓછું",
+   "uncertain": false
+  },
+  {
+   "headword": "નિકી",
+   "pos": "",
+   "gloss": "નક્કી",
+   "uncertain": true
+  },
+  {
+   "headword": "બેસક",
+   "pos": "",
+   "gloss": "બેશક",
+   "uncertain": false
+  },
+  {
+   "headword": "જજેકરેને",
+   "pos": "",
+   "gloss": "ઘણુંકરીને",
+   "uncertain": false
+  },
+  {
+   "headword": "ત",
+   "pos": "",
+   "gloss": "તો",
+   "uncertain": false
+  },
+  {
+   "headword": "હે",
+   "pos": "",
+   "gloss": "એ",
+   "uncertain": false
+  },
+  {
+   "headword": "ઠીક",
+   "pos": "",
+   "gloss": "ઠીક",
+   "uncertain": false
+  },
+  {
+   "headword": "રવાનો",
+   "pos": "",
+   "gloss": "રવાને",
+   "uncertain": false
+  },
+  {
+   "headword": "પઘરો",
+   "pos": "",
+   "gloss": "પગટ",
+   "uncertain": false
+  },
+  {
+   "headword": "ઘમઘમ",
+   "pos": "",
+   "gloss": "ઘમોઘમ",
+   "uncertain": false
+  },
+  {
+   "headword": "કેડો",
+   "pos": "",
+   "gloss": "કેવો",
+   "uncertain": false
+  },
+  {
+   "headword": "ઘેટો",
+   "pos": "",
+   "gloss": "ઘેટો",
+   "uncertain": true
+  },
+  {
+   "headword": "ઢગો",
+   "pos": "",
+   "gloss": "બળો",
+   "uncertain": true
+  },
+  {
+   "headword": "સીં",
+   "pos": "",
+   "gloss": "સિંહ",
+   "uncertain": false
+  },
+  {
+   "headword": "છોકરો",
+   "pos": "",
+   "gloss": "છોકરો",
+   "uncertain": false
+  },
+  {
+   "headword": "ગડોડો",
+   "pos": "",
+   "gloss": "ગધેડો",
+   "uncertain": false
+  },
+  {
+   "headword": "ચિત્રો",
+   "pos": "",
+   "gloss": "દીપળો",
+   "uncertain": false
+  },
+  {
+   "headword": "ચોપડી",
+   "pos": "",
+   "gloss": "ચોપડી",
+   "uncertain": false
+  },
+  {
+   "headword": "ઘોડી",
+   "pos": "",
+   "gloss": "ઘોડી",
+   "uncertain": false
+  },
+  {
+   "headword": "ગો",
+   "pos": "",
+   "gloss": "ગાય",
+   "uncertain": true
+  },
+  {
+   "headword": "તાપી",
+   "pos": "",
+   "gloss": "તાપી",
+   "uncertain": false
+  },
+  {
+   "headword": "ગોમતી",
+   "pos": "",
+   "gloss": "ગોમતી",
+   "uncertain": false
+  },
+  {
+   "headword": "તરાર",
+   "pos": "",
+   "gloss": "તલવાર",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 2106,
+ "output_tokens": 1916,
+ "cost_usd": 0.017529
+}

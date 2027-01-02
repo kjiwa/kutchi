@@ -1,0 +1,497 @@
+{
+ "leaf": 42,
+ "printed_page": "૩૬",
+ "printed_pages": {
+  "sonnet": "૩૬",
+  "helium": "૩૬",
+  "flash": "૩૬"
+ },
+ "entries": [
+  {
+   "id": 691,
+   "status": "agreed",
+   "headword": "પાંપરો",
+   "pos": "ના. પૂ.",
+   "gloss": "પંપાળ, તસ્તી.",
+   "variants": {
+    "sonnet": {
+     "headword": "પાંપરો",
+     "pos": "ના. પૂ.",
+     "gloss": "પંપાળ, તસ્તી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પાંપરો",
+     "pos": "ના. પૂ.",
+     "gloss": "પંપાળ, તસ્તી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પાંપરો",
+     "pos": "ના. પૂ.",
+     "gloss": "પંપાળ, તસ્તી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 692,
+   "status": "agreed",
+   "headword": "પામ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ખરજ, ચેલ્ય.",
+   "variants": {
+    "sonnet": {
+     "headword": "પામ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ખરજ, ચેલ્ય.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પામ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ખરજ, ચેલ્ય.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પામ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ખરજ, ચેલ્પ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 693,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "પાયો",
+     "pos": "ના. પૂ.",
+     "gloss": "પઈડું. પાયા, પઈડાં.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પાયો",
+     "pos": "ના. પૂ.",
+     "gloss": "પઇડું. પાયા, પઇડાં.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પાયો",
+     "pos": "ના. પૂ.",
+     "gloss": "પઈડું. પાયા, પઇડાં.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 694,
+   "status": "agreed",
+   "headword": "પારીસો",
+   "pos": "ના. પૂ.",
+   "gloss": "પીરસણું, પારીસા,પીરસણા.",
+   "variants": {
+    "sonnet": {
+     "headword": "પારીસો",
+     "pos": "ના. પૂ.",
+     "gloss": "પીરસણું, પારીસા,પીરસણા.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પારીસો",
+     "pos": "ના. પૂ.",
+     "gloss": "પીરસણું, પારીસા, પીરસણા.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પારીસો",
+     "pos": "ના. પૂ.",
+     "gloss": "પીરસણું, પારીસા, પીરસણા.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 695,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "પારેલો",
+     "pos": "ના. પૂ.",
+     "gloss": "પારેવું,કબુતર. પારેંલા, કબૂતરો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પારેલો",
+     "pos": "ના. પૂ.",
+     "gloss": "પારેવું, કબૂતર. પારેંલા, કબૂતરો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પારેલો",
+     "pos": "ના. પૂ.",
+     "gloss": "પારેવું, કબુતર. પારેલા, કબૂતરો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 696,
+   "status": "agreed",
+   "headword": "પારો",
+   "pos": "ના. પૂ.",
+   "gloss": "પારીયું, [ મોરીઆના ઘાટનું લોટીઆ જેવડું માટીનું વાસણ થાયછે.]",
+   "variants": {
+    "sonnet": {
+     "headword": "પારો",
+     "pos": "ના. પૂ.",
+     "gloss": "પારીયું, [ મોરીઆના ઘાટનું લોટીઆ જેવડું માટીનું વાસણ થાયછે.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પારો",
+     "pos": "ના. પૂ.",
+     "gloss": "પારીયું, [ મોરીઆના ઘાટનું લોટીઆ જેવડું માટીનું વાસણ થાયછે.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પારો",
+     "pos": "ના. પૂ.",
+     "gloss": "પારીયું, [મોરીઆના ઘાટનું લોટીઆ જેવડું માટીનું વાસણ થાય છે.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 697,
+   "status": "agreed",
+   "headword": "પાલ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ગુણપાટ.",
+   "variants": {
+    "sonnet": {
+     "headword": "પાલ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ગુણપાટ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પાલ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ગુણપાટ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પાલ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ગુણપાટ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 698,
+   "status": "agreed",
+   "headword": "પાલખી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "પલોઠી.",
+   "variants": {
+    "sonnet": {
+     "headword": "પાલખી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "પલોઠી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પાલખી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "પલોઠી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પાલખી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "પલોઠી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 699,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "પાલો",
+     "pos": "ના. પૂ.",
+     "gloss": "જથો, ઢગલો.[કેરીનો દાબો નાખ્યો હોય, તેને તથા જથાબંધ ગુણો ખડકી મૂકી હોય તેને, “પાલો” કહેછે, પરાળ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પાલો",
+     "pos": "ના. પૂ.",
+     "gloss": "જથા, ઢગલો. [કેરીનો દાબો નાખ્યો હોય, તેને તથા જથાબંધ ગુણો ખડકી મૂકી હોય તેને, “પાલો” કહેછે, પરાળ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પાલો",
+     "pos": "ના. પૂ.",
+     "gloss": "જથો, ઢગલો.[કેરીનો દાબો નાખ્યો હોય, તેને તથા જથ્થાબંધ ગુણો ખડકી મૂકી હોય તેને, “પાલો” કહે છે, પરાળ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 700,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "પાવડી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "તળાવ વગેરેનો કાંઠો બાંધી પગથિઆં મૂક્યાં હોય તે, પાવડાં.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પાવડો",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "તળાવ વગેરેનો કાંઠો બાંધી પગથિઆં મૂક્યાં હોય તે, પાવડાં.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પાવડી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "તળાવ વગેરેના કાંઠા બાંધી પગથિઆં મૂક્યાં હોય તે, પાવડાં.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 701,
+   "status": "agreed",
+   "headword": "પાવ",
+   "pos": "ના. પૂ.",
+   "gloss": "પાયો, ભોંયમાં ખાડો ખોદી અંદર ચણતર [કરવું તે.]",
+   "variants": {
+    "sonnet": {
+     "headword": "પાવ",
+     "pos": "ના. પૂ.",
+     "gloss": "પાયો, ભોંયમાં ખાડો ખોદી અંદર ચણતર [કરવું તે.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પાવ",
+     "pos": "ના. પૂ.",
+     "gloss": "પાયો, ભોંયમાં ખાડો ખોદી અંદર ચણતર [કરવું તે.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પાવ",
+     "pos": "ના. પૂ.",
+     "gloss": "પાયો, ભોંયમાં ખાડો ખોદી અંદર ચણતર કરવું તે.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 702,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "પ્યાસ",
+     "pos": "ના. પૂ",
+     "gloss": "પે, બાપ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પ્યાસ",
+     "pos": "ના. પૂ",
+     "gloss": "પે, આપ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પ્યાસ",
+     "pos": "ના. પૂ",
+     "gloss": "પે, ખાપ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 703,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "પીંગોડો",
+     "pos": "ના. પૂ.",
+     "gloss": "ઘોડિઉં,પીંગોડા, ઘોડિઆં.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પીંગોડો",
+     "pos": "ના. પૂ.",
+     "gloss": "ઘોડિઊ, પીંગોડા, ઘોડિઆં.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પીંગોડો",
+     "pos": "ના. પૂ.",
+     "gloss": "ઘોડિયું, પીંગોડા, ઘોડિયાં.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 704,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "પિંજણુ",
+     "pos": "ના.સ્ત્રી",
+     "gloss": "કપાસ પીંજવાનું યંત્ર,કપાસ પીંજવું તે.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પિંજણ",
+     "pos": "ના.સ્ત્રી",
+     "gloss": "કપાસ પીંજવાનું યંત્ર, કપાસ પીંજવું તે.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પિંજણ",
+     "pos": "ના. સ્ત્રી",
+     "gloss": "કપાસ પીંજવાનું યંત્ર, કપાસ પીંજવું તે.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 705,
+   "status": "agreed",
+   "headword": "પિટ્ટ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "માર, [શિક્ષા] પિટીઆંતો, મારૂં છું. પિટીઆં, મારૂં.પિટને, મારીશ.",
+   "variants": {
+    "sonnet": {
+     "headword": "પિટ્ટ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "માર, [શિક્ષા] પિટીઆંતો, મારૂં છું. પિટીઆં, મારૂં.પિટને, મારીશ.",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "પિટ્ટ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "માર, [શિક્ષા] પિટીઆં તો, મારૂં છું. પિટીઆં, મારૂં. પિટને, મારીશ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પિષ્ટ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "માર, [શિક્ષા] પિટીઆંતો, મારશું. પિટીઆં, મારું. પિટને, મારીશ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 706,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "પિટણુ",
+     "pos": "ના. પૂ.",
+     "gloss": "કુટણું, છાજિઉં.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પિટણ",
+     "pos": "ના. પૂ.",
+     "gloss": "કુટણું, છાજિઊ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પિટણ",
+     "pos": "ના. પૂ.",
+     "gloss": "કુટણું, છાજિયું.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 707,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "પીટિયાંસ",
+     "pos": "ના.પૂ.",
+     "gloss": "પીટ્યા,[બાઈડીઓ છોકરાંને “પીટ્યા, “રોયા”.કહેછે તે.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પીટિયાંસ",
+     "pos": "ના.પૂ.",
+     "gloss": "પીટ્યા, [બાઇડીઓ છોકરાંને “પીટ્યા, “રેયા”. કહેછે તે.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પીટિયાંસ",
+     "pos": "ના.પૂ.",
+     "gloss": "પીટ્યા, [બાઇડીઓ છોકરાંને “પીટ્યા, “રોયા”. કહે છે તે.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 708,
+   "status": "agreed",
+   "headword": "પિંઢ",
+   "pos": "ના. પૂ.",
+   "gloss": "પંડ, પોતે.",
+   "variants": {
+    "sonnet": {
+     "headword": "પિંઢ",
+     "pos": "ના. પૂ.",
+     "gloss": "પંડ, પોતે.",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "પિંપઢ",
+     "pos": "ના. પૂ.",
+     "gloss": "પંડ, પોતે.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પિંઢ",
+     "pos": "ના. પૂ.",
+     "gloss": "પંડ, પોતે.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 709,
+   "status": "agreed",
+   "headword": "પિત્રકારો",
+   "pos": "ના. પૂ.",
+   "gloss": "સાકરકોળું.",
+   "variants": {
+    "sonnet": {
+     "headword": "પિત્રકારો",
+     "pos": "ના. પૂ.",
+     "gloss": "સાકરકોળું.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "પિત્રકારો",
+     "pos": "ના. પૂ.",
+     "gloss": "સાકરકોળું.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "પિત્રકારો",
+     "pos": "ના. પૂ.",
+     "gloss": "સાકરકોળું.",
+     "uncertain": false
+    }
+   }
+  }
+ ]
+}

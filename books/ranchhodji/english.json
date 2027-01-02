@@ -1,0 +1,6058 @@
+{
+ "model": "google/gemini-3.8-flash",
+ "meanings": {
+  "2": {
+   "gloss": "આકડો.",
+   "meaning": "Calotropis plant; a hook, number.",
+   "unrecognised": []
+  },
+  "3": {
+   "gloss": "તોહોમત, આળ.",
+   "meaning": "Accusation, false charge.",
+   "unrecognised": []
+  },
+  "4": {
+   "gloss": "અકરાંતિયો, માણુવગરનો, [બહુખાનારો] નારીજાતીમાં અકેતી.",
+   "meaning": "Glutton, one without manners, [a heavy eater] in feminine form અકેતી.",
+   "unrecognised": []
+  },
+  "5": {
+   "gloss": "આંખ અખિયું આંખો.",
+   "meaning": "Eye; eyes.",
+   "unrecognised": []
+  },
+  "6": {
+   "gloss": "દાણા, કણ, આખાદાણા.",
+   "meaning": "Grains, particle, whole grains.",
+   "unrecognised": []
+  },
+  "7": {
+   "gloss": "થાગડી. અગડિયું થાગડિયો.",
+   "meaning": "Patch. અગડિયું patches.",
+   "unrecognised": []
+  },
+  "8": {
+   "gloss": "મેલી. અગલાશ મેલાઈ અગલો મેલો.",
+   "meaning": "Dirty. અગલાશ dirtiness; અગલો dirty.",
+   "unrecognised": []
+  },
+  "9": {
+   "gloss": "આવ. અચો આવો. અચને આવીશ અચાં આવું અચાંતો, અચાંતી આવુંછું.",
+   "meaning": "Come. અચો come (plural/polite). અચને I will come; અચાં I may come; અચાંતો, અચાંતી I am coming.",
+   "unrecognised": []
+  },
+  "10": {
+   "gloss": "આવજાવ.",
+   "meaning": "Coming and going.",
+   "unrecognised": []
+  },
+  "11": {
+   "gloss": "કચરો.",
+   "meaning": "Garbage, trash.",
+   "unrecognised": []
+  },
+  "12": {
+   "gloss": "ધોળો. અછી ધોળી. અછા ધોળા.",
+   "meaning": "White. અછી white (fem.). અછા white (masc. pl.).",
+   "unrecognised": []
+  },
+  "13": {
+   "gloss": "આંગલી, જામો.",
+   "meaning": "A small bodice or short tunic, a robe or long garment.",
+   "unrecognised": []
+  },
+  "14": {
+   "gloss": "ગામની વસ્તીની નજદીકનું ખેતર.",
+   "meaning": "A field near the inhabited area of a village.",
+   "unrecognised": []
+  },
+  "15": {
+   "gloss": "ચાળણી. [આટો ચાળવાનું વાસણ]",
+   "meaning": "Sieve. [a utensil for sifting flour]",
+   "unrecognised": []
+  },
+  "16": {
+   "gloss": "આડ.",
+   "meaning": "Obstruction, barrier.",
+   "unrecognised": []
+  },
+  "17": {
+   "gloss": "નાડી. [ચોરણા તથા ધાઘરાની",
+   "meaning": "Drawstring. [of trousers or petticoat]",
+   "unrecognised": []
+  },
+  "18": {
+   "gloss": "ચણ્ય. અડે ચણે. અડાબી ચણાવી. ચણીશ.",
+   "meaning": "Build, lay bricks. અડે builds. અડાબી got built. will build.",
+   "unrecognised": []
+  },
+  "19": {
+   "gloss": "મુઝાએલો, અટકચાળો. અતાલ એલી અટકચાળી.",
+   "meaning": "Perplexed, mischievous. અતાલ એલી mischievous (fem.).",
+   "unrecognised": []
+  },
+  "20": {
+   "gloss": "અરધો ત્રાંબીઓ. [અરધી પાઇ",
+   "meaning": "Half a copper coin. [half a pie]",
+   "unrecognised": []
+  },
+  "21": {
+   "gloss": "બાપ. [મોટાભાઇને પણ કહેછે]",
+   "meaning": "Father. [also used for elder brother]",
+   "unrecognised": []
+  },
+  "22": {
+   "gloss": "અજાણતાં.",
+   "meaning": "Unknowingly.",
+   "unrecognised": []
+  },
+  "23": {
+   "gloss": "નઠારો, નબળો. અભરી નઠારી",
+   "meaning": "Bad, weak. અભરી bad (fem.).",
+   "unrecognised": []
+  },
+  "24": {
+   "gloss": "સારોનરતો. અભરીસભ રીનરતી.",
+   "meaning": "Middling, so-so. અભરીસભ રીનરતી.",
+   "unrecognised": []
+  },
+  "25": {
+   "gloss": "ડોસલ. [માણસનું નામ પણ પડે",
+   "meaning": "Old man. [also used as a personal name]",
+   "unrecognised": []
+  },
+  "26": {
+   "gloss": "ડોશીમા.",
+   "meaning": "Old woman, grandmother.",
+   "unrecognised": []
+  },
+  "27": {
+   "gloss": "રેંટીયો, ચરખો.",
+   "meaning": "Spinning wheel.",
+   "unrecognised": []
+  },
+  "28": {
+   "gloss": "આંખલો. [ગોધાને ત્રિશુળ જેવ કાઢેલો હોય તે)",
+   "meaning": "Bull. [a bull branded with a trident mark and set free]",
+   "unrecognised": []
+  },
+  "29": {
+   "gloss": "અસુર મોડું. [વખતજતાં મોડું",
+   "meaning": "Late, delay. [late as time passes]",
+   "unrecognised": []
+  },
+  "30": {
+   "gloss": "અમારો “જો” છઠી વિભક્તિનો",
+   "meaning": "Our; “જો” of the sixth (genitive) case.",
+   "unrecognised": []
+  },
+  "31": {
+   "gloss": "અમને “કે” બીજી વિભક્તિનો પ્ર",
+   "meaning": "To us; “કે” suffix of the second (accusative/dative) case.",
+   "unrecognised": []
+  },
+  "32": {
+   "gloss": "અમે. [પેહેલા પૂરૂષનું બહુ વચન]",
+   "meaning": "We. [first person plural]",
+   "unrecognised": []
+  },
+  "33": {
+   "gloss": "મસ. અસા મસા.",
+   "meaning": "Mole, wart. અસા moles, warts.",
+   "unrecognised": []
+  },
+  "34": {
+   "gloss": "ખાંચ આવ્યા વગર.",
+   "meaning": "Without hesitation, without flaw or deficiency.",
+   "unrecognised": []
+  },
+  "35": {
+   "gloss": "તમે. [બીજા પુરૂષનું બહુ વચન]",
+   "meaning": "You. [second person plural]",
+   "unrecognised": []
+  },
+  "36": {
+   "gloss": "હું. [પેહેલા પુરૂષનું એક વચન]",
+   "meaning": "I. [first person singular]",
+   "unrecognised": []
+  },
+  "37": {
+   "gloss": "કુટુંબ.",
+   "meaning": "Family.",
+   "unrecognised": []
+  },
+  "38": {
+   "gloss": "તમને. “કે” [બીજીનો પ્રત્યય.]",
+   "meaning": "To you. “કે” [suffix of the second case.]",
+   "unrecognised": []
+  },
+  "39": {
+   "gloss": "કહાણી, વાર્તા. [કાઠિઆવાડમાં તેને “ઉખાણા” કહેછે]",
+   "meaning": "Story, tale. [in Kathiawar it is called “ઉખાણા”]",
+   "unrecognised": []
+  },
+  "40": {
+   "gloss": "કળા, મોરપીછાં પોહોળાં કરી કળા કરેછે તે, મલ્લનો અખાડો, ચાર જણ ભેગા થઈ બેસતા હોય તે જગ્યા.",
+   "meaning": "Artistic display, that which a peacock does spreading its feathers; wrestling pit; a place where several people gather and sit.",
+   "unrecognised": []
+  },
+  "41": {
+   "gloss": "દુઃખ, પીડા.",
+   "meaning": "Pain, distress.",
+   "unrecognised": []
+  },
+  "42": {
+   "gloss": "તમારો, “જો” [છઠીનો પ્રત્યય]",
+   "meaning": "Your, “જો” [suffix of the sixth case]",
+   "unrecognised": []
+  },
+  "43": {
+   "gloss": "આગળ, પાસે.",
+   "meaning": "Ahead, near.",
+   "unrecognised": []
+  },
+  "44": {
+   "gloss": "રેતી.",
+   "meaning": "Sand.",
+   "unrecognised": []
+  },
+  "45": {
+   "gloss": "ગે.",
+   "meaning": "A club or stick used in play, bat.",
+   "unrecognised": []
+  },
+  "46": {
+   "gloss": "પછેડી, અર્ધું ધોતીયું.",
+   "meaning": "A shoulder-cloth or sheet, half a dhoti.",
+   "unrecognised": []
+  },
+  "47": {
+   "gloss": "આગળીઓ.",
+   "meaning": "A door-bolt, wooden latch.",
+   "unrecognised": []
+  },
+  "48": {
+   "gloss": "ધણ સાથે ચારવા જનાર.",
+   "meaning": "One who goes to graze with the herd of cattle.",
+   "unrecognised": []
+  },
+  "49": {
+   "gloss": "ભાવે, ગમે, પસંદ આવે.",
+   "meaning": "Tastes good, is liked, is approved.",
+   "unrecognised": []
+  },
+  "50": {
+   "gloss": "આંતરડું. આંધરા આંતરડાં.",
+   "meaning": "Intestine. આંધરા intestines.",
+   "unrecognised": []
+  },
+  "51": {
+   "gloss": "આણ્યો, આણ્યા, આણી.",
+   "meaning": "Brought (masc., pl., fem.).",
+   "unrecognised": []
+  },
+  "52": {
+   "gloss": "ઝભો, પેરણ. [બહુવચનમાં આભા]",
+   "meaning": "Robe, long shirt. [in plural આભા]",
+   "unrecognised": []
+  },
+  "53": {
+   "gloss": "આંબો [પાકેલી કેરી] આમા આંબા.",
+   "meaning": "Mango tree [ripe mango] આમા mangoes.",
+   "unrecognised": []
+  },
+  "54": {
+   "gloss": "છે. અયાં છું. આયો છો. અઈયું છીએ.",
+   "meaning": "Is. અયાં I am. આયો you are. અઈયું we are.",
+   "unrecognised": []
+  },
+  "55": {
+   "gloss": "નિસાસો.",
+   "meaning": "Sigh.",
+   "unrecognised": []
+  },
+  "56": {
+   "gloss": "આવ્યો. આયા આવ્યા. આવઈ આવી.",
+   "meaning": "Came. આયા came (pl.). આવઈ came (fem.).",
+   "unrecognised": []
+  },
+  "57": {
+   "gloss": "દર્પણ. [મોં જોવાનો કાચ.]",
+   "meaning": "Mirror. [looking-glass for the face.]",
+   "unrecognised": []
+  },
+  "58": {
+   "gloss": "તાકું. [મોટા બારણાં વાળો ગોખલો]",
+   "meaning": "Niche. [a large-doored alcove or niche]",
+   "unrecognised": []
+  },
+  "59": {
+   "gloss": "ઈજા. [લાંબા ફળને પણ આલ કહેછે]",
+   "meaning": "Injury, trouble. [a long fruit is also called આલ]",
+   "unrecognised": []
+  },
+  "60": {
+   "gloss": "તમારે માટે. “લાય” [ચોથીનો પ્રત્યય છે.]",
+   "meaning": "For you. “લાય” [is the suffix of the fourth (dative) case.]",
+   "unrecognised": []
+  },
+  "61": {
+   "gloss": "દાસુરા. [તાબુતના દહાડા]",
+   "meaning": "Ten days of Muharram. [days of the tazia]",
+   "unrecognised": []
+  },
+  "62": {
+   "gloss": "ઊતરે. ઉકર્યો ઊતર્યો. ઉકરી ઊતરી.",
+   "meaning": "Descends. ઉકર્યો descended (masc.). ઉકરી descended (fem.).",
+   "unrecognised": []
+  },
+  "63": {
+   "gloss": "નાંખ. ઉખિયાંતો નાંખુંછું. ઉખિયાં નાંખું. ઉખતે નાંખ્યું. ઉખને નાંખીશ.",
+   "meaning": "Throw, cast. ઉખિયાંતો I am throwing. ઉખિયાં I throw. ઉખતે threw. ઉખને I will throw.",
+   "unrecognised": []
+  },
+  "64": {
+   "gloss": "કેડે તેડવું, કેડે ઉપર બેસારવું.",
+   "meaning": "To carry on the hip, to seat on the waist.",
+   "unrecognised": []
+  },
+  "65": {
+   "gloss": "ખાંડણીઓ, ઉખરી, ખાંડણી.",
+   "meaning": "Large mortar; ઉખરી, mortar.",
+   "unrecognised": []
+  },
+  "66": {
+   "gloss": "લૂછ, ઉગીયાંતો, લુઊંછું ઉગીયાં, લુછું, ઉગુઠો લુછ્યો.",
+   "meaning": "Wipe. ઉગીયાંતો I am wiping; ઉગીયાં I wipe; ઉગુઠો wiped.",
+   "unrecognised": []
+  },
+  "67": {
+   "gloss": "ઉગરાણી.",
+   "meaning": "Recovery of money, collection.",
+   "unrecognised": []
+  },
+  "68": {
+   "gloss": "સવારે. પ્રભાતે.",
+   "meaning": "In the morning. At dawn.",
+   "unrecognised": []
+  },
+  "69": {
+   "gloss": "અજવાળી. ઉજારો અજવાળું.",
+   "meaning": "Bright (fem.). ઉજારો light, brightness.",
+   "unrecognised": []
+  },
+  "70": {
+   "gloss": "ઉધે.",
+   "meaning": "Termite.",
+   "unrecognised": []
+  },
+  "71": {
+   "gloss": "ગયો. ઉઠા ગયા. ઉઠી ગઇ.",
+   "meaning": "Went. ઉઠા went (pl.). ઉઠી went (fem.).",
+   "unrecognised": []
+  },
+  "72": {
+   "gloss": "એવીનેએવી.",
+   "meaning": "Just as it was, unchanged.",
+   "unrecognised": []
+  },
+  "73": {
+   "gloss": "પણે.",
+   "meaning": "There, yonder.",
+   "unrecognised": []
+  },
+  "74": {
+   "gloss": "પણે.",
+   "meaning": "There, yonder.",
+   "unrecognised": []
+  },
+  "75": {
+   "gloss": "ફરી ફેરો, ફરીને. ઉથલી. ફરી.",
+   "meaning": "Return trip, again. ઉથલી. again.",
+   "unrecognised": []
+  },
+  "76": {
+   "gloss": "ઉઠ. [પૂરૂષને ઉઠવાનું કહેવું હોયતો તેને પણ “ઉથી” કહેછે] ઉથીઓ. ઉઠો.",
+   "meaning": "Get up. [if one has to tell a male to get up, one also says “ઉથી”] ઉથીઓ. get up (plural).",
+   "unrecognised": []
+  },
+  "77": {
+   "gloss": "ઉપણે. [પવનમાં અનાજ ઉડાડીને ચોખું કરે તે] ઉધણીયાં ઉપણુ ઉંધણીયાંતો ઉપણુંછું.",
+   "meaning": "Winnows. [cleans grain by blowing it in the wind] ઉધણીયાં I winnow; ઉંધણીયાંતો I am winnowing.",
+   "unrecognised": []
+  },
+  "78": {
+   "gloss": "તરશ, ઉન્યઈ તરશી, ઉન્યો તરશ્યો.",
+   "meaning": "Thirst. ઉન્યઈ thirsty (fem.); ઉન્યો thirsty (masc.).",
+   "unrecognised": []
+  },
+  "79": {
+   "gloss": "ઓગણીશ.",
+   "meaning": "Nineteen.",
+   "unrecognised": []
+  },
+  "80": {
+   "gloss": "પેલો, પેલી.",
+   "meaning": "That (masc.), that (fem.).",
+   "unrecognised": []
+  },
+  "81": {
+   "gloss": "ઊડું ઉંડો, ઉની ઉંડી.",
+   "meaning": "Deep. ઉની deep (fem.).",
+   "unrecognised": []
+  },
+  "82": {
+   "gloss": "ઉધાડ, ઉપટો ઉધાડો, ઉપટી ઉધાડી, ઉપટે ઉધડી. ઉપટીયાં તો ઉધાડુંછું, ઉપટીયાં ઉધાડું, ઉપટને ઉધાડીશ.",
+   "meaning": "Open. ઉપટો open (imperative pl.); ઉપટી opened (fem.); ઉપટે opened (intrans.). ઉપટીયાં તો I am opening; ઉપટીયાં I open; ઉપટને I will open.",
+   "unrecognised": []
+  },
+  "83": {
+   "gloss": "ઉગાડ. [આભ ચોખ્ખો થાય તે]",
+   "meaning": "Clearing of the sky. [when the sky clears up]",
+   "unrecognised": []
+  },
+  "84": {
+   "gloss": "રૂઝાંણો, ઉબરી રૂઝાણી.",
+   "meaning": "Healed. ઉબરી healed (fem.).",
+   "unrecognised": []
+  },
+  "85": {
+   "gloss": "ઓબાળ. [ચુલામાં બળતું કરવું તે]",
+   "meaning": "Fuel for a hearth. [kindling fire in a stove]",
+   "unrecognised": []
+  },
+  "86": {
+   "gloss": "ચાંદા ઉપર ભરભરાવવાની બૂકી.",
+   "meaning": "Powder to sprinkle over an ulcer or sore.",
+   "unrecognised": []
+  },
+  "87": {
+   "gloss": "બગાસું, ઉબાકીયું બગાસાં.",
+   "meaning": "Yawn. ઉબાકીયું yawns.",
+   "unrecognised": []
+  },
+  "88": {
+   "gloss": "ઉભોરહે.",
+   "meaning": "Stand still, wait.",
+   "unrecognised": []
+  },
+  "89": {
+   "gloss": "ઠપકો.",
+   "meaning": "Reproach, scolding.",
+   "unrecognised": []
+  },
+  "90": {
+   "gloss": "સાંજ.",
+   "meaning": "Evening.",
+   "unrecognised": []
+  },
+  "91": {
+   "gloss": "જાઓ. ઉસઈ, ગઈ.",
+   "meaning": "Go. ઉસઈ, went [f.].",
+   "unrecognised": []
+  },
+  "92": {
+   "gloss": "એરણ,",
+   "meaning": "Anvil.",
+   "unrecognised": []
+  },
+  "93": {
+   "gloss": "ઉલટી, વામેટ.",
+   "meaning": "Vomiting, vomit.",
+   "unrecognised": []
+  },
+  "94": {
+   "gloss": "ઓટ. [પાણી ઉતરી જાય તે]",
+   "meaning": "Ebb. [that the water recedes]",
+   "unrecognised": []
+  },
+  "95": {
+   "gloss": "અડચણ.",
+   "meaning": "Obstacle, hindrance.",
+   "unrecognised": []
+  },
+  "96": {
+   "gloss": "ઓગઠ. [ઢોરને ઘાસ ખાતાં વધે તે]",
+   "meaning": "Grass or fodder left over after cattle have eaten.",
+   "unrecognised": []
+  },
+  "97": {
+   "gloss": "કઠણ, મુશ્કેલ. [બહુવચનમાં ઓખા નારીજાતીમાં ઓખી]",
+   "meaning": "Hard, difficult. [in plural ઓખા, in feminine gender ઓખી]",
+   "unrecognised": []
+  },
+  "98": {
+   "gloss": "ધામ, બફારો.",
+   "meaning": "Sultriness, close heat.",
+   "unrecognised": []
+  },
+  "99": {
+   "gloss": "ઓડકાર.",
+   "meaning": "Belch, eructation.",
+   "unrecognised": []
+  },
+  "100": {
+   "gloss": "તળાવ ભરાઈ ગયા પછી જે ભાગમાંથી પાણી છલી જતું હોય તે ભાગ.",
+   "meaning": "The part from which water overflows after a pond is filled; waste-weir.",
+   "unrecognised": []
+  },
+  "101": {
+   "gloss": "ઉગરાણી.",
+   "meaning": "Recovery or collection of money.",
+   "unrecognised": []
+  },
+  "102": {
+   "gloss": "ગાય, ભેંસ વગેરે ઓગાળ વાળેછે તે.",
+   "meaning": "The cud that cows, buffaloes, etc., chew.",
+   "unrecognised": []
+  },
+  "103": {
+   "gloss": "અહીંયાં.",
+   "meaning": "Here.",
+   "unrecognised": []
+  },
+  "104": {
+   "gloss": "દુઃખ, નરસું.",
+   "meaning": "Pain, grief; bad.",
+   "unrecognised": []
+  },
+  "105": {
+   "gloss": "દુષ્કર, કઠણ.",
+   "meaning": "Difficult, hard.",
+   "unrecognised": []
+  },
+  "106": {
+   "gloss": "ઓટલો, પડથાર, ઓટા, ઓટલા.",
+   "meaning": "Verandah, raised platform. Plural ઓટા, verandahs.",
+   "unrecognised": []
+  },
+  "107": {
+   "gloss": "એંધાણ, નિશાની, ઓઠા નિશાનીઓ.",
+   "meaning": "Sign, mark. Plural ઓઠા, signs.",
+   "unrecognised": []
+  },
+  "108": {
+   "gloss": "ઓરો, ઓડા ઓરા, ઓડી ઓરી.",
+   "meaning": "Near, close; ઓડા, ઓરા [pl. m.]; ઓડી, ઓરી [f.].",
+   "unrecognised": []
+  },
+  "109": {
+   "gloss": "ચાડીઓ, [ખેતર, વાડીમાં મોલને નુકશાન ન થવા માટે, એટલે જનાવરોને બીવરાવતાં લૂગડાં ઓઢાડી ચાડીઆ કરવામાં આવેછે તે]",
+   "meaning": "Scarecrow. [that which is made by putting clothes on to scare animals so that crops in fields or orchards are not damaged]",
+   "unrecognised": []
+  },
+  "110": {
+   "gloss": "ઓઠીંગણ, અડકણ ઓયનેપણ “ઓઢક” કહેછે.",
+   "meaning": "Prop, support, leaning-post; a support is also called “ઓઢક”.",
+   "unrecognised": []
+  },
+  "111": {
+   "gloss": "પણે.",
+   "meaning": "There, yonder.",
+   "unrecognised": []
+  },
+  "112": {
+   "gloss": "પાસે.",
+   "meaning": "Near, beside.",
+   "unrecognised": []
+  },
+  "113": {
+   "gloss": "ઓરતરેહ.",
+   "meaning": "ઓરતરેહ.",
+   "unrecognised": [
+    "ઓરતરેહ"
+   ]
+  },
+  "114": {
+   "gloss": "ઓવાળ, અથવા પૂંજો.",
+   "meaning": "Sweepings, rubbish, or garbage.",
+   "unrecognised": []
+  },
+  "115": {
+   "gloss": "આથડયો, ઓલરે આથડે.",
+   "meaning": "Wandered, bumped against; ઓલરે, wanders, bumps against.",
+   "unrecognised": []
+  },
+  "116": {
+   "gloss": "આથમે, ઓલ્લો, આથમ્યો.",
+   "meaning": "Sets [of the sun]; ઓલ્લો, set [past].",
+   "unrecognised": []
+  },
+  "117": {
+   "gloss": "ગોઠે, ગમે.",
+   "meaning": "Suits, is liked.",
+   "unrecognised": []
+  },
+  "118": {
+   "gloss": "કોયલો. અંગારીઆ કોયલા, અંગારો.",
+   "meaning": "Charcoal; plural અંગારીઆ, pieces of charcoal; live coal.",
+   "unrecognised": []
+  },
+  "119": {
+   "gloss": "અતિ, ઘણું.",
+   "meaning": "Excessive, much, very.",
+   "unrecognised": []
+  },
+  "120": {
+   "gloss": "લાજ, ઘુંઘટ, ઘૂમટો.",
+   "meaning": "Modesty, veil, drawn veil.",
+   "unrecognised": []
+  },
+  "121": {
+   "gloss": "ગરોળી.",
+   "meaning": "Lizard.",
+   "unrecognised": []
+  },
+  "122": {
+   "gloss": "છછુંદર.",
+   "meaning": "Muskrat, shrew.",
+   "unrecognised": []
+  },
+  "123": {
+   "gloss": "ચકમક. [બહુવચનમાં કકાટીયા.]",
+   "meaning": "Flint. [in plural કકાટીયા.]",
+   "unrecognised": []
+  },
+  "124": {
+   "gloss": "સળી, કખુ સળીઓ.",
+   "meaning": "Thin stick, pin, splinter; plural કખુ, sticks, pins.",
+   "unrecognised": []
+  },
+  "125": {
+   "gloss": "કુમળો, કચડા કૂમળા, કચડી કુમળી.",
+   "meaning": "Tender, soft; કચડા, tender [pl. m.]; કચડી, tender [f.].",
+   "unrecognised": []
+  },
+  "126": {
+   "gloss": "બાંબલાઈ. [કાખમાં ગુંબડું થાય તે.",
+   "meaning": "A boil in the armpit. [a boil that occurs in the armpit]",
+   "unrecognised": []
+  },
+  "127": {
+   "gloss": "કાખ, બગલ.",
+   "meaning": "Armpit.",
+   "unrecognised": []
+  },
+  "128": {
+   "gloss": "કાચબો.",
+   "meaning": "Tortoise.",
+   "unrecognised": []
+  },
+  "129": {
+   "gloss": "સાંકળ. કડીયું સાંકળો. કડી કલ્લું કડીયું કલ્લાં.",
+   "meaning": "Chain. Plural કડીયું, chains. કડી કલ્લું કડીયું કલ્લાં.",
+   "unrecognised": []
+  },
+  "130": {
+   "gloss": "છીપ, છીપની.",
+   "meaning": "Shell, mother-of-pearl.",
+   "unrecognised": []
+  },
+  "131": {
+   "gloss": "ક્યારે.",
+   "meaning": "When.",
+   "unrecognised": []
+  },
+  "132": {
+   "gloss": "ચકમકથી દેવતા પાડવાનું કડું તથા જામગરી. [કડો કડું, કફ જામગરી.]",
+   "meaning": "The steel ring and tinder for striking fire from a flint. [કડો, ring; કફ, tinder.]",
+   "unrecognised": []
+  },
+  "133": {
+   "gloss": "કડું. કડા કડાં.",
+   "meaning": "An anklet or ring. Plural કડા, anklets, rings.",
+   "unrecognised": []
+  },
+  "134": {
+   "gloss": "તપ્યો. કડેતો તપેછે.",
+   "meaning": "Became hot, heated up. કડેતો, gets hot.",
+   "unrecognised": []
+  },
+  "135": {
+   "gloss": "કરેણ.",
+   "meaning": "Oleander.",
+   "unrecognised": []
+  },
+  "136": {
+   "gloss": "ફલ્યો. કણ્યા ફલ્યા. કણુઈ ફળી. કણેતો ફળેછે",
+   "meaning": "Bore fruit. કણ્યા, bore fruit [pl. m.]; કણુઈ, bore fruit [f.]; કણેતો, bears fruit.",
+   "unrecognised": []
+  },
+  "137": {
+   "gloss": "કારતક મહિનો.",
+   "meaning": "The month of Kartak.",
+   "unrecognised": []
+  },
+  "138": {
+   "gloss": "કાન.",
+   "meaning": "Ear.",
+   "unrecognised": []
+  },
+  "139": {
+   "gloss": "સાંઠો. કના સાંઠા.",
+   "meaning": "Stalk. Plural કના, stalks.",
+   "unrecognised": []
+  },
+  "140": {
+   "gloss": "ભેખડ. [બહુવચનમાં કપરૂ.]",
+   "meaning": "Precipice, cliff. [in plural કપરૂ.]",
+   "unrecognised": []
+  },
+  "141": {
+   "gloss": "કપાસ.",
+   "meaning": "Cotton.",
+   "unrecognised": []
+  },
+  "142": {
+   "gloss": "ગરેડી.",
+   "meaning": "Pulley.",
+   "unrecognised": []
+  },
+  "143": {
+   "gloss": "કાબરપક્ષી.",
+   "meaning": "Myna bird.",
+   "unrecognised": []
+  },
+  "144": {
+   "gloss": "કામ.",
+   "meaning": "Work.",
+   "unrecognised": []
+  },
+  "145": {
+   "gloss": "કરું. કરને કરીશ. કરેતી કરેછે.",
+   "meaning": "I do, may I do. કરને, I will do. કરેતી, does [f.].",
+   "unrecognised": []
+  },
+  "146": {
+   "gloss": "ઓરડો, ઘર. કરૈયું ઓરડા.",
+   "meaning": "Room, house. Plural કરૈયું, rooms.",
+   "unrecognised": []
+  },
+  "147": {
+   "gloss": "કુવામાં ખોદવાના સારડા.",
+   "meaning": "Drill or auger for digging a well.",
+   "unrecognised": []
+  },
+  "148": {
+   "gloss": "પતંગ, કાગળની હવામાં ઉડાડવાની પડાઇ.",
+   "meaning": "Kite, paper kite to fly in the air.",
+   "unrecognised": []
+  },
+  "149": {
+   "gloss": "કળસલી, તબુડી.",
+   "meaning": "Small metal pot, small pitcher.",
+   "unrecognised": []
+  },
+  "150": {
+   "gloss": "અફીણ, [રોગા અફીણને કસુંબોજ કેહેછે.",
+   "meaning": "Opium. [pure opium is called only kasumbo]",
+   "unrecognised": []
+  },
+  "151": {
+   "gloss": "પતંગ, કાગડીઓ.",
+   "meaning": "Kite, paper kite.",
+   "unrecognised": []
+  },
+  "152": {
+   "gloss": "પોપૈયું, પોપૈયાં.",
+   "meaning": "Papaya, papayas.",
+   "unrecognised": []
+  },
+  "153": {
+   "gloss": "હેડ્ય, લાકડાની બેડી.",
+   "meaning": "Stocks, wooden fetters.",
+   "unrecognised": []
+  },
+  "154": {
+   "gloss": "લાકડું. કાઠીયું લાકડાં.",
+   "meaning": "Wood, piece of wood. Plural કાઠીયું, pieces of wood.",
+   "unrecognised": []
+  },
+  "155": {
+   "gloss": "દિવાસળી.",
+   "meaning": "Matchstick.",
+   "unrecognised": []
+  },
+  "156": {
+   "gloss": "તાપ, તડકો, ગરમી, કાડો ઉકાળો.",
+   "meaning": "Heat, sunshine, hot temperature; કાડો, decoction, hot brew.",
+   "unrecognised": []
+  },
+  "157": {
+   "gloss": "ગામડામાં બાયડિયો કડલાંસાથે પેહેરે છે તે. ગરાશિયા એક પગમાં રૂપાની બેડી પેહેરેછે તેને પણ “કાંભી” કહેછે. કાંભીયું કાંબીઓ.",
+   "meaning": "An ornament worn along with anklets by village women; a silver fetter worn on one leg by Garasias is also called \"કાંભી\". Plural કાંભીયું, anklets.",
+   "unrecognised": []
+  },
+  "158": {
+   "gloss": "કાંપો, ]બાથમાં સમાય તેટલું]",
+   "meaning": "An armful. [as much as can be held in both arms]",
+   "unrecognised": []
+  },
+  "159": {
+   "gloss": "ગંજી, કાલરૂ, ગંજીઓ.",
+   "meaning": "Stack, heap of hay or grain. Plural કાલરૂ, stacks.",
+   "unrecognised": []
+  },
+  "160": {
+   "gloss": "તરબુચ, ખડબુચ [કાલીગડું]",
+   "meaning": "Watermelon, muskmelon [watermelon].",
+   "unrecognised": []
+  },
+  "161": {
+   "gloss": "ઘાસ સુકવેલું.",
+   "meaning": "Dried grass, hay.",
+   "unrecognised": []
+  },
+  "162": {
+   "gloss": "કરી, કે કર્યું, કર્યાં.",
+   "meaning": "Did [f.]; કે, did, done [m./n./pl.].",
+   "unrecognised": []
+  },
+  "163": {
+   "gloss": "કેમ.",
+   "meaning": "How, why.",
+   "unrecognised": []
+  },
+  "164": {
+   "gloss": "કેમ. કીં (વિ.) કાંઇ.",
+   "meaning": "How, why. કીં (adj.) something, anything.",
+   "unrecognised": []
+  },
+  "165": {
+   "gloss": "કાટ, મેલ, કિટ હોંશિયાર.",
+   "meaning": "Rust, dirt; કિટ, clever, sharp.",
+   "unrecognised": []
+  },
+  "166": {
+   "gloss": "ક્યાં.",
+   "meaning": "Where.",
+   "unrecognised": []
+  },
+  "167": {
+   "gloss": "ક્યાં.",
+   "meaning": "Where.",
+   "unrecognised": []
+  },
+  "168": {
+   "gloss": "ઊંદર. કુઆ ઊંદરો.",
+   "meaning": "Rat, mouse. Plural કુઆ, rats, mice.",
+   "unrecognised": []
+  },
+  "169": {
+   "gloss": "શફાં [ગુહ્યેન્દ્રી ઉપરના વાળ]",
+   "meaning": "Pubic hair [hair on the genitals].",
+   "unrecognised": []
+  },
+  "170": {
+   "gloss": "બોલ, કુછાતો બોલું છું, કુછાં, બોલું, કુછો બોલો, કુછને બોલીરા, કુછયો બોલ્યો.",
+   "meaning": "Speak; કુછાતો, I speak; કુછાં, I speak; કુછો, speak [imperative pl.]; કુછને, having spoken; કુછયો, spoke.",
+   "unrecognised": []
+  },
+  "171": {
+   "gloss": "માંકડ.",
+   "meaning": "Bedbug.",
+   "unrecognised": []
+  },
+  "172": {
+   "gloss": "ખાંડય. કુટિયાં ખાંડું, કુટો ખાંડો.",
+   "meaning": "Pound, crush. કુટિયાં, I pound; કુટો, pound [pl.].",
+   "unrecognised": []
+  },
+  "173": {
+   "gloss": "કાનની વચમાં ઘાલવાનું ફુલ, કુડકું ફુલો",
+   "meaning": "A flower-shaped ornament worn in the middle of the ear; plural કુડકું, such ear ornaments.",
+   "unrecognised": []
+  },
+  "174": {
+   "gloss": "કોંટો, ફણગો.",
+   "meaning": "Sprout, shoot.",
+   "unrecognised": []
+  },
+  "175": {
+   "gloss": "કુતરો કુત્તી, કુતરી.",
+   "meaning": "Dog. કુત્તી, female dog, bitch.",
+   "unrecognised": []
+  },
+  "176": {
+   "gloss": "કુંચી, ચાવી, કુંન્જીયું, કુંચિયો.",
+   "meaning": "Key. Plural કુંન્જીયું, keys.",
+   "unrecognised": []
+  },
+  "177": {
+   "gloss": "કુલડી, કુલ્લી.",
+   "meaning": "A small earthen pot.",
+   "unrecognised": []
+  },
+  "178": {
+   "gloss": "હાંલ્લી, કુન્નો, હાંલ્લું.",
+   "meaning": "Small earthen pot; કુન્નો, large earthen pot.",
+   "unrecognised": []
+  },
+  "179": {
+   "gloss": "કલિયું,જમીન ખેડવા માટે હળમાં હોયછેતે.",
+   "meaning": "The iron share or spike in a plough used for tilling the land.",
+   "unrecognised": []
+  },
+  "180": {
+   "gloss": "કાચનો શીશો.",
+   "meaning": "Glass bottle, vial.",
+   "unrecognised": []
+  },
+  "181": {
+   "gloss": "કેમ, શાવાસ્તે, એને કુલાય પણ બોલેછે.",
+   "meaning": "Why, for what reason; it is also pronounced કુલાય.",
+   "unrecognised": []
+  },
+  "182": {
+   "gloss": "શું [આ શબ્દ ત્રણે જાતીમાં એમજ વપરાયછે ]",
+   "meaning": "What [this word is used identically in all three genders].",
+   "unrecognised": []
+  },
+  "183": {
+   "gloss": "ખભો, કુલ્લા ખભા.",
+   "meaning": "Shoulder. Plural કુલ્લા, shoulders.",
+   "unrecognised": []
+  },
+  "184": {
+   "gloss": "કોણ.",
+   "meaning": "Who.",
+   "unrecognised": []
+  },
+  "185": {
+   "gloss": "કેનો, કોનો. [જો છઠીનો પ્રત્યય]",
+   "meaning": "Whose. [જો is the genitive suffix]",
+   "unrecognised": []
+  },
+  "186": {
+   "gloss": "કેળાં, કેળાફળી..",
+   "meaning": "Bananas, bunch of bananas.",
+   "unrecognised": []
+  },
+  "187": {
+   "gloss": "કાકીડો, કાચંડો.",
+   "meaning": "Chameleon, garden lizard.",
+   "unrecognised": []
+  },
+  "188": {
+   "gloss": "કેવો, કેડી, કેવી.",
+   "meaning": "Of what kind, what sort of; કેડી, what kind of [f.].",
+   "unrecognised": []
+  },
+  "189": {
+   "gloss": "કેરડો, [કેરડાનું ઝાડ]",
+   "meaning": "Caper bush, [caper tree, Capparis decidua].",
+   "unrecognised": []
+  },
+  "190": {
+   "gloss": "કરોળિઓ.",
+   "meaning": "Spider.",
+   "unrecognised": []
+  },
+  "191": {
+   "gloss": "કેમ.",
+   "meaning": "Why.",
+   "unrecognised": []
+  },
+  "192": {
+   "gloss": "ગરીયો, [છોકરાંને રમવાનો.]",
+   "meaning": "A top [for children to play with].",
+   "unrecognised": []
+  },
+  "193": {
+   "gloss": "કસ, કોયું કસો. [અંગરખાને બાંધવાની]",
+   "meaning": "A tie, string, or cord [for tying an angarkha].",
+   "unrecognised": []
+  },
+  "194": {
+   "gloss": "કોગળો.",
+   "meaning": "A gargle.",
+   "unrecognised": []
+  },
+  "195": {
+   "gloss": "કડકા, ફોડવા. [શાકને મોળીને કડકા કરે છે તે.] કોચલો કડકો, ફોડવું.",
+   "meaning": "Pieces, cut chunks [the pieces made by cutting vegetables]. કોચલો a piece, cut chunk.",
+   "unrecognised": []
+  },
+  "196": {
+   "gloss": "ભીંત, વંડી. કોટડીયું ભીંતો વંડીઓ.",
+   "meaning": "A wall, a compound wall. કોટડીયું walls, compound walls.",
+   "unrecognised": []
+  },
+  "197": {
+   "gloss": "તેડય. કોઠિયાંતો તેડુંછું. કોઠિયાં તેડું. કોઠી તેડી. કોઠણુ તેડવા. કોઠને તેડીશ.",
+   "meaning": "Call, invite. કોઠિયાંતો I call. કોઠિયાં I may call. કોઠી called. કોઠણુ to call. કોઠને will call.",
+   "unrecognised": []
+  },
+  "198": {
+   "gloss": "કોહોડ. [લુહાર, સુતારની પેઢી] કોડ લાવ હરખ.",
+   "meaning": "An axe [a carpenter's or blacksmith's firm or shop]. કોડ brings joy.",
+   "unrecognised": []
+  },
+  "199": {
+   "gloss": "ગઠ.",
+   "meaning": "(unrecognised word).",
+   "unrecognised": [
+    "ગઠ"
+   ]
+  },
+  "200": {
+   "gloss": "વચન, બોલ.",
+   "meaning": "A promise, word.",
+   "unrecognised": []
+  },
+  "201": {
+   "gloss": "ઉનામણો, ઊનુપાણી કરવાનું વાસણ.",
+   "meaning": "A hot-water vessel, a vessel for heating water.",
+   "unrecognised": []
+  },
+  "202": {
+   "gloss": "સકાલાં, ઠાલીયાં [કાલામાંથી કપાસ કાઢી લેતાં બાકી જે ઠાલીઆં રહેછે તે]",
+   "meaning": "Empty cotton pods, shells [the empty pods remaining after the cotton is extracted from the pods].",
+   "unrecognised": []
+  },
+  "203": {
+   "gloss": "ઊનો, ઊનું. કોસા ઊના, ઊનાં. કોસી ઊની.",
+   "meaning": "Hot, warm. કોસા hot, warm (pl.). કોસી hot, warm (f.).",
+   "unrecognised": []
+  },
+  "204": {
+   "gloss": "કાંચળી, કાપડું. કંજરીયું કાંચળીઓ કાપડાં.",
+   "meaning": "A bodice, backless blouse. કંજરીયું bodices, blouses.",
+   "unrecognised": []
+  },
+  "205": {
+   "gloss": "કાંટો. કંઢા કાંટા.",
+   "meaning": "A thorn. કંઢા thorns.",
+   "unrecognised": []
+  },
+  "206": {
+   "gloss": "કાંધ, ખાંધ.",
+   "meaning": "A shoulder.",
+   "unrecognised": []
+  },
+  "207": {
+   "gloss": "કંદોઈ, સુખડીઓ. કંધોયા સુખડીઆ. કંધોયાણી સુખડીઆણી.",
+   "meaning": "A confectioner. કંધોયા confectioners. કંધોયાણી a confectioner's wife.",
+   "unrecognised": []
+  },
+  "208": {
+   "gloss": "કોદાળી. ખઈયા કોદાળિયો.",
+   "meaning": "A pickaxe, hoe. ખઈયા pickaxes, hoes.",
+   "unrecognised": []
+  },
+  "209": {
+   "gloss": "ખારેકનો ઠળિયો, કુચકો. ખખ્ખું ઠળિઆ. કુચકા.",
+   "meaning": "A date stone, date pit. ખખ્ખું date stones, date pits.",
+   "unrecognised": []
+  },
+  "210": {
+   "gloss": "હગણ, હગવા.",
+   "meaning": "Excrement, defecation.",
+   "unrecognised": []
+  },
+  "211": {
+   "gloss": "મોટી ઊધરસ.",
+   "meaning": "A severe cough.",
+   "unrecognised": []
+  },
+  "212": {
+   "gloss": "ખાટયો, કમાણો, [ખટયો ખેંગાર ને ભોગવ્યો ભારે)",
+   "meaning": "Earned, gained, [ખટયો ખેંગાર ને ભોગવ્યો ભારે]",
+   "unrecognised": []
+  },
+  "213": {
+   "gloss": "ગોખલો. ખંડકિયું ગોખલા.",
+   "meaning": "A small niche, alcove. ખંડકિયું niches.",
+   "unrecognised": []
+  },
+  "214": {
+   "gloss": "ખોળ.",
+   "meaning": "Oil-cake.",
+   "unrecognised": []
+  },
+  "215": {
+   "gloss": "લાદી, ફાંટ.",
+   "meaning": "A pack, bundle, load.",
+   "unrecognised": []
+  },
+  "216": {
+   "gloss": "ઉપાડ. ખણાંતો ઉપાડુંછું. ખણાં ઉપાડું, ખયો અથવા ખયા ઉપાડયો, ઉપાડયું. ખણો ઉપાડો. ખણુને ઉપાડીશ. ખઈ ઊપાડી.",
+   "meaning": "Lift, pick up. ખણાંતો I lift. ખણાં I may lift. ખયો or ખયા lifted. ખણો lift (pl.). ખણુને I will lift. ખઈ lifted (f.).",
+   "unrecognised": []
+  },
+  "217": {
+   "gloss": "ધાબળો, કામળો. ખરથી,ધાબળી કામળી.",
+   "meaning": "A coarse woollen blanket. ખરથી a small coarse woollen blanket.",
+   "unrecognised": []
+  },
+  "218": {
+   "gloss": "જોઈએ. ખપંદો જોઈશે.",
+   "meaning": "Is needed, wanted. ખપંદો will be needed.",
+   "unrecognised": []
+  },
+  "219": {
+   "gloss": "બોખો, દાંત વગરનો. ખંબી બોખી, દાંત વગરની. ખબલો બોખો. ખબલી બોખી.",
+   "meaning": "Toothless. ખંબી toothless (f.). ખબલો toothless. ખબલી toothless (f.).",
+   "unrecognised": []
+  },
+  "220": {
+   "gloss": "છાલ, ચાંમડી, [ખાલ ઉપરથી.]",
+   "meaning": "Bark, skin, hide [from 'ખાલ'].",
+   "unrecognised": []
+  },
+  "221": {
+   "gloss": "ખાસડાં, સુકલ જુના જોડા. ખલ્લો જોડો.",
+   "meaning": "Old worn-out shoes, dried old shoes. ખલ્લો જોડો.",
+   "unrecognised": []
+  },
+  "222": {
+   "gloss": "ખસ. [શરીરે ફોલ્લા થઈ ચલ્ય આવે તે દરદ]",
+   "meaning": "Scabies [the disease where boils erupt on the body and itch].",
+   "unrecognised": []
+  },
+  "223": {
+   "gloss": "હડપચી, દાઢી.",
+   "meaning": "The chin, beard.",
+   "unrecognised": []
+  },
+  "224": {
+   "gloss": "દડબું, ચોસલું. ખાંપુ દડવાં, ચોસલાં.",
+   "meaning": "A slice, a thick piece, a slab. ખાંપુ slices, thick pieces.",
+   "unrecognised": []
+  },
+  "225": {
+   "gloss": "ખાઇશું.",
+   "meaning": "We will eat.",
+   "unrecognised": []
+  },
+  "226": {
+   "gloss": "ખાનું. ખામણાં ખાનાં [પેટી વગેરે માં ખાનાં (ખંડ) જૂદાં જૂદાં હોય તે]",
+   "meaning": "A drawer, compartment. ખામણાં drawers, compartments [the different compartments in a box, etc.].",
+   "unrecognised": []
+  },
+  "227": {
+   "gloss": "દ્વેષ [આ શબ્દ બહુવચનમાંજ બોલાય છે જેમ કે “મુકે એડા ખાર વિયા કે હૈયો”]",
+   "meaning": "Spite, grudge, malice [this word is spoken only in the plural, as in \"મુકે એડા ખાર વિયા કે હૈયો\"].",
+   "unrecognised": []
+  },
+  "228": {
+   "gloss": "ખારેકનું ઝાડ.",
+   "meaning": "A date palm tree.",
+   "unrecognised": []
+  },
+  "229": {
+   "gloss": "કડવું, તીખું મોળું, વગેરે. [મધુર સ્વાદ વગરની બધી ચીજોને ખારો ખારી કહે છે]",
+   "meaning": "Bitter, spicy, bland, etc. [all things lacking sweet taste are called ખારો or ખારી].",
+   "unrecognised": []
+  },
+  "230": {
+   "gloss": "ખીજ્યો રીસે ભરાયો.",
+   "meaning": "Became angry, got enraged.",
+   "unrecognised": []
+  },
+  "231": {
+   "gloss": "મોળું લોઢું.",
+   "meaning": "Soft iron, wrought iron.",
+   "unrecognised": []
+  },
+  "232": {
+   "gloss": "ક્ષેમ. ખીંકારૂ ક્ષેમ કહેવું. [ગુજરાત કાઠિયાવાડમાં બાયડિયો એક બીજીને મળતી વખતે “સાઈ” કહેછે તેને આ દેશમાં “ખી” કહેછે.]",
+   "meaning": "Well-being, safety. ખીંકારૂ to say or wish well-being. [In Gujarat and Kathiawar, women say “સાઈ” upon meeting each other, which in this country is called “ખી”.]",
+   "unrecognised": []
+  },
+  "233": {
+   "gloss": "ક્ષીર, દૂધ.",
+   "meaning": "Milk.",
+   "unrecognised": []
+  },
+  "234": {
+   "gloss": "ખીર [દૂધમાં ચોખા નાંખી તથા ગળામણ નાંખીને ખાવાનું કરે તે]",
+   "meaning": "Kheer, rice pudding [a dish made by boiling rice and sweetness in milk].",
+   "unrecognised": []
+  },
+  "235": {
+   "gloss": "હસ્ય, દાંત કાઢ્ય. ખિલાતો હસું છું ખિલાં હસું, ખિલ્યો હસ્યો, ખિલી, હસી ખિલને હસીશ.",
+   "meaning": "Laugh, smile, show teeth. ખિલાતો I laugh. ખિલાં I may laugh. ખિલ્યો laughed. ખિલી laughed (f.). ખિલને will laugh.",
+   "unrecognised": []
+  },
+  "236": {
+   "gloss": "ખિસકોલી.",
+   "meaning": "A squirrel.",
+   "unrecognised": []
+  },
+  "237": {
+   "gloss": "ચત્તો, ખિલી ચત્તી.",
+   "meaning": "Supine, lying on one's back. ખિલી supine (f.).",
+   "unrecognised": []
+  },
+  "238": {
+   "gloss": "કોસ.",
+   "meaning": "A leather bucket used for drawing water from a well.",
+   "unrecognised": []
+  },
+  "239": {
+   "gloss": "ખીસ્સો, ગજવું ખુંચી, ખીસ્સી, [આ શબ્દને “ખુજો” પણ કહેછે]",
+   "meaning": "A pocket. ખુંચી a small pocket [this word is also called “ખુજો”].",
+   "unrecognised": []
+  },
+  "240": {
+   "gloss": "ખડખડે, ખુડકાટ ખડખડાટ.",
+   "meaning": "Rattles, clatters. ખુડકાટ a rattling or clattering sound.",
+   "unrecognised": []
+  },
+  "241": {
+   "gloss": "ઠોઠ.",
+   "meaning": "A dunce, dullard, blockhead.",
+   "unrecognised": []
+  },
+  "242": {
+   "gloss": "ભઠ્ઠી, [ચુનાની ભઠ્ઠી તથા લુહારનીને ખુરો કહેછે.]",
+   "meaning": "A kiln, furnace, forge [a lime kiln as well as a blacksmith's forge is called ખુરો].",
+   "unrecognised": []
+  },
+  "243": {
+   "gloss": "ખા, ખિયાંતો, ખાઊંછું ખિયાં, ખાઊં ખેંણુ, ખાવા ખ્યો, ખાઓ [બી પૂ. ૧ વચનમાં ખેંને, ખાઇશ પે. પૂ. ૧ વચનમાં ખેંધોસ ખાઈશ]",
+   "meaning": "Eat. ખિયાંતો I eat. ખિયાં I may eat. ખેંણુ to eat. ખ્યો eat (imp. pl.) [in 2nd person singular ખેંને, you will eat; in 1st person singular ખેંધોસ, I will eat].",
+   "unrecognised": []
+  },
+  "244": {
+   "gloss": "કબુલ કરીને ફરી જવું, અથવા મશ્કરી.",
+   "meaning": "Backing out after agreeing, or mockery, jest.",
+   "unrecognised": []
+  },
+  "245": {
+   "gloss": "ક્ષેત્રપાળ [કાળો સાપ, અથવા તેનું રેહેઠાણ]",
+   "meaning": "Kshetrapal [a black snake, or its dwelling].",
+   "unrecognised": []
+  },
+  "246": {
+   "gloss": "ખીસ્સો.",
+   "meaning": "A pocket.",
+   "unrecognised": []
+  },
+  "247": {
+   "gloss": "ચોસલું, દડબું, ખીટરીયું ચોસલાં, દડબાં",
+   "meaning": "A thick piece, slice, lump. ખીટરીયું thick pieces, lumps.",
+   "unrecognised": []
+  },
+  "248": {
+   "gloss": "રોકાણ, વાર, ખોભરને, રોકાઈશ.",
+   "meaning": "Delay, detention, holdup. ખોભરને I will be delayed.",
+   "unrecognised": []
+  },
+  "249": {
+   "gloss": "રંગરેજ, કસુંબગર [કસુંબો રંગનાર.]",
+   "meaning": "A dyer, one who dyes with safflower [a safflower dyer].",
+   "unrecognised": []
+  },
+  "250": {
+   "gloss": "ચુનડી કસુંબલ રંગની, ખોંભો અથવા ખોંભલો કસુંબા રંગનો પછેડો.",
+   "meaning": "A safflower-coloured tie-dyed scarf or sari. ખોંભો or ખોંભલો a safflower-coloured shoulder cloth.",
+   "unrecognised": []
+  },
+  "251": {
+   "gloss": "ખોળો.",
+   "meaning": "The lap.",
+   "unrecognised": []
+  },
+  "252": {
+   "gloss": "ખાંસી, ઉધરસ.",
+   "meaning": "A cough.",
+   "unrecognised": []
+  },
+  "253": {
+   "gloss": "બળખો.",
+   "meaning": "Phlegm, sputum.",
+   "unrecognised": []
+  },
+  "254": {
+   "gloss": "બહુ. ગચકડી ઝાઝેરી, ઘણેરી.",
+   "meaning": "Much, very. ગચકડી much more, very much.",
+   "unrecognised": []
+  },
+  "255": {
+   "gloss": "ગરી. પેશી. ગચ્યો ગર્યો.",
+   "meaning": "Entered, penetrated; a clove, segment. ગચ્યો entered.",
+   "unrecognised": []
+  },
+  "256": {
+   "gloss": "ગર્જના. [વરસાદ ગાજે તે]",
+   "meaning": "Thunder, roar [the rumbling of rain clouds].",
+   "unrecognised": []
+  },
+  "257": {
+   "gloss": "ગરજણ. [એક મોટી ચાંચવાળું પક્ષી]",
+   "meaning": "A pelican [a bird with a large beak].",
+   "unrecognised": []
+  },
+  "258": {
+   "gloss": "ખારેકનો ઠળિઓ. ગટકુ ઠળિઆ.",
+   "meaning": "A date stone, date pit. ગટકુ date stones.",
+   "unrecognised": []
+  },
+  "259": {
+   "gloss": "કોળિઓ. ગટ્ટા કોળિઆ.",
+   "meaning": "A morsel, mouthful. ગટ્ટા morsels, mouthfuls.",
+   "unrecognised": []
+  },
+  "260": {
+   "gloss": "ગોખલો. ગડખિયું ગોખલા [ગવાક્ષ ઉપરથી.]",
+   "meaning": "A niche, alcove. ગડખિયું niches [from 'ગવાક્ષ'].",
+   "unrecognised": []
+  },
+  "261": {
+   "gloss": "એળ, કીડો. ગડરૂ એળ્યો, કીડા.",
+   "meaning": "A caterpillar, worm, insect. ગડરૂ caterpillars, worms.",
+   "unrecognised": []
+  },
+  "262": {
+   "gloss": "નાની ગાડી. [છોકરાંને રમવાની]",
+   "meaning": "A small cart [a toy for children].",
+   "unrecognised": []
+  },
+  "263": {
+   "gloss": "ગધેડો ગડોડૉ ગધેડા ગડોડી અથવા ગડૅું ગધેડી.",
+   "meaning": "A donkey, male ass. ગડોડૉ donkeys. ગડોડી or ગડૅું a female donkey.",
+   "unrecognised": []
+  },
+  "264": {
+   "gloss": "ગાડું, ગડ્ડા ગાડાં.",
+   "meaning": "A cart, bullock cart. ગડ્ડા carts.",
+   "unrecognised": []
+  },
+  "265": {
+   "gloss": "કાતળી [શેરડીના સાંઠા વગેરેની કાતળી.]",
+   "meaning": "A segment, piece [a segment of sugarcane stalk, etc.].",
+   "unrecognised": []
+  },
+  "266": {
+   "gloss": "હાથો. [કુહાડી, કોદાળી વગેરે હથિઆરોને લાકડાના હાથા હોય તે]",
+   "meaning": "A handle [the wooden handle attached to tools like an axe, hoe, etc.].",
+   "unrecognised": []
+  },
+  "267": {
+   "gloss": "સાંઠો ગના સાંઠા [કનાઊપરથી]",
+   "meaning": "A stalk. ગના stalks [from 'કના'].",
+   "unrecognised": []
+  },
+  "268": {
+   "gloss": "બાળક, છોકરૂં.",
+   "meaning": "A baby, child.",
+   "unrecognised": []
+  },
+  "269": {
+   "gloss": "ઘી. [ઘૃત ઉપરથી]",
+   "meaning": "Ghee, clarified butter [from 'ઘૃત'].",
+   "unrecognised": []
+  },
+  "270": {
+   "gloss": "ધુંટી.",
+   "meaning": "The ankle.",
+   "unrecognised": []
+  },
+  "271": {
+   "gloss": "બંદુકની ગોળી.",
+   "meaning": "A musket ball, bullet.",
+   "unrecognised": []
+  },
+  "272": {
+   "gloss": "હડફો, ઇસ્કોતરો.",
+   "meaning": "A wooden cash box, money box.",
+   "unrecognised": []
+  },
+  "273": {
+   "gloss": "કાલો.",
+   "meaning": "An unripened cotton pod.",
+   "unrecognised": []
+  },
+  "274": {
+   "gloss": "ગુવારનો ચરો.",
+   "meaning": "Fodder of cluster beans.",
+   "unrecognised": []
+  },
+  "275": {
+   "gloss": "વાછડો. ગાભી વાછડી.",
+   "meaning": "A bull-calf. ગાભી a female calf.",
+   "unrecognised": []
+  },
+  "276": {
+   "gloss": "વાછરૂનાં ટોળાં.",
+   "meaning": "A herd of calves.",
+   "unrecognised": []
+  },
+  "277": {
+   "gloss": "ગાળો, ગાર ગાળ.",
+   "meaning": "Abusive words, abuses. ગાર abuse.",
+   "unrecognised": []
+  },
+  "278": {
+   "gloss": "વાત, ગોષ્ટી.",
+   "meaning": "A talk, conversation.",
+   "unrecognised": []
+  },
+  "279": {
+   "gloss": "નાનો રોટલો, ચાંનકી. [એને ગીંગલો પણ કહે છે.]",
+   "meaning": "A small thick flatbread, a small loaf [it is also called ગીંગલો].",
+   "unrecognised": []
+  },
+  "280": {
+   "gloss": "નસની આંટી. ગિધરૂ નસની આંટીઓ. [કોલેરા થાય છે ત્યારે પગમાં નસનાં ગોઠલાં વળે છે તે]",
+   "meaning": "A muscle cramp, knot in a nerve. ગિધરૂ muscle cramps [the knots or cramps that form in the veins of the legs when cholera strikes].",
+   "unrecognised": []
+  },
+  "281": {
+   "gloss": "બકરી. ગિધો બકરો.",
+   "meaning": "A she-goat. ગિધો a he-goat.",
+   "unrecognised": []
+  },
+  "282": {
+   "gloss": "લે. ગિનો લો. ગિનાં લઉ. ગિનાંતો લઉંછું ગિંધોસ લઈશ. ગિડો લીધો. ગિંડી લીધી. ગિનણુ લેવા.",
+   "meaning": "Take. ગિનો take (pl.). ગિનાં I may take. ગિનાંતો I take. ગિંધોસ I will take. ગિડો took (m.). ગિંડી took (f.). ગિનણુ to take.",
+   "unrecognised": []
+  },
+  "283": {
+   "gloss": "ગાંડ, ગુદા.",
+   "meaning": "Anus, buttocks.",
+   "unrecognised": []
+  },
+  "284": {
+   "gloss": "મુંગો, ગુંગી, મૂગી.",
+   "meaning": "Mute, dumb. ગુંગી mute (f.).",
+   "unrecognised": []
+  },
+  "285": {
+   "gloss": "ગોળ, [સુદ્ધ સંસ્કૃત શબ્દછે.]",
+   "meaning": "Jaggery, molasses [it is a pure Sanskrit word].",
+   "unrecognised": []
+  },
+  "286": {
+   "gloss": "કુંડાળું, [ગુંચડા ઊપરથી]",
+   "meaning": "A circle, ring [from 'ગુંચડું'].",
+   "unrecognised": []
+  },
+  "287": {
+   "gloss": "કાણ, લૌકિક.",
+   "meaning": "Condolence visit, mourning customs.",
+   "unrecognised": []
+  },
+  "288": {
+   "gloss": "ઢીંચણીયું [કેટલાક લોકો જમતી વખત ગુડા નીચે લાકડાનું “ઢીંચણીયું” મૂકેછે તે.",
+   "meaning": "A knee-rest [a wooden knee-rest that some people place under the knee while dining].",
+   "unrecognised": []
+  },
+  "289": {
+   "gloss": "ઢીંચણ.",
+   "meaning": "The knee.",
+   "unrecognised": []
+  },
+  "290": {
+   "gloss": "ઢગલો.",
+   "meaning": "A heap, pile.",
+   "unrecognised": []
+  },
+  "291": {
+   "gloss": "નાહર, [એક હિંસારી જંગલી જનાવર]",
+   "meaning": "Wolf, [a predatory wild animal]",
+   "unrecognised": []
+  },
+  "292": {
+   "gloss": "ગરણું, પાણીગળવાનું લૂગડું.",
+   "meaning": "Strainer, cloth for filtering water.",
+   "unrecognised": []
+  },
+  "293": {
+   "gloss": "ગણકારે, ગેનાર, ગણકાર.",
+   "meaning": "Heeds, cares for, pays attention to; ગેનાર, heed, attention.",
+   "unrecognised": []
+  },
+  "294": {
+   "gloss": "ગાય, ગોંયું, ગાયો.",
+   "meaning": "Cow; plural ગોંયું, cows.",
+   "unrecognised": []
+  },
+  "295": {
+   "gloss": "ગૌમૂત્ર, ગાયનું મુત્ર.",
+   "meaning": "Cow urine, urine of a cow.",
+   "unrecognised": []
+  },
+  "296": {
+   "gloss": "મસળે, [આટામાં પાણી નાંખી મસળવું તે]",
+   "meaning": "Kneads, [kneading flour after adding water to it]",
+   "unrecognised": []
+  },
+  "297": {
+   "gloss": "વર, [બહુવચનમાં પણ “ગોટ” બોલાયછે]",
+   "meaning": "Bridegroom, [in the plural also “ગોટ” is said]",
+   "unrecognised": []
+  },
+  "298": {
+   "gloss": "ગામ, ગોઠઈ, ગામતરૂં ગામતરાં [કાઠિયા વાડમાં આ શબ્દને એક કેહેવતમાં વાપ-ર્યોછે. જેમકે “માધિયો મૂઓ ને ગોઠડી પરવારી”] ગામડા ગોઠડા પણ કહેવાયછે.",
+   "meaning": "Village; ગોઠઈ, visit to another village or such visits [in Kathiawar this word is used in a proverb, such as “માધિયો મૂઓ ને ગોઠડી પરવારી”]; villages are also called ગોઠડા.",
+   "unrecognised": []
+  },
+  "299": {
+   "gloss": "જૈન દેરાનો પૂજારી, બીજે રૂપે એક ગામ ના રેહેનારા.",
+   "meaning": "Priest of a Jain temple; in another sense, residents of a village.",
+   "unrecognised": []
+  },
+  "300": {
+   "gloss": "ઘડો, ગોણિયા, ઘડા",
+   "meaning": "Earthen pot; plural ગોણિયા, pots.",
+   "unrecognised": []
+  },
+  "301": {
+   "gloss": "ગડબડાટ, ગોકીરો.",
+   "meaning": "Confusion, uproar, racket.",
+   "unrecognised": []
+  },
+  "302": {
+   "gloss": "ખલેચી, કોથળી [બહુવચનમાં ગોબ ચિયું.]",
+   "meaning": "Small bag, pouch [in the plural ગોબચિયું.]",
+   "unrecognised": []
+  },
+  "303": {
+   "gloss": "ઘોબો, ખાડો [વાસણ પછડાયાથી ખાડો પડે તે.]",
+   "meaning": "Dent, depression [a dent caused by a vessel being dropped or struck.]",
+   "unrecognised": []
+  },
+  "304": {
+   "gloss": "સાક્ષી, શાહેદી.",
+   "meaning": "Witness, testimony.",
+   "unrecognised": []
+  },
+  "305": {
+   "gloss": "મિસ્ત્રી.",
+   "meaning": "Mason, master artisan.",
+   "unrecognised": []
+  },
+  "306": {
+   "gloss": "પછેડી, ગંધિયું પછેડિયા.",
+   "meaning": "Sheet, mantle, shoulder-cloth; plural ગંધિયું, sheets.",
+   "unrecognised": []
+  },
+  "307": {
+   "gloss": "ગામ, ગંજા, ગામો.",
+   "meaning": "Village; plural ગંજા, villages.",
+   "unrecognised": []
+  },
+  "308": {
+   "gloss": "ગાંગડો, ગાંઠો ગંઢી, અથવા ગંઢ, ગાંઠ ગંઢા, ગાંગડા ગાંઠા.",
+   "meaning": "Lump, knot; ગંઢી, or ગંઢ, knot; ગંઢા, lumps, knots.",
+   "unrecognised": []
+  },
+  "309": {
+   "gloss": "હેડકી.",
+   "meaning": "Hiccup.",
+   "unrecognised": []
+  },
+  "310": {
+   "gloss": "ગોદો, ઘોદો, ઘોકો.",
+   "meaning": "Poke, thrust, blow with the elbow or fist.",
+   "unrecognised": []
+  },
+  "311": {
+   "gloss": "ઘાસ, ખડ, બીજે રૂપે જખમ.",
+   "meaning": "Grass, weeds; in another sense, wound.",
+   "unrecognised": []
+  },
+  "312": {
+   "gloss": "ઘૂમટો, લાજ. [મોં આડો છેડો કરવો તે.]",
+   "meaning": "Veil, modesty [covering the face with the end of a cloth.]",
+   "unrecognised": []
+  },
+  "313": {
+   "gloss": "ફરય.",
+   "meaning": "Turn, rotate.",
+   "unrecognised": []
+  },
+  "314": {
+   "gloss": "ફેર, ચકરી.",
+   "meaning": "Dizziness, vertigo, spinning round.",
+   "unrecognised": []
+  },
+  "315": {
+   "gloss": "ટોડલો. ઘોડલાટોડલા. ઘોડલીટોડલી.",
+   "meaning": "Projecting bracket, peg. Plural ઘોડલા, pegs. Diminutive ઘોડલી, small peg.",
+   "unrecognised": []
+  },
+  "316": {
+   "gloss": "ઘોળયો,ઘોળયું,[રહ્યું.]ઘોરી,રહી.[ઘોળી જઊં.]",
+   "meaning": "Dissolved, stirred, [remained.] ઘોરી, remained. [ઘોળી જઊં.]",
+   "unrecognised": []
+  },
+  "317": {
+   "gloss": "ટોકરી. ઘંટ, ટોકરો.",
+   "meaning": "Small bell. ઘંટ, large bell.",
+   "unrecognised": []
+  },
+  "318": {
+   "gloss": "ચાર.",
+   "meaning": "Four.",
+   "unrecognised": []
+  },
+  "319": {
+   "gloss": "ફેરકુદડી. ચકરરાંધ, ફેર કુદડીની રમત.",
+   "meaning": "Whirling around. ચકરરાંધ, game of whirling around.",
+   "unrecognised": []
+  },
+  "320": {
+   "gloss": "બચકું. ચક, કુંભારનો ચાકળો.",
+   "meaning": "Bite. ચક, potter's wheel.",
+   "unrecognised": []
+  },
+  "321": {
+   "gloss": "કોઠી, કોઠ. [કોઠીનું ઝાડ.]",
+   "meaning": "Wood-apple tree. [The tree of wood-apple.]",
+   "unrecognised": []
+  },
+  "322": {
+   "gloss": "ગંદવાડો.",
+   "meaning": "Filth, mess.",
+   "unrecognised": []
+  },
+  "323": {
+   "gloss": "હોઠ.",
+   "meaning": "Lip.",
+   "unrecognised": []
+  },
+  "324": {
+   "gloss": "ચિમેડ. [આંખમાં નાંખવાનું એકજાતનું ઓષડ.]",
+   "meaning": "(unrecognised word) [a kind of medicine to be put in the eyes.]",
+   "unrecognised": [
+    "ચિમેડ"
+   ]
+  },
+  "325": {
+   "gloss": "વાળની પીંછી. [રાજા ઉપર ઢોળેછે તે.]",
+   "meaning": "Fly-whisk of hair [which is waved over a king.]",
+   "unrecognised": []
+  },
+  "326": {
+   "gloss": "ગાંડો. ચર્યા, ગાંડા. ચરૈ, ગાંડી.",
+   "meaning": "Mad, insane. Plural ચર્યા, mad men. Feminine ચરૈ, mad woman.",
+   "unrecognised": []
+  },
+  "327": {
+   "gloss": "પુડલા.",
+   "meaning": "Pancakes.",
+   "unrecognised": []
+  },
+  "328": {
+   "gloss": "ચળુ. જમીને હાથ મોં ધોવું તે.",
+   "meaning": "Rinsing the mouth; washing hands and mouth after eating.",
+   "unrecognised": []
+  },
+  "329": {
+   "gloss": "લોટિઓ, માટીનો લોટકો.",
+   "meaning": "Small pot, earthen small pot.",
+   "unrecognised": []
+  },
+  "330": {
+   "gloss": "સાજો, સાજી, હુશિઆર. [મંદવાડમાંથી સાજો થાય તેને ચાક થયો કહે છે.]",
+   "meaning": "Healthy, sound, well [one who recovers from illness is said to have become ચાક.]",
+   "unrecognised": []
+  },
+  "331": {
+   "gloss": "ઘાંચી. ચાકણ, ઘાંચણ.",
+   "meaning": "Oil-presser (male). ચાકણ, oil-presser's wife.",
+   "unrecognised": []
+  },
+  "332": {
+   "gloss": "કહું. ચાંતોસ,કહુંછું. ચો,કહો.ચે,કહે. ચિઓ, કહ્યું. ચઈ,કઈ. ચોધોસ,કહીશ. ચોધાસી,કહીશું.",
+   "meaning": "I say. ચાંતોસ, I am saying. ચો, say (imperative). ચે, says. ચિઓ, said (masculine). ચઈ, said (feminine). ચોધોસ, I will say. ચોધાસી, we will say.",
+   "unrecognised": []
+  },
+  "333": {
+   "gloss": "લાડ.",
+   "meaning": "Affection, pampering, darlingness.",
+   "unrecognised": []
+  },
+  "334": {
+   "gloss": "લાડકો, લાડકવાયો. ચાગલી,લાડકવાઈ.",
+   "meaning": "Pampered, darling, indulged (masculine). Feminine ચાગલી, pampered.",
+   "unrecognised": []
+  },
+  "335": {
+   "gloss": "વાહન. ચડવાનું.",
+   "meaning": "Vehicle, conveyance. For riding.",
+   "unrecognised": []
+  },
+  "336": {
+   "gloss": "ચાડી, આધીપાછી વાત.",
+   "meaning": "Backbiting, talebearing, gossip.",
+   "unrecognised": []
+  },
+  "337": {
+   "gloss": "ચિવટ.",
+   "meaning": "Perseverance, tenacity, punctiliousness.",
+   "unrecognised": []
+  },
+  "338": {
+   "gloss": "ઉનાલુ જુવાર, [એ મોલ છાસઠ દિવસે પાકેછે તેથી એને છાસટીઓ કહેછે.]",
+   "meaning": "Summer sorghum [this crop ripens in sixty-six days, hence it is called છાસટીઓ.]",
+   "unrecognised": []
+  },
+  "339": {
+   "gloss": "એક જાતનાં કાચનાં મોતી.",
+   "meaning": "A kind of glass beads.",
+   "unrecognised": []
+  },
+  "340": {
+   "gloss": "ચુવા,[નળીઆમાંથી પાણી ઘરમાં પડેતે.]",
+   "meaning": "Roof leaks [when water drips into the house from roof tiles.]",
+   "unrecognised": []
+  },
+  "341": {
+   "gloss": "થઇ રહ્યો, રહ્યું, પત્યું.",
+   "meaning": "Finished, ended, completed.",
+   "unrecognised": []
+  },
+  "342": {
+   "gloss": "ચાંચ. ચૂંજુ, ચાંચો.",
+   "meaning": "Beak. Plural ચૂંજુ, beaks.",
+   "unrecognised": []
+  },
+  "343": {
+   "gloss": "ચુંટ,વિણ્ય,તોડુ.ચુંઢીઆંતો,વીણુંછું,તોડુંછું. ચુંઢને,વીણીશ,તોડીશ. ચુંઢણુ વીણવા,તોડવા.",
+   "meaning": "Pluck, pick, break off. ચુંઢીઆંતો, I am picking, I am breaking off. ચુંઢને, I/you will pick, I/you will break off. ચુંઢણુ, to pick, to break off.",
+   "unrecognised": []
+  },
+  "344": {
+   "gloss": "બખીલ,કૃપણ,સૂમ.[નારીજાતીમાં ચુધડી.]",
+   "meaning": "Miserly, stingy, miser [in the feminine ચુધડી.]",
+   "unrecognised": []
+  },
+  "345": {
+   "gloss": "ચૂનો.",
+   "meaning": "Lime, quicklime.",
+   "unrecognised": []
+  },
+  "346": {
+   "gloss": "ચોંટિઓ. ચુમખિયું ચોંટિઆ.",
+   "meaning": "Pinch. Plural ચુમખિયું, pinches.",
+   "unrecognised": []
+  },
+  "347": {
+   "gloss": "નેહેરું, નાળું.",
+   "meaning": "Canal, channel, drain.",
+   "unrecognised": []
+  },
+  "348": {
+   "gloss": "ચોરણી. ચેણો, ચોરણો.",
+   "meaning": "Tight trousers. ચેણો, trousers.",
+   "unrecognised": []
+  },
+  "349": {
+   "gloss": "કેડ.",
+   "meaning": "Waist, loins.",
+   "unrecognised": []
+  },
+  "350": {
+   "gloss": "સૂતરનો કેડે બાંધવાનો દોરો. [કંદોરો.]",
+   "meaning": "Cotton string to tie around the waist [waistband cord.]",
+   "unrecognised": []
+  },
+  "351": {
+   "gloss": "રાશ. [બળદને બાંધવાનું દોરડું.]",
+   "meaning": "Rein, halter [rope used to tie an ox.]",
+   "unrecognised": []
+  },
+  "352": {
+   "gloss": "કહેવા.",
+   "meaning": "To say.",
+   "unrecognised": []
+  },
+  "353": {
+   "gloss": "ઢોર. ચોપાં,ઢોરાં. [ચારપગાં.]",
+   "meaning": "Cattle, beast. Plural ચોપાં, cattle [four-legged animals.]",
+   "unrecognised": []
+  },
+  "354": {
+   "gloss": "ચોમેર, ચારેતરફ.",
+   "meaning": "All around, on all four sides.",
+   "unrecognised": []
+  },
+  "355": {
+   "gloss": "કહેવાશે.",
+   "meaning": "Will be said.",
+   "unrecognised": []
+  },
+  "356": {
+   "gloss": "ખીજવ. ચોરાવે, ખીજવે. ચોરાવને ખીજવીરા. ચોરાવિયાં, ખીજવું. ચોર્યોતા, ખીજવોછો.",
+   "meaning": "To tease or irritate. ચોરાવે, teases. ચોરાવને ખીજવીરા. ચોરાવિયાં, to tease or get irritated. ચોર્યોતા, you are teasing.",
+   "unrecognised": []
+  },
+  "357": {
+   "gloss": "સારા. [આ વિશે કચ્છી કહેવતમાં એક દુહો છે જેમકે “ચંગા માડુ ઘર રહે, તીનું અવગુન હોય; કપડા ફાટે રણુ વધે, નામ નજાને કોય.”]",
+   "meaning": "Good [regarding this there is a couplet in Kutchi proverb, namely “ચંગા માડુ ઘર રહે, તીનું અવગુન હોય; કપડા ફાટે રણુ વધે, નામ નજાને કોય.”]",
+   "unrecognised": []
+  },
+  "358": {
+   "gloss": "ચંદ્રમા. [ઉજળી ખીજને ચંદર કહેછે.]",
+   "meaning": "Moon [the second day of the bright fortnight is called ચંદર.]",
+   "unrecognised": []
+  },
+  "359": {
+   "gloss": "શીરોઇ.",
+   "meaning": "(unrecognised word).",
+   "unrecognised": [
+    "શીરોઇ"
+   ]
+  },
+  "360": {
+   "gloss": "ઉપાડા, કાંટાની ભરી. છઈયું, ઉપાડા, ભરીઓ.",
+   "meaning": "(unrecognised word), bundle of thorns. Plural છઈયું, (unrecognised word), bundles.",
+   "unrecognised": [
+    "ઉપાડા"
+   ]
+  },
+  "361": {
+   "gloss": "છ.",
+   "meaning": "Six.",
+   "unrecognised": []
+  },
+  "362": {
+   "gloss": "છીંક. છકું, છીંકો.",
+   "meaning": "Sneeze. Plural છકું, sneezes.",
+   "unrecognised": []
+  },
+  "363": {
+   "gloss": "આંચકો.",
+   "meaning": "Jerk, jolt, shock.",
+   "unrecognised": []
+  },
+  "364": {
+   "gloss": "શીંકું. છકા, શીંકા.",
+   "meaning": "Hanging rope-shelf, swing-shelf. Plural છકા, hanging rope-shelves.",
+   "unrecognised": []
+  },
+  "365": {
+   "gloss": "દરિયા કાંઠાની જમીન, જેમાં ઘઊ થાય [તેવી હોય તે.",
+   "meaning": "Coastal land, [land of the kind] in which wheat grows.",
+   "unrecognised": []
+  },
+  "366": {
+   "gloss": "તુટી. છજે, તુટે.",
+   "meaning": "Broke. છજે, breaks.",
+   "unrecognised": []
+  },
+  "367": {
+   "gloss": "વાસ, ગંધ.",
+   "meaning": "Smell, odor, stink.",
+   "unrecognised": []
+  },
+  "368": {
+   "gloss": "ગંદો, ગંધાય એવો. છટારી ગંદી.",
+   "meaning": "Dirty, foul-smelling (masculine). છટારી, dirty (feminine).",
+   "unrecognised": []
+  },
+  "369": {
+   "gloss": "મૂક. છડિયાંતો, મૂકુછું. છડિયાં,મૂકું. છડણુ મૂકવા. છડને,મૂકીરા. છડો,મૂકો. છડયો, મૂકયો. છડઈ, મૂકી.",
+   "meaning": "Leave, release. છડિયાંતો, I leave. છડિયાં, I leave. છડણુ, to leave. છડને, keep leaving. છડો, leave (imperative). છડયો, left (masculine). છડઈ, left (feminine).",
+   "unrecognised": []
+  },
+  "370": {
+   "gloss": "ખાંડ, છડિઁયાંતો-છડિઁયાંતી,ખાંડુંછું,છડૅને ખાંડીરા. છડિઁયાં, ખાંડું. છડો, ખાંડો.",
+   "meaning": "Pound, beat. છડિઁયાંતો-છડિઁયાંતી, I pound (masculine/feminine). છડૅને, keep pounding. છડિઁયાં, I pound. છડો, pound (imperative).",
+   "unrecognised": []
+  },
+  "371": {
+   "gloss": "તાણ, નદિના પ્રવાહનું જોર.",
+   "meaning": "Current, force of a river's stream.",
+   "unrecognised": []
+  },
+  "372": {
+   "gloss": "સોટી. છડિયું,સોટિયો, પાતળી લાકડિયો.",
+   "meaning": "Stick, cane. Plural છડિયું, sticks, thin sticks.",
+   "unrecognised": []
+  },
+  "373": {
+   "gloss": "ફાળકો, સુતરની આંટી.",
+   "meaning": "Skein, hank of cotton thread.",
+   "unrecognised": []
+  },
+  "374": {
+   "gloss": "એકલો, કુટુંબ વગરનો. છડી, એકલી.",
+   "meaning": "Single, solitary, without family. છડી, single (feminine).",
+   "unrecognised": []
+  },
+  "375": {
+   "gloss": "ઉતારૂ, બેસનારો. છડિયા, બેસનારા [ગાડી, વહાણ, આગબોટમાં ચડનારાં.]",
+   "meaning": "Passenger, rider. Plural છડિયા, passengers [those who board a carriage, ship, or steamboat.]",
+   "unrecognised": []
+  },
+  "376": {
+   "gloss": "બગડી, સડી.",
+   "meaning": "Spoiled, rotten.",
+   "unrecognised": []
+  },
+  "377": {
+   "gloss": "પડી, સટકી. છણ્યો, પડ્યો, સટક્યો.",
+   "meaning": "Fell, slipped away (feminine). છણ્યો, fell, slipped away (masculine).",
+   "unrecognised": []
+  },
+  "378": {
+   "gloss": "છત્રી.[વરસાદમાં તથા તડકામાં ઓઢવાની.]",
+   "meaning": "Umbrella [used to cover oneself in rain and sunlight.]",
+   "unrecognised": []
+  },
+  "379": {
+   "gloss": "ગાડી ઉપરનો છાંયો.",
+   "meaning": "Awning, canopy over a carriage.",
+   "unrecognised": []
+  },
+  "380": {
+   "gloss": "શનિશ્ચર, શનિવાર.",
+   "meaning": "Saturn, Saturday.",
+   "unrecognised": []
+  },
+  "381": {
+   "gloss": "માંડવો. [છાંયો કરવા માંડવો કરવો તે.]",
+   "meaning": "Arbor, bower [making an arbor to create shade.]",
+   "unrecognised": []
+  },
+  "382": {
+   "gloss": "એકજાતનું લીલુંઘાસ, દૂર્વા જેવું થાયછે તે.",
+   "meaning": "A kind of green grass, which is like durva grass.",
+   "unrecognised": []
+  },
+  "383": {
+   "gloss": "ખીજવે. છરાયાંતો, ખીજવુંછું. છરાયાં, ખીજવું.",
+   "meaning": "Teases, irritates. છરાયાંતો, I tease. છરાયાં, I tease.",
+   "unrecognised": []
+  },
+  "384": {
+   "gloss": "ટુંટીયું, મરકી. [જેને હાલ કોલેરા કહેછે તે.]",
+   "meaning": "Contraction of limbs, epidemic [what is nowadays called cholera.]",
+   "unrecognised": []
+  },
+  "385": {
+   "gloss": "છોલકી, સાદરીની ગુથણીની સુંડલી. છલ્લી યું [છાલની બની માટે] છોલકિયો ટોપલી.",
+   "meaning": "Small basket, wicker basket woven of matting. છલ્લીયું, [because made of bark] small baskets, baskets.",
+   "unrecognised": []
+  },
+  "386": {
+   "gloss": "શાબાશ, ધન્ય.",
+   "meaning": "Bravo, well done, blessed.",
+   "unrecognised": []
+  },
+  "387": {
+   "gloss": "છાશ.",
+   "meaning": "Buttermilk.",
+   "unrecognised": []
+  },
+  "388": {
+   "gloss": "ફુંગી, ક્ષાર. [શરીરઉપર મેલ સુકાઇ જઈ ને ધોળા ડાઘ થાયછે તે.",
+   "meaning": "Mold, saline crust [white marks formed on the body after sweat or dirt dries up.]",
+   "unrecognised": []
+  },
+  "389": {
+   "gloss": "છાયલ.[બહુવચનથી રૂપમાં ફેર પડતો નથી].",
+   "meaning": "Chintz, printed cloth [does not change form in the plural].",
+   "unrecognised": []
+  },
+  "390": {
+   "gloss": "પારવો. છિદરા પારવા. છિદરી પારવી.",
+   "meaning": "Sparse, thin. છિદરા thin [masculine plural]. છિદરી thin [feminine].",
+   "unrecognised": []
+  },
+  "391": {
+   "gloss": "તોડ, કાપ્ય. છિની કાપી, તોડી. છિનિયાંતો તોડુંછું. છિનિયાં તોડું. છિન્યો તોડ્યો.",
+   "meaning": "Break, cut. છિની cut, broke. છિનિયાંતો I am breaking. છિનિયાં I break. છિન્યો broke.",
+   "unrecognised": []
+  },
+  "392": {
+   "gloss": "અડ્ય. છૂઆંતો અડુંછું. છૂઆં અડું. છૂને અડીશ, છૂતો અડ્યો, છૂઈ અડી.",
+   "meaning": "Touch. છૂઆંતો I am touching. છૂઆં I touch. છૂને I will touch. છૂતો touched [masculine]. છૂઈ touched [feminine].",
+   "unrecognised": []
+  },
+  "393": {
+   "gloss": "આડભછેટ. [નહીં અડવું તે.]",
+   "meaning": "Untouchability, pollution by touch. [Not touching.]",
+   "unrecognised": []
+  },
+  "394": {
+   "gloss": "છાણ.",
+   "meaning": "Cow-dung.",
+   "unrecognised": []
+  },
+  "395": {
+   "gloss": "ચોખો, ચોખી, ચોખું.",
+   "meaning": "Clean [masculine], clean [feminine], clean [neuter].",
+   "unrecognised": []
+  },
+  "396": {
+   "gloss": "નેહેરૂં, નાળું.",
+   "meaning": "Stream, watercourse, drain.",
+   "unrecognised": []
+  },
+  "397": {
+   "gloss": "છાંટો. છંઢા છાંટા. છંઢ છાંટ.",
+   "meaning": "A drop, splash. છંઢા drops. છંઢ splash.",
+   "unrecognised": []
+  },
+  "398": {
+   "gloss": "છાંટ્ય, ખંખેર. છંઢિયાંતો ખંખેરૂંછું. છંઢિયાં ખંખેરૂં. છંઢો ખંખેરો. છંઢઈ ખંખેરી. છંઢને ખંખેરીશ.",
+   "meaning": "Sprinkle, shake off. છંઢિયાંતો I am shaking off. છંઢિયાં I shake off. છંઢો shake off [imperative]. છંઢઈ shook off. છંઢને I will shake off.",
+   "unrecognised": []
+  },
+  "399": {
+   "gloss": "જાન. પરણવા માટે ગાડાં જોડીને જાયતે.",
+   "meaning": "Marriage procession. Going with yoked carts for getting married.",
+   "unrecognised": []
+  },
+  "400": {
+   "gloss": "જાંબુઓ.[આ શબ્દનું એકવચનમાં રૂપ નથી.]",
+   "meaning": "Rose apples, jambul fruits. [This word has no singular form.]",
+   "unrecognised": []
+  },
+  "401": {
+   "gloss": "ઓર. વીઆણાપછી જે માટી નીકળેછે તે.",
+   "meaning": "Afterbirth, placenta. The placenta that comes out after giving birth.",
+   "unrecognised": []
+  },
+  "402": {
+   "gloss": "ચકલી. જરકલો ચકલો. જરકલીયું [ચકલિયો.",
+   "meaning": "Female sparrow. જરકલો male sparrow. જરકલીયું sparrows.",
+   "unrecognised": []
+  },
+  "403": {
+   "gloss": "ઉબળેક.",
+   "meaning": "(unrecognised word).",
+   "unrecognised": [
+    "ઉબળેક"
+   ]
+  },
+  "404": {
+   "gloss": "ખબર, [યાદ ઉપરથી.]",
+   "meaning": "News, information. [From યાદ.]",
+   "unrecognised": []
+  },
+  "405": {
+   "gloss": "યાદગીરી. [માનતા સબબે માથામાં નાની [ચોટલી રાખેછે તે.",
+   "meaning": "Remembrance. [A small tuft of hair kept on the head because of a vow.]",
+   "unrecognised": []
+  },
+  "406": {
+   "gloss": "જાત્રા, મેળો.",
+   "meaning": "Pilgrimage, fair.",
+   "unrecognised": []
+  },
+  "407": {
+   "gloss": "જ્યાં ત્યાં.",
+   "meaning": "Here and there, everywhere.",
+   "unrecognised": []
+  },
+  "408": {
+   "gloss": "જીભ.",
+   "meaning": "Tongue.",
+   "unrecognised": []
+  },
+  "409": {
+   "gloss": "ઉલ. [દાતણ કરતી વખતે જીભઉપરથી મેલ કાઢવામાં આવેછે તે.]",
+   "meaning": "Tongue scraper. [That with which dirt is removed from the tongue while brushing teeth.]",
+   "unrecognised": []
+  },
+  "410": {
+   "gloss": "જુગાર. જૂઆરી જુગારી.",
+   "meaning": "Gambling. જૂઆરી gambler.",
+   "unrecognised": []
+  },
+  "411": {
+   "gloss": "જડી,હાથલાગી. જુડયો જડયો,હાથલાગ્યો.",
+   "meaning": "Was found, came to hand [feminine]. જુડયો was found, came to hand [masculine].",
+   "unrecognised": []
+  },
+  "412": {
+   "gloss": "ત્રાંસો, ત્રાંસી આંખવાળો, ફાંગો. જૂડ્ડી ત્રાંશી, ફાંગી,",
+   "meaning": "Squint-eyed, cross-eyed. જૂડ્ડી squint-eyed [feminine].",
+   "unrecognised": []
+  },
+  "413": {
+   "gloss": "ધોંસરી.",
+   "meaning": "Yoke.",
+   "unrecognised": []
+  },
+  "414": {
+   "gloss": "ઝુમખું, ઝુમખી. જુરખિયું ઝુમખાં.",
+   "meaning": "A cluster, tassel, bunch. જુરખિયું clusters.",
+   "unrecognised": []
+  },
+  "415": {
+   "gloss": "જરણા, ધીરજ.",
+   "meaning": "Endurance, patience.",
+   "unrecognised": []
+  },
+  "416": {
+   "gloss": "ગોઠણ, સહિયર. જેડલુગોઠણો, સહિયરો.",
+   "meaning": "Female friend, female companion. જેડલુ female friends, female companions.",
+   "unrecognised": []
+  },
+  "417": {
+   "gloss": "જેવો. જેડા જેવા. જેડી જેવી. જેડોતેડો જેવોતેવો. જેડીતેડી જેવીતેવી.",
+   "meaning": "Like, similar to [masculine]. જેડા like [masculine plural]. જેડી like [feminine]. જેડોતેડો mediocre, such as it is [masculine]. જેડીતેડી mediocre, such as it is [feminine].",
+   "unrecognised": []
+  },
+  "418": {
+   "gloss": "આગ, લાહે.",
+   "meaning": "Fire, conflagration.",
+   "unrecognised": []
+  },
+  "419": {
+   "gloss": "ઝોળી.",
+   "meaning": "A beggar's bag, cloth sling.",
+   "unrecognised": []
+  },
+  "420": {
+   "gloss": "જાંગ, સાથળ. જંધુ જાંગો.",
+   "meaning": "Thigh. જંધુ thighs.",
+   "unrecognised": []
+  },
+  "421": {
+   "gloss": "વલોવ્ય. [છાશ કસ્ય.] જંધિયાંતો વલોવુંછું. જંધિયાં વલોવું. જંધો વલોવો. જંધને વ વલોવીશ. જંધણુ વલોવવા. જંધઈ વલોવી.",
+   "meaning": "Churn. [Churn buttermilk.] જંધિયાંતો I am churning. જંધિયાં I churn. જંધો churn [imperative]. જંધને I will churn. જંધણુ to churn. જંધઈ churned.",
+   "unrecognised": []
+  },
+  "422": {
+   "gloss": "તોફાન, બખેડો.",
+   "meaning": "Ruckus, quarrel, commotion.",
+   "unrecognised": []
+  },
+  "423": {
+   "gloss": "ઝાઝો. ઝઝા ઝાઝા. ઝઝી ઝાઝી.",
+   "meaning": "Much, plenty. ઝઝા much [plural]. ઝઝી much [feminine].",
+   "unrecognised": []
+  },
+  "424": {
+   "gloss": "બાઉ. બાઘડો. [છોકરાંને બીવરાવવા કહેવામાં આવેછે તે.]",
+   "meaning": "Bogeyman, monster. [Said to frighten children.]",
+   "unrecognised": []
+  },
+  "425": {
+   "gloss": "ઓથ.",
+   "meaning": "Shelter, support.",
+   "unrecognised": []
+  },
+  "426": {
+   "gloss": "ઝાડો. [માંદાને ઝાડો નંખાવેછે તે.]",
+   "meaning": "Purgative; bowel movement. [That which causes a sick person to purge.]",
+   "unrecognised": []
+  },
+  "427": {
+   "gloss": "ભોગ, વિટંબણા. ઝલા પણ કેહેછે",
+   "meaning": "Suffering, distress, trouble. They also say ઝલા.",
+   "unrecognised": []
+  },
+  "428": {
+   "gloss": "ખાતરણી. ઝાંકડિયું. ખાતરણીઓ.",
+   "meaning": "Burglary tool, pickaxe used by burglars. ઝાંકડિયું burglary tools.",
+   "unrecognised": []
+  },
+  "429": {
+   "gloss": "બોરડીના ઝાડનાં જાળાં.",
+   "meaning": "Thorny brambles or thickets of the jujube tree.",
+   "unrecognised": []
+  },
+  "430": {
+   "gloss": "ગોખલો.",
+   "meaning": "A small niche or recess in a wall.",
+   "unrecognised": []
+  },
+  "431": {
+   "gloss": "પાવળીઓ, પાળીઓ. [ઝુઝીને એટલે લડીને મરેલો હોય તેનો પથ્થરો ખોડેલો હોય તે.]",
+   "meaning": "A memorial stone. [A stone erected for someone who died fighting, that is, in battle.]",
+   "unrecognised": []
+  },
+  "432": {
+   "gloss": "માંચ, ભાગીનાંખ. ઝૂરિયાંતો ભાંગુંછું, ઝુરિયાં ભાંગું. ઝુડો ભાંગો. ઝુરી ભાંગી, ઝુરને ભાંગીશ. ઝુર્યો ભાંગ્યો.",
+   "meaning": "Crush, break up. ઝૂરિયાંતો I am breaking. ઝુરિયાં I break. ઝુડો break [imperative]. ઝુરી broke [feminine]. ઝુરને I will break. ઝુર્યો broke [masculine].",
+   "unrecognised": []
+  },
+  "433": {
+   "gloss": "બરોબર. ઝોપે બરોબર રીતે.",
+   "meaning": "Properly, exactly. ઝોપે properly.",
+   "unrecognised": []
+  },
+  "434": {
+   "gloss": "બાળમોવાળા.",
+   "meaning": "The first hair of an infant shaved off.",
+   "unrecognised": []
+  },
+  "435": {
+   "gloss": "ટંક, વેળા.",
+   "meaning": "A fixed time, mealtime, hour.",
+   "unrecognised": []
+  },
+  "436": {
+   "gloss": "પૂરી ગોળવાળી. અથવા ગળી પૂરી. ટકિયું પૂરિઓ.",
+   "meaning": "A round puri; or a sweet puri. ટકિયું puris.",
+   "unrecognised": []
+  },
+  "437": {
+   "gloss": "ટીંગા. ટરે અથવા ટેરે ટીંગાય. ટરિયાંતો ટીંગાંઉછું. ટરિયાં ટીંગાંઉં. ટરો ટીંગાઓ. ટર્યો ટીંગાણો. ટરે ટીંગાણી. ટરને ટીંગાઇશ.",
+   "meaning": "Hang, be suspended. ટરે or ટેરે hangs. ટરિયાંતો I am hanging. ટરિયાં I hang. ટરો hang [imperative]. ટર્યો hung [masculine]. ટરે hung [feminine]. ટરને I will hang.",
+   "unrecognised": []
+  },
+  "438": {
+   "gloss": "દિવાસળી.",
+   "meaning": "A matchstick.",
+   "unrecognised": []
+  },
+  "439": {
+   "gloss": "દેવતા.",
+   "meaning": "Fire, burning coal.",
+   "unrecognised": []
+  },
+  "440": {
+   "gloss": "મેહેનત, તસ્તી.",
+   "meaning": "Labour, trouble.",
+   "unrecognised": []
+  },
+  "441": {
+   "gloss": "કાચનો તખ્તો.",
+   "meaning": "A pane of glass.",
+   "unrecognised": []
+  },
+  "442": {
+   "gloss": "ચાંદલો, ટીલું. ટકા ચાંદલા. ટીકી ટિલડી.",
+   "meaning": "A mark on the forehead, sect-mark. ટકા forehead marks. ટીકી a small spangle or forehead mark.",
+   "unrecognised": []
+  },
+  "443": {
+   "gloss": "વાયદો.",
+   "meaning": "A promised time, deadline, term.",
+   "unrecognised": []
+  },
+  "444": {
+   "gloss": "મૂંડ, માથું.",
+   "meaning": "Head, shaven head.",
+   "unrecognised": []
+  },
+  "445": {
+   "gloss": "કકડો. ટુકરી કડકી.",
+   "meaning": "A piece, fragment. ટુકરી a small piece.",
+   "unrecognised": []
+  },
+  "446": {
+   "gloss": "ટુંટીઆં. [પગ વાળીને સૂવું તે.]",
+   "meaning": "Curling up the body. [Sleeping with legs folded.]",
+   "unrecognised": []
+  },
+  "447": {
+   "gloss": "ડુબકી ટોબિયું ડુબકિઓ.",
+   "meaning": "A dip, dive. ટોબિયું dives.",
+   "unrecognised": []
+  },
+  "448": {
+   "gloss": "વાંસની લાકડી.",
+   "meaning": "A bamboo stick.",
+   "unrecognised": []
+  },
+  "449": {
+   "gloss": "હુક્કાની ચલમ. ટોપિયું ચલમો.",
+   "meaning": "The bowl of a hookah. ટોપિયું bowls of a hookah.",
+   "unrecognised": []
+  },
+  "450": {
+   "gloss": "દાગીના, ઘરેણાં. [આ શબ્દ બહુવચનમાંજ. બોલાયછે.]",
+   "meaning": "Jewellery, ornaments. [This word is used only in the plural.]",
+   "unrecognised": []
+  },
+  "451": {
+   "gloss": "જૂ. ટોલા જૂઓ.",
+   "meaning": "A louse. ટોલા lice.",
+   "unrecognised": []
+  },
+  "452": {
+   "gloss": "ટાંગ. ટંગુ ટાંગા.",
+   "meaning": "A leg. ટંગુ legs.",
+   "unrecognised": []
+  },
+  "453": {
+   "gloss": "અવાજ.",
+   "meaning": "Sound, noise.",
+   "unrecognised": []
+  },
+  "454": {
+   "gloss": "ખરો, વાજબી. ઠાઉકી ખરી.",
+   "meaning": "True, right, fair [masculine]. ઠાઉકી true, right, fair [feminine].",
+   "unrecognised": []
+  },
+  "455": {
+   "gloss": "મોટો ત્રાંસ.",
+   "meaning": "A large copper or brass plate/platter.",
+   "unrecognised": []
+  },
+  "456": {
+   "gloss": "થારડી, નાની થાળી.",
+   "meaning": "A small metal dish, small plate.",
+   "unrecognised": []
+  },
+  "457": {
+   "gloss": "કંસારો, વાસણ વેચનારો.",
+   "meaning": "A coppersmith, a seller of vessels.",
+   "unrecognised": []
+  },
+  "458": {
+   "gloss": "વિંધ, કાણું. ઠીંડા કાણાં.",
+   "meaning": "A puncture, hole. ઠીંડા holes.",
+   "unrecognised": []
+  },
+  "459": {
+   "gloss": "કોણી. ઠુંઠુ કોણિઓ, ઝાડનું થડ. [ભોડિયું.]",
+   "meaning": "An elbow. ઠુંઠુ elbows. Trunk of a tree. [A pollarded trunk.]",
+   "unrecognised": []
+  },
+  "460": {
+   "gloss": "ઠેકડો, ભૂસ્કો. ઠેંકલા ભૂસ્કા",
+   "meaning": "A hop, jump, leap. ઠેંકલા leaps.",
+   "unrecognised": []
+  },
+  "461": {
+   "gloss": "મૂંડો. ઠોડૅ મૂંડ. ઠોડી મૂંડી.",
+   "meaning": "A bald head, shaven head [masculine]. ઠોડૅ shaven head. ઠોડી shaven head [feminine].",
+   "unrecognised": []
+  },
+  "462": {
+   "gloss": "ચાંચથી ઠોલવું તે.",
+   "meaning": "Pecking with a beak.",
+   "unrecognised": []
+  },
+  "463": {
+   "gloss": "તકરાર, વાંધો.",
+   "meaning": "Dispute, objection, trouble.",
+   "unrecognised": []
+  },
+  "464": {
+   "gloss": "ટોપી. ડબિયું ટોપિઓ.",
+   "meaning": "A cap. ડબિયું caps.",
+   "unrecognised": []
+  },
+  "465": {
+   "gloss": "દઈશ. [બીજા પુરૂષ ને એક વચનમાં.]",
+   "meaning": "Will give. [In second person singular.]",
+   "unrecognised": []
+  },
+  "466": {
+   "gloss": "મૂર્ખ.",
+   "meaning": "Foolish.",
+   "unrecognised": []
+  },
+  "467": {
+   "gloss": "કોળું.",
+   "meaning": "Pumpkin.",
+   "unrecognised": []
+  },
+  "468": {
+   "gloss": "બાજરીનો ચરો.",
+   "meaning": "Millet fodder.",
+   "unrecognised": []
+  },
+  "469": {
+   "gloss": "ડાબો. ડાઈ ડાબી.",
+   "meaning": "Left [masculine]. ડાઈ left [feminine].",
+   "unrecognised": []
+  },
+  "470": {
+   "gloss": "ડાહ્યો, ડાહી. [બહુવચનમાં રૂપ બદલાતું નથી]",
+   "meaning": "Wise [masculine], wise [feminine]. [The form does not change in the plural.]",
+   "unrecognised": []
+  },
+  "471": {
+   "gloss": "જાડો લોટ.",
+   "meaning": "Coarse flour.",
+   "unrecognised": []
+  },
+  "472": {
+   "gloss": "દેવા.",
+   "meaning": "To give.",
+   "unrecognised": []
+  },
+  "473": {
+   "gloss": "દેશો.",
+   "meaning": "You will give [plural].",
+   "unrecognised": []
+  },
+  "474": {
+   "gloss": "દઉં. ડીયાંતો દઉંછું.",
+   "meaning": "I give. ડીયાંતો I am giving.",
+   "unrecognised": []
+  },
+  "475": {
+   "gloss": "નાની લાકડી.",
+   "meaning": "A small stick.",
+   "unrecognised": []
+  },
+  "476": {
+   "gloss": "ડીંટ.",
+   "meaning": "A stalk, pedicel.",
+   "unrecognised": []
+  },
+  "477": {
+   "gloss": "દડિઓ અથવા પડિઓ. [પાંદડાંનો વાટકો.]",
+   "meaning": "A leaf-cup. [A small bowl made of leaves.]",
+   "unrecognised": []
+  },
+  "478": {
+   "gloss": "દે. [આપ શબ્દને ઠેકાણે ડે બોલાયછે] ડયો આપો [દિઓ. ડિયસ દો.",
+   "meaning": "Give. [In place of the word આપ, ડે is spoken.] ડયો give [plural]. ડિયસ give [plural].",
+   "unrecognised": []
+  },
+  "479": {
+   "gloss": "દઈશ.",
+   "meaning": "I will give.",
+   "unrecognised": []
+  },
+  "480": {
+   "gloss": "દેડકું. [બહુવચનમાં પણ એમજ.]",
+   "meaning": "A frog. [Also the same in the plural.]",
+   "unrecognised": []
+  },
+  "481": {
+   "gloss": "હાથનો ઉપલો અરધ ભાગ.",
+   "meaning": "The upper half of the arm.",
+   "unrecognised": []
+  },
+  "482": {
+   "gloss": "જીંડવું, કપાસનું લીલું કાલું. ડેડા કાલાં.",
+   "meaning": "Cotton pod, an unripe green cotton boll. ડેડા cotton bolls.",
+   "unrecognised": []
+  },
+  "483": {
+   "gloss": "દસ.",
+   "meaning": "Ten.",
+   "unrecognised": []
+  },
+  "484": {
+   "gloss": "ડોળો. ડોડા ડોળા. [આંખના ડોડા.]",
+   "meaning": "Eyeball. ડોડા eyeballs. [Eyeballs.]",
+   "unrecognised": []
+  },
+  "485": {
+   "gloss": "દોવા જવું, ગાયો, ભેંસો દોવા જવી તે.",
+   "meaning": "Going to milk; going to milk cows and buffaloes.",
+   "unrecognised": []
+  },
+  "486": {
+   "gloss": "દોહોણું, દોહોણી. [દોવાનું વાસણ.]",
+   "meaning": "A milking vessel. [A vessel for milking.]",
+   "unrecognised": []
+  },
+  "487": {
+   "gloss": "કેરાં, કેરડાં.",
+   "meaning": "Fruits of the caper bush.",
+   "unrecognised": []
+  },
+  "488": {
+   "gloss": "ડંખ, ચટકો.",
+   "meaning": "A sting, bite.",
+   "unrecognised": []
+  },
+  "489": {
+   "gloss": "ડાંડર, [મધમાખીના જેવી એક જાતની માખી થાય છે અને તે મધના સુકા પૂડા જેવા પૂડામાં રહે છે તે.]",
+   "meaning": "A wasp, hornet [a kind of fly resembling a honeybee that lives in a comb like a dry honeycomb].",
+   "unrecognised": []
+  },
+  "490": {
+   "gloss": "દાતણ. [બહુ વચનમાં રૂપ ફરતું નથી.]",
+   "meaning": "A twig used as a toothbrush. [The form does not change in the plural.]",
+   "unrecognised": []
+  },
+  "491": {
+   "gloss": "ડાંભ, ટાઢા.",
+   "meaning": "A brand or cautery mark, a cold brand.",
+   "unrecognised": []
+  },
+  "492": {
+   "gloss": "ઢાંકણું, ઢાંકણી [ઢાંકવાનું] ઢકણ ઢાંકણું.",
+   "meaning": "A lid, a cover [for covering]; ઢકણ a lid.",
+   "unrecognised": []
+  },
+  "493": {
+   "gloss": "ઢાંક્ય. ઢકિયાંતો ઢાંકુંછું. ઢકિયાં ઢાંકું. ઢકને ઢાંકો.",
+   "meaning": "Cover. ઢકિયાંતો I cover. ઢકિયાં may I cover. ઢકને cover.",
+   "unrecognised": []
+  },
+  "494": {
+   "gloss": "બળદ. ઢગા. બળદો.",
+   "meaning": "An ox. ઢગા oxen.",
+   "unrecognised": []
+  },
+  "495": {
+   "gloss": "ઢાલ. બીજે રૂપે ઢાળ. [ખેતરના ધાન્યનો ક્યાસ કરવો તે.]",
+   "meaning": "A shield. In another form ઢાળ. [To estimate the grain of a field.]",
+   "unrecognised": []
+  },
+  "496": {
+   "gloss": "ઢગલો, ઢગલા. ઢિગી. ઢગલી.",
+   "meaning": "A heap, heaps. ઢિગી a small heap.",
+   "unrecognised": []
+  },
+  "497": {
+   "gloss": "છીનાળ. ઢીંગલો છીનાળવો, વ્યભિચારી.",
+   "meaning": "An adulteress. ઢીંગલો an adulterer, a debauchee.",
+   "unrecognised": []
+  },
+  "498": {
+   "gloss": "ઘુંટ, ઘુંટડો, ઘુંટડા.",
+   "meaning": "A gulp, a draught, gulps.",
+   "unrecognised": []
+  },
+  "499": {
+   "gloss": "પેસ. ગર્ય. ઢુરિયાંતો. પેસુંછું. ઢુરિયાં [અથવા ઢુરાં] પેસું. ઢુર્યો પેઠો. ઢુરો પેસો. ઢુરી પેસી. ઢુરને પેસીરા ઢૂરે પેઠી.",
+   "meaning": "Enter. Go into. ઢુરિયાંતો I am entering. ઢુરિયાં [or ઢુરાં] may I enter. ઢુર્યો entered (m.). ઢુરો enter. ઢુરી entered (f.). ઢુરને પેસીરા ઢૂરે entered (f.).",
+   "unrecognised": [
+    "પેસીરા"
+   ]
+  },
+  "500": {
+   "gloss": "નિતંબ, કુલો. ઢેકા કુલા.",
+   "meaning": "Buttock, hip. ઢેકા buttocks.",
+   "unrecognised": []
+  },
+  "501": {
+   "gloss": "દડી, શીવવાના દોરાની કોકડી.",
+   "meaning": "A small ball, a spool of sewing thread.",
+   "unrecognised": []
+  },
+  "502": {
+   "gloss": "રોકી.",
+   "meaning": "Prevented, stopped (f.).",
+   "unrecognised": []
+  },
+  "503": {
+   "gloss": "પાણીનો ભરેલો ખાડો, ખાબોચિઉં.",
+   "meaning": "A ditch filled with water, a puddle.",
+   "unrecognised": []
+  },
+  "504": {
+   "gloss": "તો.",
+   "meaning": "Then.",
+   "unrecognised": []
+  },
+  "505": {
+   "gloss": "વખત, વેળા.",
+   "meaning": "Time, occasion.",
+   "unrecognised": []
+  },
+  "506": {
+   "gloss": "ઉતાવળ. તકડો ઉતાવળો. તકડી ઉતાવળી.",
+   "meaning": "Hurry, haste. તકડો hasty (m.). તકડી hasty (f.).",
+   "unrecognised": []
+  },
+  "507": {
+   "gloss": "અગાઉથી, ઉબલેક.",
+   "meaning": "In advance, (unrecognised word).",
+   "unrecognised": [
+    "ઉબલેક"
+   ]
+  },
+  "508": {
+   "gloss": "ત્યારે.",
+   "meaning": "Then.",
+   "unrecognised": []
+  },
+  "509": {
+   "gloss": "તાપ, તડકો.",
+   "meaning": "Heat, sunshine.",
+   "unrecognised": []
+  },
+  "510": {
+   "gloss": "ત્રણ ફાળિઆનો સાથે શીવેલો તરફાળ. તરપોતી ત્રણપોતી.",
+   "meaning": "A sheet of three breadths sewn together. તરપોતી a cloth made of three breadths.",
+   "unrecognised": []
+  },
+  "511": {
+   "gloss": "ત્રાક, [રેંટીઆની ]",
+   "meaning": "A spindle, [of a spinning wheel].",
+   "unrecognised": []
+  },
+  "512": {
+   "gloss": "છુંદણાં. તરખી. છુંદણું.",
+   "meaning": "Tattoos. તરખી a tattoo.",
+   "unrecognised": []
+  },
+  "513": {
+   "gloss": "તરવાર.",
+   "meaning": "A sword.",
+   "unrecognised": []
+  },
+  "514": {
+   "gloss": "તળાવ. તરાઈ તળાવડી.",
+   "meaning": "A pond, a lake. તરાઈ a small pond.",
+   "unrecognised": []
+  },
+  "515": {
+   "gloss": "માટલી. આને તસલો પણ કહેછે.",
+   "meaning": "A small earthen pot. This is also called તસલો.",
+   "unrecognised": []
+  },
+  "516": {
+   "gloss": "ખુરાકીની જકાત, માપું.",
+   "meaning": "Tax or duty on provisions, a tax by measure.",
+   "unrecognised": []
+  },
+  "517": {
+   "gloss": "માપાદાર, જકાત લેનાર.",
+   "meaning": "An officer who collects measure-dues, a tax-collector.",
+   "unrecognised": []
+  },
+  "518": {
+   "gloss": "ત્રાજવું. ત્રાંકડિયું ત્રાજવાં.",
+   "meaning": "A balance, scales. ત્રાંકડિયું balances, scales.",
+   "unrecognised": []
+  },
+  "519": {
+   "gloss": "લૂગડું, લૂગડાં.",
+   "meaning": "A garment, a cloth, clothes.",
+   "unrecognised": []
+  },
+  "520": {
+   "gloss": "ચાબકો.",
+   "meaning": "A whip.",
+   "unrecognised": []
+  },
+  "521": {
+   "gloss": "આગળી, આગળિયો. [કમાડ બંધ રાખવાનો સંચો.]",
+   "meaning": "A bolt, a door-latch. [A device for keeping a door closed.]",
+   "unrecognised": []
+  },
+  "522": {
+   "gloss": "વાંસો. તિડા વાંસાનાં હાડકાં.",
+   "meaning": "Back. તિડા the bones of the back.",
+   "unrecognised": []
+  },
+  "523": {
+   "gloss": "તાબુત, ડોલો, તાજિયો.",
+   "meaning": "A taboot, a tazia, a replica of the tomb of Husain.",
+   "unrecognised": []
+  },
+  "524": {
+   "gloss": "તરિયો, પાણીમાં તરનાર.",
+   "meaning": "A swimmer, one who swims in water.",
+   "unrecognised": []
+  },
+  "525": {
+   "gloss": "તાળું. તારા તાળાં.",
+   "meaning": "A padlock. તારા padlocks.",
+   "unrecognised": []
+  },
+  "526": {
+   "gloss": "તાસક, ત્રાંબા પીતળની કથરોટ.",
+   "meaning": "A small metal bowl or plate, a large copper or brass basin.",
+   "unrecognised": []
+  },
+  "527": {
+   "gloss": "તુલશી [એક પવિત્ર છોડ.]",
+   "meaning": "Basil [a sacred plant].",
+   "unrecognised": []
+  },
+  "528": {
+   "gloss": "ઉપર.",
+   "meaning": "Upon, on.",
+   "unrecognised": []
+  },
+  "529": {
+   "gloss": "ત્રણ.",
+   "meaning": "Three.",
+   "unrecognised": []
+  },
+  "530": {
+   "gloss": "તેવો. તેડા તેવા. તેડી તેવી.",
+   "meaning": "Like that, such (m.). તેડા such (pl. m.). તેડી such (f.).",
+   "unrecognised": []
+  },
+  "531": {
+   "gloss": "તેને.",
+   "meaning": "To him, to her.",
+   "unrecognised": []
+  },
+  "532": {
+   "gloss": "ત્યારે.",
+   "meaning": "Then.",
+   "unrecognised": []
+  },
+  "533": {
+   "gloss": "તારે, તને, [કે બીજીનો પ્રત્યય.]",
+   "meaning": "To you, [કે is the suffix of the dative/accusative case.]",
+   "unrecognised": []
+  },
+  "534": {
+   "gloss": "કુન્ડળ, [કાનમાં પેહેરવાનાં ચોકડાં.]",
+   "meaning": "An earring, [square-shaped ornaments to be worn in the ear.]",
+   "unrecognised": []
+  },
+  "535": {
+   "gloss": "તુંબડું. તોમા તુમડાં. તોમી તુમડી.",
+   "meaning": "A gourd. તોમા gourds. તોમી a small gourd.",
+   "unrecognised": []
+  },
+  "536": {
+   "gloss": "હાંલ્લું, હાંલ્લી. તોલિયા હાંલ્લાં.",
+   "meaning": "An earthen cooking pot, a small earthen pot. તોલિયા earthen pots.",
+   "unrecognised": []
+  },
+  "537": {
+   "gloss": "ત્રીજીવાર.",
+   "meaning": "A third time.",
+   "unrecognised": []
+  },
+  "538": {
+   "gloss": "આંચળ, થાન. [સ્તન ઉપરથી] બહુવચનમાં રૂપ બદલાતું નથી.",
+   "meaning": "Udder, teat, breast. [From સ્તન] Form does not change in plural.",
+   "unrecognised": []
+  },
+  "539": {
+   "gloss": "ટાઢું, ટાઢો. થધિ ટાઢી.",
+   "meaning": "Cold (m./n.). થધિ cold (f.).",
+   "unrecognised": []
+  },
+  "540": {
+   "gloss": "ડામ. થધા ટાઢા, ડામ.",
+   "meaning": "A brand, a cauterization. થધા cold brands, cauterization marks.",
+   "unrecognised": []
+  },
+  "541": {
+   "gloss": "થાક, પરિશ્રમ.",
+   "meaning": "Fatigue, exhaustion, toil.",
+   "unrecognised": []
+  },
+  "542": {
+   "gloss": "ખામણું,ક્યારો. થાણા ખામણા,ક્યારા.",
+   "meaning": "A basin dug around a tree, a garden bed. થાણા basins around trees, garden beds.",
+   "unrecognised": []
+  },
+  "543": {
+   "gloss": "ફાંફાં.",
+   "meaning": "Groping, floundering.",
+   "unrecognised": []
+  },
+  "544": {
+   "gloss": "થાશે, [બહુવચનમાં થીંદા.]",
+   "meaning": "Will be, will become (m.), [in plural થીંદા.]",
+   "unrecognised": []
+  },
+  "545": {
+   "gloss": "થાશે [બહુવચનમાં થીંદીયું.]",
+   "meaning": "Will be, will become (f.) [in plural થીંદીયું.]",
+   "unrecognised": []
+  },
+  "546": {
+   "gloss": "થાય, થિયેતો થિયેતી થાયછે. થિનં. થઈશ થિયો થયો, થયું. થી થા.",
+   "meaning": "Happens, becomes; થિયેતો થિયેતી is happening. થિનં I will become. થિયો happened, became. થી become.",
+   "unrecognised": []
+  },
+  "547": {
+   "gloss": "ખુંધ, ઢેકો. [ઊંટના પીઠમાં ખુંધ હોયછે તે.]",
+   "meaning": "A hump, a bump. [The hump on the back of a camel.]",
+   "unrecognised": []
+  },
+  "548": {
+   "gloss": "થોર.",
+   "meaning": "Cactus, prickly pear.",
+   "unrecognised": []
+  },
+  "549": {
+   "gloss": "ઘરડી બાઇડીને પેહેરવાનું પેરણું.",
+   "meaning": "A petticoat or lower garment worn by an old woman.",
+   "unrecognised": []
+  },
+  "550": {
+   "gloss": "કોથળો. થેલા કોથળા કાંઈ વસ્તુથી ભરેલા. થેલી કોથળી રૂપીયાથી ભરેલી.",
+   "meaning": "A sack. થેલા sacks filled with some goods. થેલી a bag filled with rupees.",
+   "unrecognised": []
+  },
+  "551": {
+   "gloss": "ઠોઠીઉં. કુલાના તળીઆનું [છાબડું.",
+   "meaning": "A small basket; [a shallow basket of the bottom of a pot].",
+   "unrecognised": []
+  },
+  "552": {
+   "gloss": "મેહેનત.",
+   "meaning": "Labor, toil, trouble.",
+   "unrecognised": []
+  },
+  "553": {
+   "gloss": "દરોક.",
+   "meaning": "Daily.",
+   "unrecognised": []
+  },
+  "554": {
+   "gloss": "ડાળ, ઝાડની શાખા. દાગુ ડાળો.",
+   "meaning": "A bough, a branch of a tree. દાગુ branches.",
+   "unrecognised": []
+  },
+  "555": {
+   "gloss": "કરિઆવર. [દીકરીને આણું વળાવતીવખતે જે કરિઆવર અપાય છે તે.]",
+   "meaning": "A dowry. [The dowry given when sending a daughter to her husband's home.]",
+   "unrecognised": []
+  },
+  "556": {
+   "gloss": "ઊંદરી, માથામાં ગડ ગુમડાં થાયછે તે.",
+   "meaning": "Alopecia, boils or eruptions that occur on the head.",
+   "unrecognised": []
+  },
+  "557": {
+   "gloss": "દાતરડું. દાંતરા દાતરડાં. દાંતરી દાતરડી.",
+   "meaning": "A sickle. દાંતરા sickles. દાંતરી a small sickle.",
+   "unrecognised": []
+  },
+  "558": {
+   "gloss": "દરબાર, રાજાને રેહેવાનું ઘર. [બારણું]",
+   "meaning": "A royal court, a palace, a king's residence. [a door]",
+   "unrecognised": []
+  },
+  "559": {
+   "gloss": "દાડો, ઉત્તરકારજ.",
+   "meaning": "A day; funeral rites, obsequies.",
+   "unrecognised": []
+  },
+  "560": {
+   "gloss": "રોજ, દાહાડી.",
+   "meaning": "Daily, every day.",
+   "unrecognised": []
+  },
+  "561": {
+   "gloss": "દિવાળી.",
+   "meaning": "Diwali.",
+   "unrecognised": []
+  },
+  "562": {
+   "gloss": "કુલ્લાના ચામડાનો પીવાનો હુક્કો.",
+   "meaning": "A hookah for smoking, made of the skin of a small earthen pot.",
+   "unrecognised": []
+  },
+  "563": {
+   "gloss": "કોડીઊં, દીવા કરવાનું માટીનું કોડીઊં. દીવા કોડિયાં.",
+   "meaning": "An earthen lamp-dish, a small earthen saucer for lighting lamps. દીવા earthen lamp-dishes.",
+   "unrecognised": []
+  },
+  "564": {
+   "gloss": "દેરી. દેવરો દેહેરું.",
+   "meaning": "A small shrine. દેવરો a temple, a shrine.",
+   "unrecognised": []
+  },
+  "565": {
+   "gloss": "દાંત, [બહુવચનમાં રૂપ બદલાતું નથી.]",
+   "meaning": "A tooth, [the form does not change in the plural.]",
+   "unrecognised": []
+  },
+  "566": {
+   "gloss": "લાંબા દાતવાળો.",
+   "meaning": "Having long teeth.",
+   "unrecognised": []
+  },
+  "567": {
+   "gloss": "સરસ, સારું. [ધ્વજ ઉપરથી.]",
+   "meaning": "Superior, good. [from ધ્વજ.]",
+   "unrecognised": []
+  },
+  "568": {
+   "gloss": "ગોદડું, ગોદડી. ધડકિયું ગોદડાં.",
+   "meaning": "A quilt, a mattress. ધડકિયું quilts.",
+   "unrecognised": []
+  },
+  "569": {
+   "gloss": "શરવાળો, ટોટલ. ધડા શરવાળા.",
+   "meaning": "An addition, a total. ધડા additions, totals.",
+   "unrecognised": []
+  },
+  "570": {
+   "gloss": "કાતરા, આંબલી, આંબલીની શીંગો.",
+   "meaning": "Tamarind pods, tamarind, pods of tamarind.",
+   "unrecognised": []
+  },
+  "571": {
+   "gloss": "જાડો, ધફડો. [કાઠિયાવાડમાં જાડા માણુસને ધફડો કહેછે.]",
+   "meaning": "Fat, stout. [In Kathiawar a fat person is called ધફડો.]",
+   "unrecognised": []
+  },
+  "572": {
+   "gloss": "ઘીતેલ ભરવાનું કુલ્લું, ધભા કુલ્લાં ધભી કુલ્લી.",
+   "meaning": "An earthen pot for holding ghee or oil. ધભા earthen pots. ધભી a small earthen pot.",
+   "unrecognised": []
+  },
+  "573": {
+   "gloss": "બ્હી, ડર્ય ધરજાં બીઊં, ડરૂં ધરજાંતો, બીઊંછું, ધરજો બીઓ, ડરો ધરજી, બીની, ડરી ધરજ્યો, બીનો ડરો ધરજન બીહીશ, ડરીશ.",
+   "meaning": "Be afraid, fear. ધરજાં I fear. ધરજાંતો I am afraid. ધરજો be afraid (pl.). ધરજી feared (f.). ધરજ્યો feared (m.). ધરજન I will fear.",
+   "unrecognised": []
+  },
+  "574": {
+   "gloss": "ઊંચો, ધરગા ઊંચા, ધરગી, ઊંચી.",
+   "meaning": "Tall, high (m.). ધરગા high (pl. m.). ધરગી high (f.).",
+   "unrecognised": []
+  },
+  "575": {
+   "gloss": "તાકું [ભોંતમાં કબાટ કરેલું હોય તે.]",
+   "meaning": "A recess or niche [a cupboard built into a wall].",
+   "unrecognised": []
+  },
+  "576": {
+   "gloss": "દરિયો[દરિયાને બહુવચ્ચનનમાંજ બોલેછે.]",
+   "meaning": "The sea, ocean [spoken only in the plural].",
+   "unrecognised": []
+  },
+  "577": {
+   "gloss": "બોખ, ધલવા, બોખો [ચાંમડાની બોખ.]",
+   "meaning": "A leather bucket. ધલવા leather buckets [a bucket made of leather].",
+   "unrecognised": []
+  },
+  "578": {
+   "gloss": "પડયો ધસ્યા, પડયા ધસી, પડી.",
+   "meaning": "Fell (m.). ધસ્યા fell (pl. m.). ધસી fell (f.).",
+   "unrecognised": []
+  },
+  "579": {
+   "gloss": "બીક, ડર.",
+   "meaning": "Fear, fright.",
+   "unrecognised": []
+  },
+  "580": {
+   "gloss": "રાડ્ય, ફરિયાદ ધાંઉં, ફરિયાદો.",
+   "meaning": "An outcry, a complaint. ધાંઉં complaints.",
+   "unrecognised": []
+  },
+  "581": {
+   "gloss": "ધાન્ય, અનાજ.",
+   "meaning": "Grain, corn.",
+   "unrecognised": []
+  },
+  "582": {
+   "gloss": "ધડધડાટ.",
+   "meaning": "A rattling sound, a loud noise.",
+   "unrecognised": []
+  },
+  "583": {
+   "gloss": "જુદો, જુદા, જુદી, જુદું.",
+   "meaning": "Separate, different.",
+   "unrecognised": []
+  },
+  "584": {
+   "gloss": "વિના, વગર.",
+   "meaning": "Without.",
+   "unrecognised": []
+  },
+  "585": {
+   "gloss": "દિકરી ધીયરૂં, દિકરીઓ.",
+   "meaning": "A daughter. ધીયરૂં daughters.",
+   "unrecognised": []
+  },
+  "586": {
+   "gloss": "ધોયો, ધોયું, ધૂતા, ધોયા ધોયાં ધૂતી ધોઈ.",
+   "meaning": "Washed (m./n.). ધૂતા washed (pl. m./n.). ધૂતી washed (f.).",
+   "unrecognised": []
+  },
+  "587": {
+   "gloss": "શ્રેષ્ટ, ઉત્તમ.",
+   "meaning": "Best, excellent.",
+   "unrecognised": []
+  },
+  "588": {
+   "gloss": "કુંડળ. [કાનમાં પેહેરવાનાં ચોકડાં]",
+   "meaning": "An earring. [square-shaped ornaments to be worn in the ear]",
+   "unrecognised": []
+  },
+  "589": {
+   "gloss": "ઢીંગલી, લૂગડાંની પુતળી.",
+   "meaning": "A doll, a cloth puppet.",
+   "unrecognised": []
+  },
+  "590": {
+   "gloss": "વાંધો. [છોકરાં રીસાયછે તે]",
+   "meaning": "Objection; sulking [when children sulk].",
+   "unrecognised": []
+  },
+  "591": {
+   "gloss": "ખરજ, ખજવાળ, ચેલ્ય.",
+   "meaning": "Scabies, itch, itchiness.",
+   "unrecognised": []
+  },
+  "592": {
+   "gloss": "ખેંચ્યો, ઢસરડયો.",
+   "meaning": "Pulled, dragged.",
+   "unrecognised": []
+  },
+  "593": {
+   "gloss": "દૂઝાણું.",
+   "meaning": "Milch animal [milking cattle].",
+   "unrecognised": []
+  },
+  "594": {
+   "gloss": "ધરો, પાણીનો ધૂનો.",
+   "meaning": "A deep pool of water, water reservoir.",
+   "unrecognised": []
+  },
+  "595": {
+   "gloss": "ફાળ, ધાસ્તી.",
+   "meaning": "Sudden fright, dread.",
+   "unrecognised": []
+  },
+  "596": {
+   "gloss": "ધ્રુજે. ધોબે તો હાલેછે. ધુજેછે. ધોબાવે હલાવે",
+   "meaning": "Trembles. ધોબે means moves. Trembles. ધોબાવે means shakes.",
+   "unrecognised": []
+  },
+  "597": {
+   "gloss": "નવો, નવું. નઈં નવી.",
+   "meaning": "New. નઈં means new [feminine].",
+   "unrecognised": []
+  },
+  "598": {
+   "gloss": "નાક.",
+   "meaning": "Nose.",
+   "unrecognised": []
+  },
+  "599": {
+   "gloss": "નઠારો,નઠારૂં. નકારા નઠારા. નકારી. નઠારી.",
+   "meaning": "Bad, wicked. નકારા means bad [plural]. નકારી means bad [feminine].",
+   "unrecognised": []
+  },
+  "600": {
+   "gloss": "કોકડું.[સૂતરનું]નડાં કોકડાં.",
+   "meaning": "A ball [of thread]. નડાં means balls of thread.",
+   "unrecognised": []
+  },
+  "601": {
+   "gloss": "નથી.",
+   "meaning": "Is not.",
+   "unrecognised": []
+  },
+  "602": {
+   "gloss": "નરાળવો, વગરખાધેલો.",
+   "meaning": "Empty stomach, without having eaten.",
+   "unrecognised": []
+  },
+  "603": {
+   "gloss": "સૂતરની ખાટલામાં ભરવાની પાટી.",
+   "meaning": "A broad cotton tape for weaving a bedstead.",
+   "unrecognised": []
+  },
+  "604": {
+   "gloss": "નામ. નાલા નામો.",
+   "meaning": "Name. નાલા means names.",
+   "unrecognised": []
+  },
+  "605": {
+   "gloss": "નહીં.",
+   "meaning": "Not.",
+   "unrecognised": []
+  },
+  "606": {
+   "gloss": "દરવાજોં,નાકું,ઝાંપો. [બહુ વચનમાં નાકા]",
+   "meaning": "Gate, entrance, village gate. [In plural નાકા]",
+   "unrecognised": []
+  },
+  "607": {
+   "gloss": "મેમાન, પરોણો, પરોણા.",
+   "meaning": "Guest, guests.",
+   "unrecognised": []
+  },
+  "608": {
+   "gloss": "મીજબાની, મેમાની.",
+   "meaning": "Banquet, hospitality.",
+   "unrecognised": []
+  },
+  "609": {
+   "gloss": "કોકડી. [સૂતરની]",
+   "meaning": "Small ball [of thread].",
+   "unrecognised": []
+  },
+  "610": {
+   "gloss": "મોસાળ.",
+   "meaning": "Maternal grandfather's house.",
+   "unrecognised": []
+  },
+  "611": {
+   "gloss": "માનો બાપ. નાની માનીમા.",
+   "meaning": "Mother's father. નાની means mother's mother.",
+   "unrecognised": []
+  },
+  "612": {
+   "gloss": "જો. [નિહાળ ઉપરથી] ન્યારિયાંતો જોઊંછું ન્યારિયાં જોઊં. ન્યારો જુઓ. ન્યારો જોઈ. ન્યારયો જોયો. ન્યારે જોઈ. ન્યારને જોઈશ. ન્યાણુ જોવા.",
+   "meaning": "Look. [From નિહાળ] ન્યારિયાંતો means I am looking. ન્યારિયાં means let me look. ન્યારો means look [imperative]. ન્યારો means saw. ન્યારયો means saw. ન્યારે means let him/her look. ન્યારને means will see. ન્યાણુ means to see.",
+   "unrecognised": []
+  },
+  "613": {
+   "gloss": "તોપ. (નાળ પરથી) નાર્યું તોપો.",
+   "meaning": "Cannon. (From નાળ) નાર્યું means cannons.",
+   "unrecognised": []
+  },
+  "614": {
+   "gloss": "માગશર મહિનો.",
+   "meaning": "The month of Magashar.",
+   "unrecognised": []
+  },
+  "615": {
+   "gloss": "છોકરો. નીંધરા છોકરા. નીંધરી છોકરી. નીંધરીયુ છોકરીઓ.",
+   "meaning": "Boy. નીંધરા means boys. નીંધરી means girl. નીંધરીયુ means girls.",
+   "unrecognised": []
+  },
+  "616": {
+   "gloss": "ગળું. નિડિયું ગળાં.",
+   "meaning": "Throat, neck. નિડિયું means throats.",
+   "unrecognised": []
+  },
+  "617": {
+   "gloss": "નાનો. નિઢા નાના. નિઢિ નાની.",
+   "meaning": "Small. નિઢા means small [plural]. નિઢિ means small [feminine].",
+   "unrecognised": []
+  },
+  "618": {
+   "gloss": "હાથ ગરણું, વેહેવાર. [વિવાહમાં સગાંસાઈ તરફથી જે હાથ ગરણામાં નાણું અપાયછેતે.]",
+   "meaning": "Hand-gift, customary gift. [The money given as a gift from relatives at a wedding.]",
+   "unrecognised": []
+  },
+  "619": {
+   "gloss": "નિદ્રા. ઊંઘ. [ઊંઘને ઠેકાણે નિંદર બોલેછે.]",
+   "meaning": "Sleep, slumber. [They say નિંદર in place of ઊંઘ.]",
+   "unrecognised": []
+  },
+  "620": {
+   "gloss": "મુદલ. બીલકુલ.",
+   "meaning": "At all; altogether.",
+   "unrecognised": []
+  },
+  "621": {
+   "gloss": "ગળાફાંસો.",
+   "meaning": "A noose.",
+   "unrecognised": []
+  },
+  "622": {
+   "gloss": "નીંચોવ. નિપાડિયાંતો. નીંચોવું છું. નિપોડિયાં નીંચોવું. નિપોડો. નીંચોવો નિપોડી નીંચોવી.",
+   "meaning": "Wring out, squeeze. નિપાડિયાંતો means I am squeezing. નિપોડિયાં means let me squeeze. નિપોડો means squeeze [imperative]. નિપોડી means squeezed.",
+   "unrecognised": []
+  },
+  "623": {
+   "gloss": "ઘસાણાથી ફોલ્લો થાય તે. આંટણ.",
+   "meaning": "A blister caused by friction; callus.",
+   "unrecognised": []
+  },
+  "624": {
+   "gloss": "લીંબડો.",
+   "meaning": "Neem tree.",
+   "unrecognised": []
+  },
+  "625": {
+   "gloss": "ઠીક, દુરસ્ત (નારીજાતીમાં નિમરી.",
+   "meaning": "Proper, right (in feminine નિમરી).",
+   "unrecognised": []
+  },
+  "626": {
+   "gloss": "લીંબોળિયો. નિમોરિયું લીંબોળિયો",
+   "meaning": "Neem fruit. નિમોરિયું means neem fruits.",
+   "unrecognised": []
+  },
+  "627": {
+   "gloss": "દાનત, નિયત.",
+   "meaning": "Intention, motive.",
+   "unrecognised": []
+  },
+  "628": {
+   "gloss": "નિભાડો, કુંભારની ભઠ્ઠી.",
+   "meaning": "Kiln, potter's kiln.",
+   "unrecognised": []
+  },
+  "629": {
+   "gloss": "કળોઈ, દીકરાનીસંતતી,નિયાણી દીકરી",
+   "meaning": "(unrecognised word), offspring of a son, daughter.",
+   "unrecognised": [
+    "કળોઈ"
+   ]
+  },
+  "630": {
+   "gloss": "સંદેશો, નિયાપા સંદેશા.",
+   "meaning": "Message. નિયાપા means messages.",
+   "unrecognised": []
+  },
+  "631": {
+   "gloss": "નિર્લજો, લાજવગરનો નિરજા, લાજવગરના નિરજી, લાજ વગરની.",
+   "meaning": "Shameless, impudent. નિરજા means shameless [plural]. નિરજી means shameless [feminine].",
+   "unrecognised": []
+  },
+  "632": {
+   "gloss": "નીંદ, [ખેતરમાં વાવેલા અનાજ ભેળા કાઢી નાંખવા જેવા બીજા નકામા છોડ ઘાસ વગેરે હોય તે.]",
+   "meaning": "Weed, [other useless plants, grass, etc., to be removed, growing along with the crop sown in a field.]",
+   "unrecognised": []
+  },
+  "633": {
+   "gloss": "અટકચાળો, નિરપલી, અટકચાળી.",
+   "meaning": "Mischievous, playful. નિરપલી means mischievous [feminine].",
+   "unrecognised": []
+  },
+  "634": {
+   "gloss": "અટકચાળી ટેવ.",
+   "meaning": "Mischievous habit.",
+   "unrecognised": []
+  },
+  "635": {
+   "gloss": "અટક, અવટંક.",
+   "meaning": "Surname, family name.",
+   "unrecognised": []
+  },
+  "636": {
+   "gloss": "નદી, નેયું, નદિયો.",
+   "meaning": "River. નેયું means rivers.",
+   "unrecognised": []
+  },
+  "637": {
+   "gloss": "નાળ, પાણીની નીક પ્રવાહ.",
+   "meaning": "A ravine or channel; a stream or watercourse.",
+   "unrecognised": []
+  },
+  "638": {
+   "gloss": "નક્કી, મજબુત.",
+   "meaning": "Firm, strong, sure.",
+   "unrecognised": []
+  },
+  "639": {
+   "gloss": "નેરણી [નખ ઉતારવાનું હથિયાર.]",
+   "meaning": "Nail-cutter [instrument for trimming nails].",
+   "unrecognised": []
+  },
+  "640": {
+   "gloss": "આભડવા. જવાણ",
+   "meaning": "To pollute by touching. (unrecognised word)",
+   "unrecognised": [
+    "જવાણ"
+   ]
+  },
+  "641": {
+   "gloss": "વહુવારૂ [દિકરાની વહુ તે સાસુ સસરાની પણ વહુ કહેવાયછે તેને કચ્છમાં નોં કહેછે.]",
+   "meaning": "Daughter-in-law [a son's wife is also called વહુ by her mother-in-law and father-in-law; in Kachchh she is called નોં].",
+   "unrecognised": []
+  },
+  "642": {
+   "gloss": "નખ.",
+   "meaning": "Nail.",
+   "unrecognised": []
+  },
+  "643": {
+   "gloss": "નવ, [સંખ્યા.]",
+   "meaning": "Nine, [number].",
+   "unrecognised": []
+  },
+  "644": {
+   "gloss": "શીંદરી.",
+   "meaning": "A small rope, cord.",
+   "unrecognised": []
+  },
+  "645": {
+   "gloss": "નવો, [નવલા ઉપરથી] નોલા, નવા. નોલી, નવી. ] ગુજરાત, કાઠિયાવાડમાં ગીત વગેરે ગાવામાં નવો, નવા, નવીને, નવલો, નવલા, નવલી વગેરે બોલવાની છૂટછે.કવિતામાં પણ એવી છૂટછે.",
+   "meaning": "New, [from નવલા]. નોલા means new [plural]. નોલી means new [feminine]. In Gujarat and Kathiawar, there is liberty in singing songs, etc., to say નવો, નવા, નવી as નવલો, નવલા, નવલી, etc. There is such liberty in poetry as well.",
+   "unrecognised": []
+  },
+  "646": {
+   "gloss": "પૂણી પઈયા, પુણીઓ. [રૂની]",
+   "meaning": "A roll of cotton carded for spinning. પઈયા means rolls of cotton [of cotton].",
+   "unrecognised": []
+  },
+  "647": {
+   "gloss": "પાંખ. પખું, પાંખો.",
+   "meaning": "Wing. પખું means wings.",
+   "unrecognised": []
+  },
+  "648": {
+   "gloss": "પિંછ, પિંછાં.",
+   "meaning": "Feather, feathers.",
+   "unrecognised": []
+  },
+  "649": {
+   "gloss": "જુલાબ, રેચ.",
+   "meaning": "Purgative, laxative.",
+   "unrecognised": []
+  },
+  "650": {
+   "gloss": "પરસેવો, ધામ.",
+   "meaning": "Sweat, perspiration.",
+   "unrecognised": []
+  },
+  "651": {
+   "gloss": "ડુંડાની વલ્ય. [ડુંડામાંથી અનાજ કાઢવા માટે ભોંય ઉપર પાથરવામાં આવેછે તે]",
+   "meaning": "A layer of ears of corn. [That which is spread on the ground to thresh grain from the ears.]",
+   "unrecognised": []
+  },
+  "652": {
+   "gloss": "પોલ્ય,છૂટા છૂટા કર, પાથરી દે. પખેડિયાંતો, પોળુંછું. પખડિયાં,ફોળું.પખેડો, પોહોળો, પાથરો. પખેડી, પાથરી.",
+   "meaning": "Widen, separate, spread out. પખેડિયાંતો means I am widening. પખડિયાં means let me widen. પખેડો means make wide, spread out. પખેડી means spread out.",
+   "unrecognised": []
+  },
+  "653": {
+   "gloss": "પરસેવો.",
+   "meaning": "Sweat.",
+   "unrecognised": []
+  },
+  "654": {
+   "gloss": "ડુંડાંની વલ્ય, [અનાજ ડુંડામાંથી કાઢવા ઊપર બળદ ફેરવવા માટે ગોળ કુંડાળાં રૂપે પાથરવામાં આવેછે તે.]",
+   "meaning": "A layer of ears of corn, [that which is spread in a circular heap to drive oxen over in order to thresh grain from the ears.]",
+   "unrecognised": []
+  },
+  "655": {
+   "gloss": "લંગોટી. પછોટો,લંગોટો.",
+   "meaning": "Loincloth. પછોટો means loincloth.",
+   "unrecognised": []
+  },
+  "656": {
+   "gloss": "ભોંય.",
+   "meaning": "Ground, floor.",
+   "unrecognised": []
+  },
+  "657": {
+   "gloss": "હીર.",
+   "meaning": "Silk thread.",
+   "unrecognised": []
+  },
+  "658": {
+   "gloss": "બકરીનું મોટું,બચ્ચું. પઠ્ઠ,બકરીનાં મોટાં બચાં.",
+   "meaning": "A grown kid of a goat. પઠ્ઠ means grown kids of a goat.",
+   "unrecognised": []
+  },
+  "659": {
+   "gloss": "ઓથ,આરારો.કોઇ એને પઠંજો પણ કહેછે.",
+   "meaning": "Support, reliance. Some also call it પઠંજો.",
+   "unrecognised": []
+  },
+  "660": {
+   "gloss": "પંડે.",
+   "meaning": "Himself, personally.",
+   "unrecognised": []
+  },
+  "661": {
+   "gloss": "પાંચમો, પાચમું. પન્યઈ, પાચમી.",
+   "meaning": "Fifth. પન્યઈ means fifth [feminine].",
+   "unrecognised": []
+  },
+  "662": {
+   "gloss": "પાન, પાંદડાં, પાંદડું.",
+   "meaning": "Leaf, leaves.",
+   "unrecognised": []
+  },
+  "663": {
+   "gloss": "પાનું, એક આખો કાગળ અથવા તા.",
+   "meaning": "A page; a full sheet of paper or quire.",
+   "unrecognised": []
+  },
+  "664": {
+   "gloss": "જવાબ, [પત્ર ઊપરથી]",
+   "meaning": "Answer, [from પત્ર].",
+   "unrecognised": []
+  },
+  "665": {
+   "gloss": "પાંતી, ભાગ. પત્તીયું, પાંતીઓ.",
+   "meaning": "Share, portion. પત્તીયું means shares.",
+   "unrecognised": []
+  },
+  "666": {
+   "gloss": "તણખો, દેવતાનો ઝેર.",
+   "meaning": "Spark, ember of fire.",
+   "unrecognised": []
+  },
+  "667": {
+   "gloss": "એક જાતનું લાકડું જેને ખત્રીલોકો રંગમાં વાપરે છે તે,",
+   "meaning": "A kind of wood used by Khatri people for dye.",
+   "unrecognised": []
+  },
+  "668": {
+   "gloss": "પેપડી, પપ્યું, પેપડિયો.",
+   "meaning": "A flat round fried cake, papadum. પપ્યું means flat fried cakes.",
+   "unrecognised": []
+  },
+  "669": {
+   "gloss": "છેટે, આઘે. [ત્રણે જાતીમાં રૂપ બદલાતું નથી.]",
+   "meaning": "Far, distant. [Its form does not change in the three genders.]",
+   "unrecognised": []
+  },
+  "670": {
+   "gloss": "પરમ દહાડે, ત્રીજે દિવસે.",
+   "meaning": "The day after tomorrow, on the third day.",
+   "unrecognised": []
+  },
+  "671": {
+   "gloss": "બોરડીનાં પાંદડાં. [કાઠિયાવાડમાં “પાલો” [કહેછે]",
+   "meaning": "Leaves of the jujube bush. [Called “પાલો” in Kathiawar]",
+   "unrecognised": []
+  },
+  "672": {
+   "gloss": "પડું.",
+   "meaning": "I fall.",
+   "unrecognised": []
+  },
+  "673": {
+   "gloss": "ફાંસી.",
+   "meaning": "A gallows; hanging by the neck.",
+   "unrecognised": []
+  },
+  "674": {
+   "gloss": "આપણને. “કે” બીજીનો પ્રત્યય.",
+   "meaning": "To us. “કે” is the suffix of the accusative/dative case.",
+   "unrecognised": []
+  },
+  "675": {
+   "gloss": "પાઘડી. પાઘું, પાઘડીઓ.",
+   "meaning": "Turban. પાઘું means turbans.",
+   "unrecognised": []
+  },
+  "676": {
+   "gloss": "પરૂ, રસી. [ ગુમડામાંથી પાકીને બિગાડ નિકળે છે તે.]",
+   "meaning": "Pus, purulent matter. [The foul matter that comes out after a boil ripens.]",
+   "unrecognised": []
+  },
+  "677": {
+   "gloss": "આસપાસનાં પાંચ પાંચ ગાઊ દુરનાં ગામોનો એકંદર જથો.",
+   "meaning": "An aggregate group of surrounding villages within a radius of five leagues.",
+   "unrecognised": []
+  },
+  "678": {
+   "gloss": "ટાંગા.",
+   "meaning": "Legs.",
+   "unrecognised": []
+  },
+  "679": {
+   "gloss": "૨૪ વિંઘાનું ભરપ. બહુવચનમાં પ્રાજા.",
+   "meaning": "A land measure of 24 bighas. In plural પ્રાજા.",
+   "unrecognised": []
+  },
+  "680": {
+   "gloss": "કોટવાળ. [હાલમાં કાઠિયાવાડમાં દરેક ગામ દીઠ એક એક માણસ દરબારી મેમાનોને ગાદલાં, ગોદડાં વગેરે ગામમાંથી લાવી આપવા માણસ રાખેલો હોયછે, તેને કોટવાળ કહેછે. કચ્છમાં “પાંટીઆ” નું પણ એવુંજ કામ હોયછે, તેથી તેનો અર્થ કોટવાળ લખ્યોછે]",
+   "meaning": "Village watchman, Kotwal. [At present, in Kathiawar, in each village a man is kept to fetch and supply mattresses, quilts, etc., from the village for state guests; he is called Kotwal. In Kachchh, the work of a “પાંટીઆ” is also similar, hence its meaning is given as Kotwal.]",
+   "unrecognised": []
+  },
+  "681": {
+   "gloss": "પાલી, [અનાજ માપવાનું ભરપ.]",
+   "meaning": "A Pali, [a measure for measuring grain.]",
+   "unrecognised": []
+  },
+  "682": {
+   "gloss": "મૂળ [પાદ ઉપરથી] પાડયું, મૂળિઆં.",
+   "meaning": "Root [from પાદ]. પાડયું means roots.",
+   "unrecognised": []
+  },
+  "683": {
+   "gloss": "ભાવ, મૂલ.",
+   "meaning": "Rate, price.",
+   "unrecognised": []
+  },
+  "684": {
+   "gloss": "પાડોશ.",
+   "meaning": "Neighborhood.",
+   "unrecognised": []
+  },
+  "685": {
+   "gloss": "દોર્ય. પાઢવું, દોરવું. પાઢિયાંતો, દોરૂંછું. પાઢિયાં, દોરૂં.",
+   "meaning": "Draw, lead. પાઢવું means to lead. પાઢિયાંતો means I lead. પાઢિયાં means let me lead.",
+   "unrecognised": []
+  },
+  "686": {
+   "gloss": "આપણ, આપણે. (પ્રાણ) પિંડે, સ્વયં.",
+   "meaning": "We, ourselves. (Life) Personally, self.",
+   "unrecognised": []
+  },
+  "687": {
+   "gloss": "પાણો, પથ્થરો.",
+   "meaning": "Stone, rock.",
+   "unrecognised": []
+  },
+  "688": {
+   "gloss": "કથરોટ.",
+   "meaning": "A large wooden or metal kneading trough.",
+   "unrecognised": []
+  },
+  "689": {
+   "gloss": "પંગત, હાર. પાત્યું, હારો.",
+   "meaning": "Row of diners, line. પાત્યું means rows.",
+   "unrecognised": []
+  },
+  "690": {
+   "gloss": "ભાગ. પાંતિયું, ભાગ.",
+   "meaning": "A share, part. પાંતિયું, shares.",
+   "unrecognised": []
+  },
+  "691": {
+   "gloss": "પંપાળ, તસ્તી.",
+   "meaning": "Fondling, caress; trouble, pain.",
+   "unrecognised": []
+  },
+  "692": {
+   "gloss": "ખરજ, ચેલ્ય.",
+   "meaning": "Itch, scabies.",
+   "unrecognised": []
+  },
+  "693": {
+   "gloss": "પઈડું. પાયા, પઈડાં.",
+   "meaning": "A wheel. પાયા, wheels.",
+   "unrecognised": []
+  },
+  "694": {
+   "gloss": "પીરસણું, પારીસા,પીરસણા.",
+   "meaning": "Serving of food; food served. પારીસા, servings of food.",
+   "unrecognised": []
+  },
+  "695": {
+   "gloss": "પારેવું,કબુતર. પારેંલા, કબૂતરો.",
+   "meaning": "A pigeon, dove. પારેંલા, pigeons.",
+   "unrecognised": []
+  },
+  "696": {
+   "gloss": "પારીયું, [ મોરીઆના ઘાટનું લોટીઆ જેવડું માટીનું વાસણ થાયછે.]",
+   "meaning": "A small earthen vessel [an earthen vessel shaped like a small pot and the size of a lota].",
+   "unrecognised": []
+  },
+  "697": {
+   "gloss": "ગુણપાટ.",
+   "meaning": "Sackcloth, burlap.",
+   "unrecognised": []
+  },
+  "698": {
+   "gloss": "પલોઠી.",
+   "meaning": "Sitting cross-legged.",
+   "unrecognised": []
+  },
+  "699": {
+   "gloss": "જથો, ઢગલો.[કેરીનો દાબો નાખ્યો હોય, તેને તથા જથાબંધ ગુણો ખડકી મૂકી હોય તેને, “પાલો” કહેછે, પરાળ.",
+   "meaning": "A quantity, heap, pile. [When mangoes are laid in straw to ripen, that as well as sacks stacked up in bulk are called “પાલો”;] straw.",
+   "unrecognised": []
+  },
+  "700": {
+   "gloss": "તળાવ વગેરેનો કાંઠો બાંધી પગથિઆં મૂક્યાં હોય તે, પાવડાં.",
+   "meaning": "Steps constructed along the bank of a pond, etc.; stone steps at water.",
+   "unrecognised": []
+  },
+  "701": {
+   "gloss": "પાયો, ભોંયમાં ખાડો ખોદી અંદર ચણતર [કરવું તે.]",
+   "meaning": "A foundation, [to do] masonry work inside a pit dug in the ground.",
+   "unrecognised": []
+  },
+  "702": {
+   "gloss": "પે, બાપ.",
+   "meaning": "Father.",
+   "unrecognised": []
+  },
+  "703": {
+   "gloss": "ઘોડિઉં,પીંગોડા, ઘોડિઆં.",
+   "meaning": "A cradle. પીંગોડા, cradles.",
+   "unrecognised": []
+  },
+  "704": {
+   "gloss": "કપાસ પીંજવાનું યંત્ર, કપાસ પીંજવું તે.",
+   "meaning": "A cotton-carding machine, the act of carding cotton.",
+   "unrecognised": []
+  },
+  "705": {
+   "gloss": "માર, [શિક્ષા] પિટીઆંતો, મારૂં છું. પિટીઆં, મારૂં.પિટને, મારીશ.",
+   "meaning": "A beating, [punishment]. પિટીઆંતો, I beat. પિટીઆં, I beat. પિટને, I will beat.",
+   "unrecognised": []
+  },
+  "706": {
+   "gloss": "કુટણું, છાજિઉં.",
+   "meaning": "A breast-beating lamentation, chest-beating in mourning.",
+   "unrecognised": []
+  },
+  "707": {
+   "gloss": "પીટ્યા,[બાઈડીઓ છોકરાંને “પીટ્યા, “રોયા”.કહેછે તે.",
+   "meaning": "O damned one, [the term “પીટ્યા”, “રોયા” used by women when addressing children].",
+   "unrecognised": []
+  },
+  "708": {
+   "gloss": "પંડ, પોતે.",
+   "meaning": "Body, self; oneself.",
+   "unrecognised": []
+  },
+  "709": {
+   "gloss": "સાકરકોળું.",
+   "meaning": "White pumpkin, ash gourd.",
+   "unrecognised": []
+  },
+  "710": {
+   "gloss": "પીતાળુ ગાજર.",
+   "meaning": "Yellow carrot.",
+   "unrecognised": []
+  },
+  "711": {
+   "gloss": "ભીખ.",
+   "meaning": "Alms, begging.",
+   "unrecognised": []
+  },
+  "712": {
+   "gloss": "ભીખમાગવી.",
+   "meaning": "To beg for alms.",
+   "unrecognised": []
+  },
+  "713": {
+   "gloss": "નક્કર, [નારીજાતીમાં પીની.]",
+   "meaning": "Solid, dense [in the feminine, પીની].",
+   "unrecognised": []
+  },
+  "714": {
+   "gloss": "દલ્ય, પીય. પિયાંતો, પિયાેતી, દળુંછું. પિયાં, દળું. પીઠો, દળ્યો. પીને,દળીશ. પિયણુ,દળવા. પિયો,દળો.",
+   "meaning": "Grind. પિયાંતો, પિયાેતી, I grind. પિયાં, I grind. પીઠો, ground. પીને, will grind. પિયણુ, to grind. પિયો, grind.",
+   "unrecognised": []
+  },
+  "715": {
+   "gloss": "દળણું. પિયણા, દળણાં.",
+   "meaning": "Grain given for grinding, grinding. પિયણા, grains for grinding.",
+   "unrecognised": []
+  },
+  "716": {
+   "gloss": "પયું, [કોસ ખેડે ત્યારે બળદો જે જગ્યામાં ચાલેછે તે જગ્યાનું નામ.]",
+   "meaning": "The track on which bullocks walk when working a water-lift (kos).",
+   "unrecognised": []
+  },
+  "717": {
+   "gloss": "પોંહોચ, પુગ. પુજો,પોંહોચો. પુજાં,પોંહોચું. પુજને,પોંહોચીશ,પુગીશ,પુજ્યો, પોંહોચ્યો.",
+   "meaning": "Reach, arrive. પુજો, reach. પુજાં, I reach. પુજને, I will reach. પુજ્યો, reached.",
+   "unrecognised": []
+  },
+  "718": {
+   "gloss": "પીઠ, વાંસો.",
+   "meaning": "Back.",
+   "unrecognised": []
+  },
+  "719": {
+   "gloss": "પાછળ,વાંસે.",
+   "meaning": "Behind, after.",
+   "unrecognised": []
+  },
+  "720": {
+   "gloss": "પૂરી. પુણિયું પૂરિયો.",
+   "meaning": "Puri (fried bread). પુણિયું, puris.",
+   "unrecognised": []
+  },
+  "721": {
+   "gloss": "દિકરો. [દીકરાને “પૂત્રજ” બોલેછે તેથીઆ શબ્દ આંહી દાખલ કર્યોછે.]",
+   "meaning": "A son. [A son is called “પૂત્રજ”, hence this word is entered here.]",
+   "unrecognised": []
+  },
+  "722": {
+   "gloss": "બચોળિયું, [બિલાડીનું બચ્ચું.] પુંભડા,બચોળિયાં.",
+   "meaning": "A kitten [the young of a cat]. પુંભડા, kittens.",
+   "unrecognised": []
+  },
+  "723": {
+   "gloss": "માથોડું, માથાપુર. પુરૂષ.",
+   "meaning": "A fathom, the height of a man with arms raised; a man.",
+   "unrecognised": []
+  },
+  "724": {
+   "gloss": "બાપ, પિતા.",
+   "meaning": "Father.",
+   "unrecognised": []
+  },
+  "725": {
+   "gloss": "ચીપડો, [આંખોમાંથી છોકરાંને ધોળો રસી જેવો બગાડ નીકળેછે તે.] પેચ્ચા, ચીપડા.",
+   "meaning": "Rheum, dried mucus [the white pus-like discharge that comes out of children's eyes]. પેચ્ચા, eye rheum.",
+   "unrecognised": []
+  },
+  "726": {
+   "gloss": "પાણ, [નવાં લુગડાંને વણકર અનાજનો આર દેછે તે.]",
+   "meaning": "Sizing, starch [the cereal starch that weavers apply to new cloth].",
+   "unrecognised": []
+  },
+  "727": {
+   "gloss": "પરણ.પેણ્યો. પરણ્યો. પેયણી,પરણી. પેણને, [પરણીશ.]",
+   "meaning": "Marry. પેણ્યો, married (masculine). પેયણી, married (feminine). પેણને, [will marry].",
+   "unrecognised": []
+  },
+  "728": {
+   "gloss": "કડાયું, તવી.",
+   "meaning": "A large shallow frying pan, griddle.",
+   "unrecognised": []
+  },
+  "729": {
+   "gloss": "નાનો અને કાંઇક પીળાશપર એરૂ (સાપ) થાયછે તે એને પડકું પણ કહેછે.",
+   "meaning": "A small snake of a somewhat yellowish colour, also called પડકું.",
+   "unrecognised": []
+  },
+  "730": {
+   "gloss": "નિવેદ.",
+   "meaning": "An offering to a deity.",
+   "unrecognised": []
+  },
+  "731": {
+   "gloss": "વાઘરી, ભીખમાગનાર ભટકતી એક જાત.",
+   "meaning": "A Vaghari, a nomadic begging community.",
+   "unrecognised": []
+  },
+  "732": {
+   "gloss": "પડે, પોને, પડીશ.",
+   "meaning": "Fall. પોને, I will fall.",
+   "unrecognised": []
+  },
+  "733": {
+   "gloss": "બકરી, પોયું. બકરિઓ.",
+   "meaning": "A female goat. પોયું, female goats.",
+   "unrecognised": []
+  },
+  "734": {
+   "gloss": "પોદળો, [બહુવચનમાં પણ એમજ બોલાયછે]",
+   "meaning": "A lump of cow dung [also spoken the same in plural].",
+   "unrecognised": []
+  },
+  "735": {
+   "gloss": "શેકી.પોયાંતો,પોયાંતી,શેકુંછું. પોયા, શેકું.",
+   "meaning": "Baked, roasted. પોયાંતો, પોયાંતી, I roast. પોયા, I roast.",
+   "unrecognised": []
+  },
+  "736": {
+   "gloss": "વાવ્ય.પોખિયાં, વાવું. પોખો, વાવો.પોખ્યો, વાવ્યું. વાવ્યો. પોખિયાંતો, પોખિયાંતી, વાવુંછું. પોખને, વાવીશ.",
+   "meaning": "Sow. પોખિયાં, I sow. પોખો, sow. પોખ્યો, sowed. પોખિયાંતો, પોખિયાંતી, I sow. પોખને, I will sow.",
+   "unrecognised": []
+  },
+  "737": {
+   "gloss": "વાવણી.",
+   "meaning": "Sowing, the sowing season.",
+   "unrecognised": []
+  },
+  "738": {
+   "gloss": "પોલો. પોચા, પોલા. પોચી, પોલી.",
+   "meaning": "Hollow. પોચા, hollow (plural). પોચી, પોલી, hollow (feminine).",
+   "unrecognised": []
+  },
+  "739": {
+   "gloss": "પોતાનીમેળે.[નારીજાતિમાંપોતમાડી.]",
+   "meaning": "Of one's own accord, by oneself [in the feminine, પોતમાડી].",
+   "unrecognised": []
+  },
+  "740": {
+   "gloss": "પડીશ.",
+   "meaning": "I will fall.",
+   "unrecognised": []
+  },
+  "741": {
+   "gloss": "રેતીના પોપડા, ઢેફાં.",
+   "meaning": "Crusts of sand, clods of earth.",
+   "unrecognised": []
+  },
+  "742": {
+   "gloss": "પછી, પછીથી, પાછળથી.",
+   "meaning": "Afterwards, later, behind.",
+   "unrecognised": []
+  },
+  "743": {
+   "gloss": "મેહેનત, તસ્તી, તરખડય.",
+   "meaning": "Labor, trouble, toil.",
+   "unrecognised": []
+  },
+  "744": {
+   "gloss": "લીંડું,લીંડોરો. પોલડા,લીડાં.પોલડી, લીંડી. પોલડીયું, લીંડિઓ.",
+   "meaning": "Dung of a sheep or goat. પોલડા, droppings. પોલડી, small dropping. પોલડીયું, small droppings.",
+   "unrecognised": []
+  },
+  "745": {
+   "gloss": "સમસ્યા. પ્રોલિયું, સમસ્યાઓ.",
+   "meaning": "A riddle, enigma. પ્રોલિયું, riddles.",
+   "unrecognised": []
+  },
+  "746": {
+   "gloss": "પલળીને ફુલેલા દાણા.",
+   "meaning": "Grains swollen by soaking.",
+   "unrecognised": []
+  },
+  "747": {
+   "gloss": "પાંચ.",
+   "meaning": "Five.",
+   "unrecognised": []
+  },
+  "748": {
+   "gloss": "પાંજરૂં, પંઝરા, પાંજરાં.",
+   "meaning": "A cage. પંઝરા, cages.",
+   "unrecognised": []
+  },
+  "749": {
+   "gloss": "પચ્ચાસ.",
+   "meaning": "Fifty.",
+   "unrecognised": []
+  },
+  "750": {
+   "gloss": "પચુસણુ. જૈનના તેહેવારના દિવસ.",
+   "meaning": "Paryushana, the days of the Jain festival.",
+   "unrecognised": []
+  },
+  "751": {
+   "gloss": "પંથ. પગે ચાંલવું.",
+   "meaning": "A path, way; walking on foot.",
+   "unrecognised": []
+  },
+  "752": {
+   "gloss": "ડાહયો. પન્યઈ, ડાહી.",
+   "meaning": "Wise, prudent. પન્યઈ, wise (feminine).",
+   "unrecognised": []
+  },
+  "753": {
+   "gloss": "નાંખ [ગુજરાતમાં આ શબ્દનો અર્થ “ધાકર” એવો થાય છે પણ કચ્છમાં “નાખીજવું” એમ થાય છે] ફગાવિઆં, નાંખું. ફગાવિઆંતો,ફગાવીઆંતી,નાંખું છું.ફગાવો, ફગાવને, નાંખીરા.",
+   "meaning": "Throw [in Gujarat this word means \"to throw\", but in Kachchh it means \"to throw away\"]. ફગાવિઆં, I throw. ફગાવિઆંતો, ફગાવીઆંતી, I throw. ફગાવો, ફગાવને, keep throwing.",
+   "unrecognised": []
+  },
+  "754": {
+   "gloss": "ખજૂરીનું પાંદડું. ફડા, ખજૂરીનાં પાંદડાં.",
+   "meaning": "A leaf of a date palm. ફડા, leaves of a date palm.",
+   "unrecognised": []
+  },
+  "755": {
+   "gloss": "કાંચકી,વાળઓળવાના.ફણિયું,કાંચકિયો.",
+   "meaning": "A small comb for combing hair. ફણિયું, small combs.",
+   "unrecognised": []
+  },
+  "756": {
+   "gloss": "રૂંટયો. ફીસંદો, રૂંટશે.",
+   "meaning": "Became angry, got displeased. ફીસંદો, will get angry.",
+   "unrecognised": []
+  },
+  "757": {
+   "gloss": "પોટકી, ગાંસડી. ફાંટું, પોટકીઓ.",
+   "meaning": "A bundle, bale. ફાંટું, bundles.",
+   "unrecognised": []
+  },
+  "758": {
+   "gloss": "ચીર્ય. ફાડયુ, ચીર્યો.",
+   "meaning": "A slice, slit. ફાડયુ, slices.",
+   "unrecognised": []
+  },
+  "759": {
+   "gloss": "બગાડવું. ફિટાવિઆં,બગાડું.ફિટાવો, બગાડો.",
+   "meaning": "To spoil, ruin. ફિટાવિઆં, I spoil. ફિટાવો, spoil.",
+   "unrecognised": []
+  },
+  "760": {
+   "gloss": "વાંકો, ત્રાંસો. ફિડી, વ ત્રાંશી.",
+   "meaning": "Crooked, slanted. ફિડી, crooked, slanted (feminine).",
+   "unrecognised": []
+  },
+  "761": {
+   "gloss": "કપાસ.",
+   "meaning": "Cotton.",
+   "unrecognised": []
+  },
+  "762": {
+   "gloss": "ધાણી. [અનાજ શેકવાથી ફૂલે તે.]",
+   "meaning": "Puffed grain [that which swells up by parching grain].",
+   "unrecognised": []
+  },
+  "763": {
+   "gloss": "ફોલ્લો. એને ફોફીડો પણ કહે છે.",
+   "meaning": "A blister, boil; it is also called ફોફીડો.",
+   "unrecognised": []
+  },
+  "764": {
+   "gloss": "લુંટાણી.",
+   "meaning": "Was plundered, was looted.",
+   "unrecognised": []
+  },
+  "765": {
+   "gloss": "બાંહ્ય, બાંવડું.",
+   "meaning": "The arm, upper arm.",
+   "unrecognised": []
+  },
+  "766": {
+   "gloss": "બે, બિયાર, બીજીવાર.",
+   "meaning": "Two; a second time.",
+   "unrecognised": []
+  },
+  "767": {
+   "gloss": "તાવ, જ્વર.",
+   "meaning": "Fever.",
+   "unrecognised": []
+  },
+  "768": {
+   "gloss": "બથ, બાથ. બખોબખ, બથોબથ.",
+   "meaning": "An embrace, clasp. બખોબખ, embracing closely, grappling.",
+   "unrecognised": []
+  },
+  "769": {
+   "gloss": "માથેથી વાંકીવળેલી લાકડી.",
+   "meaning": "A stick with a curved head.",
+   "unrecognised": []
+  },
+  "770": {
+   "gloss": "જાડા લોટનો શીરો.",
+   "meaning": "A sweet porridge made of coarse flour.",
+   "unrecognised": []
+  },
+  "771": {
+   "gloss": "બાપજી, [ગુજરાત, કાઠિયાવાડમાં ઘરડાને રૂવેછે ત્યારે “વોય રે બાપજીને વોય” કરીને કુટેછે અને કચ્છમાં “વોય રે બાંબલને વોય” એમ કહેછે.]",
+   "meaning": "Father, respected elder [in Gujarat and Kathiawar, when mourning an old person, they beat their breasts crying \"વોય રે બાપજીને વોય\", and in Kachchh they say \"વોય રે બાંબલને વોય\"].",
+   "unrecognised": []
+  },
+  "772": {
+   "gloss": "કપુર.",
+   "meaning": "Camphor.",
+   "unrecognised": []
+  },
+  "773": {
+   "gloss": "કંતાનની બોખ, અને લોઢાનો ડાંઘ.",
+   "meaning": "A canvas water-bag, and an iron branding mark.",
+   "unrecognised": []
+  },
+  "774": {
+   "gloss": "બીજો, બઈ, બીજી.",
+   "meaning": "Second, other. બઈ, second, other (feminine).",
+   "unrecognised": []
+  },
+  "775": {
+   "gloss": "ફોલ્લી.",
+   "meaning": "A small blister, pimple.",
+   "unrecognised": []
+  },
+  "776": {
+   "gloss": "પુંજો, કચરો. [બુહાર ઉપરથી]",
+   "meaning": "Sweepings, rubbish, trash [from બુહાર].",
+   "unrecognised": []
+  },
+  "777": {
+   "gloss": "સાવરણી.",
+   "meaning": "A broom.",
+   "unrecognised": []
+  },
+  "778": {
+   "gloss": "બચકો, ગાંસડો. બુજકી, બચકી.[લુગડાં ની પોટકી]",
+   "meaning": "A bundle, bale. બુજકી, small bundle [a small bundle of clothes].",
+   "unrecognised": []
+  },
+  "779": {
+   "gloss": "આવડે. બુજાંતો, બુજાંતી, આવડેછે. બુજાં, જાણું. બુજો, જાણો.",
+   "meaning": "Know, understand. બુજાંતો, બુજાંતી, I know. બુજાં, I know. બુજો, know.",
+   "unrecognised": []
+  },
+  "780": {
+   "gloss": "ખડીનો ખડીઓ.",
+   "meaning": "An inkstand for chalk ink.",
+   "unrecognised": []
+  },
+  "781": {
+   "gloss": "ડાચું, મોઢું.",
+   "meaning": "Snout, mouth, face.",
+   "unrecognised": []
+  },
+  "782": {
+   "gloss": "વેઠ, મફત કામ કરવું તે.",
+   "meaning": "Forced unpaid labor, working for free.",
+   "unrecognised": []
+  },
+  "783": {
+   "gloss": "બોર, બોરાં. [બોરનાં ઝાડનેપણ બેર કહેછે]",
+   "meaning": "Jujube fruit, jujubes [the jujube tree is also called બેર].",
+   "unrecognised": []
+  },
+  "784": {
+   "gloss": "ખોબો, પસલી.",
+   "meaning": "A hollow formed by joining both hands, cupped hands.",
+   "unrecognised": []
+  },
+  "785": {
+   "gloss": "અડવો, [કઢંગો] અડવું. બોખી અડવી.",
+   "meaning": "Naked, bare; [clumsy, awkward]. બોખી, naked, bare (feminine).",
+   "unrecognised": []
+  },
+  "786": {
+   "gloss": "સાવરણી. બોગરો, સાવરણો.",
+   "meaning": "A broom. બોગરો, a large broom.",
+   "unrecognised": []
+  },
+  "787": {
+   "gloss": "બેહેરો, બોડી, બેહેરી.",
+   "meaning": "Deaf. બોડી, deaf (feminine).",
+   "unrecognised": []
+  },
+  "788": {
+   "gloss": "બૂઢો.",
+   "meaning": "Old man.",
+   "unrecognised": []
+  },
+  "789": {
+   "gloss": "બેઊ.",
+   "meaning": "Both.",
+   "unrecognised": []
+  },
+  "790": {
+   "gloss": "બોહોળો, ઝાઝો. બોરી, બોહોળી.",
+   "meaning": "plentiful, abundant. બોરી, plentiful (fem.).",
+   "unrecognised": []
+  },
+  "791": {
+   "gloss": "બારણું, બારણાં.",
+   "meaning": "door, doors.",
+   "unrecognised": []
+  },
+  "792": {
+   "gloss": "પેટપીડ, [ખાતાં કોઈની નજર લાગ વાનો વેહેમ.]",
+   "meaning": "stomach-ache, [the superstition of catching someone's evil eye while eating.]",
+   "unrecognised": []
+  },
+  "793": {
+   "gloss": "વરૂ, નહાર.",
+   "meaning": "wolf.",
+   "unrecognised": [
+    "નહાર"
+   ]
+  },
+  "794": {
+   "gloss": "બચાવ.",
+   "meaning": "rescue, defense.",
+   "unrecognised": []
+  },
+  "795": {
+   "gloss": "ભાગ, નાશ. ભજાંતો, ભજાંતી, ભાગુછું. ભજાં, ભાગું. ભજો, ભાગો, નાશો. ભજી, [ભાગી.ભજને, ભાગીશ ]",
+   "meaning": "run away, flee. ભજાંતો, ભજાંતી, I run away. ભજાં, I may run away. ભજો, run away, flee. ભજી, [ran away. ભજને, will run away.]",
+   "unrecognised": []
+  },
+  "796": {
+   "gloss": "તરડાઇ, ફાટી.",
+   "meaning": "cracked, torn.",
+   "unrecognised": []
+  },
+  "797": {
+   "gloss": "બટાટાં.",
+   "meaning": "potatoes.",
+   "unrecognised": []
+  },
+  "798": {
+   "gloss": "ચરક, હગાર. [ગુઆનો.] ભઠયું, ચરક.",
+   "meaning": "bird droppings, excrement. [guano.] ભઠયું, bird droppings.",
+   "unrecognised": []
+  },
+  "799": {
+   "gloss": "ચાઠું. ભઠા, ચાઠાં.",
+   "meaning": "blotch, scar. ભઠા, blotches, scars.",
+   "unrecognised": []
+  },
+  "800": {
+   "gloss": "ભાત, રાંધેલા ચોખા. [ભકતં.]",
+   "meaning": "boiled rice. [cooked rice.]",
+   "unrecognised": []
+  },
+  "801": {
+   "gloss": "ભાત, [ખેતરમાં ખાવા ભાતું લઈજવું તે.]",
+   "meaning": "food, [taking a lunch to the field to eat.]",
+   "unrecognised": []
+  },
+  "802": {
+   "gloss": "ખેડુને ખેતરમાં ભાતું આપવા જનાર.",
+   "meaning": "one who goes to take a farmer his lunch in the field.",
+   "unrecognised": []
+  },
+  "803": {
+   "gloss": "ભોટવો, કુંપી.",
+   "meaning": "a small leather bottle, phial.",
+   "unrecognised": []
+  },
+  "804": {
+   "gloss": "બદ, આળ.",
+   "meaning": "blemish, false accusation.",
+   "unrecognised": []
+  },
+  "805": {
+   "gloss": "ભોટવો, કુંપી. [ભભુ, આતશબાજીમાં દારૂ નાં દાડમ થાયછે તે.]",
+   "meaning": "a small leather bottle, phial. [ભભુ, in fireworks, the pomegranate-like bursts of gunpowder that occur.]",
+   "unrecognised": []
+  },
+  "806": {
+   "gloss": "તપખીર ભરવાની નાની માટીની કુલી.",
+   "meaning": "a small earthen pot for keeping snuff.",
+   "unrecognised": []
+  },
+  "807": {
+   "gloss": "ભમરગરિયો.",
+   "meaning": "whirligig beetle.",
+   "unrecognised": [
+    "ભમરગરિયો"
+   ]
+  },
+  "808": {
+   "gloss": "તરફ. જેમકે “હીનભરા” [આ તરફ.]",
+   "meaning": "towards. As in “હીનભરા” [this way.]",
+   "unrecognised": []
+  },
+  "809": {
+   "gloss": "ભરોટું, ભારો.",
+   "meaning": "a large bundle, a load.",
+   "unrecognised": []
+  },
+  "810": {
+   "gloss": "વાસ્તુ, [નવા ઘરમાં રેહેવાઅગાઉ વિધિપૂર્વક ક્રિયા કરીને બ્રહ્મભોજન કરાવેછે તે.]",
+   "meaning": "house-warming ceremony, [the ceremony performed methodically before living in a new house, in which a feast is given to Brahmins.]",
+   "unrecognised": []
+  },
+  "811": {
+   "gloss": "ઠીક, વારૂ.",
+   "meaning": "fine, well.",
+   "unrecognised": []
+  },
+  "812": {
+   "gloss": "મજા.",
+   "meaning": "fun, enjoyment.",
+   "unrecognised": []
+  },
+  "813": {
+   "gloss": "ફજેતી. [બહુવચનમાં ભવાડા.]",
+   "meaning": "disgrace, humiliation. [in plural ભવાડા.]",
+   "unrecognised": []
+  },
+  "814": {
+   "gloss": "ભાઇ.",
+   "meaning": "brother.",
+   "unrecognised": []
+  },
+  "815": {
+   "gloss": "પ્રાગડ, પરોડિયે જરા ઉજાસ થાયતે.",
+   "meaning": "dawn, the slight light that appears at daybreak.",
+   "unrecognised": []
+  },
+  "816": {
+   "gloss": "મગર, [નદિ તળાવમાં નાની નાની થાય છે. તે.]",
+   "meaning": "crocodile, [the very small ones found in rivers and ponds.]",
+   "unrecognised": []
+  },
+  "817": {
+   "gloss": "થોરનો સોટો. ભાઠા, થોરના સોટા.",
+   "meaning": "a cactus stalk. ભાઠા, cactus stalks.",
+   "unrecognised": []
+  },
+  "818": {
+   "gloss": "ધારી, [ચોટલી, ફરતી વાળની વાડ કાતરીને કરે તે.]",
+   "meaning": "line, [the line cut into the hair bordering the tuft.]",
+   "unrecognised": []
+  },
+  "819": {
+   "gloss": "ભળકડું, મળસકું. ભાંભરકે, ભળકડે.",
+   "meaning": "early dawn, daybreak. ભાંભરકે, at early dawn.",
+   "unrecognised": []
+  },
+  "820": {
+   "gloss": "બાબ, જણસ.",
+   "meaning": "matter, item.",
+   "unrecognised": []
+  },
+  "821": {
+   "gloss": "મા, જનેતા. [માને ભાભી કહેછે તેમજ ભાઈની વહુને પણ કહેછે.]",
+   "meaning": "mother. [they call a mother ભાભી as well as a brother's wife.]",
+   "unrecognised": []
+  },
+  "822": {
+   "gloss": "હજામની કોથળી.",
+   "meaning": "barber's bag.",
+   "unrecognised": []
+  },
+  "823": {
+   "gloss": "પ્રસાદી.",
+   "meaning": "sacred food-offering.",
+   "unrecognised": []
+  },
+  "824": {
+   "gloss": "દિસે, જણાય.",
+   "meaning": "appears, seems.",
+   "unrecognised": []
+  },
+  "825": {
+   "gloss": "ભમરો. ભીંગારી, ભમરી.",
+   "meaning": "large black bee. ભીંગારી, female large black bee.",
+   "unrecognised": []
+  },
+  "826": {
+   "gloss": "ભમરા. [આંખ ઉપરની કમાન.]",
+   "meaning": "eyebrows. [the arch above the eye.]",
+   "unrecognised": []
+  },
+  "827": {
+   "gloss": "બાબત. ભિલા, બાબતો.",
+   "meaning": "matter, topic. ભિલા, matters, topics.",
+   "unrecognised": []
+  },
+  "828": {
+   "gloss": "બહુ.",
+   "meaning": "much, very.",
+   "unrecognised": []
+  },
+  "829": {
+   "gloss": "ઘરડો શિયાળ.",
+   "meaning": "old jackal.",
+   "unrecognised": []
+  },
+  "830": {
+   "gloss": "પગની પીંડી.",
+   "meaning": "calf of the leg.",
+   "unrecognised": []
+  },
+  "831": {
+   "gloss": "ઝુંપડી, પર્ણ કુટી.ભુંગો. ઝુંપડું.ભુંગા. ઝુપડાં.",
+   "meaning": "small hut, thatched cottage. ભુંગો, hut. ભુંગા, huts.",
+   "unrecognised": []
+  },
+  "832": {
+   "gloss": "ભૂંડો. ભુછડી, ભૂંડી. [આને ઉતાવળથી કેટલાક “ભુચ્છો ભુચ્છી” પણ કહેછે.]",
+   "meaning": "bad, wicked. ભુછડી, bad, wicked (fem.). [some people in haste also call this “ભુચ્છો ભુચ્છી”.]",
+   "unrecognised": []
+  },
+  "833": {
+   "gloss": "મગફળી, શીંગો. [ભોંયની અંદર નીપજે તેથી “ભૂતળા”.]",
+   "meaning": "groundnuts, pods. [produced underground, hence “ભૂતળા”.]",
+   "unrecognised": []
+  },
+  "834": {
+   "gloss": "ફાંદ.",
+   "meaning": "potbelly.",
+   "unrecognised": []
+  },
+  "835": {
+   "gloss": "પાણી, ભૂ. [નાનાં છોકરાં ભૂ કહેછે તે.]",
+   "meaning": "water. [as young children say ભૂ.]",
+   "unrecognised": []
+  },
+  "836": {
+   "gloss": "સ્તન, ધાઈ. ભોભા, ધાયાં, સ્તનો.",
+   "meaning": "breast, wet-nurse. ભોભા, wet-nurses, breasts.",
+   "unrecognised": []
+  },
+  "837": {
+   "gloss": "હા.",
+   "meaning": "yes.",
+   "unrecognised": []
+  },
+  "838": {
+   "gloss": "વજેભાગ.",
+   "meaning": "share of the produce paid as rent or tax.",
+   "unrecognised": []
+  },
+  "839": {
+   "gloss": "કવરાવે, અકળાવે. ભોગેતો, કવરાવે છે. ભોગિયાં, કવરાવું. ભોગતે. કવરાવીશ.",
+   "meaning": "annoys, distresses. ભોગેતો, annoys. ભોગિયાં, I annoy. ભોગતે, will annoy.",
+   "unrecognised": []
+  },
+  "840": {
+   "gloss": "મકાઇનો ડોડો. ભોટા, ડોડા.",
+   "meaning": "corn cob. ભોટા, corn cobs.",
+   "unrecognised": []
+  },
+  "841": {
+   "gloss": "ચોટલો, ચોટલી.",
+   "meaning": "braid of hair, tuft of hair.",
+   "unrecognised": []
+  },
+  "842": {
+   "gloss": "પતંગ, પડાઇ, કાગડિઓ.",
+   "meaning": "kite, paper-kite.",
+   "unrecognised": []
+  },
+  "843": {
+   "gloss": "ભોંયશીંગ, મગફળી.",
+   "meaning": "groundnut, peanut.",
+   "unrecognised": []
+  },
+  "844": {
+   "gloss": "ભાંગ. [લીલાગર ભાંગ્ય ]",
+   "meaning": "bhang. [fresh intoxicating bhang.]",
+   "unrecognised": []
+  },
+  "845": {
+   "gloss": "માં, ના.",
+   "meaning": "not, do not.",
+   "unrecognised": []
+  },
+  "846": {
+   "gloss": "તીડ. [બહુવચનમાં રૂપ બદલાતું નથી.]",
+   "meaning": "locust. [the form does not change in the plural.]",
+   "unrecognised": []
+  },
+  "847": {
+   "gloss": "માંખ, માખી.[બહુવચનમાં પણ “મખ”.]",
+   "meaning": "fly. [also “મખ” in the plural.]",
+   "unrecognised": []
+  },
+  "848": {
+   "gloss": "ચોપડય. મખિઆંતો, ચોપડુંછું.મખિઆં, ચોપડું. મખ્યને, ચોપડીશ. મખો,ચોપડો. મખી, ચોપડી.",
+   "meaning": "anoint, smear. મખિઆંતો, I am smearing. મખિઆં, I smear. મખ્યને, I will smear. મખો, smear (imperative). મખી, smeared.",
+   "unrecognised": []
+  },
+  "849": {
+   "gloss": "ભડકો, તાપ. [કાઠિઆવાડમાં છેટે તાપ બળ તો હોય તેને “મટકું” કહેછે.]",
+   "meaning": "flare, heat of fire. [in Kathiawar, a fire burning at a distance is called “મટકું”.]",
+   "unrecognised": []
+  },
+  "850": {
+   "gloss": "ગોઠય. [છોકરાંને ખાવામાટે મેવો વગેરે આપવો તેને “મજા” કહેછે.] જેમકે “તોકે મજા ડિયાં”તેને કાઠિઆવાડમાં ગોઠય કહેછે.",
+   "meaning": "a treat. [giving sweets, dried fruits, etc., to children to eat is called “મજા”.] As in “તોકે મજા ડિયાં”, which is called ગોઠય in Kathiawar.",
+   "unrecognised": []
+  },
+  "851": {
+   "gloss": "ગોળો,માટલું. [પાણી ભરવાનું માટીનું વાસણ.]",
+   "meaning": "large earthen water-pot, earthen vessel. [an earthen vessel for holding water.]",
+   "unrecognised": []
+  },
+  "852": {
+   "gloss": "ભાવ, મૂલ, કિમત.",
+   "meaning": "Rate, value, price.",
+   "unrecognised": []
+  },
+  "853": {
+   "gloss": "માંડ માંડ.",
+   "meaning": "with great difficulty, barely.",
+   "unrecognised": []
+  },
+  "854": {
+   "gloss": "ઓરમાઈ, સાવકી.",
+   "meaning": "stepmother, step- (maternal).",
+   "unrecognised": []
+  },
+  "855": {
+   "gloss": "દાબ. મને, દાબે. મન્યો, દાબો. મનિઆંતો, દાબુંછું. મનિઆં, દાબું. મનેલ, દાબેલ.",
+   "meaning": "press. મને, presses. મન્યો, press (imperative). મનિઆંતો, I am pressing. મનિઆં, I press. મનેલ, pressed.",
+   "unrecognised": []
+  },
+  "856": {
+   "gloss": "મરવાનાં બીજ, તુકમરીઆં.",
+   "meaning": "sweet basil seeds.",
+   "unrecognised": []
+  },
+  "857": {
+   "gloss": "ધીંગો, ધીંગી.",
+   "meaning": "stout, sturdy.",
+   "unrecognised": []
+  },
+  "858": {
+   "gloss": "રૂની ગાંસડી, ધોકડું.",
+   "meaning": "bale of cotton, bundle.",
+   "unrecognised": []
+  },
+  "859": {
+   "gloss": "સારો, સારી વગેરે.",
+   "meaning": "good, fine, etc.",
+   "unrecognised": []
+  },
+  "860": {
+   "gloss": "પાસે. [જેમકે “મૂમલ અથવા તોમલ.”]",
+   "meaning": "near. [such as “મૂમલ or તોમલ.”]",
+   "unrecognised": []
+  },
+  "861": {
+   "gloss": "હાર, ઝાકળ.",
+   "meaning": "dew.",
+   "unrecognised": [
+    "હાર"
+   ]
+  },
+  "862": {
+   "gloss": "કીડી. માકુડિયું, કીડિઓ.",
+   "meaning": "ant. માકુડિયું, ants.",
+   "unrecognised": []
+  },
+  "863": {
+   "gloss": "મંકોડો. માકુડા, મંકોડા.",
+   "meaning": "large black ant. માકુડા, large black ants.",
+   "unrecognised": []
+  },
+  "864": {
+   "gloss": "માર્ગ, જગ્યા.",
+   "meaning": "way, space.",
+   "unrecognised": []
+  },
+  "865": {
+   "gloss": "ઉતાવળે.",
+   "meaning": "hastily, quickly.",
+   "unrecognised": []
+  },
+  "866": {
+   "gloss": "માટલી. [માટીનું એક વાસણ.]",
+   "meaning": "small earthen pot. [an earthen vessel.]",
+   "unrecognised": []
+  },
+  "867": {
+   "gloss": "ચૂપ, છાનો, છાની, વગેરે.",
+   "meaning": "silent, quiet, etc.",
+   "unrecognised": []
+  },
+  "868": {
+   "gloss": "માણસ, પૂરૂષ.",
+   "meaning": "human being, man.",
+   "unrecognised": []
+  },
+  "869": {
+   "gloss": "ન્યાલ થયા.",
+   "meaning": "became prosperous, was enriched.",
+   "unrecognised": []
+  },
+  "870": {
+   "gloss": "આંખની કીકી, રત્ન.[બહુ વચનમાં માણકિયું.",
+   "meaning": "Pupil of the eye, gem, jewel. [In plural માણકિયું.",
+   "unrecognised": []
+  },
+  "871": {
+   "gloss": "ઉપરનો. માથલા, ઉપરના. માથલી, [ઉપરની.",
+   "meaning": "upper. માથલા, upper (masc. pl.). માથલી, [upper (fem.).]",
+   "unrecognised": []
+  },
+  "872": {
+   "gloss": "રોટલો. માનિયું, રોટલા.",
+   "meaning": "flat round bread. માનિયું, flat round breads.",
+   "unrecognised": []
+  },
+  "873": {
+   "gloss": "તાવડી, કલેઢું.",
+   "meaning": "earthen baking pan, griddle.",
+   "unrecognised": []
+  },
+  "874": {
+   "gloss": "મેહ, વર્ષાદ.",
+   "meaning": "rain.",
+   "unrecognised": []
+  },
+  "875": {
+   "gloss": "નજર. [એનું બહુવચન થતું નથી.]",
+   "meaning": "sight, glance. [it has no plural.]",
+   "unrecognised": []
+  },
+  "876": {
+   "gloss": "ગાલ. મીટુ, ગાલો.",
+   "meaning": "cheek. મીટુ, cheeks.",
+   "unrecognised": []
+  },
+  "877": {
+   "gloss": "માટી, ધૂળ.",
+   "meaning": "earth, dust.",
+   "unrecognised": []
+  },
+  "878": {
+   "gloss": "પોલાદ, ગજવેલ, ખરૂં લોઢું. [માંઠું [લોઢું]",
+   "meaning": "steel, true iron. [wrought iron]",
+   "unrecognised": []
+  },
+  "879": {
+   "gloss": "બધા. [મળે ઉપરથી] [કચ્છમાં “ળ” ને ઠેકાણે ઘણાખરા “ ડ ” બોલેછે. તેથી “ મળે ” “ઉપરથી” મડે.”]",
+   "meaning": "all. [from મળે] [In Kachchh, most people speak “ડ” in place of “ળ”. Hence from “મળે” comes “મડે”.]",
+   "unrecognised": []
+  },
+  "880": {
+   "gloss": "મેંધી.",
+   "meaning": "henna.",
+   "unrecognised": []
+  },
+  "881": {
+   "gloss": "મરીઓ. [ગુજરાતીમાં “મરી” શબ્દ બહુવચનમાંજ બોલાયછે, તેમજ કચ્છીમાં પણ મીરિયું બોલાયછે.",
+   "meaning": "black peppercorns. [In Gujarati the word “મરી” is spoken only in the plural, and likewise in Kachchi મીરિયું is spoken.]",
+   "unrecognised": []
+  },
+  "882": {
+   "gloss": "ખડી, ધોળી માટી.",
+   "meaning": "chalk, white earth.",
+   "unrecognised": []
+  },
+  "883": {
+   "gloss": "હું. મુકે, મને. મુલા, મારે કાજે. મુંજો, મારો. મુંમેં, મારામાં.",
+   "meaning": "I. મુકે, to me. મુલા, for my sake. મુંજો, my, mine. મુંમેં, in me.",
+   "unrecognised": []
+  },
+  "884": {
+   "gloss": "માંકડ. [બહુવચનમાં પણ એવુંજ રૂપ [રહેછે.]",
+   "meaning": "bedbug. [the form remains the same in the plural as well.]",
+   "unrecognised": []
+  },
+  "885": {
+   "gloss": "મગ.",
+   "meaning": "mung bean.",
+   "unrecognised": []
+  },
+  "886": {
+   "gloss": "કુંચો. [લોટા અંદરથી સાફ કરવાનો લાક [ડાનો કૂચો.]]",
+   "meaning": "scrubber. [a wooden brush for cleaning the inside of a water pot.]",
+   "unrecognised": []
+  },
+  "887": {
+   "gloss": "અકડામણ.",
+   "meaning": "uneasiness, restlessness.",
+   "unrecognised": []
+  },
+  "888": {
+   "gloss": "હજામત [ગુજરાત કાઠીયાવાડમાં “મુંડ” અપશબ્દ ગણાયછે. પણ કચ્છમાં હજામતને ઠેકાણે બોલવામાં [આ શબ્દ સાધારણછે.]",
+   "meaning": "A haircut or shave [in Gujarat and Kathiawar “મુંડ” is considered an abusive word or profanity, but in Kutch [this word is common] in speaking in place of haircut/shave].",
+   "unrecognised": []
+  },
+  "889": {
+   "gloss": "મગરૂરી, અહંકાર.",
+   "meaning": "Pride, arrogance.",
+   "unrecognised": []
+  },
+  "890": {
+   "gloss": "બહાદુર.",
+   "meaning": "Brave.",
+   "unrecognised": []
+  },
+  "891": {
+   "gloss": "અભાગણી. મુઠો, અભાગીઓ.",
+   "meaning": "Unfortunate [female]. મુઠો, unfortunate [male].",
+   "unrecognised": []
+  },
+  "892": {
+   "gloss": "મૂસલમાન. [હલકું લગાડવા બોલવું હોય ત્યારે.)",
+   "meaning": "A Muslim. [Used when speaking contemptuously.]",
+   "unrecognised": []
+  },
+  "893": {
+   "gloss": "વાઘરી થોરી વગેરે નીચ જાત.",
+   "meaning": "Vaghri, Thori, and other low castes.",
+   "unrecognised": []
+  },
+  "894": {
+   "gloss": "ઢેઢ.",
+   "meaning": "Dhed.",
+   "unrecognised": []
+  },
+  "895": {
+   "gloss": "વડની પાકેલી મોટી પેપડીઓ. [એ વિશે છોકરાં બોલેછે કે, “ કાગડા કાગડા મેઘો હલાય, તોકે મખ્ખણ માની ડીયાં ”]",
+   "meaning": "Ripe, large wild figs of the banyan tree. [About this, children say, “કાગડા કાગડા મેઘો હલાય, તોકે મખ્ખણ માની ડીયાં”]",
+   "unrecognised": []
+  },
+  "896": {
+   "gloss": "મેળાપ.",
+   "meaning": "Meeting, union.",
+   "unrecognised": []
+  },
+  "897": {
+   "gloss": "ભેંસ. મેયું, ભેંસો.",
+   "meaning": "A female buffalo. મેયું, female buffaloes.",
+   "unrecognised": []
+  },
+  "898": {
+   "gloss": "મેળાપ.",
+   "meaning": "Meeting, union.",
+   "unrecognised": []
+  },
+  "899": {
+   "gloss": "કબરસ્તાન,મુસલમાનનું સ્મશાન.",
+   "meaning": "Cemetery, Muslim burial ground.",
+   "unrecognised": []
+  },
+  "900": {
+   "gloss": "ગણ્ય. મોનિઆંતો, ગણુંછું. મોનિયાં, ગણું. મોના, ગણો. મોજી, ગણી.",
+   "meaning": "Count! મોનિઆંતો, I count. મોનિયાં, I count. મોના, count! [plural]. મોજી, counted.",
+   "unrecognised": []
+  },
+  "901": {
+   "gloss": "જાડો ભાખરો, મોટો રોટલો.",
+   "meaning": "Thick bhakhri, large rotlo.",
+   "unrecognised": []
+  },
+  "902": {
+   "gloss": "મોઢવું, [છાણાં ખડકીને ગંજ કરેલો [હોય તે.]",
+   "meaning": "A pile or stack of dried cow dung cakes.",
+   "unrecognised": []
+  },
+  "903": {
+   "gloss": "મોર, આગળ.",
+   "meaning": "Before, ahead.",
+   "unrecognised": []
+  },
+  "904": {
+   "gloss": "મોરી, [ગાય ભેંસનું બંધન.]",
+   "meaning": "A halter or tether, [a tether for cows and buffaloes.]",
+   "unrecognised": []
+  },
+  "905": {
+   "gloss": "ખીલ, [બહુવચનમાં મોયડો, જૂવાનીમાં મો ઉપર ફોલ્લા થાયછે તે.]",
+   "meaning": "Pimple, [plural મોયડો; boils that appear on the face in youth.]",
+   "unrecognised": []
+  },
+  "906": {
+   "gloss": "સાંભેલું મુસળ.",
+   "meaning": "A pestle.",
+   "unrecognised": []
+  },
+  "907": {
+   "gloss": "માંહે, અંદર.",
+   "meaning": "Inside, in.",
+   "unrecognised": []
+  },
+  "908": {
+   "gloss": "ખાટલો. મંજા, ખાટલા. મંજી, માંચી, ખાટલી.",
+   "meaning": "A cot or bedstead. મંજા, cots. મંજી, a small cot, low stool.",
+   "unrecognised": []
+  },
+  "909": {
+   "gloss": "સાતમી અને પાંચમી સાથે મળે ત્યારે મંજા કહેવાયછે.",
+   "meaning": "When the locative and ablative cases are combined, it is called મંજા [meaning 'from within'].",
+   "unrecognised": []
+  },
+  "910": {
+   "gloss": "લૂલો, લંગડો. મંઢી, લૂલી.",
+   "meaning": "Crippled, lame [male]. મંઢી, crippled [female].",
+   "unrecognised": []
+  },
+  "911": {
+   "gloss": "ઠીંગણો, કદમાં નાનો તે. મંધરી, ઠીંગણી.",
+   "meaning": "Short, small in size. મંધરી, short [female].",
+   "unrecognised": []
+  },
+  "912": {
+   "gloss": "રવાઇ, છાશ ફેરવવાની. મંધિયાણિયું, રવાઇઓ.",
+   "meaning": "Churning stick, for churning buttermilk. મંધિયાણિયું, churning sticks.",
+   "unrecognised": []
+  },
+  "913": {
+   "gloss": "કણકી, ચોખાના ભૂકા.",
+   "meaning": "Broken rice, crushed rice.",
+   "unrecognised": []
+  },
+  "914": {
+   "gloss": "રાખ્ય. રખો, રાખો. રખ્યો, રાખ્યો. રખજ રાખજે. રખજા,રાખજો.*રખને, રાખીશ. રખાં,રાખું. રખાંતો, રાખુંછું. ‡રખંદો, રાખીશ.",
+   "meaning": "Keep! રખો, keep! [plural]. રખ્યો, kept. રખજ, keep! રખજા, keep! [plural]. રખને, you will keep [second person singular]. રખાં, I keep. રખાંતો, I am keeping. રખંદો, I will keep.",
+   "unrecognised": []
+  },
+  "915": {
+   "gloss": "રાખેલ, જમીનના માલેકે ઘાસ વાઢી લેવાની મના કરેલી હોય તે જમીન.",
+   "meaning": "Land kept reserved, land where cutting grass is forbidden by the owner.",
+   "unrecognised": []
+  },
+  "916": {
+   "gloss": "રખાણ, ઘાસનું બીડ.",
+   "meaning": "Preserved pasture land, meadow.",
+   "unrecognised": []
+  },
+  "917": {
+   "gloss": "ધગધગતું. રગરગતી, ધગધગતી.",
+   "meaning": "Burning hot, glowing. રગરગતી, burning hot [feminine].",
+   "unrecognised": []
+  },
+  "918": {
+   "gloss": "મૂસ, [ધાતુની ઢાળ પાળવાની નાળ.)",
+   "meaning": "Crucible, [a pipe/tube for casting molten metal.]",
+   "unrecognised": []
+  },
+  "919": {
+   "gloss": "ફૂંગી. ઉનાળામાં નહીં નહાવાથી મેલ શૂકાઇ જઇ ધોળાડાઘા શરીરઉપર પડી રહેછે તે.",
+   "meaning": "Dried scurf; dried dirt on the body causing white spots from not bathing in summer.",
+   "unrecognised": []
+  },
+  "920": {
+   "gloss": "લોહી.",
+   "meaning": "Blood.",
+   "unrecognised": []
+  },
+  "921": {
+   "gloss": "રાતો. રત્તી, રાતી.",
+   "meaning": "Red [masculine]. રત્તી, red [feminine].",
+   "unrecognised": []
+  },
+  "922": {
+   "gloss": "રાતી, જૂવાર.",
+   "meaning": "Red sorghum.",
+   "unrecognised": []
+  },
+  "923": {
+   "gloss": "રાંધ્ય. રધાં, રાધ્યું. રદયો, રાંધ્યો. રધીઆંતો, રાંધું છું.રધિયાં, રાંધું. રધને,રાંધીશ.બીજો પૂ. ૧ વચન. રધી, રાંધી. રધજ, રાંધજે.",
+   "meaning": "Cook! રધાં, cooked. રદયો, cooked. રધીઆંતો, I am cooking. રધિયાં, I cook. રધને, you will cook [second person singular]. રધી, cooked. રધજ, cook!",
+   "unrecognised": []
+  },
+  "924": {
+   "gloss": "રાંડ.",
+   "meaning": "A widow.",
+   "unrecognised": []
+  },
+  "925": {
+   "gloss": "રાંડ્યો. રનઈ, રાંડી.",
+   "meaning": "Became a widower. રનઈ, became a widow.",
+   "unrecognised": []
+  },
+  "926": {
+   "gloss": "રાબ, ઘેશ.",
+   "meaning": "Gruel, porridge.",
+   "unrecognised": []
+  },
+  "927": {
+   "gloss": "આવ્યો, પુગ્યો, પોહોંચ્યો.",
+   "meaning": "Came, arrived, reached.",
+   "unrecognised": []
+  },
+  "928": {
+   "gloss": "દોર, દોરડું. રસા, દોરડી. દોરી.",
+   "meaning": "Rope, cord. રસા, cord, string.",
+   "unrecognised": []
+  },
+  "929": {
+   "gloss": "રહું. રેને, રહીશ. બી. પુ. ૧ વચન.",
+   "meaning": "I remain / stay. રેને, you will stay [second person singular].",
+   "unrecognised": []
+  },
+  "930": {
+   "gloss": "લીપણુ, ગાર. રાગ્ય, લીપ્ય. રાગિઆંતો, તથા રાગિઆંતી,લીંપુછું. રાગીઆં,લીંપુ [રાગી, લીંપી.]",
+   "meaning": "Plastering with mud or dung, mud-wash. રાગ્ય, plaster! રાગિઆંતો and રાગિઆંતી, I am plastering. રાગીઆં, I plaster [રાગી, plastered.]",
+   "unrecognised": []
+  },
+  "931": {
+   "gloss": "રમત, ખેલ.",
+   "meaning": "Game, play, sport.",
+   "unrecognised": []
+  },
+  "932": {
+   "gloss": "રમકડું. રાંધીકા, રમકડાં.",
+   "meaning": "Toy. રાંધીકા, toys.",
+   "unrecognised": []
+  },
+  "933": {
+   "gloss": "રમત કરનાર, ખેલ કરનાર.",
+   "meaning": "A player, one who plays.",
+   "unrecognised": []
+  },
+  "934": {
+   "gloss": "દુરસ્ત, સમું.",
+   "meaning": "Proper, right, fitting.",
+   "unrecognised": []
+  },
+  "935": {
+   "gloss": "ઘેટી, રિઢયું, ઘેટીઓ.",
+   "meaning": "Ewe. રિઢયું, ewes.",
+   "unrecognised": []
+  },
+  "936": {
+   "gloss": "વધારો, [હરકાંઇ માલ લેવો તેમાં તોલ અથવા ગણત્રી ઉપરાંત વધારે લેવું તે.]",
+   "meaning": "Addition, [taking extra over and above the weight or count when buying any goods.]",
+   "unrecognised": []
+  },
+  "937": {
+   "gloss": "પોકાર, રોણું. રૂંગો, રોણું. રુંગા, રોણાં.",
+   "meaning": "Cry, wailing. રૂંગો, wailing. રુંગા, wailings.",
+   "unrecognised": []
+  },
+  "938": {
+   "gloss": "ભેજ, ભીનાશ.",
+   "meaning": "Moisture, dampness.",
+   "unrecognised": []
+  },
+  "939": {
+   "gloss": "છૂટક. રેજેંરેજે, છૂટક છૂટક.",
+   "meaning": "Retail, sporadic, in pieces. રેજેંરેજે, separately, in piecemeal.",
+   "unrecognised": []
+  },
+  "940": {
+   "gloss": "રાણ્યો, રાયણના ફળ. (આ શબ્દ એક વચનમાં બોલાતો નથી.]",
+   "meaning": "The fruit of the rayan tree. [This word is not used in the singular.]",
+   "unrecognised": []
+  },
+  "941": {
+   "gloss": "એકલી, લૂખી. રોખો, એકલો, લૂખો.",
+   "meaning": "Alone, dry/plain [feminine]. રોખો, alone, dry/plain [masculine].",
+   "unrecognised": []
+  },
+  "942": {
+   "gloss": "બધો, નરદમ. રોગા, બધા. રોગી, બધી.",
+   "meaning": "All, entire. રોગા, all [plural]. રોગી, all [feminine].",
+   "unrecognised": []
+  },
+  "943": {
+   "gloss": "ઉજરડો, ઉજરડા. [શરીર નખથી કાંટાથી કે કાંઇ વાગવાથી છોલાય તે.]",
+   "meaning": "A scratch, scratches. [When the body is scratched or scraped by a fingernail, thorn, or hit by something.]",
+   "unrecognised": []
+  },
+  "944": {
+   "gloss": "કડીઆળી લાકડી.",
+   "meaning": "A stick with rings attached.",
+   "unrecognised": []
+  },
+  "945": {
+   "gloss": "રહીશ, [નારીજાતીમાં રોંધી.]",
+   "meaning": "I will remain, [feminine: રોંધી.]",
+   "unrecognised": []
+  },
+  "946": {
+   "gloss": "વાંધો, કજિયો, હઠ. રોધા, વાંધા. [છોકરાં કાંઈ નકામાં હઠ કરી બેશે તે.",
+   "meaning": "Objection, dispute, stubbornness. રોધા, objections. [When children become needlessly stubborn.]",
+   "unrecognised": []
+  },
+  "947": {
+   "gloss": "રોયો, રડ્યો. રોની, રોઈ, રડી. રોને, રોઈશ. [બીજો પુરૂષ એકવચન.]",
+   "meaning": "Wept, cried. રોની, wept [feminine]. રોને, you will weep [second person singular].",
+   "unrecognised": []
+  },
+  "948": {
+   "gloss": "કરો. રોયડા, કરા. [બરફ વરસે તે.]",
+   "meaning": "A hailstone. રોયડા, hailstones. [When ice falls.]",
+   "unrecognised": []
+  },
+  "949": {
+   "gloss": "ભાંભરે, બરાડે. [ગાયનું બોલવું તે.]",
+   "meaning": "Bellows, cries out. [The mooing of a cow.]",
+   "unrecognised": []
+  },
+  "950": {
+   "gloss": "સંતા. લકા, સંતા. લકો,સંતાયો. લકી, સંતાણી.",
+   "meaning": "Hide! લકા, hide! [plural]. લકો, hid [masculine]. લકી, hid [feminine].",
+   "unrecognised": []
+  },
+  "951": {
+   "gloss": "વિંધ, કાણું.",
+   "meaning": "Hole, aperture.",
+   "unrecognised": []
+  },
+  "952": {
+   "gloss": "લખું. લખાંતો,લખુછું. લખને, લખીશ.[બીજો પૂ૰એકવચન] [લખંદો,લખીશ.પે.પૂ.એકવચન]",
+   "meaning": "I write. લખાંતો, I am writing. લખને, you will write [second person singular]. [લખંદો, I will write, first person singular.]",
+   "unrecognised": []
+  },
+  "953": {
+   "gloss": "લાજ.",
+   "meaning": "Shame, modesty, honor.",
+   "unrecognised": []
+  },
+  "954": {
+   "gloss": "ભૂંડી. લટ્યો, ભૂંડો. લટ્યા, ભૂંડા. [ગુજરાત કાઠિયાડમાં કોઇને કાંઇ કહેવું હોયતો એને“ભૂંડા” “ભૂંડી” કહીને કહેછે. જેમકે, “બેસને ભૂંડી” “બેસને ભૂંડા.” તેમ કચ્છમાં “લટ્ટી લટ્યા” કહીને બોલેછે જેમ “વે, વે, લટ્ટી”. “વે, વે, લટ્યા વગેરે”.]",
+   "meaning": "Wicked, bad [feminine]. લટ્યો, wicked [masculine]. લટ્યા, wicked [plural]. [In Gujarat and Kathiawar, when one wants to say something to someone, one says 'ભૂંડા', 'ભૂંડી', such as 'બેસને ભૂંડી', 'બેસને ભૂંડા'. Similarly in Kachchh people speak saying 'લટ્ટી લટ્યા', like 'વે, વે, લટ્ટી', 'વે, વે, લટ્યા' etc.]",
+   "unrecognised": []
+  },
+  "955": {
+   "gloss": "ધોકો, જાડી લાકડી.",
+   "meaning": "Club, thick stick.",
+   "unrecognised": []
+  },
+  "956": {
+   "gloss": "લાડય, ઘોડાનું છાણ.",
+   "meaning": "Dung of a horse.",
+   "unrecognised": []
+  },
+  "957": {
+   "gloss": "વાટ્ય, લઢય. લડિયાંતો,વાટુંછું. લડિયાં, વાટું. લડો,વાટો. લડને,વાટીશ. [બીજો પ. એકવચન]",
+   "meaning": "Grind! લડિયાંતો, I am grinding. લડિયાં, I grind. લડો, grind! [plural]. લડને, you will grind [second person singular].",
+   "unrecognised": []
+  },
+  "958": {
+   "gloss": "ઉચાળો ભર.",
+   "meaning": "Pack up and migrate!",
+   "unrecognised": []
+  },
+  "959": {
+   "gloss": "ઉચાળો.",
+   "meaning": "Baggage for migration, household luggage.",
+   "unrecognised": []
+  },
+  "960": {
+   "gloss": "લપડાક, ઢીંટ.",
+   "meaning": "Slap, blow.",
+   "unrecognised": []
+  },
+  "961": {
+   "gloss": "લાપશી, [કચ્છમાં ગોળ, ખાંડના પાણી માં ચોખા રાંધેછે તેને “લપ્પઈ” કહેછે.",
+   "meaning": "Lapsi, [In Kachchh, rice cooked in water with jaggery or sugar is called 'લપ્પઈ'.]",
+   "unrecognised": []
+  },
+  "962": {
+   "gloss": "લાળ, થુંક. (બહુવચનમાં લબ્બુ.]",
+   "meaning": "Saliva, spittle. [Plural: લબ્બુ.]",
+   "unrecognised": []
+  },
+  "963": {
+   "gloss": "જડે, હાથ આવે. લભ્યો, જડયો, લભી, જડી. [લભાણી, હાથ આવી.",
+   "meaning": "Is found, is acquired. લભ્યો, found [masculine]. લભી, found [feminine]. [લભાણી, came into hand.]",
+   "unrecognised": []
+  },
+  "964": {
+   "gloss": "કાછડી.",
+   "meaning": "Tuck of a dhoti, loincloth.",
+   "unrecognised": []
+  },
+  "965": {
+   "gloss": "ઠેકડી, મશ્કરી.",
+   "meaning": "Ridicule, mockery.",
+   "unrecognised": []
+  },
+  "966": {
+   "gloss": "ચીથરૂં, લાડિયું, ચીથરાં.",
+   "meaning": "Rag, piece of cloth. લાડિયું, rags.",
+   "unrecognised": []
+  },
+  "967": {
+   "gloss": "વર, લાડી, વહુ. [તરતમાં પરણેલ હોયછે તેને “લાડા લાડી” કહેછે.]",
+   "meaning": "Bridegroom. લાડી, bride. [A newly married couple is called 'લાડા લાડી'.]",
+   "unrecognised": []
+  },
+  "968": {
+   "gloss": "નજર, ચોટ.",
+   "meaning": "Evil eye, spell.",
+   "unrecognised": []
+  },
+  "969": {
+   "gloss": "લાહાણું. [નાતમાં કોઇ પ્રસંગે કાંઈ વાસણ અથવા બીજી કાંઈ વસ્તુ ઘરે ઘરે આપવી તે.]",
+   "meaning": "Distribution of gifts. [Distributing vessels or other things from house to house on some community occasion.]",
+   "unrecognised": []
+  },
+  "970": {
+   "gloss": "ઉતાર્યો. લાથા, ઉતાર્યા. લાથી, ઉતારી.",
+   "meaning": "Brought down, took down. લાથા, brought down [plural]. લાથી, brought down [feminine].",
+   "unrecognised": []
+  },
+  "971": {
+   "gloss": "લબાડ, લાસડીઓ. [લંબાણુ કરનાર.]",
+   "meaning": "Deceitful, knavish, a flatterer or persistent hanger-on. [One who prolongs or drags things out.]",
+   "unrecognised": []
+  },
+  "972": {
+   "gloss": "ઉતાર. લાઈ, ઉતારી. લાયાંતો, ઉતારૂં છું. લાયાં,ઉતારૂં. લાયને,ઉતારીશ.[બી.પૂ. ૧ વચન લાયંદો,ઉતારીશ. પે. પૂ. ૧ વચન]",
+   "meaning": "Take down! Bring down! લાઈ, took down. લાયાંતો, I am taking down. લાયાં, I take down. લાયને, you will take down [second person singular]. લાયંદો, I will take down [first person singular].",
+   "unrecognised": []
+  },
+  "973": {
+   "gloss": "સકરકંદ, સકરિઆં.",
+   "meaning": "Sweet potato.",
+   "unrecognised": []
+  },
+  "974": {
+   "gloss": "લીંટી. લિયો,લીંટો. લિયા,લીંટા. લિઆર, [આંકય. લીટા. દોર.]",
+   "meaning": "Line. લિયો, line [masculine]. લિયા, lines. લિઆર, [line, drawing, string.]",
+   "unrecognised": []
+  },
+  "975": {
+   "gloss": "જરા.",
+   "meaning": "A little, slightly.",
+   "unrecognised": []
+  },
+  "976": {
+   "gloss": "લીખ આવે એવી દાંતની કાંચકી.",
+   "meaning": "A fine-toothed comb for catching nits.",
+   "unrecognised": []
+  },
+  "977": {
+   "gloss": "ગુંદીનું ઝાડ. [ગુંદાને પણ“લીયાર”કહેછે.]",
+   "meaning": "A sebesten tree. [The sebesten fruit is also called 'લીયાર'.]",
+   "unrecognised": []
+  },
+  "978": {
+   "gloss": "શેડો. (નાકમાંથી લીટ નીકળેછે તે)",
+   "meaning": "Mucus discharge from the nose. [The mucus that comes out of the nose.]",
+   "unrecognised": []
+  },
+  "979": {
+   "gloss": "લીંટો. લીધા, લીંટા.",
+   "meaning": "A line, streak. લીધા, lines, streaks.",
+   "unrecognised": []
+  },
+  "980": {
+   "gloss": "લીંપ્ય, ગારકર.લિંભ્યો, લીંપ્યો. લિંભીઆં, લીંપું. લિભને, લીંપીશ.[બી પૂ. ૧ વચન.]",
+   "meaning": "Plaster with mud or dung! લિંભ્યો, plastered. લિંભીઆં, I plaster. લિભને, you will plaster [second person singular].",
+   "unrecognised": []
+  },
+  "981": {
+   "gloss": "લૂ, તડકાથી ગરમ થએલો પવન.",
+   "meaning": "Hot wind of summer.",
+   "unrecognised": []
+  },
+  "982": {
+   "gloss": "ઉતાવળો થાયછે.",
+   "meaning": "Hurries, is in a hurry.",
+   "unrecognised": []
+  },
+  "983": {
+   "gloss": "ગણ્ય. લેખિયાંતો,ગણુંછું. લેખિયાં,ગણું.લેખો, ગણો. લેખી,ગણી. લેખને,ગણીશ.[બી.પુ.૧ વચન.]",
+   "meaning": "Count! Calculate! લેખિયાંતો, I count. લેખિયાં, I count. લેખો, count! [plural]. લેખી, counted. લેખને, you will count [second person singular].",
+   "unrecognised": []
+  },
+  "984": {
+   "gloss": "આળોટ.લેટે, આળોટે.લેટિયાં, આળોટું. લટિ, યાંતો,આળોટું છું.લેટયો,આળોટયો.લેટને,આળોટીશ. [બી.પૂ.૧વચન.]લેટંધો,આળોટીશ[પે.પૂ.૧વચન.]",
+   "meaning": "Roll on the ground! લેટે, rolls. લેટિયાં, I roll. લટિ, યાંતો, I am rolling. લેટયો, rolled. લેટને, you will roll [second person singular]. લેટંધો, I will roll [first person singular].",
+   "unrecognised": []
+  },
+  "985": {
+   "gloss": "સળેખમ, સળેખમા. સ્લેશ્મા ઉપરથી.",
+   "meaning": "Cold, catarrh. From 'શ્લેષ્મા' [mucus].",
+   "unrecognised": []
+  },
+  "986": {
+   "gloss": "હીંચકો. લોડા, હીંચકા.",
+   "meaning": "A swing. લોડા, swings.",
+   "unrecognised": []
+  },
+  "987": {
+   "gloss": "લટકો.",
+   "meaning": "Graceful movement, coquetish gesture.",
+   "unrecognised": []
+  },
+  "988": {
+   "gloss": "કબ્બર, ઘોર.",
+   "meaning": "Tomb, grave.",
+   "unrecognised": []
+  },
+  "989": {
+   "gloss": "લમણો. લોણા, લમણા.",
+   "meaning": "Temple [of the head]. લોણા, temples.",
+   "unrecognised": []
+  },
+  "990": {
+   "gloss": "ખીજે. લોસંદો, ખીજશે. લોઠો, ખીજ્યો. લોઠી. ખીજી. લોસિઆં, ખીજું.",
+   "meaning": "Gets angry. લોસંદો, will get angry. લોઠો, got angry. લોઠી, got angry. લોસિઆં, I get angry.",
+   "unrecognised": []
+  },
+  "991": {
+   "gloss": "એકજાતનુંઘાસ, જેની સાવરણિઓ થાયછે તે.",
+   "meaning": "A kind of grass from which brooms are made.",
+   "unrecognised": []
+  },
+  "992": {
+   "gloss": "ગઇ.",
+   "meaning": "Went [feminine].",
+   "unrecognised": []
+  },
+  "993": {
+   "gloss": "નામાની ચોપડી.",
+   "meaning": "Account book.",
+   "unrecognised": []
+  },
+  "994": {
+   "gloss": "અવસ્થા, ‘‘વય’’ શબ્દ ઉપરથી.",
+   "meaning": "Stage of life, age; derived from the word 'વય'.",
+   "unrecognised": []
+  },
+  "995": {
+   "gloss": "બકરાનું ધણુ, ચાળક.",
+   "meaning": "A flock of goats, herd.",
+   "unrecognised": []
+  },
+  "996": {
+   "gloss": "પાડી.",
+   "meaning": "Female buffalo calf.",
+   "unrecognised": []
+  },
+  "997": {
+   "gloss": "વચમાં.",
+   "meaning": "In the middle, between.",
+   "unrecognised": []
+  },
+  "998": {
+   "gloss": "ફોડ્ય. વછોડિઆં, ફોડું. વછોડિઆંતો, વછોડિઆંતી, ફોડુંછું. વછોડો, ફોડો. વછોડી, ફોડી. વછોડને, ફોડીશ. [ બી. પૂ. ૧વચન.] [આ શબ્દ અવાજ કરવો હોયતે ઠેકાણે બોલે છે.]",
+   "meaning": "Burst, break. વછોડિઆં, I burst. વછોડિઆંતો, વછોડિઆંતી, I am bursting. વછોડો, burst [plural/honorific]. વછોડી, burst [past]. વછોડને, you will burst. [second person singular.] [This word is spoken when a sound is to be made.]",
+   "unrecognised": []
+  },
+  "999": {
+   "gloss": "પાસે, આગળ. જેમકે “મું વટ કીંનાંઈ” [મારીપાસે [કાંઇ નથી.",
+   "meaning": "Near, with, by. As in “મું વટ કીંનાંઈ” [I have nothing with me].",
+   "unrecognised": []
+  },
+  "1000": {
+   "gloss": "વાટ, દિવેટ, દિવાનાવાટ.",
+   "meaning": "Wick, wick of a lamp.",
+   "unrecognised": []
+  },
+  "1001": {
+   "gloss": "ગયો. વટાણી, ગઈ.",
+   "meaning": "Went [masculine]. વટાણી, went [feminine].",
+   "unrecognised": []
+  },
+  "1002": {
+   "gloss": "મોટો. વડા, મોટા. વડી, મોટી.",
+   "meaning": "Big, large. વડા, big [plural]. વડી, big [feminine].",
+   "unrecognised": []
+  },
+  "1003": {
+   "gloss": "વાદળ. વડરું, વાદળાં.",
+   "meaning": "Cloud. વડરું, clouds.",
+   "unrecognised": []
+  },
+  "1004": {
+   "gloss": "મોટાઇ.",
+   "meaning": "Greatness, pride.",
+   "unrecognised": []
+  },
+  "1005": {
+   "gloss": "વડવાઇ. એને વડવડાઈ પણ કહેછે.",
+   "meaning": "Aerial root of a banyan tree. It is also called વડવડાઈ.",
+   "unrecognised": []
+  },
+  "1006": {
+   "gloss": "શીંદરી. [ગુજરાતમાં વાણ કહેછે.]",
+   "meaning": "Twine, string. [In Gujarat it is called વાણ.]",
+   "unrecognised": []
+  },
+  "1007": {
+   "gloss": "બતાવ, દેખાડ. વતાયો, દેખાડો. વતાવો. વતાયાંતો, વતાયાંતી,દેખાડુંછું.વતાયાં, દેખાડું.",
+   "meaning": "Show. વતાયો, show [plural]. વતાવો. વતાયાંતો, વતાયાંતી, I am showing. વતાયાં, I show.",
+   "unrecognised": []
+  },
+  "1008": {
+   "gloss": "ભૂકો, ચૂરો.",
+   "meaning": "Powder, crumbs, crushed bits.",
+   "unrecognised": []
+  },
+  "1009": {
+   "gloss": "ત્રે. જમીનમાં પાણીનો પેસારો. [વરસાદથી જેટલી જમીનઊંડી પલળે તેને “વત્તર” કહેછે.]",
+   "meaning": "Moisture. Penetration of water into the ground. [The depth to which the ground is soaked by rain is called “વત્તર”.]",
+   "unrecognised": []
+  },
+  "1010": {
+   "gloss": "નાંખ્યો, નાંખ્યું. વધી, નાંખી. [જેમકે “શાકમેં કુરો વધાં”] [શાકમાં શું નાંખ્યું]“શાકમેં છાય વધી”[શાકમાં છાશનાંખી.]",
+   "meaning": "Put, threw. વધી, put, threw [feminine]. [As in “શાકમેં કુરો વધાં”] [what was put in the vegetable?] “શાકમેં છાય વધી” [buttermilk was put in the vegetable.]",
+   "unrecognised": []
+  },
+  "1011": {
+   "gloss": "ગોંદરો, ગાયોને ભેગી કરવાની ગામનાની નજદીકની જગા.",
+   "meaning": "Village common, a place near a village for gathering cows.",
+   "unrecognised": []
+  },
+  "1012": {
+   "gloss": "નોળિઓ. વનોરિઆ, નોળિઆ.",
+   "meaning": "Mongoose. વનોરિઆ, mongooses.",
+   "unrecognised": []
+  },
+  "1013": {
+   "gloss": "દિવસના પાછલા પોહોરનો વખત. વરાંઢલી, પાછલા પોહોરનું ખાણું. જેને કાઠિયાવાડમાં રોંઢો કહેછે તે.",
+   "meaning": "Late afternoon time. વરાંઢલી, late afternoon meal, which in Kathiawad is called રોંઢો.",
+   "unrecognised": []
+  },
+  "1014": {
+   "gloss": "વરસ. જેમ તોકે કેતરા “વરે” થ્યા.",
+   "meaning": "Year. As in તોકે કેતરા “વરે” થ્યા [how many years old are you].",
+   "unrecognised": []
+  },
+  "1015": {
+   "gloss": "પક્ષ, તરફેણ.",
+   "meaning": "Side, favor, partisan support.",
+   "unrecognised": []
+  },
+  "1016": {
+   "gloss": "વેલો. વલુ, વેલા.",
+   "meaning": "Creeper, vine. વલુ, creepers.",
+   "unrecognised": []
+  },
+  "1017": {
+   "gloss": "ઠાર, ઝાકળ.",
+   "meaning": "Frost, dew.",
+   "unrecognised": []
+  },
+  "1018": {
+   "gloss": "વસ્તી.",
+   "meaning": "Population, habitation.",
+   "unrecognised": []
+  },
+  "1019": {
+   "gloss": "રખોપું, રક્ષણ. [રખોપું કરનારને પણ વાઈફ [કહેછે.]",
+   "meaning": "Guarding, protection. [A watchman or guard is also called વાઈફ.]",
+   "unrecognised": []
+  },
+  "1020": {
+   "gloss": "મશ્કરી, હાંસી.",
+   "meaning": "Mockery, ridicule, joking.",
+   "unrecognised": []
+  },
+  "1021": {
+   "gloss": "વરઘોડિયાં.",
+   "meaning": "The bride and bridegroom.",
+   "unrecognised": []
+  },
+  "1022": {
+   "gloss": "પિયાલો.",
+   "meaning": "Cup.",
+   "unrecognised": []
+  },
+  "1023": {
+   "gloss": "વણ્ય. વાટિયાં,વણું. વાટિયાંતો, વાટિયાંતી, વણુંછું. વાટો, વણો. વાટ્યા, વણ્યા. વાટી, વણી.",
+   "meaning": "Weave, roll out. વાટિયાં, I roll out / weave. વાટિયાંતો, વાટિયાંતી, I am rolling out / weaving. વાટો, roll out / weave [plural]. વાટ્યા, rolled out / wove. વાટી, rolled out / wove [feminine].",
+   "unrecognised": []
+  },
+  "1024": {
+   "gloss": "સુતાર, વાઢનાર. વાઢી, સુતારણ.",
+   "meaning": "Carpenter, woodcutter. વાઢી, carpenter's wife.",
+   "unrecognised": []
+  },
+  "1025": {
+   "gloss": "વાયરો, પવન.",
+   "meaning": "Wind, breeze.",
+   "unrecognised": []
+  },
+  "1026": {
+   "gloss": "વાળુ, રાતનું ખાણું.",
+   "meaning": "Supper, evening meal.",
+   "unrecognised": []
+  },
+  "1027": {
+   "gloss": "મોં, મોઢું, એ વિષે કહેવત “જેંન્યે હથ્થમેં તેંન્યે વાતમેં” [જેના હાથમાં તેના મોંમાં] વાત, એટલે બચકું પણ થાયછે. જેમ “વાતતો પાય” [બચકું [ભરેછે.]",
+   "meaning": "Mouth, face; a proverb regarding this is “જેંન્યે હથ્થમેં તેંન્યે વાતમેં” [in whose hand, in his mouth]. વાત also means a bite. As in “વાતતો પાય” [he bites.]",
+   "unrecognised": []
+  },
+  "1028": {
+   "gloss": "વાળી, કાનની કડી.",
+   "meaning": "Earring, ear-ring.",
+   "unrecognised": []
+  },
+  "1029": {
+   "gloss": "બહુ બોલકો.વાયડી, બહુ બોલકી.",
+   "meaning": "Very talkative. વાયડી, very talkative [feminine].",
+   "unrecognised": []
+  },
+  "1030": {
+   "gloss": "વાળ, મોવાળા.",
+   "meaning": "Hair.",
+   "unrecognised": []
+  },
+  "1031": {
+   "gloss": "વારેવારે, ફરીફરીને.",
+   "meaning": "Again and again, repeatedly.",
+   "unrecognised": []
+  },
+  "1032": {
+   "gloss": "કુલડી.",
+   "meaning": "Small earthen pot.",
+   "unrecognised": []
+  },
+  "1033": {
+   "gloss": "ખાણ. [ગાયો ભેંસોને અનાજ બાફીને આ [પવું તે.",
+   "meaning": "Animal feed. [Boiled grain given to cows and buffaloes.]",
+   "unrecognised": []
+  },
+  "1034": {
+   "gloss": "ઓક્યો, વારઈ, ઓકી.",
+   "meaning": "Vomited. વારઈ, vomited [feminine].",
+   "unrecognised": []
+  },
+  "1035": {
+   "gloss": "વેચે. વિકણો,વેચો. વેકણોતા,વેચોછો.વેકણાં, વેચું. વિકણી, વેચી. વેકણુને,વેચીશ.[ખી. પૂ. ૧૯.]",
+   "meaning": "Sells. વિકણો, sell [imperative plural]. વેકણોતા, you sell. વેકણાં, I sell. વિકણી, sold [feminine]. વેકણુને, you will sell. [second person singular.]",
+   "unrecognised": []
+  },
+  "1036": {
+   "gloss": "વાંકી. વિંધો, અથવા વંધો, વાંકો.",
+   "meaning": "Crooked, bent [feminine]. વિંધો or વંધો, crooked, bent [masculine].",
+   "unrecognised": []
+  },
+  "1037": {
+   "gloss": "બીછાનું, પથારી. [સૂવાને માટે બીછાવવું તે]",
+   "meaning": "Bedding, bed. [What is spread for sleeping.]",
+   "unrecognised": []
+  },
+  "1038": {
+   "gloss": "જા. વિંજાતો, જાઊંછું. [નારીજાતીમાં વિંજાતી.] વન્યાં, જાઊં. વન્યો, જાઓ.",
+   "meaning": "Go. વિંજાતો, I am going. [In the feminine વિંજાતી.] વન્યાં, I go. વન્યો, go [imperative plural].",
+   "unrecognised": []
+  },
+  "1039": {
+   "gloss": "ખોવાઈ, ખોવાણી.",
+   "meaning": "Got lost.",
+   "unrecognised": []
+  },
+  "1040": {
+   "gloss": "ઉલટી.",
+   "meaning": "Vomiting.",
+   "unrecognised": []
+  },
+  "1041": {
+   "gloss": "વીંટી, નાકમાં પેહેરવાની વાળી અથવા [વીંટી",
+   "meaning": "Ring; a ring or nose-ring worn in the nose.",
+   "unrecognised": []
+  },
+  "1042": {
+   "gloss": "નથ, નાકમાં બાઈડિઓ પહેરેછે તે.",
+   "meaning": "Nose-ring, that which women wear in the nose.",
+   "unrecognised": []
+  },
+  "1043": {
+   "gloss": "વિવાહ. [આ શબ્દ એકવચનમાં બોલાતો નથી.]",
+   "meaning": "Marriage, wedding. [This word is not used in the singular.]",
+   "unrecognised": []
+  },
+  "1044": {
+   "gloss": "સંતાન, છોરૂ. “વિયા ધારૂ ધર બોખો લગે” [સંતાન વગર ધર અડવું લાગે.]",
+   "meaning": "Offspring, children. “વિયા ધારૂ ધર બોખો લગે” [without children, home feels empty.]",
+   "unrecognised": []
+  },
+  "1045": {
+   "gloss": "ગયો. વિયા, ગયા. બાપા કેડાં “વિયા” આંઈ. [બાપા ક્યાં ગયા છે.]",
+   "meaning": "Went. વિયા, went [plural]. બાપા કેડાં “વિયા” આંઈ [where has father gone?]",
+   "unrecognised": []
+  },
+  "1046": {
+   "gloss": "વિશેક, વીશથી અધિક.",
+   "meaning": "About twenty, more than twenty.",
+   "unrecognised": []
+  },
+  "1047": {
+   "gloss": "વઢે. વિરચ્યો, વઢો. વિરચી, વઢી.",
+   "meaning": "Fights, quarrels. વિરચ્યો, quarrel [imperative plural]. વિરચી, quarreled.",
+   "unrecognised": []
+  },
+  "1048": {
+   "gloss": "ચિંતા, ફિકર.",
+   "meaning": "Worry, anxiety, concern.",
+   "unrecognised": []
+  },
+  "1049": {
+   "gloss": "બેસ. વેયો, બેસો. વેયાં, બેસું. વેયાંતો, બેસું છું. વેએણ, બેસવા. વેઠી, બેઠી. વેને, બેસીસ. [બી.પૂ.૧.વ.] વેઠો, બેઠો.",
+   "meaning": "Sit. વેયો, sit [plural]. વેયાં, I sit. વેયાંતો, I am sitting. વેએણ, to sit. વેઠી, sat [feminine]. વેને, you will sit. [second person singular.] વેઠો, sat [masculine].",
+   "unrecognised": []
+  },
+  "1050": {
+   "gloss": "નહા. વેંજાં, નહાંઊં. વેજાંતો, વેજાંતા, નહાંઊંછું. વેંન્યો, નહાયો. વેંજી, નહાઇ. વેજણ, નહાવા. વેજનેં, નહાઈ. [બી.પુ.૧ વ.] વેંજંદો, નહાઈશ. [પે. પૂ. ૧ વ.]",
+   "meaning": "Bathe. વેંજાં, I bathe. વેજાંતો, વેજાંતા, I am bathing. વેંન્યો, bathed [masculine]. વેંજી, bathed [feminine]. વેજણ, to bathe. વેજનેં, you bathed. [second person singular.] વેંજંદો, I will bathe. [first person singular.]",
+   "unrecognised": []
+  },
+  "1051": {
+   "gloss": "વિજળી.",
+   "meaning": "Lightning.",
+   "unrecognised": []
+  },
+  "1052": {
+   "gloss": "વઢવાડ.",
+   "meaning": "Quarrel, fight.",
+   "unrecognised": []
+  },
+  "1053": {
+   "gloss": "ઓળ્ય. વેડિઆં, ઓળું. વેડો, ઓળો. વેડી, ઓળી. વેડને, ઓળીશ. [બીજો પૂરૂષ ૧ વચન.]",
+   "meaning": "Comb. વેડિઆં, I comb. વેડો, comb [imperative plural]. વેડી, combed. વેડને, you will comb. [second person singular.]",
+   "unrecognised": []
+  },
+  "1054": {
+   "gloss": "જઈશ. વેંધા, જશો. વેબો, જવાશે.",
+   "meaning": "I will go. વેંધા, you will go. વેબો, one will be able to go.",
+   "unrecognised": []
+  },
+  "1055": {
+   "gloss": "જઇશ. [બી. પૂ. ૧ વચન]",
+   "meaning": "You will go. [second person singular.]",
+   "unrecognised": []
+  },
+  "1056": {
+   "gloss": "વેરો, કર, ખરોશબ્દ વેઠછે. [કચ્છમાં ગામ ધણી વેઠ બાબતનો વેરો ઊઘરાવેછે તેને “વરેડ કહેછે.”]",
+   "meaning": "Cess, tax; the real word is વેઠ. [In Kachchh, the tax collected by the village lord in lieu of forced labor is called “વરેડ”.]",
+   "unrecognised": []
+  },
+  "1057": {
+   "gloss": "વિસામો, વિશ્રામ.",
+   "meaning": "Rest, repose.",
+   "unrecognised": []
+  },
+  "1058": {
+   "gloss": "વણ, કપાસના છોડ.",
+   "meaning": "Cotton plants.",
+   "unrecognised": []
+  },
+  "1059": {
+   "gloss": "શરત, હોડ.",
+   "meaning": "Bet, wager.",
+   "unrecognised": []
+  },
+  "1060": {
+   "gloss": "વિંજણો, પંખો.",
+   "meaning": "Fan.",
+   "unrecognised": []
+  },
+  "1061": {
+   "gloss": "જવા.",
+   "meaning": "To go.",
+   "unrecognised": []
+  },
+  "1062": {
+   "gloss": "ખોઈ.",
+   "meaning": "Lost.",
+   "unrecognised": []
+  },
+  "1063": {
+   "gloss": "વાંસની ચીપો. વંજિયું, ખપાટિઆં, વાંસલા.",
+   "meaning": "Bamboo splints. વંજિયું, bamboo slats, small bamboo poles.",
+   "unrecognised": []
+  },
+  "1064": {
+   "gloss": "મધુરી, રાંધેલું અનાજ ભીખવું તે. [કચ્છમાં-સુલ્લાં રોટલા માગે છે તેને “વંઢ” કહે છે.]",
+   "meaning": "Begging for cooked food, alms. [In Kachchh, asking for pieces of rotla is called “વંઢ”.]",
+   "unrecognised": []
+  },
+  "1065": {
+   "gloss": "શેડો. [નાક માંથી લીટ નીકળે છે તે.]",
+   "meaning": "Nasal mucus, snot. [Mucus that comes out of the nose.]",
+   "unrecognised": []
+  },
+  "1066": {
+   "gloss": "સઢ, વહાણનો વાવટો.",
+   "meaning": "Sail, flag of a ship.",
+   "unrecognised": []
+  },
+  "1067": {
+   "gloss": "શિવ.",
+   "meaning": "Lord Shiva.",
+   "unrecognised": []
+  },
+  "1068": {
+   "gloss": "સુંવાળો, [બેઠારૂં]તરતી નહીં લીધેલી. શાઉડી, સુંવાળી.",
+   "meaning": "Smooth, [sitting] (unrecognised word). શાઉડી, smooth [feminine].",
+   "unrecognised": [
+    "તરતી"
+   ]
+  },
+  "1069": {
+   "gloss": "ડામર, રોગાન.",
+   "meaning": "Tar, varnish, pitch.",
+   "unrecognised": []
+  },
+  "1070": {
+   "gloss": "ગોઠે. સહન થાય.",
+   "meaning": "Suits, is agreeable; is tolerated.",
+   "unrecognised": []
+  },
+  "1071": {
+   "gloss": "શિઆળ. શિઆડી, શિઆળની માદા.",
+   "meaning": "Jackal. શિઆડી, female jackal.",
+   "unrecognised": []
+  },
+  "1072": {
+   "gloss": "શિઆળો.",
+   "meaning": "Winter.",
+   "unrecognised": []
+  },
+  "1073": {
+   "gloss": "શીરામણ, સવારનું જમણ.",
+   "meaning": "Breakfast, morning meal.",
+   "unrecognised": []
+  },
+  "1074": {
+   "gloss": "શેવાળ, પાણીમાં લીલ થાયછે તે.",
+   "meaning": "Moss, algae that grows in water.",
+   "unrecognised": []
+  },
+  "1075": {
+   "gloss": "શાહુડી. શેડયું, શાહુડીઓ.",
+   "meaning": "Porcupine. શેડયું, porcupines.",
+   "unrecognised": []
+  },
+  "1076": {
+   "gloss": "ધોળી. શેડીમીટી, ધોળી માટી.",
+   "meaning": "White. શેડીમીટી, white clay.",
+   "unrecognised": []
+  },
+  "1077": {
+   "gloss": "સમળી, સમડી. શેણ્યું, સમડિઓ.",
+   "meaning": "Kite [bird]. શેણ્યું, kites.",
+   "unrecognised": []
+  },
+  "1078": {
+   "gloss": "સીંચ, શેતરિયાં, સીંચું. શેતરો. સીંચો. શેતરને, સીંચીશ [બી. પૂ. ૧ વચન.]",
+   "meaning": "Draw water, irrigate. શેતરિયાં, I draw water. શેતરો, draw water [plural]. શેતરને, you will draw water [second person singular.]",
+   "unrecognised": []
+  },
+  "1079": {
+   "gloss": "શેળો, એક કાંટાવાળું નાનું જનાવર થાયછેતે.",
+   "meaning": "Hedgehog, a small spiny animal.",
+   "unrecognised": []
+  },
+  "1080": {
+   "gloss": "શોક, અફશોશ.",
+   "meaning": "Sorrow, grief, regret.",
+   "unrecognised": []
+  },
+  "1081": {
+   "gloss": "એકજાતનું દાણાભરવાનું માપ, તેનું માપ જૂદે જૂદે ઠેકાણે જુદુંછે. દરબારી તોલ ૮માપના સઈ [થાયછે તે.",
+   "meaning": "A kind of measure for grain, its measure is different in different places. The royal weight of 8 measures makes a સઈ.",
+   "unrecognised": []
+  },
+  "1082": {
+   "gloss": "સરસ.",
+   "meaning": "Superior, excellent, good.",
+   "unrecognised": []
+  },
+  "1083": {
+   "gloss": "ખરેખરો, સાચેસાચો. સચબુચલી, [સાચી.",
+   "meaning": "True, genuine, real. સચબુચલી, true [feminine].",
+   "unrecognised": []
+  },
+  "1084": {
+   "gloss": "દોડ, [દોડવું.] સટુ દોડો.",
+   "meaning": "A run, [running]. સટુ, run [plural].",
+   "unrecognised": []
+  },
+  "1085": {
+   "gloss": "હજારી ગુલ. [પીળા ઘણી પાંખડીવાળા ગલ ગોટા થાયછે તેનો છોડ.]",
+   "meaning": "Marigold. [A plant that produces yellow, multi-petaled marigold flowers.]",
+   "unrecognised": []
+  },
+  "1086": {
+   "gloss": "શરમ, ઓશિઆળ.",
+   "meaning": "Shame, sense of obligation / dependence.",
+   "unrecognised": []
+  },
+  "1087": {
+   "gloss": "પાંશરો. સણાઈ, પાંશરી.",
+   "meaning": "Straight. સણાઈ, straight [feminine].",
+   "unrecognised": []
+  },
+  "1088": {
+   "gloss": "સાત.",
+   "meaning": "Seven.",
+   "unrecognised": []
+  },
+  "1089": {
+   "gloss": "સાદ જેમકે ફલાણો §“સદતો” કરે.",
+   "meaning": "Call, shout; as in, so-and-so \"સદતો\" does.",
+   "unrecognised": []
+  },
+  "1090": {
+   "gloss": "પેટપીડ.",
+   "meaning": "Stomach-ache.",
+   "unrecognised": []
+  },
+  "1091": {
+   "gloss": "સારણ. સનુ, સારણો. [નદીનું. પાણી વાડીમાં વાળીલેવું તે.]",
+   "meaning": "Ditch or channel for diverting water. Plural: સનુ, ditches or water channels. [The act of diverting river water into an orchard or garden.]",
+   "unrecognised": []
+  },
+  "1092": {
+   "gloss": "નાનો, ઝીણો. સની, ઝીણી. સનડો, ઝીણકો. સનડી, ઝીણકી. [ગુજરાતમાં નાનાસાથે “સ્નો,સ્ની” જોડીને બોલાયછે, જેમકે, “નાનોસ્નો” “નાનાસ્ના” તે ઉપરથી સનો થયો હશે.",
+   "meaning": "Small, fine. Feminine: સની, fine. Diminutive: સનડો, tiny. Feminine diminutive: સનડી, tiny. [In Gujarat, \"સ્નો, સ્ની\" is added to \"નાનો\", as in \"નાનોસ્નો\", \"નાનાસ્ના\"; સનો must have been derived from that.]",
+   "unrecognised": []
+  },
+  "1093": {
+   "gloss": "સાપ, સર્પ.",
+   "meaning": "Snake, serpent.",
+   "unrecognised": []
+  },
+  "1094": {
+   "gloss": "બોલી, વચન.",
+   "meaning": "Speech, promise or word.",
+   "unrecognised": []
+  },
+  "1095": {
+   "gloss": "સળ, હાંશિયો, ઘડ્ય. જેમકે “કાગળ કે સર [પીયોઆંઇ”",
+   "meaning": "Crease, margin, fold; as in \"કાગળ કે સર પીયોઆંઇ\".",
+   "unrecognised": []
+  },
+  "1096": {
+   "gloss": "દોરાની પરોણી.",
+   "meaning": "Threading of a string.",
+   "unrecognised": []
+  },
+  "1097": {
+   "gloss": "કાંઠું, બરૂ.",
+   "meaning": "Bank or stalk, reed.",
+   "unrecognised": []
+  },
+  "1098": {
+   "gloss": "સરગુઓ, સેકટો.",
+   "meaning": "Drumstick (tree or pod).",
+   "unrecognised": []
+  },
+  "1099": {
+   "gloss": "બાળવાનાં લાકડાં.",
+   "meaning": "Firewood.",
+   "unrecognised": []
+  },
+  "1100": {
+   "gloss": "આભડવું, તળાવ.",
+   "meaning": "Pond, lake.",
+   "unrecognised": []
+  },
+  "1101": {
+   "gloss": "વેહેલો. સવત્રી, વેહેલી.",
+   "meaning": "Early. Feminine: સવત્રી, early.",
+   "unrecognised": []
+  },
+  "1102": {
+   "gloss": "સાસુ.",
+   "meaning": "Mother-in-law.",
+   "unrecognised": []
+  },
+  "1103": {
+   "gloss": "શ્વાસ, સાસ.",
+   "meaning": "Breath.",
+   "unrecognised": []
+  },
+  "1104": {
+   "gloss": "ત્રાજવું, કાંટો.",
+   "meaning": "Balance, scale.",
+   "unrecognised": []
+  },
+  "1105": {
+   "gloss": "સામો. [ફરાળમાં એકજાતના દાણા રાંધીને ખવા [યછે તે.]",
+   "meaning": "Barnyard millet. [A kind of grain cooked and eaten during fasting.]",
+   "unrecognised": []
+  },
+  "1106": {
+   "gloss": "ધોળા. સાઈ, ધોળી.",
+   "meaning": "White. સાઈ, white (feminine).",
+   "unrecognised": []
+  },
+  "1107": {
+   "gloss": "કિરણ. સાંખું, કિરણો.",
+   "meaning": "Ray. Plural: સાંખું, rays.",
+   "unrecognised": []
+  },
+  "1108": {
+   "gloss": "આખો. સાજી, આખી.",
+   "meaning": "Whole. Feminine: સાજી, whole.",
+   "unrecognised": []
+  },
+  "1109": {
+   "gloss": "ચાસકો. સાટકા, ચાસકા.",
+   "meaning": "Addiction, craving. Plural: સાટકા, cravings.",
+   "unrecognised": []
+  },
+  "1110": {
+   "gloss": "પાલ્યો. સાંઢીઆં, પાળું. સાંઢઈ, પાળી. સાંઢિઆંતો, સાંઢિઆંતી, પાળુંછું. સાંઢો, પાળો.",
+   "meaning": "Reared, raised. સાંઢીઆં, I rear. સાંઢઈ, reared. સાંઢિઆંતો, સાંઢિઆંતી, I am rearing. સાંઢો, rear (imperative).",
+   "unrecognised": []
+  },
+  "1111": {
+   "gloss": "સાંઢ, આંખલો.",
+   "meaning": "Bull.",
+   "unrecognised": []
+  },
+  "1112": {
+   "gloss": "સમજણ.",
+   "meaning": "Understanding.",
+   "unrecognised": []
+  },
+  "1113": {
+   "gloss": "ભાન, સમજણ.",
+   "meaning": "Consciousness, understanding.",
+   "unrecognised": []
+  },
+  "1114": {
+   "gloss": "ખબર, જાણ. સારી, જાણી. સાર્યો, જાણ્યો. [સારો, જાણો.",
+   "meaning": "News, knowledge. સારી, known (fem.). સાર્યો, known (masc.). [સારો, know (imperative).]",
+   "unrecognised": []
+  },
+  "1115": {
+   "gloss": "ગાય ભેંસની યોની.",
+   "meaning": "The vulva of a cow or buffalo.",
+   "unrecognised": []
+  },
+  "1116": {
+   "gloss": "સરાવા. સરાંઈધો, સરાવીરા.",
+   "meaning": "To get sharpened. સરાંઈધો, getting sharpened.",
+   "unrecognised": []
+  },
+  "1117": {
+   "gloss": "ધાર, અણી. [કોઇ હથિઆરને અણી કાઢવી હોય ત્યારે તેને સોના વગેરે કારીગર “સારૂ” કહેછે.]",
+   "meaning": "Edge, point. [When an edge or point is to be put on a weapon or tool, goldsmiths and other artisans call it \"સારૂ\".]",
+   "unrecognised": []
+  },
+  "1118": {
+   "gloss": "સાળો,વહુનોભાઇ.[સાળીને પણ “સાલ”કહેછે.",
+   "meaning": "Wife's brother, brother-in-law. [Wife's sister is also called \"સાલ\".]",
+   "unrecognised": []
+  },
+  "1119": {
+   "gloss": "સાસરૂં.",
+   "meaning": "Father-in-law's house.",
+   "unrecognised": []
+  },
+  "1120": {
+   "gloss": "ટાઢ, ઠંડ. [શિત ઉપરથી.]",
+   "meaning": "Cold, chill. [Derived from શિત.]",
+   "unrecognised": []
+  },
+  "1121": {
+   "gloss": "સોસું.",
+   "meaning": "A porpoise (or dolphin).",
+   "unrecognised": []
+  },
+  "1122": {
+   "gloss": "બભુક્ષત, ભિખારી. [બીજાની પાસે ખાવાની જણસ દેખી ખાવાની લાલચ કરનાર.]",
+   "meaning": "Starved, beggar. [One who covets food upon seeing it with another.]",
+   "unrecognised": []
+  },
+  "1123": {
+   "gloss": "હાથલો, શીરો ગસવાનો લાકડાનોતાવેથો.",
+   "meaning": "A wooden spatula used for stirring and scraping sweetmeat (shira).",
+   "unrecognised": []
+  },
+  "1124": {
+   "gloss": "સિંદૂર.",
+   "meaning": "Vermilion.",
+   "unrecognised": []
+  },
+  "1125": {
+   "gloss": "ટાઢો. [નારી જાતીમાં “થધી”.]",
+   "meaning": "Cold. [In feminine, \"થધી\".]",
+   "unrecognised": []
+  },
+  "1126": {
+   "gloss": "સગાવહાલા.",
+   "meaning": "Relatives and kinsmen.",
+   "unrecognised": []
+  },
+  "1127": {
+   "gloss": "શીળી.",
+   "meaning": "Smallpox.",
+   "unrecognised": []
+  },
+  "1128": {
+   "gloss": "સોય. સુયું, સોયો.",
+   "meaning": "Needle. Plural: સુયું, needles.",
+   "unrecognised": []
+  },
+  "1129": {
+   "gloss": "સૂકવણી.",
+   "meaning": "Drying up; dried provisions.",
+   "unrecognised": []
+  },
+  "1130": {
+   "gloss": "માનતા.",
+   "meaning": "Vow, religious pledge.",
+   "unrecognised": []
+  },
+  "1131": {
+   "gloss": "દરજી. સૂજણ, દરજણ.",
+   "meaning": "Tailor. Feminine: સૂજણ, tailor's wife or female tailor.",
+   "unrecognised": []
+  },
+  "1132": {
+   "gloss": "સરણાઈ.",
+   "meaning": "Clarinet, shehnai.",
+   "unrecognised": []
+  },
+  "1133": {
+   "gloss": "સૂતળી.",
+   "meaning": "Twine, thin string.",
+   "unrecognised": []
+  },
+  "1134": {
+   "gloss": "સૂતાર.",
+   "meaning": "Carpenter.",
+   "unrecognised": []
+  },
+  "1135": {
+   "gloss": "ચોરણો. સુથણી, ચોરણી.",
+   "meaning": "Trousers, breeches. Feminine: સુથણી, female breeches.",
+   "unrecognised": []
+  },
+  "1136": {
+   "gloss": "સુપડું.[આ શબ્દ બહુવચનમાં પણ એમજબોલાયછે.]",
+   "meaning": "Winnowing basket. [This word is used identically in the plural as well.]",
+   "unrecognised": []
+  },
+  "1137": {
+   "gloss": "સુગંધદાર. સૂરોતેલ, ધૂપેલ તેલ. સૂરાણ, સુગંધદાર પદાર્થ.[કપુરકાચલી, વાળો, મોથ, પડીવગેરે એકઠા પદાર્થને “સુરાણ”કહેછે.]",
+   "meaning": "Fragrant. સૂરોતેલ, scented hair-oil. સૂરાણ, fragrant substance. [A mixture of fragrant ingredients such as kapurkachli, valo, moth, and palm-grass powder is called \"સુરાણ\".]",
+   "unrecognised": []
+  },
+  "1138": {
+   "gloss": "સુધરી.",
+   "meaning": "Weaver bird.",
+   "unrecognised": []
+  },
+  "1139": {
+   "gloss": "સુયો, જાડી સોય.",
+   "meaning": "Large needle, bodkin.",
+   "unrecognised": []
+  },
+  "1140": {
+   "gloss": "તે.",
+   "meaning": "He, she, it, that.",
+   "unrecognised": []
+  },
+  "1141": {
+   "gloss": "સળેથો. સેંથી, સળેંથી. [કાંટા ઉપાડવાનું બે પાંખડાંવાળું લાકડું.]",
+   "meaning": "Forked wooden stick. Feminine: સેંથી. [A two-pronged stick used for picking up thorns.]",
+   "unrecognised": []
+  },
+  "1142": {
+   "gloss": "ટેભો, ટાંકો. સેભા, ટેભા: [લૂગડું ફાટવાથી દોરો ભરવો તે.]",
+   "meaning": "Stitch, tacking. Plural: સેભા, stitches: [sewing with thread when a cloth is torn.]",
+   "unrecognised": []
+  },
+  "1143": {
+   "gloss": "ડુંડું, સેરા, ડુંડાં. ગુજરાતમાં “તલસરા” કહેવાય છે. એટલે તેનો અર્થ પણ આને મળતો આવે છે જેમકે તલના “સેરા.”",
+   "meaning": "Ear of corn or grain-head. Plural: સેરા. In Gujarat it is called \"તલસરા\", meaning its sense is similar to this, as in \"સેરા\" of sesame.",
+   "unrecognised": []
+  },
+  "1144": {
+   "gloss": "વાવ. સેલોરવાવ, પગથીઆં વાળો કૂવો.",
+   "meaning": "Stepwell. સેલોરવાવ, a well with steps.",
+   "unrecognised": []
+  },
+  "1145": {
+   "gloss": "શુન્ય, મીંડું. “જેમકે દસની સેવ.”",
+   "meaning": "Zero, cipher; as in \"the zero of ten\".",
+   "unrecognised": []
+  },
+  "1146": {
+   "gloss": "સસલો, સોઓ, પણ કહછે.",
+   "meaning": "Hare, rabbit; also called સોઓ.",
+   "unrecognised": []
+  },
+  "1147": {
+   "gloss": "સમ, સોગન.",
+   "meaning": "Oath.",
+   "unrecognised": []
+  },
+  "1148": {
+   "gloss": "સુલભ. [નારીજાતીમાં સોખી.]",
+   "meaning": "Easily available, easy. [In the feminine, સોખી.]",
+   "unrecognised": []
+  },
+  "1149": {
+   "gloss": "ત્રેવડ, સગવડ.",
+   "meaning": "Provision, arrangement, convenience.",
+   "unrecognised": []
+  },
+  "1150": {
+   "gloss": "સમો, દુરસ્ત. સોંજી, સમી.",
+   "meaning": "Proper, correct, right. Feminine: સોંજી, proper.",
+   "unrecognised": []
+  },
+  "1151": {
+   "gloss": "સંકડાશ.",
+   "meaning": "Narrowness, tightness.",
+   "unrecognised": []
+  },
+  "1152": {
+   "gloss": "દબાણો, સંકડાણો.",
+   "meaning": "Was pressed, was squeezed or cramped.",
+   "unrecognised": []
+  },
+  "1153": {
+   "gloss": "સાંકડો. સોડી, સાંકડી.",
+   "meaning": "Narrow. Feminine: સોડી, narrow.",
+   "unrecognised": []
+  },
+  "1154": {
+   "gloss": "સૂણ્યો, સાંભલ્યો. સોયેં, સાંભલ્યું.",
+   "meaning": "Heard. સોયેં, heard (neut.).",
+   "unrecognised": []
+  },
+  "1155": {
+   "gloss": "સાસરો.",
+   "meaning": "Father-in-law.",
+   "unrecognised": []
+  },
+  "1156": {
+   "gloss": "સાંકળ. સંગરૂ, સાંકળો.",
+   "meaning": "Chain. Plural: સંગરૂ, chains.",
+   "unrecognised": []
+  },
+  "1157": {
+   "gloss": "નળિયાં ચાળવાં. સંચારો, નળિયાં ચાળનારો.",
+   "meaning": "Turning or rearranging roof tiles. સંચારો, one who rearranges roof tiles.",
+   "unrecognised": []
+  },
+  "1158": {
+   "gloss": "દિવો.",
+   "meaning": "Lamp.",
+   "unrecognised": []
+  },
+  "1159": {
+   "gloss": "સાઢુ, સાળીનો વર.",
+   "meaning": "Wife's sister's husband, co-brother-in-law.",
+   "unrecognised": []
+  },
+  "1160": {
+   "gloss": "તૈયારી.",
+   "meaning": "Preparation, readiness.",
+   "unrecognised": []
+  },
+  "1161": {
+   "gloss": "હાટ.",
+   "meaning": "Shop, market stall.",
+   "unrecognised": []
+  },
+  "1162": {
+   "gloss": "લીખો, જૂનાં ઈંડાં.",
+   "meaning": "Nit, eggs of a louse.",
+   "unrecognised": []
+  },
+  "1163": {
+   "gloss": "હાડકું. હડા, હાડકાં.",
+   "meaning": "Bone. Plural: હડા, bones.",
+   "unrecognised": []
+  },
+  "1164": {
+   "gloss": "મારે. હણેતો, હણેતી, મારે છે. હણાં, મારૂં. હણુને, મારીશ. [બી.પૂ. ૧ વચન.] હણુંદોસ, મારીશ. [પે. પૂ. ૧ વચન.] હણો, મારો. હણી, મારી.",
+   "meaning": "Strikes, kills. હણેતો, હણેતી, strikes. હણાં, I strike. હણુને, you will strike [2nd person sing.]. હણુંદોસ, I will strike [1st person sing.]. હણો, strike (imperative). હણી, struck.",
+   "unrecognised": []
+  },
+  "1165": {
+   "gloss": "ઉતાવળ, તાકીદ.",
+   "meaning": "Haste, urgency.",
+   "unrecognised": []
+  },
+  "1166": {
+   "gloss": "હઠય.",
+   "meaning": "Move back, get out of the way.",
+   "unrecognised": []
+  },
+  "1167": {
+   "gloss": "હાથ.",
+   "meaning": "Hand.",
+   "unrecognised": []
+  },
+  "1168": {
+   "gloss": "માર્યો. હઈ, મારી. [હણ્યો, હણી તેને ઉતાવળથી બોલતાં ઉપર પ્રમાણે બોલી જાય છે.",
+   "meaning": "Killed, struck. Feminine: હઈ. [When speaking quickly, instead of હણ્યો, હણી, it is pronounced as above.]",
+   "unrecognised": []
+  },
+  "1169": {
+   "gloss": "હળવે.",
+   "meaning": "Slowly, gently.",
+   "unrecognised": []
+  },
+  "1170": {
+   "gloss": "મોકલ્યો. હલાઈ, મોકલી. હલાયાં, મોકલું. હલાયાંતો, હલાયાંતી, મોકલુંછું.",
+   "meaning": "Sent. હલાઈ, sent (fem.). હલાયાં, I send. હલાયાંતો, હલાયાંતી, I am sending.",
+   "unrecognised": []
+  },
+  "1171": {
+   "gloss": "ચાલ, હાલ. [નારી જાતિમાં હલઈ.]",
+   "meaning": "Walk, go. [In feminine, હલઈ.]",
+   "unrecognised": []
+  },
+  "1172": {
+   "gloss": "સાદ.",
+   "meaning": "Call, shout.",
+   "unrecognised": []
+  },
+  "1173": {
+   "gloss": "હાંક્ય. હાકલો, હાંકો. હાકલી, હાંકી. હાકલ્યો, હાંક્યો. હાકલિયાં, હાંકું.",
+   "meaning": "Drive. હાકલો, drive (imperative). હાકલી, drove (fem.). હાકલ્યો, drove (masc.). હાકલિયાં, I drive.",
+   "unrecognised": []
+  },
+  "1174": {
+   "gloss": "કામ.",
+   "meaning": "Work, task.",
+   "unrecognised": []
+  },
+  "1175": {
+   "gloss": "હવે.",
+   "meaning": "Now.",
+   "unrecognised": []
+  },
+  "1176": {
+   "gloss": "અડબાઉ, અણવાવેલ. [આ શબ્દ ગાળ રૂપ છે. એટલે એવે પ્રસંગે બોલાય છે. જેમ ફલાણો “હાબડ” આય. એટલે પોતાના બાપના પેટનો નથી. બીજાના પેટનો છે.]",
+   "meaning": "Rude or wild, uncultivated. [This word is an insult, used on such occasions as when so-and-so is \"હાબડ\", meaning not born of his own father's seed, but of another's.]",
+   "unrecognised": []
+  },
+  "1177": {
+   "gloss": "ઢોલ્ય, વેર્ય. હારિયાં, ઢોળું હારિયાંતો, હારિયાંતી, ઢોળુંછું. હારો, ઢોળો. હાર્યો, ઢોલ્યો. હારઈ, ઢોળી. હારને, ઢોળોશ. [બી. પૂ. ૧ વચન]",
+   "meaning": "Spill, scatter. હારિયાં, I spill. હારિયાંતો, હારિયાંતી, I am spilling. હારો, spill (imperative). હાર્યો, spilled. હારઈ, spilled (fem.). હારને, you will spill [2nd person sing.].",
+   "unrecognised": []
+  },
+  "1178": {
+   "gloss": "સાથી.",
+   "meaning": "Companion, partner, farm-hand.",
+   "unrecognised": []
+  },
+  "1179": {
+   "gloss": "હાંસડી. છોકરાં કોટમાં પેહેરે છે તે.",
+   "meaning": "A collar-like ornament worn around the neck by children.",
+   "unrecognised": []
+  },
+  "1180": {
+   "gloss": "એક.",
+   "meaning": "One.",
+   "unrecognised": []
+  },
+  "1181": {
+   "gloss": "આંહી. હિત્તાનું, આંહીથી “નું” પાંચમી નો પ્રત્યય છે.",
+   "meaning": "Here. હિત્તાનું, from here; \"નું\" is the fifth (ablative) case suffix.",
+   "unrecognised": []
+  },
+  "1182": {
+   "gloss": "અત્યારમાં, આથીમોર.",
+   "meaning": "At this time, earlier than this.",
+   "unrecognised": []
+  },
+  "1183": {
+   "gloss": "હજી. અન્યાં, પણ કહેછે.",
+   "meaning": "Still, yet; also called અન્યાં.",
+   "unrecognised": []
+  },
+  "1184": {
+   "gloss": "આ, એ. હીનનું અથવા ઈનનું, આથી, અથવા એથી. ઈનમેં, એમાં.",
+   "meaning": "This, that. હીનનું or ઈનનું, from this or from that. ઈનમેં, in that.",
+   "unrecognised": []
+  },
+  "1185": {
+   "gloss": "એમ.",
+   "meaning": "Thus, in this manner.",
+   "unrecognised": []
+  },
+  "1186": {
+   "gloss": "તે.",
+   "meaning": "He, she, it, that.",
+   "unrecognised": []
+  },
+  "1187": {
+   "gloss": "અમથો, અમથી. [ખાલી.]",
+   "meaning": "For nothing, in vain, without purpose. [Empty.]",
+   "unrecognised": []
+  },
+  "1188": {
+   "gloss": "પણે.",
+   "meaning": "There, yonder.",
+   "unrecognised": []
+  },
+  "1189": {
+   "gloss": "હશે. [નારીજાતીમાં હુંદી.",
+   "meaning": "May be, will be. [feminine હુંદી.]",
+   "unrecognised": []
+  },
+  "1190": {
+   "gloss": "ઓલી, પેલી, પેલો.",
+   "meaning": "That (female), that (female), that (male).",
+   "unrecognised": []
+  },
+  "1191": {
+   "gloss": "હાલરડું. હુલામણાં, હાલરડાં.",
+   "meaning": "Lullaby. હુલામણાં, lullabies.",
+   "unrecognised": []
+  },
+  "1192": {
+   "gloss": "હતો. હુવા, હતા. હુઈ, હતી.",
+   "meaning": "Was (male). હુવા, were (plural). હુઈ, was (female).",
+   "unrecognised": []
+  },
+  "1193": {
+   "gloss": "ભસાવતો.",
+   "meaning": "Causing to bark, setting upon.",
+   "unrecognised": []
+  },
+  "1194": {
+   "gloss": "આંહીંસુધી.",
+   "meaning": "Up to here, up to this point.",
+   "unrecognised": []
+  },
+  "1195": {
+   "gloss": "એકવાર.",
+   "meaning": "Once.",
+   "unrecognised": []
+  },
+  "1196": {
+   "gloss": "એરંડીઆ.",
+   "meaning": "Castor-oil seeds.",
+   "unrecognised": []
+  },
+  "1197": {
+   "gloss": "આંહીંયાં. હેડાં, આંહીં.",
+   "meaning": "Here. હેડાં, here.",
+   "unrecognised": []
+  },
+  "1198": {
+   "gloss": "હરણ.",
+   "meaning": "Deer.",
+   "unrecognised": []
+  },
+  "1199": {
+   "gloss": "એટલો. હેતરી, એટલી.",
+   "meaning": "This much (masculine). હેતરી, this much (feminine).",
+   "unrecognised": []
+  },
+  "1200": {
+   "gloss": "એરંડો, એરડો.",
+   "meaning": "Castor-oil plant, castor plant.",
+   "unrecognised": []
+  },
+  "1201": {
+   "gloss": "હમણાં.",
+   "meaning": "Now, presently.",
+   "unrecognised": []
+  },
+  "1202": {
+   "gloss": "ધક્કો. હોડીછિયું, ધક્કા.",
+   "meaning": "Push, shove. હોડીછિયું, pushes, shoves.",
+   "unrecognised": []
+  },
+  "1203": {
+   "gloss": "આવો. હોડી, આવી.",
+   "meaning": "Like this, such (masculine). હોડી, like this, such (feminine).",
+   "unrecognised": []
+  },
+  "1204": {
+   "gloss": "જલદી, તરત.",
+   "meaning": "Quickly, immediately.",
+   "unrecognised": []
+  },
+  "1205": {
+   "gloss": "બસ. [હઊં.]",
+   "meaning": "Enough. [હઊં.]",
+   "unrecognised": []
+  },
+  "1206": {
+   "gloss": "આગવણ, ચૂલાની આગળ ફરતી પાળ કરીને રાખ કાઢવાની જગા કરી રાખેલી હોય તે.",
+   "meaning": "A low enclosure or parapet made in front of a fireplace/hearth for taking out ash, the space so enclosed.",
+   "unrecognised": []
+  }
+ }
+}

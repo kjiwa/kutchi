@@ -1,0 +1,131 @@
+{
+ "leaf": 10,
+ "model": "openrouter:anthropic/claude-sonnet-5.6",
+ "reasoning": null,
+ "printed_page": "૪",
+ "entries": [
+  {
+   "headword": "આલ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ઈજા. [લાંબા ફળને પણ આલ કહેછે]",
+   "uncertain": false
+  },
+  {
+   "headword": "આંલા",
+   "pos": "સ.",
+   "gloss": "તમારે માટે. “લાય” [ચોથીનો પ્રત્યય છે.]",
+   "uncertain": false
+  },
+  {
+   "headword": "આસુરા",
+   "pos": "ના. પૂ.",
+   "gloss": "દાસુરા. [તાબુતના દહાડા]",
+   "uncertain": false
+  },
+  {
+   "headword": "ઉકરે",
+   "pos": "ક્રિ.",
+   "gloss": "ઊતરે. ઉકર્યો ઊતર્યો. ઉકરી ઊતરી.",
+   "uncertain": false
+  },
+  {
+   "headword": "ઉખ",
+   "pos": "ક્રિ.",
+   "gloss": "નાંખ. ઉખિયાંતો નાંખુંછું. ઉખિયાં નાંખું. ઉખતે નાંખ્યું. ઉખને નાંખીશ.",
+   "uncertain": false
+  },
+  {
+   "headword": "ઉખણુ",
+   "pos": "",
+   "gloss": "કેડે તેડવું, કેડે ઉપર બેસારવું.",
+   "uncertain": false
+  },
+  {
+   "headword": "ઉખર",
+   "pos": "ના. પૂ.",
+   "gloss": "ખાંડણીઓ, ઉખરી, ખાંડણી.",
+   "uncertain": false
+  },
+  {
+   "headword": "ઉગ",
+   "pos": "ક્રિ.",
+   "gloss": "લૂછ, ઉગીયાંતો, લુઊંછું ઉગીયાં, લુછું, ઉગુઠો લુછ્યો.",
+   "uncertain": false
+  },
+  {
+   "headword": "ઉગાડ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ઉગરાણી.",
+   "uncertain": false
+  },
+  {
+   "headword": "ઉગ્યે",
+   "pos": "ક્રિ.",
+   "gloss": "સવારે. પ્રભાતે.",
+   "uncertain": false
+  },
+  {
+   "headword": "ઉજારી",
+   "pos": "ના. સ્ત્રી",
+   "gloss": "અજવાળી. ઉજારો અજવાળું.",
+   "uncertain": false
+  },
+  {
+   "headword": "ઉડે",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ઉધે.",
+   "uncertain": false
+  },
+  {
+   "headword": "ઉઠો",
+   "pos": "ક્રિ.",
+   "gloss": "ગયો. ઉઠા ગયા. ઉઠી ગઇ.",
+   "uncertain": false
+  },
+  {
+   "headword": "ઉતરી",
+   "pos": "વિ.",
+   "gloss": "એવીનેએવી.",
+   "uncertain": false
+  },
+  {
+   "headword": "ઉતકડે",
+   "pos": "અ.",
+   "gloss": "પણે.",
+   "uncertain": false
+  },
+  {
+   "headword": "ઉત્તે",
+   "pos": "અ.",
+   "gloss": "પણે.",
+   "uncertain": false
+  },
+  {
+   "headword": "ઉથલો",
+   "pos": "ના. પૂ.",
+   "gloss": "ફરી ફેરો, ફરીને. ઉથલી. ફરી.",
+   "uncertain": false
+  },
+  {
+   "headword": "ઉથી",
+   "pos": "ક્રિ.",
+   "gloss": "ઉઠ. [પૂરૂષને ઉઠવાનું કહેવું હોયતો તેને પણ “ઉથી” કહેછે] ઉથીઓ. ઉઠો.",
+   "uncertain": false
+  },
+  {
+   "headword": "ઉંધણે",
+   "pos": "ક્રિ",
+   "gloss": "ઉપણે. [પવનમાં અનાજ ઉડાડીને ચોખું કરે તે] ઉધણીયાં ઉપણુ ઉંધણીયાંતો ઉપણુંછું.",
+   "uncertain": false
+  },
+  {
+   "headword": "ઉન્ય",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "તરશ, ઉન્યઈ તરશી, ઉન્યો તરશ્યો.",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 3970,
+ "output_tokens": 1373,
+ "cost_usd": 0.02167
+}

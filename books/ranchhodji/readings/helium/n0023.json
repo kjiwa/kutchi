@@ -1,0 +1,137 @@
+{
+ "leaf": 23,
+ "model": "openrouter:google/gemini-helium",
+ "reasoning": "low",
+ "printed_page": "૧૭",
+ "entries": [
+  {
+   "headword": "ઘુમરી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ફેર, ચકરી.",
+   "uncertain": false
+  },
+  {
+   "headword": "ઘોડલો",
+   "pos": "ના. પૂ.",
+   "gloss": "ટોડલો. ઘોડલા ટોડલા. ઘોડલી ટોડલી.",
+   "uncertain": false
+  },
+  {
+   "headword": "ઘોર્યો",
+   "pos": "ક્રિ.",
+   "gloss": "ઘોળ્યો, ઘોળ્યું, [રહ્યું.] ઘોરી, રહી. [ઘોળી જવું.]",
+   "uncertain": false
+  },
+  {
+   "headword": "ઘંટી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ટોકરી. ઘંટ, ટોકરો.",
+   "uncertain": false
+  },
+  {
+   "headword": "ચઈ",
+   "pos": "વિ.",
+   "gloss": "ચાર.",
+   "uncertain": false
+  },
+  {
+   "headword": "ચકર",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ફેરફુદડી. ચકરરાંધ, ફેર ફુદડીની રમત.",
+   "uncertain": false
+  },
+  {
+   "headword": "ચક",
+   "pos": "ના. પૂ.",
+   "gloss": "બચકું. ચક, કુંભારનો ચાકળો.",
+   "uncertain": false
+  },
+  {
+   "headword": "ચકુતરી",
+   "pos": "ના. પૂ.",
+   "gloss": "કોઠી, કોઠ. [કોઠીનું ઝાડ.]",
+   "uncertain": false
+  },
+  {
+   "headword": "ચચ્ચર",
+   "pos": "ના. પૂ.",
+   "gloss": "ગંદવાડો.",
+   "uncertain": false
+  },
+  {
+   "headword": "ચપ",
+   "pos": "ના.પૂ.",
+   "gloss": "હોઠ.",
+   "uncertain": false
+  },
+  {
+   "headword": "ચમર",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ચિમેડ. [આંખમાં નાંખવાનું એકજાતનું ઓષડ.]",
+   "uncertain": false
+  },
+  {
+   "headword": "ચમર",
+   "pos": "ના. પૂ.",
+   "gloss": "વાળની પીંછી. [રાજા ઉપર ઢોળેછે. તે.]",
+   "uncertain": false
+  },
+  {
+   "headword": "ચર્યો",
+   "pos": "વિ. પૂ.",
+   "gloss": "ગાંડો. ચર્યા, ગાંડા. ચરૈ, ગાંડી.",
+   "uncertain": false
+  },
+  {
+   "headword": "ચલ્લા",
+   "pos": "ના. પૂ.",
+   "gloss": "પુડલા.",
+   "uncertain": false
+  },
+  {
+   "headword": "ચરૂ",
+   "pos": "ના. પૂ.",
+   "gloss": "ચળુ. જમીને હાથ મોં ધોવું તે.",
+   "uncertain": false
+  },
+  {
+   "headword": "ચરવો",
+   "pos": "ના. પૂ.",
+   "gloss": "લોટિઓ, માટીનો લોટકો.",
+   "uncertain": false
+  },
+  {
+   "headword": "ચાક",
+   "pos": "વિ.",
+   "gloss": "સાજો, સાજી, હુશિઆર. [મંદવાડમાંથી સાજો થાય તેને ચાક થયો કહે છે.]",
+   "uncertain": false
+  },
+  {
+   "headword": "ચાકી",
+   "pos": "ના.પૂ.",
+   "gloss": "ઘાંચી. ચાકણ, ઘાંચણ.",
+   "uncertain": false
+  },
+  {
+   "headword": "ચાં",
+   "pos": "ક્રિ.",
+   "gloss": "કહું. ચાંતોસ, કહુંછું. ચો, કહો. ચે, કહે. ચિઓ, કહ્યું. ચઈ, કઈ. ચોધોસ, કહીશ. ચોધાસી, કહીશું.",
+   "uncertain": false
+  },
+  {
+   "headword": "ચાગ",
+   "pos": "ના. પૂ.",
+   "gloss": "લાડ.",
+   "uncertain": false
+  },
+  {
+   "headword": "ચાગલો",
+   "pos": "વિ. પૂ.",
+   "gloss": "લાડકો, લાડકવાયો. ચાગલી, લાડકવાઈ.",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 2283,
+ "output_tokens": 2455,
+ "cost_usd": 0.021837
+}

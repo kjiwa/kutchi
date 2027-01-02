@@ -1,0 +1,113 @@
+{
+ "leaf": 43,
+ "model": "openrouter:anthropic/claude-sonnet-5.6",
+ "reasoning": null,
+ "printed_page": "૩૭",
+ "entries": [
+  {
+   "headword": "પીતાઈગાજર",
+   "pos": "ના. પૂ.",
+   "gloss": "પીતાળુ ગાજર.",
+   "uncertain": false
+  },
+  {
+   "headword": "પિનણુ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ભીખ.",
+   "uncertain": false
+  },
+  {
+   "headword": "પિનવું",
+   "pos": "ક્રિ.",
+   "gloss": "ભીખમાગવી.",
+   "uncertain": false
+  },
+  {
+   "headword": "પિનો",
+   "pos": "વિ. પૂ.",
+   "gloss": "નક્કર, [નારીજાતીમાં પીની.]",
+   "uncertain": false
+  },
+  {
+   "headword": "પિય",
+   "pos": "ક્રિ.",
+   "gloss": "દલ્ય, પીય. પિયાંતો, પિયાેતી, દળુંછું. પિયાં, દળું. પીઠો, દળ્યો. પીને,દળીશ. પિયણુ,દળવા. પિયો,દળો.",
+   "uncertain": true
+  },
+  {
+   "headword": "પિયણું",
+   "pos": "ના. પૂ",
+   "gloss": "દળણું. પિયણા, દળણાં.",
+   "uncertain": false
+  },
+  {
+   "headword": "પિયો",
+   "pos": "ના. પૂ",
+   "gloss": "પયું, [કોસ ખેડે ત્યારે બળદો જે જગ્યામાં ચાલેછે તે જગ્યાનું નામ.]",
+   "uncertain": false
+  },
+  {
+   "headword": "પુજ્જ",
+   "pos": "ક્રિ.",
+   "gloss": "પોંહોચ, પુગ. પુજો,પોંહોચો. પુજાં,પોંહોચું. પુજને,પોંહોચીશ,પુગીશ,પુજ્યો, પોંહોચ્યો.",
+   "uncertain": false
+  },
+  {
+   "headword": "પુઠા",
+   "pos": "ના. પૂ.",
+   "gloss": "પીઠ, વાંસો.",
+   "uncertain": false
+  },
+  {
+   "headword": "પુઠિયા",
+   "pos": "અ.",
+   "gloss": "પાછળ,વાંસે.",
+   "uncertain": false
+  },
+  {
+   "headword": "પુણી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "પૂરી. પુણિયું પૂરિયો.",
+   "uncertain": false
+  },
+  {
+   "headword": "પૂત્ર",
+   "pos": "ના. પૂ.",
+   "gloss": "દિકરો. [દીકરાને “પૂત્રજ” બોલેછે તેથીઆ શબ્દ આંહી દાખલ કર્યોછે.]",
+   "uncertain": false
+  },
+  {
+   "headword": "પુંભડો",
+   "pos": "ના. પૂ.",
+   "gloss": "બચોળિયું, [બિલાડીનું બચ્ચું.] પુંભડા,બચોળિયાં.",
+   "uncertain": false
+  },
+  {
+   "headword": "પુરે",
+   "pos": "ના. પૂ.",
+   "gloss": "માથોડું, માથાપુર. પુરૂષ.",
+   "uncertain": false
+  },
+  {
+   "headword": "પે",
+   "pos": "ના. પૂ.",
+   "gloss": "બાપ, પિતા.",
+   "uncertain": false
+  },
+  {
+   "headword": "પેચ્ચો",
+   "pos": "ના. પૂ.",
+   "gloss": "ચીપડો, [આંખોમાંથી છોકરાંને ધોળો રસી જેવો બગાડ નીકળેછે તે.] પેચ્ચા, ચીપડા.",
+   "uncertain": false
+  },
+  {
+   "headword": "પેણ",
+   "pos": "ના. પૂ.",
+   "gloss": "પાણ, [નવાં લુગડાંને વણકર અનાજનો આર દેછે તે.]",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 4086,
+ "output_tokens": 2183,
+ "cost_usd": 0.030002
+}

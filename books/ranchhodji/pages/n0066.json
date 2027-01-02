@@ -1,0 +1,416 @@
+{
+ "leaf": 66,
+ "printed_page": "૬૦",
+ "printed_pages": {
+  "sonnet": "૬૦",
+  "helium": "૬૦",
+  "flash": "૬૦"
+ },
+ "entries": [
+  {
+   "id": 1161,
+   "status": "agreed",
+   "headword": "હટ્ટ‡",
+   "pos": "ના. પૂ.",
+   "gloss": "હાટ.",
+   "variants": {
+    "sonnet": {
+     "headword": "હટ્ટ‡",
+     "pos": "ના. પૂ.",
+     "gloss": "હાટ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "હટ્ટ‡",
+     "pos": "ના. પૂ.",
+     "gloss": "હાટ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "હટ્ટ‡",
+     "pos": "ના. પૂ.",
+     "gloss": "હાટ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1162,
+   "status": "agreed",
+   "headword": "હડા",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "લીખો, જૂનાં ઈંડાં.",
+   "variants": {
+    "sonnet": {
+     "headword": "હડા",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "લીખો, જૂનાં ઈંડાં.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "હડા",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "લીખો, જૂનાં ઇંડાં.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "હડા",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "લીખો, જૂનાં ઈંડાં.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1163,
+   "status": "agreed",
+   "headword": "હડો",
+   "pos": "ના. પૂ.",
+   "gloss": "હાડકું. હડા, હાડકાં.",
+   "variants": {
+    "sonnet": {
+     "headword": "હડો",
+     "pos": "ના. પૂ.",
+     "gloss": "હાડકું. હડા, હાડકાં.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "હડો",
+     "pos": "ના. પૂ.",
+     "gloss": "હાડકું. હડા, હાડકાં.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "હડો",
+     "pos": "ના. પૂ.",
+     "gloss": "હાડકું. હડા, હાડકાં.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1164,
+   "status": "agreed",
+   "headword": "હણે",
+   "pos": "ક્રિ.",
+   "gloss": "મારે. હણેતો, હણેતી, મારે છે. હણાં, મારૂં. હણુને, મારીશ. [બી.પૂ. ૧ વચન.] હણુંદોસ, મારીશ. [પે. પૂ. ૧ વચન.] હણો, મારો. હણી, મારી.",
+   "variants": {
+    "sonnet": {
+     "headword": "હણે",
+     "pos": "ક્રિ.",
+     "gloss": "મારે. હણેતો, હણેતી, મારે છે. હણાં, મારૂં. હણુને, મારીશ. [બી.પૂ. ૧ વચન.] હણુંદોસ, મારીશ. [પે. પૂ. ૧ વચન.] હણો, મારો. હણી, મારી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "હણે",
+     "pos": "ક્રિ.",
+     "gloss": "મારે. હણેતો, હણેતી, મારે છે. હણાં, મારૂં. હણુને, મારીશ. [બી. પૂ. ૧ વચન.] હણુંદોસ, મારીશ. [પે. પૂ. ૧ વચન.] હણો, મારો. હણી, મારી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "હણે",
+     "pos": "ક્રિ.",
+     "gloss": "મારે. હણેતો, હણેતી, મારે છે. હણાં, મારું. હણુને, મારીશ. [બી. પૂ. ૧ વચન.] હણુંદોસ, મારીશ. [પે. પૂ. ૧ વચન.] હણો, મારો. હણી, મારી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1165,
+   "status": "agreed",
+   "headword": "હણોહણ",
+   "pos": "અ.",
+   "gloss": "ઉતાવળ, તાકીદ.",
+   "variants": {
+    "sonnet": {
+     "headword": "હણોહણ",
+     "pos": "અ.",
+     "gloss": "ઉતાવળ, તાકીદ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "હણોહણ",
+     "pos": "અ.",
+     "gloss": "ઉતાવળ, તાકીદ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "હણોહણ",
+     "pos": "અ.",
+     "gloss": "ઉતાવળ, તાકીદ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1166,
+   "status": "agreed",
+   "headword": "હત્ત",
+   "pos": "ક્રિ.",
+   "gloss": "હઠય.",
+   "variants": {
+    "sonnet": {
+     "headword": "હત્ત",
+     "pos": "ક્રિ.",
+     "gloss": "હઠય.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "હત્ત",
+     "pos": "ક્રિ.",
+     "gloss": "હઠય.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "હત્ત",
+     "pos": "ક્રિ.",
+     "gloss": "હડચ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1167,
+   "status": "agreed",
+   "headword": "હથ્થ",
+   "pos": "ના. પૂ.",
+   "gloss": "હાથ.",
+   "variants": {
+    "sonnet": {
+     "headword": "હથ્થ",
+     "pos": "ના. પૂ.",
+     "gloss": "હાથ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "હત્થ",
+     "pos": "ના. પૂ.",
+     "gloss": "હાથ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "હથ્થ",
+     "pos": "ના. પૂ.",
+     "gloss": "હાથ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1168,
+   "status": "agreed",
+   "headword": "હયો",
+   "pos": "ક્રિ.",
+   "gloss": "માર્યો. હઈ, મારી. [હણ્યો, હણી તેને ઉતાવળથી બોલતાં ઉપર પ્રમાણે બોલી જાય છે.",
+   "variants": {
+    "sonnet": {
+     "headword": "હયો",
+     "pos": "ક્રિ.",
+     "gloss": "માર્યો. હઈ, મારી. [હણ્યો, હણી તેને ઉતાવળથી બોલતાં ઉપર પ્રમાણે બોલી જાય છે.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "હયો",
+     "pos": "ક્રિ.",
+     "gloss": "માર્યો. હઈ, મારી. [હણ્યા, હણી તેને ઉતાવળથી બોલતાં ઉપર પ્રમાણે બોલી જાય છે.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "હયો",
+     "pos": "ક્રિ.",
+     "gloss": "માર્યો. હઈ, મારી. [હણ્યો, હણી તેને ઉતાવળથી બોલતાં ઉપર પ્રમાણે બોલી જાય છે.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1169,
+   "status": "agreed",
+   "headword": "હરેં",
+   "pos": "અ.",
+   "gloss": "હળવે.",
+   "variants": {
+    "sonnet": {
+     "headword": "હરેં",
+     "pos": "અ.",
+     "gloss": "હળવે.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "હરેં",
+     "pos": "અ.",
+     "gloss": "હળવે.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "હરેં",
+     "pos": "અ.",
+     "gloss": "હળવે.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1170,
+   "status": "agreed",
+   "headword": "હલાયો",
+   "pos": "ક્રિ.",
+   "gloss": "મોકલ્યો. હલાઈ, મોકલી. હલાયાં, મોકલું. હલાયાંતો, હલાયાંતી, મોકલુંછું.",
+   "variants": {
+    "sonnet": {
+     "headword": "હલાયો",
+     "pos": "ક્રિ.",
+     "gloss": "મોકલ્યો. હલાઈ, મોકલી. હલાયાં, મોકલું. હલાયાંતો, હલાયાંતી, મોકલુંછું.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "હલાયો",
+     "pos": "ક્રિ.",
+     "gloss": "મોકલ્યો. હલાઈ, મોકલી. હલાયાં, મોકલું. હલાયાંતો, હલાયાંતી, મોકલું છું.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "હલાયો",
+     "pos": "ક્રિ.",
+     "gloss": "મોકલ્યો. હલાઈ, મોકલી. હલાયાં, મોકલ્યું. હલાયાંતો, હલાયાંતી, મોકલું છું.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1171,
+   "status": "agreed",
+   "headword": "હલ્યો",
+   "pos": "ક્રિ.",
+   "gloss": "ચાલ, હાલ. [નારી જાતિમાં હલઈ.]",
+   "variants": {
+    "sonnet": {
+     "headword": "હલ્યો",
+     "pos": "ક્રિ.",
+     "gloss": "ચાલ, હાલ. [નારી જાતિમાં હલઈ.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "હલ્યો",
+     "pos": "ક્રિ.",
+     "gloss": "ચાલ, હાલ. [નારી જાતિમાં હલઈ.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "હલ્યો",
+     "pos": "ક્રિ.",
+     "gloss": "ચાલ, હાલ. [નારી જાતિમાં હલઈ.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1172,
+   "status": "agreed",
+   "headword": "હાકલ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "સાદ.",
+   "variants": {
+    "sonnet": {
+     "headword": "હાકલ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "સાદ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "હાકલ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "સાદ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "હાકલ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "સાદ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1173,
+   "status": "agreed",
+   "headword": "હાકલ્ય",
+   "pos": "ક્રિ.",
+   "gloss": "હાંક્ય. હાકલો, હાંકો. હાકલી, હાંકી. હાકલ્યો, હાંક્યો. હાકલિયાં, હાંકું.",
+   "variants": {
+    "sonnet": {
+     "headword": "હાકલ્ય",
+     "pos": "ક્રિ.",
+     "gloss": "હાંક્ય. હાકલો, હાંકો. હાકલી, હાંકી. હાકલ્યો, હાંક્યો. હાકલિયાં, હાંકું.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "હાકલ્ય",
+     "pos": "ક્રિ.",
+     "gloss": "હાંક્ય. હાકલો, હાંકો. હાકલી, હાંકી. હાકલ્યો, હાંક્યો. હાકલિયાં, હાંકું.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "હાકલ્ય",
+     "pos": "ક્રિ.",
+     "gloss": "હાંખ્ય. હાકલો, હાંકો. હાકલી, હાંકી. હાકલ્યો, હાંક્યો. હાકલિયાં, હાંક્યું.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1174,
+   "status": "agreed",
+   "headword": "હાજ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "કામ.",
+   "variants": {
+    "sonnet": {
+     "headword": "હાજ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "કામ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "હાજ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "કામ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "હાજ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "કામ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1175,
+   "status": "agreed",
+   "headword": "હાણે",
+   "pos": "અ.",
+   "gloss": "હવે.",
+   "variants": {
+    "sonnet": {
+     "headword": "હાણે",
+     "pos": "અ.",
+     "gloss": "હવે.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "હાણે",
+     "pos": "અ.",
+     "gloss": "હવે.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "હાણે",
+     "pos": "અ.",
+     "gloss": "હવે.",
+     "uncertain": false
+    }
+   }
+  }
+ ]
+}

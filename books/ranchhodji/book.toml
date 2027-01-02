@@ -1,0 +1,41 @@
+source = "https://rekhtagujarati.org/ebooks/detail/kutchi-shabdawali-pratham-bhag-ebooks"
+body_leaves = [7, 68]
+headword_language = "Kachchi"
+gloss_language = "Gujarati"
+parts_of_speech = ['ના. પૂ.', 'ના. સ્ત્રી.', 'વિ.', 'વિ. પૂ.', 'વિ. સ્ત્રી.', 'વિ. અ.', 'ક્રિ.', 'ક્રિ. પૂ.', 'કૃ.', 'સ.', 'સ. પૂ.', 'અ.']
+notes = """
+The book's own conventions, inferred from the printed pages; it prints no key.
+
+Entries:
+- An entry starts at the left margin: the headword, then its part of speech in round brackets, then the gloss. Continuation lines are indented.
+- The headword is everything before the round bracket. It may give two forms joined by a comma or by અથવા; keep both.
+- pos is the text inside the round brackets, without the brackets, as printed, even where a full stop is missing or a comma stands for one. Brackets printed empty give an empty pos.
+- The gloss is everything after the round bracket up to the next entry. A remark in square brackets is part of the gloss; keep the square brackets. Words in the gloss set as heavy as the headword are related forms (a plural, a feminine, a verb's other forms) and are part of the gloss, not new entries.
+- A short run of text at the right end of a line, opened by a square bracket, is the end of the gloss of the entry on the line above. Join it to that gloss.
+- Indented lines at the top of a page, before the first headword, finish the last entry of the page before. Give them as the first entry with an empty headword and an empty pos.
+- A centred single letter (in Devanagari, such as क or म) opens a new letter of the alphabet and is not an entry. On the first page the book's title and "પ્રથમ ભાગ" are not entries.
+- A footnote under a rule at the foot of the page is not an entry; leave it out. Keep its mark (*, ‡ or §) where it stands in an entry.
+- The printed page number stands in round brackets at the top; printed_page is the digits without the brackets.
+
+Parts of speech: ના. = noun; વિ. = adjective; ક્રિ. = verb; સ. = pronoun; અ. = indeclinable; પૂ. = masculine; સ્ત્રી. = feminine. કૃ. is also printed.
+
+Letters:
+- This typeface prints the vowels એ, ઐ, ઓ and ઔ as અ carrying the vowel sign. Write the single letters એ, ઐ, ઓ, ઔ.
+- The anusvara is printed as a small raised dot after the letter, not above it. Write it as ં.
+- A full stop is often printed at mid height. Write it as a full stop.
+
+Damage:
+- The scan cuts off the ends or the starts of lines at the edge of some pages. Transcribe what shows, do not complete a word, and set uncertain.
+- On some pages a folded corner or a scrap of another page covers the start of several lines, and letters from another page show in the margin. Transcribe the entry's own text as far as it shows and set uncertain; text that belongs to the scrap or the margin is not part of the page.
+"""
+
+[readers.sonnet]
+model = "openrouter:anthropic/claude-sonnet-5.6"
+
+[readers.helium]
+model = "openrouter:google/gemini-helium"
+reasoning = "low"
+
+[readers.flash]
+model = "openrouter:google/gemini-3.8-flash"
+reasoning = "low"

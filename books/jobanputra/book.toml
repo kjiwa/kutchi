@@ -1,0 +1,43 @@
+source = "https://archive.org/details/dli.ernet.252763"
+body_leaves = [27, 35]
+headword_language = "Kachchi"
+gloss_language = "Gujarati"
+# The word lists print no marks; the key needs one value, and every pos is empty.
+parts_of_speech = ['અ.']
+notes = """
+This is a grammar of Kachchi, not a dictionary. Its entries are the word pairs printed as a Kachchi word, the sign =, and its Gujarati meaning, in running lists such as માડુ=માણુસ, બાયડી=બાયડી, ગોં=ગાય.
+
+Entries:
+- Give one entry for each = sign in a list of examples. The headword is the Kachchi text between the comma or colon before the sign and the sign. The gloss is the Gujarati text after the sign, up to the next comma, full stop or next pair.
+- pos is always empty.
+- Keep a bracketed remark with the side of the sign it is printed on.
+- Where several Kachchi words are listed with commas and only the last has a = sign, give only the last: a word with no = sign is not an entry.
+- A short sentence given as an example, with its Gujarati after the sign, is an entry: the whole Kachchi sentence is the headword. An exclamation mark belongs to the word it follows.
+- A chain of = signs, such as અછમકડો=ટિકેલસાઓ=કેસરીઓ, gives one entry for each Kachchi word, each with the last, Gujarati word as its gloss.
+- Where one Gujarati list answers a Kachchi list, as with numbers, the whole Kachchi list is one headword.
+- The word વગેરે closes a list and is not part of an entry.
+
+Not entries:
+- Numbered paragraphs of explanation, which state a rule in Kachchi and then repeat it in Gujarati (often after ચોન્તા= or જીંક=). Leave out the whole explanation, and keep the examples that follow it.
+- Lists of letters, headings, and the numbered list of the places where letters are sounded.
+- Tables that set out the forms of a word in the singular and plural.
+
+The page:
+- The printed page number stands in round brackets at the top; printed_page is the digits without the brackets.
+- A word broken with a hyphen at the end of a line is one word: join it without the hyphen.
+
+Letters:
+- The print is letterpress, and the vowel signs for ો and the letter ળ are often broken. Where a letter cannot be told, set uncertain.
+- ધ is often printed where Gujarati writes દ. Write what is printed, and do not correct a Kachchi word towards Gujarati.
+"""
+
+[readers.sonnet]
+model = "openrouter:anthropic/claude-sonnet-5.6"
+
+[readers.helium]
+model = "openrouter:google/gemini-helium"
+reasoning = "low"
+
+[readers.flash]
+model = "openrouter:google/gemini-3.8-flash"
+reasoning = "low"

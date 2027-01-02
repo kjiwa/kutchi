@@ -1,0 +1,119 @@
+{
+ "leaf": 25,
+ "model": "openrouter:google/gemini-3.8-flash",
+ "reasoning": "low",
+ "printed_page": "૧૯",
+ "entries": [
+  {
+   "headword": "",
+   "pos": "",
+   "gloss": "ખીજવીરા. ચોરાવિયાં, ખીજવું. ચોર્યોતા, ખીજવેછે.",
+   "uncertain": false
+  },
+  {
+   "headword": "ચંગા",
+   "pos": "વિ.",
+   "gloss": "સારા. [આ વિશે કચ્છી કહેવતમાં એક દુહો છે જેમેકે \"ચંગા માડુ ઘર રહે, તીનું અવગુન હોય; કપડા ફાટે રણ વધે, નામ નજાને કોય.”]",
+   "uncertain": false
+  },
+  {
+   "headword": "ચંદર",
+   "pos": "ના. પૂ.",
+   "gloss": "ચંદ્રમા. [ઉજળી બીજને ચંદર કહેછે.]",
+   "uncertain": false
+  },
+  {
+   "headword": "ચંભુ",
+   "pos": "ના. પૂ.",
+   "gloss": "શીરોઇ.",
+   "uncertain": false
+  },
+  {
+   "headword": "છઈ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ઉપાડા, કાંટાની ભરી. છઈયું, ઉપાડા, ભરીઓ.",
+   "uncertain": false
+  },
+  {
+   "headword": "છક",
+   "pos": "વિ.",
+   "gloss": "છ.",
+   "uncertain": false
+  },
+  {
+   "headword": "છક",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "છીંક. છકું, છીંકો.",
+   "uncertain": false
+  },
+  {
+   "headword": "છકી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "આંચકો.",
+   "uncertain": false
+  },
+  {
+   "headword": "છકો",
+   "pos": "ના. પૂ",
+   "gloss": "શીંકું. છકા, શીંકા.",
+   "uncertain": false
+  },
+  {
+   "headword": "છછઈ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "દરિયા કાંઠાની જમીન, જેમાં લૂણ થાય તેવી હોય તે.",
+   "uncertain": true
+  },
+  {
+   "headword": "છજી",
+   "pos": "કૃ.",
+   "gloss": "તુટી. છજે, તુટે.",
+   "uncertain": false
+  },
+  {
+   "headword": "છટ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "વાસ, ગંધ.",
+   "uncertain": false
+  },
+  {
+   "headword": "છટારો",
+   "pos": "વિ. પૂ.",
+   "gloss": "ગંદો, ગંધાય એવો. છટારી ગંદી.",
+   "uncertain": false
+  },
+  {
+   "headword": "છડપ",
+   "pos": "ક્રિ.",
+   "gloss": "મૂક. છડિયાંતો, મૂકું છું. છડિયાં,મૂકું. છડણ મૂકવા. છડને,મૂકીરા. છડો,મૂકો. છડયો, મૂક્યો. છડઈ, મૂકી.",
+   "uncertain": false
+  },
+  {
+   "headword": "છડયૅ",
+   "pos": "ક્રિ.",
+   "gloss": "ખાંડ, છડિૅયાંતો-છડિૅયાંતી,ખાંડું છું,છડૅને ખાંડીરા. છડિૅયાં, ખાંડું. છડો, ખાંડો.",
+   "uncertain": false
+  },
+  {
+   "headword": "છડ",
+   "pos": "ના. પૂ.",
+   "gloss": "તાણ, નદિના પ્રવાહનું જોર.",
+   "uncertain": false
+  },
+  {
+   "headword": "છડી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "સોટી. છડિયું,સોટિયો, પાતળી લાકડિયો.",
+   "uncertain": false
+  },
+  {
+   "headword": "છડો",
+   "pos": "ના. પૂ.",
+   "gloss": "ફાળકો, સુતરની આંટી.",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 2139,
+ "output_tokens": 1069,
+ "cost_usd": 0.005613
+}

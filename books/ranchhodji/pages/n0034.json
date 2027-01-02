@@ -1,0 +1,503 @@
+{
+ "leaf": 34,
+ "printed_page": "૨૮",
+ "printed_pages": {
+  "sonnet": "૨૮",
+  "helium": "૨૬",
+  "flash": "૨૯"
+ },
+ "entries": [
+  {
+   "id": 536,
+   "status": "agreed",
+   "headword": "તોલિયો",
+   "pos": "ના. પૂ",
+   "gloss": "હાંલ્લું, હાંલ્લી. તોલિયા હાંલ્લાં.",
+   "variants": {
+    "sonnet": {
+     "headword": "તોલિયો",
+     "pos": "ના. પૂ",
+     "gloss": "હાંલ્લું, હાંલ્લી. તોલિયા હાંલ્લાં.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "તોલિયો",
+     "pos": "ના. પૂ",
+     "gloss": "હાંલ્લું, હાંલ્લી. તોલિયા હાંલ્લાં.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "તોલિયો",
+     "pos": "ના. પૂ",
+     "gloss": "હાંલ્લું, હાંલ્લી. તોલિયા હાંલ્લાં.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 537,
+   "status": "agreed",
+   "headword": "ત્રૈયાર",
+   "pos": "વિ.",
+   "gloss": "ત્રીજીવાર.",
+   "variants": {
+    "sonnet": {
+     "headword": "ત્રૈયાર",
+     "pos": "વિ.",
+     "gloss": "ત્રીજીવાર.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ત્રૈયાર",
+     "pos": "વિ.",
+     "gloss": "ત્રીજીવાર.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ત્રૈયાર",
+     "pos": "વિ.",
+     "gloss": "ત્રીજીવાર.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 538,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "થણુ",
+     "pos": "ના. પૂ.",
+     "gloss": "આંચળ, થાન.[સ્તન ઉપરથી] બહુવચનમાં રૂપ બદલાતું નથી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "થણ",
+     "pos": "ના. પૂ.",
+     "gloss": "આંચળ, થાન. [સ્તન ઉપરથી] બહુવચનમાં રૂપ બદલાતું નથી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "થણ",
+     "pos": "ના. પૂ.",
+     "gloss": "આંચળ, થાન.[સ્તન ઉપરથી] બહુવચનમાં રૂપ બદલાતું નથી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 539,
+   "status": "agreed",
+   "headword": "થધો",
+   "pos": "વિ. પૂ.",
+   "gloss": "ટાઢું, ટાઢો. થધિ ટાઢી.",
+   "variants": {
+    "sonnet": {
+     "headword": "થધો",
+     "pos": "વિ. પૂ.",
+     "gloss": "ટાઢું, ટાઢો. થધિ ટાઢી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "થધો",
+     "pos": "વિ. પૂ.",
+     "gloss": "ટાઢું, ટાઢો. થધિ ટાઢી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "થધો",
+     "pos": "વિ. પૂ.",
+     "gloss": "ટાઢું, ટાઢો. થધિ ટાઢી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 540,
+   "status": "agreed",
+   "headword": "થધો",
+   "pos": "ના. પૂ.",
+   "gloss": "ડામ. થધા ટાઢા, ડામ.",
+   "variants": {
+    "sonnet": {
+     "headword": "થધો",
+     "pos": "ના. પૂ.",
+     "gloss": "ડામ. થધા ટાઢા, ડામ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "થધો",
+     "pos": "ના. પૂ.",
+     "gloss": "ડામ. થધા ટાઢા, ડામ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "થધો",
+     "pos": "ના. પૂ.",
+     "gloss": "ડામ. થધા ટાઢા, ડામ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 541,
+   "status": "agreed",
+   "headword": "થાકેડો",
+   "pos": "ના. પૂ.",
+   "gloss": "થાક, પરિશ્રમ.",
+   "variants": {
+    "sonnet": {
+     "headword": "થાકેડો",
+     "pos": "ના. પૂ.",
+     "gloss": "થાક, પરિશ્રમ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "થાકેડો",
+     "pos": "ના. પૂ.",
+     "gloss": "થાક, પરિશ્રમ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "થાકેડો",
+     "pos": "ના. પૂ.",
+     "gloss": "થાક, પરિશ્રમ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 542,
+   "status": "agreed",
+   "headword": "થાણો",
+   "pos": "ના. પૂ.",
+   "gloss": "ખામણું,ક્યારો. થાણા ખામણા,ક્યારા.",
+   "variants": {
+    "sonnet": {
+     "headword": "થાણો",
+     "pos": "ના. પૂ.",
+     "gloss": "ખામણું,ક્યારો. થાણા ખામણા,ક્યારા.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "થાણો",
+     "pos": "ના. પૂ.",
+     "gloss": "ખામણું, ક્યારો. થાણા ખામણા, ક્યારા.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "થાણો",
+     "pos": "ના. પૂ.",
+     "gloss": "ખામણું, ક્યારો. થાણા ખામણા, ક્યારા.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 543,
+   "status": "agreed",
+   "headword": "થાવા",
+   "pos": "ના. પૂ.",
+   "gloss": "ફાંફાં.",
+   "variants": {
+    "sonnet": {
+     "headword": "થાવા",
+     "pos": "ના. પૂ.",
+     "gloss": "ફાંફાં.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "થાવા",
+     "pos": "ના. પૂ.",
+     "gloss": "ફાંફાં.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "થાવા",
+     "pos": "ના. પૂ.",
+     "gloss": "ફાંફાં.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 544,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "થીંદો",
+     "pos": "ક્રિ. પૂ..",
+     "gloss": "થારો, [બહુવચનમાં થીંદા.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "થીંદો",
+     "pos": "ક્રિ. પૂ.",
+     "gloss": "થાશે, [બહુવચનમાં થીંદા.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "થીંદો",
+     "pos": "ક્રિ. પૂ.",
+     "gloss": "થાશે, [બહુવચનમાં થીંદા.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 545,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "થીંદી",
+     "pos": "ક્રિ. સ્ત્રી.",
+     "gloss": "થારો [બહુવચનમાં થીંદીયું.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "થીંદી",
+     "pos": "ક્રિ. સ્ત્રી.",
+     "gloss": "થાશે [બહુવચનમાં થીંદીયું.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "થીંદી",
+     "pos": "ક્રિ. સ્ત્રી.",
+     "gloss": "થાશે [બહુવચનમાં થીંદીયું.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 546,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "થિયે",
+     "pos": "ક્રિ.",
+     "gloss": "થાય, થિયેતો થિયેતી થાયછે. થિનં. થઈશ થિયો થયો, થયું. થી થા.",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "થિયે",
+     "pos": "ક્રિ.",
+     "gloss": "થાય, થિયેતો થિયેતી થાયછે. થિને. થઇશ થિયો થયો, થયું. થી થા.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "થિયે",
+     "pos": "ક્રિ.",
+     "gloss": "થાય, થિયેતો થિયેતી થાયછે. થિનેં. થઈશ થિયો થયો, થયું. થી થા.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 547,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "થૂઓ",
+     "pos": "ના. પૂ.",
+     "gloss": "ખુંધ, ઢેકો. [ઊંટના પીઠમાં ખુંધ હોયછે તે.]",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "થૂચ્યો",
+     "pos": "ના. પૂ.",
+     "gloss": "ખુંધ, ઢેકો. [ઊંટના પીઠમાં ખુંધ હોયછે તે.]",
+     "uncertain": true
+    },
+    "flash": {
+     "headword": "થૂઓ",
+     "pos": "ના. પૂ.",
+     "gloss": "ખૂંધ, ઢેકો. [ઊંટના પીઠમાં ખૂંધ હોયછેતે.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 548,
+   "status": "agreed",
+   "headword": "થૂવર",
+   "pos": "ના. પૂ.",
+   "gloss": "થોર.",
+   "variants": {
+    "sonnet": {
+     "headword": "થૂવર",
+     "pos": "ના. પૂ.",
+     "gloss": "થોર.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "થૂવર",
+     "pos": "ના. પૂ.",
+     "gloss": "થોર.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "થૂવર",
+     "pos": "ના. પૂ.",
+     "gloss": "થોર.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 549,
+   "status": "agreed",
+   "headword": "થેપાડો",
+   "pos": "ના. પૂ.",
+   "gloss": "ઘરડી બાઇડીને પેહેરવાનું પેરણું.",
+   "variants": {
+    "sonnet": {
+     "headword": "થેપાડો",
+     "pos": "ના. પૂ.",
+     "gloss": "ઘરડી બાઇડીને પેહેરવાનું પેરણું.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "થેપાડો",
+     "pos": "ના. પૂ.",
+     "gloss": "ઘરડી બાઇડીને પેહેરવાનું પેરણું.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "થેપાડો",
+     "pos": "ના. પૂ.",
+     "gloss": "ઘરડી બાઇડીને પેહેરવાનું પેરણું.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 550,
+   "status": "agreed",
+   "headword": "થેલો",
+   "pos": "ના. પૂ.",
+   "gloss": "કોથળો. થેલા કોથળા કાંઈ વસ્તુથી ભરેલા. થેલી કોથળી રૂપીયાથી ભરેલી.",
+   "variants": {
+    "sonnet": {
+     "headword": "થેલો",
+     "pos": "ના. પૂ.",
+     "gloss": "કોથળો. થેલા કોથળા કાંઈ વસ્તુથી ભરેલા. થેલી કોથળી રૂપીયાથી ભરેલી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "થેલો",
+     "pos": "ના. પૂ.",
+     "gloss": "કોથળો. થેલા કોથળા કાંઈ વસ્તુથી ભરેલા. થેલી કોથળી રૂપીયાથી ભરેલી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "થેલો",
+     "pos": "ના. પૂ.",
+     "gloss": "કોથળો. થેલા કોથળા કાંઇ વસ્તુથી ભરેલા. થેલી કોથળી રૂપીયાથી ભરેલી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 551,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "દલ્લો અથવા ડલ્લી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ઠોઠીઉં. કુલાના તળીઆનું [છાબડું.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "દલ્લો અથવા ડલ્લી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ઠોઠીઝ. ફુલ્લાના તળીઆનું [છાબડું.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "દલ્લો અથવા ડલ્લી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ઠોઠીઊં. ફુલના તળીઆનું [છાબડું.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 552,
+   "status": "agreed",
+   "headword": "દાખડો",
+   "pos": "ના. પુ.",
+   "gloss": "મેહેનત.",
+   "variants": {
+    "sonnet": {
+     "headword": "દાખડો",
+     "pos": "ના. પુ.",
+     "gloss": "મેહેનત.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "દાખડો",
+     "pos": "ના. પુ.",
+     "gloss": "મેહેનત.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "દાખડો",
+     "pos": "ના. પુ.",
+     "gloss": "મેહેનત.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 553,
+   "status": "agreed",
+   "headword": "દાયખોક",
+   "pos": "વિ",
+   "gloss": "દરોક.",
+   "variants": {
+    "sonnet": {
+     "headword": "દાયખોક",
+     "pos": "વિ",
+     "gloss": "દરોક.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "દાયખોક",
+     "pos": "વિ",
+     "gloss": "દરોક.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "દાયખોક",
+     "pos": "વિ",
+     "gloss": "દરોક.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 554,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "દાગ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ડાળ, ઝાડની શાખા. દાગુ ડાળો.",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "દાઝ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ડાળ, ઝાડની શાખા. દાઝુ ડાળો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "દાળ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ડાળ, ઝાડની શાખા. દાળુ ડાળો.",
+     "uncertain": false
+    }
+   }
+  }
+ ]
+}

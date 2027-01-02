@@ -1,0 +1,107 @@
+{
+ "leaf": 7,
+ "model": "openrouter:google/gemini-3.8-flash",
+ "reasoning": "low",
+ "printed_page": "",
+ "entries": [
+  {
+   "headword": "અજર",
+   "pos": "",
+   "gloss": "",
+   "uncertain": true
+  },
+  {
+   "headword": "અંજો",
+   "pos": "ના. પૂ.",
+   "gloss": "આંકડો.",
+   "uncertain": false
+  },
+  {
+   "headword": "અગિઈ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "તોહોમત, આળ.",
+   "uncertain": false
+  },
+  {
+   "headword": "અટોતો",
+   "pos": "ના. પૂ.",
+   "gloss": "અકરાંતિયો, માણુવગરનો, [બહુખાનારો] નારીજાતીમાં અકેતી.",
+   "uncertain": true
+  },
+  {
+   "headword": "અડિડી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "આંખ અખિયું આંખો.",
+   "uncertain": true
+  },
+  {
+   "headword": "અડિડો",
+   "pos": "ના. પૂ.",
+   "gloss": "દાણા, કણ, આખા દાણા.",
+   "uncertain": true
+  },
+  {
+   "headword": "અડ્ડી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "થાગડી. અગડિયું થાગડિયો.",
+   "uncertain": true
+  },
+  {
+   "headword": "અડેડી",
+   "pos": "વિ, સ્ત્રી.",
+   "gloss": "મેલી. અગલાશ મેલાઈ અગલો મેલો.",
+   "uncertain": true
+  },
+  {
+   "headword": "અંધં",
+   "pos": "ક્રિ",
+   "gloss": "આવ. અચો આવો. અચને આવીશ અચાં આવું અચાંતો, અચાંતી આવુંછું.",
+   "uncertain": true
+  },
+  {
+   "headword": "અનાંવિંજ",
+   "pos": "ક્રિ",
+   "gloss": "આવ જાવ.",
+   "uncertain": true
+  },
+  {
+   "headword": "અચો",
+   "pos": "ના. પૂ.",
+   "gloss": "કચરો.",
+   "uncertain": true
+  },
+  {
+   "headword": "અછો",
+   "pos": "વિ. પૂ.",
+   "gloss": "ધોળો. અછી ધોળી. અછા ધોળા.",
+   "uncertain": false
+  },
+  {
+   "headword": "અજબ્બી",
+   "pos": "ના, સ્ત્રી.",
+   "gloss": "આંગલી, જમો.",
+   "uncertain": false
+  },
+  {
+   "headword": "અજોર",
+   "pos": "ના. પૂ.",
+   "gloss": "ગામની વસ્તીની નજદીકનું ખેતર.",
+   "uncertain": false
+  },
+  {
+   "headword": "અટેછેણું",
+   "pos": "ના. પૂ,",
+   "gloss": "ચાળણી. [આટો ચાળવાનું વાસણ]",
+   "uncertain": false
+  },
+  {
+   "headword": "અટ્ટુ",
+   "pos": "વિ.",
+   "gloss": "આડ.",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 2139,
+ "output_tokens": 527,
+ "cost_usd": 0.0035805
+}

@@ -1,0 +1,647 @@
+{
+ "leaf": 36,
+ "printed_page": "૩૦",
+ "printed_pages": {
+  "sonnet": "૩૦",
+  "helium": "૩૦",
+  "flash": "૩૦"
+ },
+ "entries": [
+  {
+   "id": 574,
+   "status": "agreed",
+   "headword": "ધરગો",
+   "pos": "વિ. પૂ.",
+   "gloss": "ઊંચો, ધરગા ઊંચા, ધરગી, ઊંચી.",
+   "variants": {
+    "sonnet": {
+     "headword": "ધરગો",
+     "pos": "વિ. પૂ.",
+     "gloss": "ઊંચો, ધરગા ઊંચા, ધરગી, ઊંચી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ધરગો",
+     "pos": "વિ. પૂ.",
+     "gloss": "ઊંચો, ધરગા ઊંચા, ધરગી, ઊંચી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ધરગો",
+     "pos": "વિ. પૂ.",
+     "gloss": "ઊંચો, ધરગા ઊંચા, ધરગી, ઊંચી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 575,
+   "status": "agreed",
+   "headword": "ધરી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "તાકું [ભોંતમાં કબાટ કરેલું હોય તે.]",
+   "variants": {
+    "sonnet": {
+     "headword": "ધરી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "તાકું [ભોંતમાં કબાટ કરેલું હોય તે.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ધરી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "તાકું [ભોંતમાં કબાટ કરેલું હોય તે.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ધરી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "તાકું [ભીંતમાં કબાટ કરેલું હોય તે.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 576,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "ધરિયા",
+     "pos": "ના.પૂ.",
+     "gloss": "દરિયો[દરિયાને બહુવચ્ચનનમાંજ બોલેછે.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ધરિયા",
+     "pos": "ના. પૂ.",
+     "gloss": "દરિયો [દરિયાને બહુવચનનમાંજ બોલેછે.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ધરિયા",
+     "pos": "ના.પૂ.",
+     "gloss": "દરિયો[દરિયાને બહુવચનમાંજ બોલેછે.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 577,
+   "status": "agreed",
+   "headword": "ધલવો",
+   "pos": "ના.પૂ.",
+   "gloss": "બોખ, ધલવા, બોખો [ચાંમડાની બોખ.]",
+   "variants": {
+    "sonnet": {
+     "headword": "ધલવો",
+     "pos": "ના.પૂ.",
+     "gloss": "બોખ, ધલવા, બોખો [ચાંમડાની બોખ.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ધલવો",
+     "pos": "ના. પૂ.",
+     "gloss": "બોખ, ધલવા, બોખો [ચાંમડાની બોખ.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ધલવો",
+     "pos": "ના.પૂ.",
+     "gloss": "ખોખ, ધલવા, ખોખા [ચાંમડાની ખોખ.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 578,
+   "status": "agreed",
+   "headword": "ધસ્યો",
+   "pos": "ક્રિ.",
+   "gloss": "પડયો ધસ્યા, પડયા ધસી, પડી.",
+   "variants": {
+    "sonnet": {
+     "headword": "ધસ્યો",
+     "pos": "ક્રિ.",
+     "gloss": "પડયો ધસ્યા, પડયા ધસી, પડી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ધસ્યો",
+     "pos": "ક્રિ.",
+     "gloss": "પડયો ધસ્યા, પડયા ધસી, પડી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ધસ્યો",
+     "pos": "ક્રિ.",
+     "gloss": "પડ્યો ધસ્યા, પડયા ધસી, પડી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 579,
+   "status": "agreed",
+   "headword": "ધ્રા",
+   "pos": "ના. પૂ. અથવા સ્ત્રી.",
+   "gloss": "બીક, ડર.",
+   "variants": {
+    "sonnet": {
+     "headword": "ધ્રા",
+     "pos": "ના. પૂ. અથવા સ્ત્રી.",
+     "gloss": "બીક, ડર.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ધ્રા",
+     "pos": "ના. પૂ. અથવા સ્ત્રી.",
+     "gloss": "બીક, ડર.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ધ્રા",
+     "pos": "ના. પૂ. અથવા સ્ત્રી.",
+     "gloss": "બીક, ડર.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 580,
+   "status": "agreed",
+   "headword": "ધાં",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "રાડ્ય, ફરિયાદ ધાંઉં, ફરિયાદો.",
+   "variants": {
+    "sonnet": {
+     "headword": "ધાં",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "રાડ્ય, ફરિયાદ ધાંઉં, ફરિયાદો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ધાં",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "રાડય, ફરિયાદ ધાંઉં, ફરિયાદો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ધાં",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "રાડ્ય, ફરિયાદ ધાંઉં, ફરિયાદો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 581,
+   "status": "agreed",
+   "headword": "ધાંઈ",
+   "pos": "ના. પૂ.",
+   "gloss": "ધાન્ય, અનાજ.",
+   "variants": {
+    "sonnet": {
+     "headword": "ધાંઈ",
+     "pos": "ના. પૂ.",
+     "gloss": "ધાન્ય, અનાજ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ધાંઈ",
+     "pos": "ના. પૂ.",
+     "gloss": "ધાન્ય, અનાજ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ધાંઈ",
+     "pos": "ના. પૂ.",
+     "gloss": "ધાન્ય, અનાજ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 582,
+   "status": "agreed",
+   "headword": "ધાંધડો",
+   "pos": "ના. પૂ.",
+   "gloss": "ધડધડાટ.",
+   "variants": {
+    "sonnet": {
+     "headword": "ધાંધડો",
+     "pos": "ના. પૂ.",
+     "gloss": "ધડધડાટ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ધાંધડો",
+     "pos": "ના. પૂ.",
+     "gloss": "ધડધડાટ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ધાંધડો",
+     "pos": "ના. પૂ.",
+     "gloss": "ધડધડાટ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 583,
+   "status": "agreed",
+   "headword": "ધાર",
+   "pos": "વિ.",
+   "gloss": "જુદો, જુદા, જુદી, જુદું.",
+   "variants": {
+    "sonnet": {
+     "headword": "ધાર",
+     "pos": "વિ.",
+     "gloss": "જુદો, જુદા, જુદી, જુદું.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ધાર",
+     "pos": "વિ.",
+     "gloss": "જુદો, જુદા, જુદી, જુદું.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ધાર",
+     "pos": "વિ.",
+     "gloss": "જુદો, જુદા, જુદી, જુદું.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 584,
+   "status": "agreed",
+   "headword": "ધારૂ",
+   "pos": "અ.",
+   "gloss": "વિના, વગર.",
+   "variants": {
+    "sonnet": {
+     "headword": "ધારૂ",
+     "pos": "અ.",
+     "gloss": "વિના, વગર.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ધારૂ",
+     "pos": "અ.",
+     "gloss": "વિના, વગર.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ધારૂ",
+     "pos": "અ.",
+     "gloss": "વિના, વગર.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 585,
+   "status": "agreed",
+   "headword": "ધી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "દિકરી ધીયરૂં, દિકરીઓ.",
+   "variants": {
+    "sonnet": {
+     "headword": "ધી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "દિકરી ધીયરૂં, દિકરીઓ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ધી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "દિકરી ધીયરૂં, દિકરીઓ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ધી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "દિકરી ધીયરૂં, દિકરીઓ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 586,
+   "status": "agreed",
+   "headword": "ધૂતો",
+   "pos": "ક્રિ. પૂ.",
+   "gloss": "ધોયો, ધોયું, ધૂતા, ધોયા ધોયાં ધૂતી ધોઈ.",
+   "variants": {
+    "sonnet": {
+     "headword": "ધૂતો",
+     "pos": "ક્રિ. પૂ.",
+     "gloss": "ધોયો, ધોયું, ધૂતા, ધોયા ધોયાં ધૂતી ધોઈ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ધૂતો",
+     "pos": "ક્રિ. પૂ.",
+     "gloss": "ધોયો, ધોયું, ધૂતા, ધોયા ધોયાં ધૂતી ધોઈ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ધૂતો",
+     "pos": "ક્રિ. પૂ.",
+     "gloss": "ધોયો, ધોયું, ધૂતા, ધોયા ધોયાં ધૂતી ધોઈ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 587,
+   "status": "agreed",
+   "headword": "ધૂન",
+   "pos": "વિ.",
+   "gloss": "શ્રેષ્ટ, ઉત્તમ.",
+   "variants": {
+    "sonnet": {
+     "headword": "ધૂન",
+     "pos": "વિ.",
+     "gloss": "શ્રેષ્ટ, ઉત્તમ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ધૂન",
+     "pos": "વિ.",
+     "gloss": "શ્રેષ્ટ, ઉત્તમ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ધૂન",
+     "pos": "વિ.",
+     "gloss": "શ્રેષ્ટ, ઉત્તમ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 588,
+   "status": "agreed",
+   "headword": "ધૂર",
+   "pos": "ના. પૂ.",
+   "gloss": "કુંડળ. [કાનમાં પેહેરવાનાં ચોકડાં]",
+   "variants": {
+    "sonnet": {
+     "headword": "ધૂર",
+     "pos": "ના. પૂ.",
+     "gloss": "કુંડળ. [કાનમાં પેહેરવાનાં ચોકડાં]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ધૂર",
+     "pos": "ના. પૂ.",
+     "gloss": "કુંડળ. [કાનમાં પેહેરવાનાં ચોકડાં]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ધૂર",
+     "pos": "ના. પૂ.",
+     "gloss": "કુંડળ. [કાનમાં પેહેરવાનાં ચોકડાં]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 589,
+   "status": "agreed",
+   "headword": "ધેકી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ઢીંગલી, લૂગડાંની પુતળી.",
+   "variants": {
+    "sonnet": {
+     "headword": "ધેકી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ઢીંગલી, લૂગડાંની પુતળી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ધેકી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ઢીંગલી, લૂગડાંની પુતળી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ધેકી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ઢીંગલી, લૂગડાંની પુતળી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 590,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "ધેજ",
+     "pos": "ના. પૂ.",
+     "gloss": "વાંધો. [છોકરાં રીસાયછે તે]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ધેજ",
+     "pos": "ના. પૂ.",
+     "gloss": "વાંઘો. [છોકરાં રીસાયછે તે]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ધેજ",
+     "pos": "ના. પૂ.",
+     "gloss": "વાંધો. [છોકરું રીસાયછે તે]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 591,
+   "status": "agreed",
+   "headword": "ધેડય",
+   "pos": "ના. સ્ત્રી",
+   "gloss": "ખરજ, ખજવાળ, ચેલ્ય.",
+   "variants": {
+    "sonnet": {
+     "headword": "ધેડય",
+     "pos": "ના. સ્ત્રી",
+     "gloss": "ખરજ, ખજવાળ, ચેલ્ય.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ધેડય",
+     "pos": "ના. સ્ત્રી",
+     "gloss": "ખરજ, ખજવાળ, ચેલ્ય.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ધેડય",
+     "pos": "ના. સ્ત્રી",
+     "gloss": "ખરજ, ખજવાળ, ચેલ્પ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 592,
+   "status": "agreed",
+   "headword": "ધેડયો",
+   "pos": "ક્રિ.",
+   "gloss": "ખેંચ્યો, ઢસરડયો.",
+   "variants": {
+    "sonnet": {
+     "headword": "ધેડયો",
+     "pos": "ક્રિ.",
+     "gloss": "ખેંચ્યો, ઢસરડયો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ધેડયો",
+     "pos": "ક્રિ.",
+     "gloss": "ખેંચ્યો, ઢસરડયો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ધેડયો",
+     "pos": "ક્રિ.",
+     "gloss": "ખેંચ્યો, ઢસરડ્યો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 593,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "ધેણું",
+     "pos": "ના. પૂ.",
+     "gloss": "દૂઝાંણું.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ધેણું",
+     "pos": "ના. પૂ.",
+     "gloss": "દૂઝાણું.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ધૈણું",
+     "pos": "ના. પૂ.",
+     "gloss": "દૂઝાણું.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 594,
+   "status": "agreed",
+   "headword": "ધ્રો",
+   "pos": "ના. પૂ.",
+   "gloss": "ધરો, પાણીનો ધૂનો.",
+   "variants": {
+    "sonnet": {
+     "headword": "ધ્રો",
+     "pos": "ના. પૂ.",
+     "gloss": "ધરો, પાણીનો ધૂનો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ધ્રો",
+     "pos": "ના. પૂ.",
+     "gloss": "ધરો, પાણીનો ધૂનો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ધ્રો",
+     "pos": "ના. પૂ.",
+     "gloss": "ધરો, પાણીનો ધૂનો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 595,
+   "status": "agreed",
+   "headword": "ધ્રોકી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ફાળ, ધાસ્તી.",
+   "variants": {
+    "sonnet": {
+     "headword": "ધ્રોકી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ફાળ, ધાસ્તી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ધ્રોકી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ફાળ, ધાસ્તી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ધ્રોકી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ફાળ, ધાસ્તી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 596,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "ધોબે",
+     "pos": "ક્રિ.",
+     "gloss": "ધ્રુજે. ધોબે તો હાલેછે. ધુજેછે. ધોબાવે હલાવે",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ધોબે",
+     "pos": "ક્રિ.",
+     "gloss": "ધ્રુજે. ધોબેં તો હાલેછે. ધુજેછે. ધોબાવે હલાવે",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ધોખે",
+     "pos": "ક્રિ.",
+     "gloss": "ધ્રુજે. ધોખેતો હાલેછે. ધ્રુજેછે. ધોખાવે હલાવે",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 597,
+   "status": "agreed",
+   "headword": "નઉં",
+   "pos": "વિ. પૂ.",
+   "gloss": "નવો, નવું. નઈં નવી.",
+   "variants": {
+    "sonnet": {
+     "headword": "નઉં",
+     "pos": "વિ. પૂ.",
+     "gloss": "નવો, નવું. નઈં નવી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "નઉં",
+     "pos": "વિ. પૂ.",
+     "gloss": "નવો, નવું. નઈં નવી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "નઉં",
+     "pos": "વિ. પૂ.",
+     "gloss": "નવો, નવું. નઈ નવી.",
+     "uncertain": false
+    }
+   }
+  }
+ ]
+}

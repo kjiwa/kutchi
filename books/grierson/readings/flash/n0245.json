@@ -1,0 +1,173 @@
+{
+ "leaf": 245,
+ "model": "openrouter:google/gemini-3.8-flash",
+ "reasoning": "low",
+ "printed_page": "225",
+ "entries": [
+  {
+   "headword": "Miṇiyā̃ (or mēḍiyā̃) khā̃sō",
+   "pos": "",
+   "gloss": "Best",
+   "uncertain": false
+  },
+  {
+   "headword": "Uchō",
+   "pos": "",
+   "gloss": "High",
+   "uncertain": false
+  },
+  {
+   "headword": "(Un-thī) uchō",
+   "pos": "",
+   "gloss": "Higher",
+   "uncertain": false
+  },
+  {
+   "headword": "Miṇiyā̃ (or mēḍiyā̃) uchō",
+   "pos": "",
+   "gloss": "Highest",
+   "uncertain": false
+  },
+  {
+   "headword": "Ghōḍō",
+   "pos": "",
+   "gloss": "A horse",
+   "uncertain": false
+  },
+  {
+   "headword": "Ghōḍī",
+   "pos": "",
+   "gloss": "A mare",
+   "uncertain": false
+  },
+  {
+   "headword": "Ghōḍā",
+   "pos": "",
+   "gloss": "Horses",
+   "uncertain": false
+  },
+  {
+   "headword": "Ghōḍiū̃, ghōḍyū̃",
+   "pos": "",
+   "gloss": "Mares",
+   "uncertain": false
+  },
+  {
+   "headword": "Ḍhagō",
+   "pos": "",
+   "gloss": "A bull",
+   "uncertain": false
+  },
+  {
+   "headword": "Gō̃",
+   "pos": "",
+   "gloss": "A cow",
+   "uncertain": false
+  },
+  {
+   "headword": "Ḍhagā",
+   "pos": "",
+   "gloss": "Bulls",
+   "uncertain": false
+  },
+  {
+   "headword": "Gō̃yū̃",
+   "pos": "",
+   "gloss": "Cows",
+   "uncertain": false
+  },
+  {
+   "headword": "Kuttō",
+   "pos": "",
+   "gloss": "A dog",
+   "uncertain": false
+  },
+  {
+   "headword": "Kuttī",
+   "pos": "",
+   "gloss": "A bitch",
+   "uncertain": false
+  },
+  {
+   "headword": "Kuttā",
+   "pos": "",
+   "gloss": "Dogs",
+   "uncertain": false
+  },
+  {
+   "headword": "Kuttiū̃, kuttyū̃",
+   "pos": "",
+   "gloss": "Bitches",
+   "uncertain": false
+  },
+  {
+   "headword": "Bakrō",
+   "pos": "",
+   "gloss": "A he goat",
+   "uncertain": false
+  },
+  {
+   "headword": "Bakrī",
+   "pos": "",
+   "gloss": "A female goat",
+   "uncertain": false
+  },
+  {
+   "headword": "Bakrā",
+   "pos": "",
+   "gloss": "Goats",
+   "uncertain": false
+  },
+  {
+   "headword": "Hyẽṇō, aẽṇō",
+   "pos": "",
+   "gloss": "A male deer",
+   "uncertain": false
+  },
+  {
+   "headword": "Hyẽṇī, aēṇī",
+   "pos": "",
+   "gloss": "A female deer",
+   "uncertain": false
+  },
+  {
+   "headword": "Hyẽṇā",
+   "pos": "",
+   "gloss": "Deer",
+   "uncertain": false
+  },
+  {
+   "headword": "Ãū̃ aiyā̃",
+   "pos": "",
+   "gloss": "I am",
+   "uncertain": false
+  },
+  {
+   "headword": "Tū̃ aīyē̃",
+   "pos": "",
+   "gloss": "Thou art",
+   "uncertain": false
+  },
+  {
+   "headword": "Hū ae, ay",
+   "pos": "",
+   "gloss": "He is",
+   "uncertain": false
+  },
+  {
+   "headword": "Asī̃ aīyū̃, ayū̃",
+   "pos": "",
+   "gloss": "We are",
+   "uncertain": false
+  },
+  {
+   "headword": "Ãĩ aīyō, ayō",
+   "pos": "",
+   "gloss": "You are",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 1828,
+ "output_tokens": 1141,
+ "cost_usd": 0.0112995
+}

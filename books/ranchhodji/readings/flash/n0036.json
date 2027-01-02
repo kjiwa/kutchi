@@ -1,0 +1,155 @@
+{
+ "leaf": 36,
+ "model": "openrouter:google/gemini-3.8-flash",
+ "reasoning": "low",
+ "printed_page": "૩૦",
+ "entries": [
+  {
+   "headword": "ધરગો",
+   "pos": "વિ. પૂ.",
+   "gloss": "ઊંચો, ધરગા ઊંચા, ધરગી, ઊંચી.",
+   "uncertain": false
+  },
+  {
+   "headword": "ધરી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "તાકું [ભીંતમાં કબાટ કરેલું હોય તે.]",
+   "uncertain": false
+  },
+  {
+   "headword": "ધરિયા",
+   "pos": "ના.પૂ.",
+   "gloss": "દરિયો[દરિયાને બહુવચનમાંજ બોલેછે.]",
+   "uncertain": false
+  },
+  {
+   "headword": "ધલવો",
+   "pos": "ના.પૂ.",
+   "gloss": "ખોખ, ધલવા, ખોખા [ચાંમડાની ખોખ.]",
+   "uncertain": false
+  },
+  {
+   "headword": "ધસ્યો",
+   "pos": "ક્રિ.",
+   "gloss": "પડ્યો ધસ્યા, પડયા ધસી, પડી.",
+   "uncertain": false
+  },
+  {
+   "headword": "ધ્રા",
+   "pos": "ના. પૂ. અથવા સ્ત્રી.",
+   "gloss": "બીક, ડર.",
+   "uncertain": false
+  },
+  {
+   "headword": "ધાં",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "રાડ્ય, ફરિયાદ ધાંઉં, ફરિયાદો.",
+   "uncertain": false
+  },
+  {
+   "headword": "ધાંઈ",
+   "pos": "ના. પૂ.",
+   "gloss": "ધાન્ય, અનાજ.",
+   "uncertain": false
+  },
+  {
+   "headword": "ધાંધડો",
+   "pos": "ના. પૂ.",
+   "gloss": "ધડધડાટ.",
+   "uncertain": false
+  },
+  {
+   "headword": "ધાર",
+   "pos": "વિ.",
+   "gloss": "જુદો, જુદા, જુદી, જુદું.",
+   "uncertain": false
+  },
+  {
+   "headword": "ધારૂ",
+   "pos": "અ.",
+   "gloss": "વિના, વગર.",
+   "uncertain": false
+  },
+  {
+   "headword": "ધી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "દિકરી ધીયરૂં, દિકરીઓ.",
+   "uncertain": false
+  },
+  {
+   "headword": "ધૂતો",
+   "pos": "ક્રિ. પૂ.",
+   "gloss": "ધોયો, ધોયું, ધૂતા, ધોયા ધોયાં ધૂતી ધોઈ.",
+   "uncertain": false
+  },
+  {
+   "headword": "ધૂન",
+   "pos": "વિ.",
+   "gloss": "શ્રેષ્ટ, ઉત્તમ.",
+   "uncertain": false
+  },
+  {
+   "headword": "ધૂર",
+   "pos": "ના. પૂ.",
+   "gloss": "કુંડળ. [કાનમાં પેહેરવાનાં ચોકડાં]",
+   "uncertain": false
+  },
+  {
+   "headword": "ધેકી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ઢીંગલી, લૂગડાંની પુતળી.",
+   "uncertain": false
+  },
+  {
+   "headword": "ધેજ",
+   "pos": "ના. પૂ.",
+   "gloss": "વાંધો. [છોકરું રીસાયછે તે]",
+   "uncertain": false
+  },
+  {
+   "headword": "ધેડય",
+   "pos": "ના. સ્ત્રી",
+   "gloss": "ખરજ, ખજવાળ, ચેલ્પ.",
+   "uncertain": false
+  },
+  {
+   "headword": "ધેડયો",
+   "pos": "ક્રિ.",
+   "gloss": "ખેંચ્યો, ઢસરડ્યો.",
+   "uncertain": false
+  },
+  {
+   "headword": "ધૈણું",
+   "pos": "ના. પૂ.",
+   "gloss": "દૂઝાણું.",
+   "uncertain": false
+  },
+  {
+   "headword": "ધ્રો",
+   "pos": "ના. પૂ.",
+   "gloss": "ધરો, પાણીનો ધૂનો.",
+   "uncertain": false
+  },
+  {
+   "headword": "ધ્રોકી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ફાળ, ધાસ્તી.",
+   "uncertain": false
+  },
+  {
+   "headword": "ધોખે",
+   "pos": "ક્રિ.",
+   "gloss": "ધ્રુજે. ધોખેતો હાલેછે. ધ્રુજેછે. ધોખાવે હલાવે",
+   "uncertain": false
+  },
+  {
+   "headword": "નઉં",
+   "pos": "વિ. પૂ.",
+   "gloss": "નવો, નવું. નઈ નવી.",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 2151,
+ "output_tokens": 1264,
+ "cost_usd": 0.00635325
+}

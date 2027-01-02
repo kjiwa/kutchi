@@ -1,0 +1,542 @@
+{
+ "leaf": 26,
+ "printed_page": "૨૦",
+ "printed_pages": {
+  "sonnet": "૨૦",
+  "helium": "૨૦",
+  "flash": "૨૦"
+ },
+ "entries": [
+  {
+   "id": 374,
+   "status": "agreed",
+   "headword": "છડો",
+   "pos": "વિ. પૂ.",
+   "gloss": "એકલો, કુટુંબ વગરનો. છડી, એકલી.",
+   "variants": {
+    "sonnet": {
+     "headword": "છડો",
+     "pos": "વિ. પૂ.",
+     "gloss": "એકલો, કુટુંબ વગરનો. છડી, એકલી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "છડો",
+     "pos": "વિ. પૂ.",
+     "gloss": "એકલો, કુટુંબ વગરનો. છડી, એકલી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "છડો",
+     "pos": "વિ. પૂ.",
+     "gloss": "એકલો, કુટુંબ વગરનો. છડી, એકલી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 375,
+   "status": "agreed",
+   "headword": "છડિયો",
+   "pos": "ના. પૂ.",
+   "gloss": "ઉતારૂ, બેસનારો. છડિયા, બેસનારા [ગાડી, વહાણ, આગબોટમાં ચડનારાં.]",
+   "variants": {
+    "sonnet": {
+     "headword": "છડિયો",
+     "pos": "ના. પૂ.",
+     "gloss": "ઉતારૂ, બેસનારો. છડિયા, બેસનારા [ગાડી, વહાણ, આગબોટમાં ચડનારાં.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "છડિયો",
+     "pos": "ના. પૂ.",
+     "gloss": "ઉતારૂ, બેસનારો. છડિયા, બેસનારા [ગાડી, વહાણ, આગબોટમાં ચડનારાં.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "છડિયો",
+     "pos": "ના. પૂ.",
+     "gloss": "ઉતારૂ, બેસનારો. છડિયા, બેસનારા [ગાડી, વહાણ, આગબોટમાં ચડનારાં.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 376,
+   "status": "agreed",
+   "headword": "છડી",
+   "pos": "વિ.",
+   "gloss": "બગડી, સડી.",
+   "variants": {
+    "sonnet": {
+     "headword": "છડી",
+     "pos": "વિ.",
+     "gloss": "બગડી, સડી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "છડી",
+     "pos": "વિ.",
+     "gloss": "બગડી, સડી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "છડી",
+     "pos": "વિ.",
+     "gloss": "બગડી, સડી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 377,
+   "status": "agreed",
+   "headword": "છણી",
+   "pos": "કૃ.",
+   "gloss": "પડી, સટકી. છણ્યો, પડ્યો, સટક્યો.",
+   "variants": {
+    "sonnet": {
+     "headword": "છણી",
+     "pos": "કૃ.",
+     "gloss": "પડી, સટકી. છણ્યો, પડ્યો, સટક્યો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "છણી",
+     "pos": "ક્રિ.",
+     "gloss": "પડી, સટકી. છણ્યો, પડ્યો, સટક્યો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "છણી",
+     "pos": "કૃ.",
+     "gloss": "પડી, સટકી. છણ્યો, પડ્યો, સટક્યો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 378,
+   "status": "agreed",
+   "headword": "છત્તર",
+   "pos": "ના. પૂ.",
+   "gloss": "છત્રી.[વરસાદમાં તથા તડકામાં ઓઢવાની.]",
+   "variants": {
+    "sonnet": {
+     "headword": "છત્તર",
+     "pos": "ના. પૂ.",
+     "gloss": "છત્રી.[વરસાદમાં તથા તડકામાં ઓઢવાની.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "છત્તર",
+     "pos": "ના. પૂ.",
+     "gloss": "છત્રી. [વરસાદમાં તથા તડકામાં ઓઢવાની.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "છત્તર",
+     "pos": "ના. પૂ.",
+     "gloss": "છત્રી. [વરસાદમાં તથા તડકામાં ઓઢવાની.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 379,
+   "status": "agreed",
+   "headword": "છત્તડી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ગાડી ઉપરનો છાંયો.",
+   "variants": {
+    "sonnet": {
+     "headword": "છત્તડી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ગાડી ઉપરનો છાંયો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "છત્તડી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ગાડી ઉપરનો છાંયો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "છત્તડી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ગાડી ઉપરનો છાંયો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 380,
+   "status": "agreed",
+   "headword": "છનીછર",
+   "pos": "ના. પૂ.",
+   "gloss": "શનિશ્ચર, શનિવાર.",
+   "variants": {
+    "sonnet": {
+     "headword": "છનીછર",
+     "pos": "ના. પૂ.",
+     "gloss": "શનિશ્ચર, શનિવાર.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "છનીછર",
+     "pos": "ના. પૂ.",
+     "gloss": "શનિશ્ચર, શનિવાર.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "છનીછર",
+     "pos": "ના. પૂ.",
+     "gloss": "શનિશ્ચર, શનિવાર.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 381,
+   "status": "agreed",
+   "headword": "છનોડ",
+   "pos": "ના. પૂ.",
+   "gloss": "માંડવો. [છાંયો કરવા માંડવો કરવો તે.]",
+   "variants": {
+    "sonnet": {
+     "headword": "છનોડ",
+     "pos": "ના. પૂ.",
+     "gloss": "માંડવો. [છાંયો કરવા માંડવો કરવો તે.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "છનોડ",
+     "pos": "ના. પૂ.",
+     "gloss": "માંડવો. [છાંયો કરવા માંડવો કરવો તે.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "છનોડ",
+     "pos": "ના. પૂ.",
+     "gloss": "માંડવો. [છાંયો કરવા માંડવો કરવો તે.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 382,
+   "status": "agreed",
+   "headword": "છબર",
+   "pos": "ના. સ્ત્રી",
+   "gloss": "એકજાતનું લીલુંઘાસ, દૂર્વા જેવું થાયછે તે.",
+   "variants": {
+    "sonnet": {
+     "headword": "છબર",
+     "pos": "ના. સ્ત્રી",
+     "gloss": "એકજાતનું લીલુંઘાસ, દૂર્વા જેવું થાયછે તે.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "છબર",
+     "pos": "ના. સ્ત્રી",
+     "gloss": "એકજાતનું લીલું ઘાસ, દૂર્વા જેવું થાયછેતે.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "છખ્ખર",
+     "pos": "ના. સ્ત્રી",
+     "gloss": "એકજાતનું લીલું ઘાસ, દૂર્વા જેવું થાયછે તે.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 383,
+   "status": "agreed",
+   "headword": "છરાવે",
+   "pos": "ક્રિ.",
+   "gloss": "ખીજવે. છરાયાંતો, ખીજવુંછું. છરાયાં, ખીજવું.",
+   "variants": {
+    "sonnet": {
+     "headword": "છરાવે",
+     "pos": "ક્રિ.",
+     "gloss": "ખીજવે. છરાયાંતો, ખીજવુંછું. છરાયાં, ખીજવું.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "છરાવે",
+     "pos": "ક્રિ.",
+     "gloss": "ખીજવે. છરાયાંતો, ખીજવું છું. છરાયાં, ખીજવું.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "છરાવે",
+     "pos": "ક્રિ.",
+     "gloss": "ખીજવે. છરાયાંતો, ખીજવુંછું. છરાયાં, ખીજવું.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 384,
+   "status": "agreed",
+   "headword": "છલકો",
+   "pos": "ના. પૂ.",
+   "gloss": "ટુંટીયું, મરકી. [જેને હાલ કોલેરા કહેછે તે.]",
+   "variants": {
+    "sonnet": {
+     "headword": "છલકો",
+     "pos": "ના. પૂ.",
+     "gloss": "ટુંટીયું, મરકી. [જેને હાલ કોલેરા કહેછે તે.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "છલકો",
+     "pos": "ના. પૂ.",
+     "gloss": "ટુંટીયું, મરકી. [જેને હાલ કોલેરા કહેછે તે.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "છલકો",
+     "pos": "ના. પૂ.",
+     "gloss": "દૂંટીયું, મરકી. [જેને હાલ કોલેરા કહેછે તે.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 385,
+   "status": "agreed",
+   "headword": "છલ્લી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "છોલકી, સાદરીની ગુથણીની સુંડલી. છલ્લી યું [છાલની બની માટે] છોલકિયો ટોપલી.",
+   "variants": {
+    "sonnet": {
+     "headword": "છલ્લી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "છોલકી, સાદરીની ગુથણીની સુંડલી. છલ્લી યું [છાલની બની માટે] છોલકિયો ટોપલી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "છલ્લી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "છોલકી, સાદરીની ગુથણીની સુંડલી. છલ્લીયું [છાલની બની માટે] છોલકિયો ટોપલી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "છલ્લી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "છોલકી, સાદરીની ગુથણીની સુંડલી. છલ્લીયું [છાલની બની માટે] છોલકિયો ટોપલી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 386,
+   "status": "agreed",
+   "headword": "છાભાસ",
+   "pos": "અ.",
+   "gloss": "શાબાશ, ધન્ય.",
+   "variants": {
+    "sonnet": {
+     "headword": "છાભાસ",
+     "pos": "અ.",
+     "gloss": "શાબાશ, ધન્ય.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "છાબાસ",
+     "pos": "અ.",
+     "gloss": "શાબાશ, ધન્ય.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "છાભાસ",
+     "pos": "અ.",
+     "gloss": "શાબાશ, ધન્ય.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 387,
+   "status": "agreed",
+   "headword": "છાય",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "છાશ.",
+   "variants": {
+    "sonnet": {
+     "headword": "છાય",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "છાશ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "છાય",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "છાશ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "છાય",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "છારા.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 388,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "છારી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ફુંગી, ક્ષાર. [શરીરઉપર મેલ સુકાઇ જઈ ને ધોળા ડાઘ થાયછે તે.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "છારી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ધુંગી, ક્ષાર. [શરીરઉપર મેલ સૂકાઈ જઈને ધોળા ડાઘ થાયછે તે.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "છારી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "કુંગી, ક્ષાર. [શરીર ઉપર મેલ સૂકાઇ જઇને ધોળા ડાઘ થાયછે તે.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 389,
+   "status": "agreed",
+   "headword": "છાલ",
+   "pos": "ના. પૂ.",
+   "gloss": "છાયલ.[બહુવચનથી રૂપમાં ફેર પડતો નથી].",
+   "variants": {
+    "sonnet": {
+     "headword": "છાલ",
+     "pos": "ના. પૂ.",
+     "gloss": "છાયલ.[બહુવચનથી રૂપમાં ફેર પડતો નથી].",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "છાલ",
+     "pos": "ના. પૂ.",
+     "gloss": "છાયલ. [બહુવચનથી રૂપમાં ફેર પડતો નથી].",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "છાલ",
+     "pos": "ના. પૂ.",
+     "gloss": "છાયલ. [બહુવચનથી રૂપમાં ફેર પડતો નથી].",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 390,
+   "status": "agreed",
+   "headword": "છિદરો",
+   "pos": "વિ. પૂ.",
+   "gloss": "પારવો. છિદરા પારવા. છિદરી પારવી.",
+   "variants": {
+    "sonnet": {
+     "headword": "છિદરો",
+     "pos": "વિ. પૂ.",
+     "gloss": "પારવો. છિદરા પારવા. છિદરી પારવી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "છિદરો",
+     "pos": "વિ. પૂ.",
+     "gloss": "પારવો. છિદરા પારવા. છિદરી પારવી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "છિદરો",
+     "pos": "વિ. પૂ.",
+     "gloss": "પારવો. છિદરા પારવા. છિદરી પારવી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 391,
+   "status": "agreed",
+   "headword": "છિન",
+   "pos": "ક્રિ.",
+   "gloss": "તોડ, કાપ્ય. છિની કાપી, તોડી. છિનિયાંતો તોડુંછું. છિનિયાં તોડું. છિન્યો તોડ્યો.",
+   "variants": {
+    "sonnet": {
+     "headword": "છિન",
+     "pos": "ક્રિ.",
+     "gloss": "તોડ, કાપ્ય. છિની કાપી, તોડી. છિનિયાંતો તોડુંછું. છિનિયાં તોડું. છિન્યો તોડ્યો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "છિન",
+     "pos": "ક્રિ.",
+     "gloss": "તોડ, કાપ્ય. છિની કાપી, તોડી. છિનિયાંતો તોડુંછું. છિનિયાં તોડું. છિન્યો તોડ્યો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "છિન",
+     "pos": "ક્રિ.",
+     "gloss": "તોડ, કાપ્ય. છિની કાપી, તોડી. છિનિયાંતો તોડુંછું. છિનિયાં તોડવું. છિન્યો તોડ્યો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 392,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "છૂ",
+     "pos": "ક્રિ.",
+     "gloss": "અડ્ય. છૂઆંતો અડુંછું. છૂઆં અડું. છૂને અડીશ, છૂતો અડ્યો, છૂઈ અડી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "છૂ",
+     "pos": "ક્રિ.",
+     "gloss": "અડ્ય. છૂયાંતો અડુંછું. છૂયાં અડું. છૂને અડીશ, છૂતો અડ્યો, છૂઈ અડી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "છૂ",
+     "pos": "ક્રિ.",
+     "gloss": "અડ્ય. છૂચ્યાં તો અડું છું. છૂચ્યાં અડવું. છૂને અડોરા, છૂતો અડ્યો, છૂઈ અડી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 393,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "છૂપ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "આડભછેટ. [નહીં અડવું તે.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "છૂય",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "આડભછેટ. [નહીં અડવું તે,]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "છૂપ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "આડભ્રેટ. [નહીં અડવું તે,]",
+     "uncertain": false
+    }
+   }
+  }
+ ]
+}

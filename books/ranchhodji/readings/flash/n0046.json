@@ -1,0 +1,125 @@
+{
+ "leaf": 46,
+ "model": "openrouter:google/gemini-3.8-flash",
+ "reasoning": "low",
+ "printed_page": "૪૦",
+ "entries": [
+  {
+   "headword": "બ્ય",
+   "pos": "વિ.",
+   "gloss": "બે, બિયાર, બીજીવાર.",
+   "uncertain": false
+  },
+  {
+   "headword": "બ્યરો",
+   "pos": "ના. પૂ.",
+   "gloss": "તાવ, જ્વર.",
+   "uncertain": false
+  },
+  {
+   "headword": "બ્યખ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "બથ, બાથ. બ્યખોબ્યખ, બથોબથ.",
+   "uncertain": false
+  },
+  {
+   "headword": "બાંકોડો",
+   "pos": "ના. પૂ.",
+   "gloss": "માથેથી વાંકીવળેલી લાકડી.",
+   "uncertain": false
+  },
+  {
+   "headword": "બાટોર્કો",
+   "pos": "ના. પૂ.",
+   "gloss": "જાડા લોટનો શીરો.",
+   "uncertain": false
+  },
+  {
+   "headword": "બાંબલ",
+   "pos": "ના. પૂ.",
+   "gloss": "બાપજી, [ગુજરાત, કાઠિયાવાડમાં ઘરડાને રૂવેછે ત્યારે “વાય રે બાપજીને વાય” કરીને કુટેછે અને કચ્છમાં “વાય રે બાંબલને વાય” એમ કહેછે.]",
+   "uncertain": false
+  },
+  {
+   "headword": "બારાંસ",
+   "pos": "ના. પૂ.",
+   "gloss": "કપુર.",
+   "uncertain": false
+  },
+  {
+   "headword": "બાળધી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "કંતાનની ગોખ, અને લોઢાનો ડાંધ.",
+   "uncertain": false
+  },
+  {
+   "headword": "બિયો",
+   "pos": "ના. પૂ.",
+   "gloss": "બીજો, બ્યઈ, બીજી.",
+   "uncertain": false
+  },
+  {
+   "headword": "બિરોલી",
+   "pos": "ના. પૂ.",
+   "gloss": "ફોલ્લી.",
+   "uncertain": false
+  },
+  {
+   "headword": "બુઆર",
+   "pos": "ના. પૂ.",
+   "gloss": "પુંજો, કચરો. [બુહાર ઉપરથી]",
+   "uncertain": false
+  },
+  {
+   "headword": "બુઆરી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "સાવરણી.",
+   "uncertain": false
+  },
+  {
+   "headword": "બુચકો",
+   "pos": "ના.પૂ.",
+   "gloss": "બચકો, ગાંસડો. બુજકી, બચકી. [લુગડાંની પોટકી]",
+   "uncertain": false
+  },
+  {
+   "headword": "બુજે",
+   "pos": "ક્રિ",
+   "gloss": "આવડે. બુજાંતો, બુજાંતી, આવડે છે. બુજાં, જાણું. બુજો, જાણો.",
+   "uncertain": false
+  },
+  {
+   "headword": "બુટો",
+   "pos": "ના. પૂ.",
+   "gloss": "ખડીનો ખડીઓ.",
+   "uncertain": false
+  },
+  {
+   "headword": "બુથ",
+   "pos": "ના, પૂ.",
+   "gloss": "ડાચું, મોઢું.",
+   "uncertain": false
+  },
+  {
+   "headword": "બેગાર",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "વેઠ, મફત કામ કરવું તે.",
+   "uncertain": false
+  },
+  {
+   "headword": "બેર",
+   "pos": "ના.પૂ.",
+   "gloss": "બોર, બોરાં. [બોરનાં ઝાડને પણ બેર કહે છે]",
+   "uncertain": false
+  },
+  {
+   "headword": "બોક",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ખોબો, પસલી.",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 2151,
+ "output_tokens": 1048,
+ "cost_usd": 0.00554325
+}

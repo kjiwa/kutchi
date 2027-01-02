@@ -1,0 +1,407 @@
+{
+ "leaf": 62,
+ "printed_page": "૫૬",
+ "printed_pages": {
+  "sonnet": "૫૬",
+  "helium": "૫૬",
+  "flash": "૫૬"
+ },
+ "entries": [
+  {
+   "id": 1078,
+   "status": "agreed",
+   "headword": "શેતર",
+   "pos": "ક્રિ.",
+   "gloss": "સીંચ, શેતરિયાં, સીંચું. શેતરો. સીંચો. શેતરને, સીંચીશ [બી. પૂ. ૧ વચન.]",
+   "variants": {
+    "sonnet": {
+     "headword": "શેતર",
+     "pos": "ક્રિ.",
+     "gloss": "સીંચ, શેતરિયાં, સીંચું. શેતરો. સીંચો. શેતરને, સીંચીશ [બી. પૂ. ૧ વચન.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "શેતર",
+     "pos": "ક્રિ.",
+     "gloss": "સીંચ, શેતરિયાં, સીંચું. શેતરો. સીંચો. શેતરને, સીંચીશ [બી. પૂ. ૧ વચન.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "શેતર",
+     "pos": "ક્રિ.",
+     "gloss": "સીંચ, શેતરિયાં, સીંચ્યું. શેતરો. સીંચો. શેતરને, સીંચીશ [બી. પૂ. ૧ વચન.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1079,
+   "status": "agreed",
+   "headword": "શેવડો",
+   "pos": "ના.પૂ.",
+   "gloss": "શેળો, એક કાંટાવાળું નાનું જનાવર થાયછેતે.",
+   "variants": {
+    "sonnet": {
+     "headword": "શેવડો",
+     "pos": "ના.પૂ.",
+     "gloss": "શેળો, એક કાંટાવાળું નાનું જનાવર થાયછેતે.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "શેવડો",
+     "pos": "ના.પૂ.",
+     "gloss": "શેળો, એક કાંટાવાળું નાનું જનાવર થાયછે તે.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "શેવડો",
+     "pos": "ના. પૂ.",
+     "gloss": "શેળો, એક કાંટાવાળું નાનું જનાવર થાય છે તે.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1080,
+   "status": "agreed",
+   "headword": "શોખ",
+   "pos": "ના. પૂ.",
+   "gloss": "શોક, અફશોશ.",
+   "variants": {
+    "sonnet": {
+     "headword": "શોખ",
+     "pos": "ના. પૂ.",
+     "gloss": "શોક, અફશોશ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "શોખ",
+     "pos": "ના. પૂ.",
+     "gloss": "શોક, અફસોશ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "શોખ",
+     "pos": "ના. પૂ.",
+     "gloss": "શોક, અફશોશ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1081,
+   "status": "agreed",
+   "headword": "સઈ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "એકજાતનું દાણાભરવાનું માપ, તેનું માપ જૂદે જૂદે ઠેકાણે જુદુંછે. દરબારી તોલ ૮માપના સઈ [થાયછે તે.",
+   "variants": {
+    "sonnet": {
+     "headword": "સઈ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "એકજાતનું દાણાભરવાનું માપ, તેનું માપ જૂદે જૂદે ઠેકાણે જુદુંછે. દરબારી તોલ ૮માપના સઈ [થાયછે તે.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "સઈ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "એકજાતનું દાણાભરવાનું માપ, તેનું માપ જૂદે જૂદે ઠેકાણે જુદું છે. દરબારી તોલ ૮ માપના સઈ [થાયછે તે.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સઈ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "એક જાતનું દાણાભરવાનું માપ, તેનું માપ જુદે જુદે ઠેકાણે જુદું છે. દરબારી તોલ ૮માપના સઈ [થાયછે તે.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1082,
+   "status": "agreed",
+   "headword": "સખ્ખર",
+   "pos": "વિ.",
+   "gloss": "સરસ.",
+   "variants": {
+    "sonnet": {
+     "headword": "સખ્ખર",
+     "pos": "વિ.",
+     "gloss": "સરસ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "સખ્ખર",
+     "pos": "વિ.",
+     "gloss": "સરસ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સખ્ખર",
+     "pos": "વિ.",
+     "gloss": "સરસ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1083,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "સચબુચલો",
+     "pos": "વિ. પૂ.",
+     "gloss": "ખરેખરો, સાચેસાચો. સચબુચલી, [સાચી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "સચબુચલો",
+     "pos": "વિ. પૂ.",
+     "gloss": "ખરેખરો, સાચોસાચો. સચબુચલી, [સાચી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સચખુચલો",
+     "pos": "વિ. પૂ.",
+     "gloss": "ખરેખરો, સાચેસાચો. સચખુચલી, [સાચી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1084,
+   "status": "agreed",
+   "headword": "સટ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "દોડ, [દોડવું.] સટુ દોડો.",
+   "variants": {
+    "sonnet": {
+     "headword": "સટ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "દોડ, [દોડવું.] સટુ દોડો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "સટ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "દોડ,[દોડવું.] સટુ દોડો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સટ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "દોડ, [દોડવું.] સટું દોડો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1085,
+   "status": "agreed",
+   "headword": "સડસલો",
+   "pos": "ના. પૂ.",
+   "gloss": "હજારી ગુલ. [પીળા ઘણી પાંખડીવાળા ગલ ગોટા થાયછે તેનો છોડ.]",
+   "variants": {
+    "sonnet": {
+     "headword": "સડસલો",
+     "pos": "ના. પૂ.",
+     "gloss": "હજારી ગુલ. [પીળા ઘણી પાંખડીવાળા ગલ ગોટા થાયછે તેનો છોડ.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "સડસલો",
+     "pos": "ના. પૂ.",
+     "gloss": "હજારી ગુલ. [પીળા ઘણી પાંખડીવાળા ગલ ગોંટા થાયછે તેનો છોડ.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સડસલો",
+     "pos": "ના. પૂ.",
+     "gloss": "હજારી ગુલ. [પીળા ઘણી પાંખડીવાળા ગલ ગોટા થાયછે તેનો છોડ.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1086,
+   "status": "agreed",
+   "headword": "સણુસ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "શરમ, ઓશિઆળ.",
+   "variants": {
+    "sonnet": {
+     "headword": "સણુસ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "શરમ, ઓશિઆળ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "સણુસ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "શરમ, ઓશિઆળ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સણસ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "શરમ, ઓશિઆળ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1087,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "સણાઓ",
+     "pos": "વિ. પૂ.",
+     "gloss": "પાંશરો. સણાઈ, પાંશરી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "સણાઓ",
+     "pos": "વિ. પૂ.",
+     "gloss": "પાંસરો. સણાઈ, પાંસરી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સણાળ્યો",
+     "pos": "વિ. પૂ.",
+     "gloss": "પાંશરો. સણાઈ, પાંશરી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1088,
+   "status": "agreed",
+   "headword": "સત્ત",
+   "pos": "વિ.",
+   "gloss": "સાત.",
+   "variants": {
+    "sonnet": {
+     "headword": "સત્ત",
+     "pos": "વિ.",
+     "gloss": "સાત.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "સત્ત",
+     "pos": "વિ.",
+     "gloss": "સાત.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સત્ત",
+     "pos": "વિ.",
+     "gloss": "સાત.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1089,
+   "status": "agreed",
+   "headword": "સદ",
+   "pos": "ના. પૂ.",
+   "gloss": "સાદ જેમકે ફલાણો §“સદતો” કરે.",
+   "variants": {
+    "sonnet": {
+     "headword": "સદ",
+     "pos": "ના. પૂ.",
+     "gloss": "સાદ જેમકે ફલાણો §“સદતો” કરે.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "સદ",
+     "pos": "ના. પૂ.",
+     "gloss": "સાદ જેમકે ફલાણો §“સદતો” કરે.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સદ",
+     "pos": "ના. પૂ.",
+     "gloss": "સાદ જેમકે ફલાણો ફુ“સદતો” કરે.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1090,
+   "status": "agreed",
+   "headword": "સધપાક",
+   "pos": "ના પૂ.",
+   "gloss": "પેટપીડ.",
+   "variants": {
+    "sonnet": {
+     "headword": "સધપાક",
+     "pos": "ના પૂ.",
+     "gloss": "પેટપીડ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "સધપાક",
+     "pos": "ના પૂ.",
+     "gloss": "પેટપીડ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સધપાક",
+     "pos": "ના પૂ.",
+     "gloss": "પેટપીડ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1091,
+   "status": "agreed",
+   "headword": "સન",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "સારણ. સનુ, સારણો. [નદીનું. પાણી વાડીમાં વાળીલેવું તે.]",
+   "variants": {
+    "sonnet": {
+     "headword": "સન",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "સારણ. સનુ, સારણો. [નદીનું. પાણી વાડીમાં વાળીલેવું તે.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "સન",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "સારણ. સનુ, સારણો. [નદીનું પાણી વાડીમાં વાળીલેવું તે.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સન",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "સારણ. સનુ, સારણા. [નદીનું પાણી વાડીમાં વાળીલેવું તે.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1092,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "સનો",
+     "pos": "વિ",
+     "gloss": "નાનો, ઝીણો. સની, ઝીણી. સનડો, ઝીણકો. સનડી, ઝીણકી. [ગુજરાતમાં નાનાસાથે “સ્નો,સ્ની” જોડીને બોલાયછે, જેમકે, “નાનોસ્નો” “નાનાસ્ના” તે ઉપરથી સનો થયો હશે.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "સનો",
+     "pos": "વિ",
+     "gloss": "નાનો, ઝીણો. સની, ઝીણી. સનડો, ઝીણકો. સનડી, ઝીણકી. [ગુજરાતમાં નાનાસાથે “સૂનો,સૂની” જોડાને બોલાયછે, જેમકે, “નાનોસૂનો” “નાનાસૂની” તે ઉપરથી સનો થયો હશે.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સનો",
+     "pos": "વિ",
+     "gloss": "નાનો, ઝીણો. સની, ઝીણી. સનડો, ઝીણકો. સનડી, ઝીણકી. [ગુજરાતમાં નાનાસાથે “સૂનો, સૂની” જોડીને બોલાયછે, જેમકે, “નાનોસૂનો” “નાનીસૂની” તે ઉપરથી સનો થયો હશે.",
+     "uncertain": false
+    }
+   }
+  }
+ ]
+}

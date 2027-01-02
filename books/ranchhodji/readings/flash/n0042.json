@@ -1,0 +1,125 @@
+{
+ "leaf": 42,
+ "model": "openrouter:google/gemini-3.8-flash",
+ "reasoning": "low",
+ "printed_page": "૩૬",
+ "entries": [
+  {
+   "headword": "પાંપરો",
+   "pos": "ના. પૂ.",
+   "gloss": "પંપાળ, તસ્તી.",
+   "uncertain": false
+  },
+  {
+   "headword": "પામ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ખરજ, ચેલ્પ.",
+   "uncertain": false
+  },
+  {
+   "headword": "પાયો",
+   "pos": "ના. પૂ.",
+   "gloss": "પઈડું. પાયા, પઇડાં.",
+   "uncertain": false
+  },
+  {
+   "headword": "પારીસો",
+   "pos": "ના. પૂ.",
+   "gloss": "પીરસણું, પારીસા, પીરસણા.",
+   "uncertain": false
+  },
+  {
+   "headword": "પારેલો",
+   "pos": "ના. પૂ.",
+   "gloss": "પારેવું, કબુતર. પારેલા, કબૂતરો.",
+   "uncertain": false
+  },
+  {
+   "headword": "પારો",
+   "pos": "ના. પૂ.",
+   "gloss": "પારીયું, [મોરીઆના ઘાટનું લોટીઆ જેવડું માટીનું વાસણ થાય છે.]",
+   "uncertain": false
+  },
+  {
+   "headword": "પાલ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ગુણપાટ.",
+   "uncertain": false
+  },
+  {
+   "headword": "પાલખી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "પલોઠી.",
+   "uncertain": false
+  },
+  {
+   "headword": "પાલો",
+   "pos": "ના. પૂ.",
+   "gloss": "જથો, ઢગલો.[કેરીનો દાબો નાખ્યો હોય, તેને તથા જથ્થાબંધ ગુણો ખડકી મૂકી હોય તેને, “પાલો” કહે છે, પરાળ.",
+   "uncertain": false
+  },
+  {
+   "headword": "પાવડી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "તળાવ વગેરેના કાંઠા બાંધી પગથિઆં મૂક્યાં હોય તે, પાવડાં.",
+   "uncertain": false
+  },
+  {
+   "headword": "પાવ",
+   "pos": "ના. પૂ.",
+   "gloss": "પાયો, ભોંયમાં ખાડો ખોદી અંદર ચણતર કરવું તે.]",
+   "uncertain": false
+  },
+  {
+   "headword": "પ્યાસ",
+   "pos": "ના. પૂ",
+   "gloss": "પે, ખાપ.",
+   "uncertain": false
+  },
+  {
+   "headword": "પીંગોડો",
+   "pos": "ના. પૂ.",
+   "gloss": "ઘોડિયું, પીંગોડા, ઘોડિયાં.",
+   "uncertain": false
+  },
+  {
+   "headword": "પિંજણ",
+   "pos": "ના. સ્ત્રી",
+   "gloss": "કપાસ પીંજવાનું યંત્ર, કપાસ પીંજવું તે.",
+   "uncertain": false
+  },
+  {
+   "headword": "પિષ્ટ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "માર, [શિક્ષા] પિટીઆંતો, મારશું. પિટીઆં, મારું. પિટને, મારીશ.",
+   "uncertain": false
+  },
+  {
+   "headword": "પિટણ",
+   "pos": "ના. પૂ.",
+   "gloss": "કુટણું, છાજિયું.",
+   "uncertain": false
+  },
+  {
+   "headword": "પીટિયાંસ",
+   "pos": "ના.પૂ.",
+   "gloss": "પીટ્યા, [બાઇડીઓ છોકરાંને “પીટ્યા, “રોયા”. કહે છે તે.",
+   "uncertain": false
+  },
+  {
+   "headword": "પિંઢ",
+   "pos": "ના. પૂ.",
+   "gloss": "પંડ, પોતે.",
+   "uncertain": false
+  },
+  {
+   "headword": "પિત્રકારો",
+   "pos": "ના. પૂ.",
+   "gloss": "સાકરકોળું.",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 2151,
+ "output_tokens": 1085,
+ "cost_usd": 0.005682
+}

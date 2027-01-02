@@ -1,0 +1,563 @@
+{
+ "leaf": 48,
+ "printed_page": "૪૨",
+ "printed_pages": {
+  "sonnet": "૪૨",
+  "helium": "૪૨",
+  "flash": "૪૨"
+ },
+ "entries": [
+  {
+   "id": 806,
+   "status": "agreed",
+   "headword": "ભભુલો",
+   "pos": "ના. પૂ.",
+   "gloss": "તપખીર ભરવાની નાની માટીની કુલી.",
+   "variants": {
+    "sonnet": {
+     "headword": "ભભુલો",
+     "pos": "ના. પૂ.",
+     "gloss": "તપખીર ભરવાની નાની માટીની કુલી.",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "ભભુલો",
+     "pos": "ના. પૂ.",
+     "gloss": "તપખીર ભરવાની નાની માટીની કુબી.",
+     "uncertain": true
+    },
+    "flash": {
+     "headword": "ભભુલો",
+     "pos": "ના. પૂ.",
+     "gloss": "તપખીર ભરવાની નાની માટીની કુલી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 807,
+   "status": "agreed",
+   "headword": "ભમરકોર",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ભમરગરિયો.",
+   "variants": {
+    "sonnet": {
+     "headword": "ભમરકોર",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ભમરગરિયો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ભમરકોર",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ભમરગરિયો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ભમરકોર",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ભમરગરિયો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 808,
+   "status": "agreed",
+   "headword": "ભરા",
+   "pos": "અ.",
+   "gloss": "તરફ. જેમકે “હીનભરા” [આ તરફ.]",
+   "variants": {
+    "sonnet": {
+     "headword": "ભરા",
+     "pos": "અ.",
+     "gloss": "તરફ. જેમકે “હીનભરા” [આ તરફ.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ભરા",
+     "pos": "અ.",
+     "gloss": "તરફ. જેમકે “હીનભરા” [આ તરફ.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ભરા",
+     "pos": "અ.",
+     "gloss": "તરફ. જેમકે “હીનભરા” [આ તરફ.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 809,
+   "status": "agreed",
+   "headword": "ભરી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ભરોટું, ભારો.",
+   "variants": {
+    "sonnet": {
+     "headword": "ભરી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ભરોટું, ભારો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ભરી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ભરોટું, ભારો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ભરી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ભરેટું, ભારો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 810,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "ભર્ભો",
+     "pos": "ના. પૂ.",
+     "gloss": "વાસ્તુ, [નવા ઘરમાં રેહેવાઅગાઉ વિધિપૂર્વક ક્રિયા કરીને બ્રહ્મભોજન કરાવેછે તે.]",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "ભર્ગો",
+     "pos": "ના. પૂ.",
+     "gloss": "વાસ્તુ, [નવા ઘરમાં રેહેવા અગાઉ વિધિપૂર્વક ક્રિયા કરીને બ્રહ્મભોજન કરાવે છે. તે.]",
+     "uncertain": true
+    },
+    "flash": {
+     "headword": "ભર્ચા",
+     "pos": "ના. પૂ.",
+     "gloss": "વાસ્તુ, [નવા ઘરમાં રહેવા અગાઉ વિધિપૂર્વક ક્રિયા કરીને બ્રહ્મભોજન કરાવેછે તે.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 811,
+   "status": "agreed",
+   "headword": "ભલા",
+   "pos": "અ.",
+   "gloss": "ઠીક, વારૂ.",
+   "variants": {
+    "sonnet": {
+     "headword": "ભલા",
+     "pos": "અ.",
+     "gloss": "ઠીક, વારૂ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ભલા",
+     "pos": "અ.",
+     "gloss": "ઠીક, વારૂ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ભલા",
+     "pos": "અ.",
+     "gloss": "ઠીક, વારૂ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 812,
+   "status": "agreed",
+   "headword": "ભવ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "મજા.",
+   "variants": {
+    "sonnet": {
+     "headword": "ભવ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "મજા.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ભવ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "મજા.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ભવ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "મજા.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 813,
+   "status": "agreed",
+   "headword": "ભવાડો",
+   "pos": "ના. પૂ.",
+   "gloss": "ફજેતી. [બહુવચનમાં ભવાડા.]",
+   "variants": {
+    "sonnet": {
+     "headword": "ભવાડો",
+     "pos": "ના. પૂ.",
+     "gloss": "ફજેતી. [બહુવચનમાં ભવાડા.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ભવાડો",
+     "pos": "ના. પૂ.",
+     "gloss": "ફજેતી. [બહુવચનમાં ભવાડા.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ભવાડો",
+     "pos": "ના. પૂ.",
+     "gloss": "ફજેતી. [બહુવચનમાં ભવાડા.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 814,
+   "status": "agreed",
+   "headword": "ભા",
+   "pos": "ના. પૂ.",
+   "gloss": "ભાઇ.",
+   "variants": {
+    "sonnet": {
+     "headword": "ભા",
+     "pos": "ના. પૂ.",
+     "gloss": "ભાઇ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ભા",
+     "pos": "ના. પૂ.",
+     "gloss": "ભાઈ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ભા",
+     "pos": "ના. પૂ.",
+     "gloss": "ભાઇ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 815,
+   "status": "agreed",
+   "headword": "ભાંખ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "પ્રાગડ, પરોડિયે જરા ઉજાસ થાયતે.",
+   "variants": {
+    "sonnet": {
+     "headword": "ભાંખ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "પ્રાગડ, પરોડિયે જરા ઉજાસ થાયતે.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ભાંખ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "પ્રાગડ, પરોડિયે જરા ઉજાસ થાયતે.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ભાંખ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "પ્રાગડ, પરોડિયે જરા ઉજાસ થાયતે.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 816,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "ભાગુ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "મગર, [નદિ તળાવમાં નાની નાના થાય છે તે.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ભાગુ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "મગર, [નદિ તળાવમાં નાની નાની થાય છે. તે.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ભાગુ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "મગર, [નદિ તળાવમાં નાની નાની થાય છે તે.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 817,
+   "status": "agreed",
+   "headword": "ભાઠો",
+   "pos": "ના. પૂ.",
+   "gloss": "થોરનો સોટો. ભાઠા, થોરના સોટા.",
+   "variants": {
+    "sonnet": {
+     "headword": "ભાઠો",
+     "pos": "ના. પૂ.",
+     "gloss": "થોરનો સોટો. ભાઠા, થોરના સોટા.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ભાઠો",
+     "pos": "ના. પૂ.",
+     "gloss": "થોરનો સોટો. ભાઠા, થોરના સોટા.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ભાઠો",
+     "pos": "ના. પૂ.",
+     "gloss": "થોરનો સોટો. ભાઠા, થોરના સોટા.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 818,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "ભાણુ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ઘારી, [ચોટલી, ફરતી વાળની વાડ કાતરીને કરે તે.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ભાણ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ધારી, [ચોટલી, ફરતી વાળની વાડ કાતરીને કરે તે.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ભાણ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ધારી, [ચોટલી, ફરતી વાળની વાડ કાતરીને કરે તે.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 819,
+   "status": "agreed",
+   "headword": "ભાંભરકો",
+   "pos": "ના. પૂ.",
+   "gloss": "ભળકડું, મળસકું. ભાંભરકે, ભળકડે.",
+   "variants": {
+    "sonnet": {
+     "headword": "ભાંભરકો",
+     "pos": "ના. પૂ.",
+     "gloss": "ભળકડું, મળસકું. ભાંભરકે, ભળકડે.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ભાંભરકો",
+     "pos": "ના. પૂ.",
+     "gloss": "ભળકડું, મળસકું. ભાંભરકે, ભળકડે.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ભાંભરકો",
+     "pos": "ના. પૂ.",
+     "gloss": "ભળકડું, મળસકું. ભાંભરકે, ભળકડે.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 820,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "ભાભ",
+     "pos": "ના. પૂ.",
+     "gloss": "બાબ, જણસ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ભાભ",
+     "pos": "ના. પૂ.",
+     "gloss": "બાબ, જાણસ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ભાભ",
+     "pos": "ના. પૂ.",
+     "gloss": "બાપ, જણસ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 821,
+   "status": "agreed",
+   "headword": "ભાભી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "મા, જનેતા. [માને ભાભી કહેછે તેમજ ભાઈની વહુને પણ કહેછે.]",
+   "variants": {
+    "sonnet": {
+     "headword": "ભાભી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "મા, જનેતા. [માને ભાભી કહેછે તેમજ ભાઈની વહુને પણ કહેછે.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ભાભી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "મા, જનેતા. [માને ભાભી કહેછે તેમજ ભાઈની વહુને પણ કહેછે.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ભાભી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "મા, જનેતા. [માને ભાભી કહેછે તેમજ ભાઇની વહુને પણ કહેછે.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 822,
+   "status": "agreed",
+   "headword": "ભાની",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "હજામની કોથળી.",
+   "variants": {
+    "sonnet": {
+     "headword": "ભાની",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "હજામની કોથળી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ભાની",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "હજામની કોથળી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ભાની",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "હજામની કોથળી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 823,
+   "status": "agreed",
+   "headword": "ભાવ",
+   "pos": "ના. પૂ",
+   "gloss": "પ્રસાદી.",
+   "variants": {
+    "sonnet": {
+     "headword": "ભાવ",
+     "pos": "ના. પૂ",
+     "gloss": "પ્રસાદી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ભાવ",
+     "pos": "ના. પૂ",
+     "gloss": "પ્રસાદી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ભાવ",
+     "pos": "ના. પૂ",
+     "gloss": "પ્રસાદી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 824,
+   "status": "agreed",
+   "headword": "ભાસે",
+   "pos": "ક્રિ.",
+   "gloss": "દિસે, જણાય.",
+   "variants": {
+    "sonnet": {
+     "headword": "ભાસે",
+     "pos": "ક્રિ.",
+     "gloss": "દિસે, જણાય.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ભાસે",
+     "pos": "ક્રિ.",
+     "gloss": "દિસે, જણાય.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ભાસે",
+     "pos": "ક્રિ.",
+     "gloss": "દિસે, જણાય.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 825,
+   "status": "agreed",
+   "headword": "ભીંગારો",
+   "pos": "ના. પૂ.",
+   "gloss": "ભમરો. ભીંગારી, ભમરી.",
+   "variants": {
+    "sonnet": {
+     "headword": "ભીંગારો",
+     "pos": "ના. પૂ.",
+     "gloss": "ભમરો. ભીંગારી, ભમરી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ભીંગારો",
+     "pos": "ના. પૂ.",
+     "gloss": "ભમરો. ભીંગારી, ભમરી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ભીંગારો",
+     "pos": "ના. પૂ.",
+     "gloss": "ભમરો. ભીંગારી, ભમરી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 826,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "ભોંજણુ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ભમરા. [આંખ ઉપરની કમાન.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ભોંજણ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ભમરાં. [આંખ ઉપરની કમાન.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ભોંજણ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ભમરો. [આંખ ઉપરની કમાન.]",
+     "uncertain": false
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,173 @@
+{
+ "leaf": 243,
+ "model": "openrouter:google/gemini-3.8-flash",
+ "reasoning": "low",
+ "printed_page": "223",
+ "entries": [
+  {
+   "headword": "Pē-jō, pēy-jō",
+   "pos": "",
+   "gloss": "Of fathers,",
+   "uncertain": false
+  },
+  {
+   "headword": "Pē-kē, pēy-kē",
+   "pos": "",
+   "gloss": "To fathers",
+   "uncertain": false
+  },
+  {
+   "headword": "Pē-waṭā̃, pēy-waṭā̃, -nū̃, -thī",
+   "pos": "",
+   "gloss": "From fathers",
+   "uncertain": false
+  },
+  {
+   "headword": "Dhī, ḍīy",
+   "pos": "",
+   "gloss": "A daughter",
+   "uncertain": false
+  },
+  {
+   "headword": "Dhī-jō, ḍiy-jō",
+   "pos": "",
+   "gloss": "Of a daughter",
+   "uncertain": false
+  },
+  {
+   "headword": "Dhī-kē, ḍıy-kē",
+   "pos": "",
+   "gloss": "To a daughter",
+   "uncertain": false
+  },
+  {
+   "headword": "Dhī-waṭā̃, ḍiy-waṭā̃, -nū̃, -thī",
+   "pos": "",
+   "gloss": "From a daughter",
+   "uncertain": false
+  },
+  {
+   "headword": "Ba dhīū̃, ba ḍiyrū̃",
+   "pos": "",
+   "gloss": "Two daughters",
+   "uncertain": false
+  },
+  {
+   "headword": "Dhīū̃, ḍiyrū̃",
+   "pos": "",
+   "gloss": "Daughters",
+   "uncertain": false
+  },
+  {
+   "headword": "Dhīē̃-jō, ḍiyrū̃-jō",
+   "pos": "",
+   "gloss": "Of daughters",
+   "uncertain": false
+  },
+  {
+   "headword": "Dhīē̃-kē, ḍiyrū̃-kē",
+   "pos": "",
+   "gloss": "To daughters",
+   "uncertain": false
+  },
+  {
+   "headword": "Dhīē̃-waṭā̃, ḍiyrū̃-waṭā̃, -nū̃, -thī",
+   "pos": "",
+   "gloss": "From daughters",
+   "uncertain": false
+  },
+  {
+   "headword": "Khāsō māḍū",
+   "pos": "",
+   "gloss": "A good man",
+   "uncertain": false
+  },
+  {
+   "headword": "Khāsē māḍū-jō",
+   "pos": "",
+   "gloss": "Of a good man",
+   "uncertain": false
+  },
+  {
+   "headword": "Khāsē māḍū-kē",
+   "pos": "",
+   "gloss": "To a good man",
+   "uncertain": false
+  },
+  {
+   "headword": "Khāsē māḍū-waṭā̃, -nū̃, -thī",
+   "pos": "",
+   "gloss": "From a good man",
+   "uncertain": false
+  },
+  {
+   "headword": "Ba khāsā māḍū",
+   "pos": "",
+   "gloss": "Two good men",
+   "uncertain": false
+  },
+  {
+   "headword": "Khāsā māḍū",
+   "pos": "",
+   "gloss": "Good men",
+   "uncertain": false
+  },
+  {
+   "headword": "Khāsē̃ māḍuē̃-jō",
+   "pos": "",
+   "gloss": "Of good men",
+   "uncertain": false
+  },
+  {
+   "headword": "Khāsē̃ māḍuē̃-kē",
+   "pos": "",
+   "gloss": "To good men",
+   "uncertain": false
+  },
+  {
+   "headword": "Khāsē̃ māḍuē̃-waṭā̃, -nū̃, -thī",
+   "pos": "",
+   "gloss": "From good men",
+   "uncertain": false
+  },
+  {
+   "headword": "Khāsī bāeḍī",
+   "pos": "",
+   "gloss": "A good woman",
+   "uncertain": false
+  },
+  {
+   "headword": "Bhuchhaḍō chhōkrō",
+   "pos": "",
+   "gloss": "A bad boy",
+   "uncertain": false
+  },
+  {
+   "headword": "Khāsyū̃ bāeḍīū̃",
+   "pos": "",
+   "gloss": "Good women",
+   "uncertain": false
+  },
+  {
+   "headword": "Bhuchhaṛī chhōkrī",
+   "pos": "",
+   "gloss": "A bad girl",
+   "uncertain": false
+  },
+  {
+   "headword": "Khāsō",
+   "pos": "",
+   "gloss": "Good",
+   "uncertain": false
+  },
+  {
+   "headword": "(Un-thī) khāsō",
+   "pos": "",
+   "gloss": "Better",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 1828,
+ "output_tokens": 1329,
+ "cost_usd": 0.0127095
+}

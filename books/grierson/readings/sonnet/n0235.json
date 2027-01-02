@@ -1,0 +1,161 @@
+{
+ "leaf": 235,
+ "model": "openrouter:anthropic/claude-sonnet-5.6",
+ "reasoning": null,
+ "printed_page": "215",
+ "entries": [
+  {
+   "headword": "Hikḍō",
+   "pos": "",
+   "gloss": "One",
+   "uncertain": false
+  },
+  {
+   "headword": "Ba",
+   "pos": "",
+   "gloss": "Two",
+   "uncertain": false
+  },
+  {
+   "headword": "Trē",
+   "pos": "",
+   "gloss": "Three",
+   "uncertain": false
+  },
+  {
+   "headword": "Chār",
+   "pos": "",
+   "gloss": "Four",
+   "uncertain": false
+  },
+  {
+   "headword": "Panj",
+   "pos": "",
+   "gloss": "Five",
+   "uncertain": false
+  },
+  {
+   "headword": "Chha",
+   "pos": "",
+   "gloss": "Six",
+   "uncertain": false
+  },
+  {
+   "headword": "Satta",
+   "pos": "",
+   "gloss": "Seven",
+   "uncertain": false
+  },
+  {
+   "headword": "Aṭṭha",
+   "pos": "",
+   "gloss": "Eight",
+   "uncertain": false
+  },
+  {
+   "headword": "Nō",
+   "pos": "",
+   "gloss": "Nine",
+   "uncertain": false
+  },
+  {
+   "headword": "Ḍō",
+   "pos": "",
+   "gloss": "Ten",
+   "uncertain": false
+  },
+  {
+   "headword": "Vī, vīy",
+   "pos": "",
+   "gloss": "Twenty",
+   "uncertain": false
+  },
+  {
+   "headword": "Panjā, pinjhā",
+   "pos": "",
+   "gloss": "Fifty",
+   "uncertain": false
+  },
+  {
+   "headword": "Sō",
+   "pos": "",
+   "gloss": "Hundred",
+   "uncertain": false
+  },
+  {
+   "headword": "Ãū̃",
+   "pos": "",
+   "gloss": "I",
+   "uncertain": true
+  },
+  {
+   "headword": "Mū̃-jō",
+   "pos": "",
+   "gloss": "Of me",
+   "uncertain": false
+  },
+  {
+   "headword": "Mū̃-jō",
+   "pos": "",
+   "gloss": "Mine",
+   "uncertain": false
+  },
+  {
+   "headword": "Asī̃, pāṇ",
+   "pos": "",
+   "gloss": "We",
+   "uncertain": false
+  },
+  {
+   "headword": "Asā̃-jō, pā̃-jō",
+   "pos": "",
+   "gloss": "Of us",
+   "uncertain": false
+  },
+  {
+   "headword": "Asā̃-jō, pā̃-jō",
+   "pos": "",
+   "gloss": "Our",
+   "uncertain": false
+  },
+  {
+   "headword": "Tū̃",
+   "pos": "",
+   "gloss": "Thou",
+   "uncertain": false
+  },
+  {
+   "headword": "Tō-jō",
+   "pos": "",
+   "gloss": "Of thee",
+   "uncertain": false
+  },
+  {
+   "headword": "Tō-jō",
+   "pos": "",
+   "gloss": "Thine",
+   "uncertain": false
+  },
+  {
+   "headword": "Ā̃ī̃",
+   "pos": "",
+   "gloss": "You",
+   "uncertain": true
+  },
+  {
+   "headword": "Ā̃-jō",
+   "pos": "",
+   "gloss": "Of you",
+   "uncertain": true
+  },
+  {
+   "headword": "Ā̃-jō",
+   "pos": "",
+   "gloss": "Your",
+   "uncertain": true
+  }
+ ],
+ "input_tokens": 6019,
+ "output_tokens": 1301,
+ "cost_usd": 0.025048
+}

@@ -1,0 +1,143 @@
+{
+ "leaf": 24,
+ "model": "openrouter:google/gemini-3.8-flash",
+ "reasoning": "low",
+ "printed_page": "૧૯",
+ "entries": [
+  {
+   "headword": "ચાડીકો",
+   "pos": "ના. પૂ.",
+   "gloss": "વાહન. ચડવાનું.",
+   "uncertain": false
+  },
+  {
+   "headword": "ચાંચીચુગલી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ચાડી, આઘીપાછી વાત.",
+   "uncertain": false
+  },
+  {
+   "headword": "ચાંવત અથવા ચાંત",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ચિવટ.",
+   "uncertain": false
+  },
+  {
+   "headword": "ચાસટીઓ અથવા છાસટીઓ",
+   "pos": "ના. પૂ.",
+   "gloss": "ઉનાલુ જુવાર, [એ માલ છાસઠ દિવસે પાકે છે તેથી એને છાસટીઓ કહે છે.]",
+   "uncertain": false
+  },
+  {
+   "headword": "ચિડિયાં",
+   "pos": "ના. પૂ.",
+   "gloss": "એક જાતનાં કાચનાં મોતી.",
+   "uncertain": false
+  },
+  {
+   "headword": "ચુવ્યાક",
+   "pos": "ના. પૂ.",
+   "gloss": "ચુવો, [નળીઆમાંથી પાણી ઘરમાં પડે તે.]",
+   "uncertain": false
+  },
+  {
+   "headword": "ચૂકો",
+   "pos": "ક્રિ.",
+   "gloss": "થઇ રહ્યો, રહ્યું, પત્યું.",
+   "uncertain": false
+  },
+  {
+   "headword": "ચૂંજ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ચાંચ. ચૂંજુ, ચાંચો.",
+   "uncertain": false
+  },
+  {
+   "headword": "ચૂંઢ",
+   "pos": "ક્રિ.",
+   "gloss": "ચુંટ, વિણ્ય, તોડ. ચુંઢીઆંતો, વીણું છું, તોડું છું. ચુંઢને, વીણીશ, તોડીશ. ચુંઢણ વીણવા, તોડવા.",
+   "uncertain": false
+  },
+  {
+   "headword": "ચુધડો",
+   "pos": "ના. પૂ.",
+   "gloss": "બખીલ, કૃપણ, શૂમ. [નારીજાતિમાં ચુધડી.]",
+   "uncertain": false
+  },
+  {
+   "headword": "ચૂન",
+   "pos": "ના. પૂ.",
+   "gloss": "ચૂનો.",
+   "uncertain": false
+  },
+  {
+   "headword": "ચૂમખી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ચોંટિઓ. ચુમખિયું ચોંટિઓ.",
+   "uncertain": false
+  },
+  {
+   "headword": "ચૂરો",
+   "pos": "ના. પૂ.",
+   "gloss": "નેહેરું, નાળું.",
+   "uncertain": false
+  },
+  {
+   "headword": "ચેણી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ચોરણી. ચેણ્યો, ચોરણો.",
+   "uncertain": false
+  },
+  {
+   "headword": "ચેલ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "કેડ.",
+   "uncertain": false
+  },
+  {
+   "headword": "ચેલીઓ",
+   "pos": "ના. પૂ.",
+   "gloss": "સૂતરનો કેડે બાંધવાનો દોરો. [કંદોરો.]",
+   "uncertain": false
+  },
+  {
+   "headword": "ચોટીઓ",
+   "pos": "ના. પૂ.",
+   "gloss": "રાશ. [બળદને બાંધવાનું દોરડું.]",
+   "uncertain": false
+  },
+  {
+   "headword": "ચોણુ",
+   "pos": "ક્રિ.",
+   "gloss": "કહેવા.",
+   "uncertain": false
+  },
+  {
+   "headword": "ચોપો",
+   "pos": "ના. પૂ.",
+   "gloss": "ઢોર. ચોપાં, ઢોરાં. [ચારપગાં.]",
+   "uncertain": false
+  },
+  {
+   "headword": "ચોમલ",
+   "pos": "અ.",
+   "gloss": "ચોમેર, ચારેતરફ.",
+   "uncertain": false
+  },
+  {
+   "headword": "ચોવાખો",
+   "pos": "ક્રિ.",
+   "gloss": "કહેવાશે.",
+   "uncertain": false
+  },
+  {
+   "headword": "ચોરાવ",
+   "pos": "ક્રિ.",
+   "gloss": "ખીજવ. ચોરાવે, ખીજવે. ચોરાવને",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 2151,
+ "output_tokens": 1216,
+ "cost_usd": 0.00617325
+}

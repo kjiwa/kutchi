@@ -1,0 +1,137 @@
+{
+ "leaf": 30,
+ "model": "openrouter:anthropic/claude-sonnet-5.6",
+ "reasoning": null,
+ "printed_page": "૨૪",
+ "entries": [
+  {
+   "headword": "ટોલ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "દાગીના, ઘરેણાં. [આ શબ્દ બહુવચનમાંજ. બોલાયછે.]",
+   "uncertain": false
+  },
+  {
+   "headword": "ટોલર અથવા ટોલો",
+   "pos": "ના. પૂ.",
+   "gloss": "જૂ. ટોલા જૂઓ.",
+   "uncertain": false
+  },
+  {
+   "headword": "ટંગ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ટાંગ. ટંગુ ટાંગા.",
+   "uncertain": false
+  },
+  {
+   "headword": "ઠકા",
+   "pos": "ના. પૂ.",
+   "gloss": "અવાજ.",
+   "uncertain": false
+  },
+  {
+   "headword": "ઠાઉકો",
+   "pos": "વિ. પૂ.",
+   "gloss": "ખરો, વાજબી. ઠાઉકી ખરી.",
+   "uncertain": false
+  },
+  {
+   "headword": "ઠાંઠ",
+   "pos": "ના. પૂ.",
+   "gloss": "મોટો ત્રાંસ.",
+   "uncertain": false
+  },
+  {
+   "headword": "ઠાંઠડી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "થારડી, નાની થાળી.",
+   "uncertain": false
+  },
+  {
+   "headword": "ઠાંઠારો",
+   "pos": "ના. પૂ.",
+   "gloss": "કંસારો, વાસણ વેચનારો.",
+   "uncertain": true
+  },
+  {
+   "headword": "ઠીંડો",
+   "pos": "ના. પૂ.",
+   "gloss": "વિંધ, કાણું. ઠીંડા કાણાં.",
+   "uncertain": false
+  },
+  {
+   "headword": "ઠુંઠ",
+   "pos": "ના.સ્ત્રી.",
+   "gloss": "કોણી. ઠુંઠુ કોણિઓ, ઝાડનું થડ. [ભોડિયું.]",
+   "uncertain": false
+  },
+  {
+   "headword": "ઠેક",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ઠેકડો, ભૂસ્કો. ઠેંકલા ભૂસ્કા",
+   "uncertain": false
+  },
+  {
+   "headword": "ઠોડો",
+   "pos": "ના. પૂ.",
+   "gloss": "મૂંડો. ઠોડૅ મૂંડ. ઠોડી મૂંડી.",
+   "uncertain": false
+  },
+  {
+   "headword": "ઠોલો",
+   "pos": "ના. પૂ.",
+   "gloss": "ચાંચથી ઠોલવું તે.",
+   "uncertain": false
+  },
+  {
+   "headword": "ડખ્ખો",
+   "pos": "ના. પૂ.",
+   "gloss": "તકરાર, વાંધો.",
+   "uncertain": true
+  },
+  {
+   "headword": "ડબી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ટોપી. ડબિયું ટોપિઓ.",
+   "uncertain": false
+  },
+  {
+   "headword": "ડને",
+   "pos": "ક્રિ.",
+   "gloss": "દઈશ. [બીજા પુરૂષ ને એક વચનમાં.]",
+   "uncertain": false
+  },
+  {
+   "headword": "ડર",
+   "pos": "વિ.",
+   "gloss": "મૂર્ખ.",
+   "uncertain": false
+  },
+  {
+   "headword": "ડાંગર",
+   "pos": "ના. પૂ.",
+   "gloss": "કોળું.",
+   "uncertain": false
+  },
+  {
+   "headword": "ડાંડર",
+   "pos": "ના. પૂ.",
+   "gloss": "બાજરીનો ચરો.",
+   "uncertain": false
+  },
+  {
+   "headword": "ડાય",
+   "pos": "ના. પૂ",
+   "gloss": "ડાબો. ડાઈ ડાબી.",
+   "uncertain": false
+  },
+  {
+   "headword": "ડાવ",
+   "pos": "વિ.",
+   "gloss": "ડાહ્યો, ડાહી. [બહુવચનમાં રૂપ બદલાતું નથી]",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 4202,
+ "output_tokens": 2510,
+ "cost_usd": 0.033504
+}

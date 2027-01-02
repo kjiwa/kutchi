@@ -1,0 +1,584 @@
+{
+ "leaf": 64,
+ "printed_page": "૫૮",
+ "printed_pages": {
+  "sonnet": "૫૯",
+  "helium": "૫૯",
+  "flash": "૫૯"
+ },
+ "entries": [
+  {
+   "id": 1117,
+   "status": "agreed",
+   "headword": "સારૂ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ધાર, અણી. [કોઇ હથિઆરને અણી કાઢવી હોય ત્યારે તેને સોના વગેરે કારીગર “સારૂ” કહેછે.]",
+   "variants": {
+    "sonnet": {
+     "headword": "સારૂ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ધાર, અણી. [કોઇ હથિઆરને અણી કાઢવી હોય ત્યારે તેને સોના વગેરે કારીગર “સારૂ” કહેછે.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "સારૂ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ધાર, અણી. [કોઇ હથિઆરને અણી કાઢવી હોય ત્યારે તેને સોના વગેરે કારીગર “સારૂ” કહેછે.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સારૂ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ધાર, અણી. [કોઇ હથિઆરને અણી કાઢવી હોય ત્યારે તેને સોની વગેરે કારીગર \"સારૂ\" કહે છે.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1118,
+   "status": "agreed",
+   "headword": "સાલ",
+   "pos": "ના.પૂ.",
+   "gloss": "સાળો,વહુનોભાઇ.[સાળીને પણ “સાલ”કહેછે.",
+   "variants": {
+    "sonnet": {
+     "headword": "સાલ",
+     "pos": "ના.પૂ.",
+     "gloss": "સાળો,વહુનોભાઇ.[સાળીને પણ “સાલ”કહેછે.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "સાલ",
+     "pos": "ના.પૂ.",
+     "gloss": "સાળો, વહુનો ભાઇ. [સાળીને પણ “સાલ” કહેછે.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સાલ",
+     "pos": "ના.પૂ.",
+     "gloss": "સાળો, વહુનો ભાઇ. [સાળીને પણ \"સાલ\" કહે છે.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1119,
+   "status": "agreed",
+   "headword": "સાવરો",
+   "pos": "ના. પૂ.",
+   "gloss": "સાસરૂં.",
+   "variants": {
+    "sonnet": {
+     "headword": "સાવરો",
+     "pos": "ના. પૂ.",
+     "gloss": "સાસરૂં.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "સાવરો",
+     "pos": "ના. પૂ.",
+     "gloss": "સાસરું.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સાવરો",
+     "pos": "ના. પૂ.",
+     "gloss": "સાસરૂં.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1120,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "સી",
+     "pos": "ના. પૂ.",
+     "gloss": "ટાઢ, ઠંડ. [શિત ઉપરથી.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "સીં",
+     "pos": "ના. પૂ.",
+     "gloss": "ટાઢ, ઠંડ. [શિત ઉપરથી.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સીં",
+     "pos": "ના. પૂ.",
+     "gloss": "ટાઢ, ઠંડ. [શિત ઉપરથી.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1121,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "સિચ્ચો",
+     "pos": "ના. પૂ.",
+     "gloss": "સોસું.",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "સિઓ",
+     "pos": "ના. પૂ.",
+     "gloss": "સોસું.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સિચ્યો",
+     "pos": "ના. પૂ.",
+     "gloss": "સોસું.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1122,
+   "status": "agreed",
+   "headword": "સિકણું",
+   "pos": "વિ.",
+   "gloss": "બભુક્ષત, ભિખારી. [બીજાની પાસે ખાવાની જણસ દેખી ખાવાની લાલચ કરનાર.]",
+   "variants": {
+    "sonnet": {
+     "headword": "સિકણું",
+     "pos": "વિ.",
+     "gloss": "બભુક્ષત, ભિખારી. [બીજાની પાસે ખાવાની જણસ દેખી ખાવાની લાલચ કરનાર.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "સિકણું",
+     "pos": "વિ.",
+     "gloss": "બભુક્ષત, ભિખારી. [બીજાની પાસે ખાવાની જાણસ દેખી ખાવાની લાલચ કરનાર.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સિકણું",
+     "pos": "વિ.",
+     "gloss": "બભુક્ષત, ભિખારી. [બીજાની પાસે ખાવાની જણસ દેખી ખાવાની લાલચ કરનાર.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1123,
+   "status": "agreed",
+   "headword": "સીચેંણી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "હાથલો, શીરો ગસવાનો લાકડાનોતાવેથો.",
+   "variants": {
+    "sonnet": {
+     "headword": "સીચેંણી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "હાથલો, શીરો ગસવાનો લાકડાનોતાવેથો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "સીચેંણી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "હાથલો, શીરો ગસવાનો લાકડાનો તાવેથો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સીચેંણી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "હાથલો, શીરો ઘસવાનો લાકડાનો તાવેથો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1124,
+   "status": "agreed",
+   "headword": "સીંધર",
+   "pos": "ના. પૂ.",
+   "gloss": "સિંદૂર.",
+   "variants": {
+    "sonnet": {
+     "headword": "સીંધર",
+     "pos": "ના. પૂ.",
+     "gloss": "સિંદૂર.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "સીંધર",
+     "pos": "ના. પૂ.",
+     "gloss": "સિંદૂર.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સીંધર",
+     "pos": "ના. પૂ.",
+     "gloss": "સિંદૂર.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1125,
+   "status": "agreed",
+   "headword": "સિયો",
+   "pos": "વિ. પૂ.",
+   "gloss": "ટાઢો. [નારી જાતીમાં “થધી”.]",
+   "variants": {
+    "sonnet": {
+     "headword": "સિયો",
+     "pos": "વિ. પૂ.",
+     "gloss": "ટાઢો. [નારી જાતીમાં “થધી”.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "સિયો",
+     "pos": "વિ. પૂ.",
+     "gloss": "ટાઢો. [નારી જાતીમાં “થધી”.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સિયો",
+     "pos": "વિ. પૂ.",
+     "gloss": "ટાઢો. [નારી જાતીમાં \"યથી\".]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1126,
+   "status": "agreed",
+   "headword": "સિયાસાગવા",
+   "pos": "ના. પૂ.",
+   "gloss": "સગાવહાલા.",
+   "variants": {
+    "sonnet": {
+     "headword": "સિયાસાગવા",
+     "pos": "ના. પૂ.",
+     "gloss": "સગાવહાલા.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "સિયાસાગવા",
+     "pos": "ના. પૂ.",
+     "gloss": "સગાવહાલા.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સિયાસાગવા",
+     "pos": "ના. પૂ.",
+     "gloss": "સગાવહાલા.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1127,
+   "status": "agreed",
+   "headword": "સિરા",
+   "pos": "ના. પૂ.",
+   "gloss": "શીળી.",
+   "variants": {
+    "sonnet": {
+     "headword": "સિરા",
+     "pos": "ના. પૂ.",
+     "gloss": "શીળી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "સિરા",
+     "pos": "ના. પૂ.",
+     "gloss": "શીળી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સિરા",
+     "pos": "ના. પૂ.",
+     "gloss": "શીળી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1128,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "સુઈ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "સોય. સુયું, સોયો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "સુઇ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "સોય. સુયું, સોયો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સુઇ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "સોય. સુયું, સોયો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1129,
+   "status": "agreed",
+   "headword": "સૂકણ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "સૂકવણી.",
+   "variants": {
+    "sonnet": {
+     "headword": "સૂકણ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "સૂકવણી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "સૂકણ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "સૂકવણી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સૂકણ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "સૂકવણી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1130,
+   "status": "agreed",
+   "headword": "સૂખા",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "માનતા.",
+   "variants": {
+    "sonnet": {
+     "headword": "સૂખા",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "માનતા.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "સૂખા",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "માનતા.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સૂખા",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "માનતા.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1131,
+   "status": "agreed",
+   "headword": "સૂજી",
+   "pos": "ના. પૂ.",
+   "gloss": "દરજી. સૂજણ, દરજણ.",
+   "variants": {
+    "sonnet": {
+     "headword": "સૂજી",
+     "pos": "ના. પૂ.",
+     "gloss": "દરજી. સૂજણ, દરજણ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "સૂજી",
+     "pos": "ના. પૂ.",
+     "gloss": "દરજી. સૂજણ, દરજણ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સૂજી",
+     "pos": "ના. પૂ.",
+     "gloss": "દરજી. સૂજણ, દરજણ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1132,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "સુણાઈ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "સરણાઈ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "સુણાઇ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "સરણાઇ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સુણાઇ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "સરણાઈ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1133,
+   "status": "agreed",
+   "headword": "સૂતણી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "સૂતળી.",
+   "variants": {
+    "sonnet": {
+     "headword": "સૂતણી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "સૂતળી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "સૂતણી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "સૂતળી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સૂતંણી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "સૂતળી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1134,
+   "status": "agreed",
+   "headword": "સૂતરાડૅ",
+   "pos": "ના.પૂ.",
+   "gloss": "સૂતાર.",
+   "variants": {
+    "sonnet": {
+     "headword": "સૂતરાડૅ",
+     "pos": "ના.પૂ.",
+     "gloss": "સૂતાર.",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "સૂતરાઉ",
+     "pos": "ના.પૂ.",
+     "gloss": "સૂતાર.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સૂતરાડૅ",
+     "pos": "ના.પૂ.",
+     "gloss": "સૂતાર.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1135,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "સૂથ્થણ",
+     "pos": "ના.પૂ.",
+     "gloss": "ચોરણો. સુથણી, ચોરણી.",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "સૂથણ",
+     "pos": "ના.પૂ.",
+     "gloss": "ચોરણો. સુથણી, ચોરણી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સૂથણ",
+     "pos": "ના.પૂ.",
+     "gloss": "ચોરણો. સુથણી, ચોરણી. [બોલાય છે.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1136,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "સૂપ્પ",
+     "pos": "ના.પૂ.",
+     "gloss": "સુપડું.[આ શબ્દ બહુવચનમાં પણ એમજબોલાયછે.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "સૂપ્ય",
+     "pos": "ના.પૂ.",
+     "gloss": "સુપડું. [આ શબ્દ બહુવચનમાં પણ એમજ બોલાયછે.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સૂપ્યુ",
+     "pos": "ના.પૂ.",
+     "gloss": "સુપડું. [આ શબ્દ બહુવચનમાં પણ એમજ",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1137,
+   "status": "agreed",
+   "headword": "સૂરો અથવા સરો.",
+   "pos": "",
+   "gloss": "સુગંધદાર. સૂરોતેલ, ધૂપેલ તેલ. સૂરાણ, સુગંધદાર પદાર્થ.[કપુરકાચલી, વાળો, મોથ, પડીવગેરે એકઠા પદાર્થને “સુરાણ”કહેછે.]",
+   "variants": {
+    "sonnet": {
+     "headword": "સૂરો અથવા સરો.",
+     "pos": "",
+     "gloss": "સુગંધદાર. સૂરોતેલ, ધૂપેલ તેલ. સૂરાણ, સુગંધદાર પદાર્થ.[કપુરકાચલી, વાળો, મોથ, પડીવગેરે એકઠા પદાર્થને “સુરાણ”કહેછે.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "સૂરો અથવા સરો",
+     "pos": "",
+     "gloss": "સુગંધદાર. સૂરોતેલ, ધૂપેલ તેલ. સૂરાણ, સુગંધદાર પદાર્થ. [કપુરકાચલી, વાળો, મોથ, પડી વગેરે એકઠા પદાર્થને “સુરાણ” કહેછે.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સૂરો અથવા સરો.",
+     "pos": "",
+     "gloss": "સુગંધદાર. સૂરોતેલ, ધૂપેલ તેલ. સૂરાણ, સુગંધદાર પદાર્થ. [કપુરકાચલી, વાળો, મોથ, પડીવગેરે એકઠા પદાર્થને \"સુરાણ\" કહે છે.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 1138,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "સૂરંગલી",
+     "pos": "ના.સ્ત્રી.",
+     "gloss": "સુઘરી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "સૂરંગલી",
+     "pos": "ના.સ્ત્રી.",
+     "gloss": "સુધરી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "સૂરંગલી",
+     "pos": "ના.સ્ત્રી.",
+     "gloss": "સુધરી.",
+     "uncertain": false
+    }
+   }
+  }
+ ]
+}

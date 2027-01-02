@@ -1,0 +1,599 @@
+{
+ "leaf": 31,
+ "printed_page": "૨૫",
+ "printed_pages": {
+  "sonnet": "૨૫",
+  "helium": "૨૫",
+  "flash": "૨૫"
+ },
+ "entries": [
+  {
+   "id": 471,
+   "status": "agreed",
+   "headword": "ડારો",
+   "pos": "ના. પૂ.",
+   "gloss": "જાડો લોટ.",
+   "variants": {
+    "sonnet": {
+     "headword": "ડારો",
+     "pos": "ના. પૂ.",
+     "gloss": "જાડો લોટ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ડારો",
+     "pos": "ના. પૂ.",
+     "gloss": "જાડો લોટ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ડારો",
+     "pos": "ના. પૂ.",
+     "gloss": "જાડો લોટ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 472,
+   "status": "agreed",
+   "headword": "ડિયણ",
+   "pos": "ક્રિ.",
+   "gloss": "દેવા.",
+   "variants": {
+    "sonnet": {
+     "headword": "ડિયણ",
+     "pos": "ક્રિ.",
+     "gloss": "દેવા.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ડિયણ",
+     "pos": "ક્રિ.",
+     "gloss": "દેવા.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ડિયણ",
+     "pos": "ક્રિ.",
+     "gloss": "દેવા.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 473,
+   "status": "agreed",
+   "headword": "ડીંધા",
+   "pos": "ક્રિ.",
+   "gloss": "દેશો.",
+   "variants": {
+    "sonnet": {
+     "headword": "ડીંધા",
+     "pos": "ક્રિ.",
+     "gloss": "દેશો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ડીંધા",
+     "pos": "ક્રિ.",
+     "gloss": "દેશો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ડીંધા",
+     "pos": "ક્રિ.",
+     "gloss": "દેશો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 474,
+   "status": "agreed",
+   "headword": "ડીયાં",
+   "pos": "ક્રિ.",
+   "gloss": "દઉં. ડીયાંતો દઉંછું.",
+   "variants": {
+    "sonnet": {
+     "headword": "ડીયાં",
+     "pos": "ક્રિ.",
+     "gloss": "દઉં. ડીયાંતો દઉંછું.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ડીયાં",
+     "pos": "ક્રિ.",
+     "gloss": "દઉં. ડીયાંતો દઉંછું.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ડીયાં",
+     "pos": "ક્રિ.",
+     "gloss": "દઉં. ડીયાંતો દઉંછું.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 475,
+   "status": "agreed",
+   "headword": "ડુંગતી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "નાની લાકડી.",
+   "variants": {
+    "sonnet": {
+     "headword": "ડુંગતી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "નાની લાકડી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ડુંગતી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "નાની લાકડી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ડુંગતી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "નાની લાકડી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 476,
+   "status": "agreed",
+   "headword": "ડુન્ઢ",
+   "pos": "ના. પૂ.",
+   "gloss": "ડીંટ.",
+   "variants": {
+    "sonnet": {
+     "headword": "ડુન્ઢ",
+     "pos": "ના. પૂ.",
+     "gloss": "ડીંટ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ડુન્ઢ",
+     "pos": "ના. પૂ.",
+     "gloss": "ડીંટ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ડુન્ઢ",
+     "pos": "ના. પૂ.",
+     "gloss": "ડીંટ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 477,
+   "status": "agreed",
+   "headword": "ડૂનો",
+   "pos": "ના પૂ.",
+   "gloss": "દડિઓ અથવા પડિઓ. [પાંદડાંનો વાટકો.]",
+   "variants": {
+    "sonnet": {
+     "headword": "ડૂનો",
+     "pos": "ના પૂ.",
+     "gloss": "દડિઓ અથવા પડિઓ. [પાંદડાંનો વાટકો.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ડૂનો",
+     "pos": "ના પૂ.",
+     "gloss": "દડિઓ અથવા પડિઓ.[પાંદડાંનો વાટકો.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ડુનો",
+     "pos": "ના પૂ.",
+     "gloss": "દડિઓ અથવા પડિઓ. [પાંદડાંનો વાટકો.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 478,
+   "status": "agreed",
+   "headword": "ડે",
+   "pos": "ક્રિ.",
+   "gloss": "દે. [આપ શબ્દને ઠેકાણે ડે બોલાયછે] ડયો આપો [દિઓ. ડિયસ દો.",
+   "variants": {
+    "sonnet": {
+     "headword": "ડે",
+     "pos": "ક્રિ.",
+     "gloss": "દે. [આપ શબ્દને ઠેકાણે ડે બોલાયછે] ડયો આપો [દિઓ. ડિયસ દો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ડે",
+     "pos": "ક્રિ.",
+     "gloss": "દે. [આપ શબ્દને ઠેકાણે ડે બોલાયછે.] ડયો આપો [દિઓ. ડિયસ દો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ડે",
+     "pos": "ક્રિ.",
+     "gloss": "દે. [આપ શબ્દને ઠેકાણે ડે બોલાયછે] ડયો આપો [દિઓ. ડયસ દે.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 479,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "ડેબો",
+     "pos": "ક્રિ.",
+     "gloss": "દઇશ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ડેખો",
+     "pos": "ક્રિ.",
+     "gloss": "દઈશ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ડેખો",
+     "pos": "ક્રિ.",
+     "gloss": "દઈશ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 480,
+   "status": "agreed",
+   "headword": "ડેડર",
+   "pos": "ના. પૂ.",
+   "gloss": "દેડકું. [બહુવચનમાં પણ એમજ.]",
+   "variants": {
+    "sonnet": {
+     "headword": "ડેડર",
+     "pos": "ના. પૂ.",
+     "gloss": "દેડકું. [બહુવચનમાં પણ એમજ.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ડેડર",
+     "pos": "ના. પૂ.",
+     "gloss": "દેડકું. [બહુવચનમાં પણ એમજ.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ડેડર",
+     "pos": "ના. પૂ.",
+     "gloss": "દેડકું. [બહુવચનમાં પણ એમજ.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 481,
+   "status": "agreed",
+   "headword": "ડેડર",
+   "pos": "ના. પૂ.",
+   "gloss": "હાથનો ઉપલો અરધ ભાગ.",
+   "variants": {
+    "sonnet": {
+     "headword": "ડેડર",
+     "pos": "ના. પૂ.",
+     "gloss": "હાથનો ઉપલો અરધ ભાગ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ડેડર",
+     "pos": "ના. પૂ.",
+     "gloss": "હાથનો ઉપલો અરધ ભાગ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ડેડર",
+     "pos": "ના. પૂ.",
+     "gloss": "હાથનો ઉપલો અર્ધ ભાગ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 482,
+   "status": "agreed",
+   "headword": "ડેડો",
+   "pos": "ના. પૂ.",
+   "gloss": "જીંડવું, કપાસનું લીલું કાલું. ડેડા કાલાં.",
+   "variants": {
+    "sonnet": {
+     "headword": "ડેડો",
+     "pos": "ના. પૂ.",
+     "gloss": "જીંડવું, કપાસનું લીલું કાલું. ડેડા કાલાં.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ડેડો",
+     "pos": "ના. પૂ.",
+     "gloss": "જીંડવું, કપાસનું લીલું કાલું. ડેડા કાલાં.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ડેડો",
+     "pos": "ના. પૂ.",
+     "gloss": "જીંડવું, કપાસનું લીલું કાલું. ડેડા કાલાં.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 483,
+   "status": "agreed",
+   "headword": "ડોઓ",
+   "pos": "વિ.",
+   "gloss": "દસ.",
+   "variants": {
+    "sonnet": {
+     "headword": "ડોઓ",
+     "pos": "વિ.",
+     "gloss": "દસ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ડોઓ",
+     "pos": "વિ.",
+     "gloss": "દસ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ડોચ્યો",
+     "pos": "વિ.",
+     "gloss": "દસ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 484,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "ડોડો",
+     "pos": "ના. પૂ.",
+     "gloss": "ડોળો. ડોડા ડોળા. [આંખના કોડા.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ડોડો",
+     "pos": "ના. પૂ.",
+     "gloss": "ડોળો. ડોડા ડોળા. [આંખના ડોડા.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ડોડો",
+     "pos": "ના. પૂ.",
+     "gloss": "ડોળો. ડોડા ડોળા. [આંખના ડોડા.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 485,
+   "status": "agreed",
+   "headword": "ડોવાઈ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "દોવા જવું, ગાયો, ભેંસો દોવા જવી તે.",
+   "variants": {
+    "sonnet": {
+     "headword": "ડોવાઈ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "દોવા જવું, ગાયો, ભેંસો દોવા જવી તે.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ડોવાઈ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "દોવા જવું, ગાયો, ભેંસો દોવા જવી તે.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ડોવાઈ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "દોવા જવું, ગાયો, ભેંસો દોવા જવી તે.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 486,
+   "status": "agreed",
+   "headword": "ડોવાયો",
+   "pos": "ના. પૂ.",
+   "gloss": "દોહોણું, દોહોણી. [દોવાનું વાસણ.]",
+   "variants": {
+    "sonnet": {
+     "headword": "ડોવાયો",
+     "pos": "ના. પૂ.",
+     "gloss": "દોહોણું, દોહોણી. [દોવાનું વાસણ.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ડોવાયો",
+     "pos": "ના. પૂ.",
+     "gloss": "દોહોણું, દોહોણી. [દોવાનું વાસણ.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ડોવાયરો",
+     "pos": "ના. પૂ.",
+     "gloss": "દોહોણું, દોહોણી. [દોવાનું વાસણ.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 487,
+   "status": "agreed",
+   "headword": "ડોરા",
+   "pos": "ના. પૂ.",
+   "gloss": "કેરાં, કેરડાં.",
+   "variants": {
+    "sonnet": {
+     "headword": "ડોરા",
+     "pos": "ના. પૂ.",
+     "gloss": "કેરાં, કેરડાં.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ડોરા",
+     "pos": "ના. પૂ.",
+     "gloss": "કેરાં, કેરડાં.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ડોરા",
+     "pos": "ના. પૂ.",
+     "gloss": "કેરાં, કેરડાં.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 488,
+   "status": "agreed",
+   "headword": "ડંગ",
+   "pos": "ના. પૂ.",
+   "gloss": "ડંખ, ચટકો.",
+   "variants": {
+    "sonnet": {
+     "headword": "ડંગ",
+     "pos": "ના. પૂ.",
+     "gloss": "ડંખ, ચટકો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ડંગ",
+     "pos": "ના. પૂ.",
+     "gloss": "ડંખ, ચટકો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ડંગ",
+     "pos": "ના. પૂ.",
+     "gloss": "ડંખ, ચટકો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 489,
+   "status": "agreed",
+   "headword": "ડંગ",
+   "pos": "ના. પૂ.",
+   "gloss": "ડાંડર, [મધમાખીના જેવી એક જાતની માખી થાય છે અને તે મધના સુકા પૂડા જેવા પૂડામાં રહે છે તે.]",
+   "variants": {
+    "sonnet": {
+     "headword": "ડંગ",
+     "pos": "ના. પૂ.",
+     "gloss": "ડાંડર, [મધમાખીના જેવી એક જાતની માખી થાય છે અને તે મધના સુકા પૂડા જેવા પૂડામાં રહે છે તે.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ડંગ",
+     "pos": "ના. પૂ.",
+     "gloss": "ડાંડર, [મધમાખીના જેવી એક જાતની માખી થાય છે અને તે મધના સુકા પૂડા જેવા પૂડામાં રહે છે. તે.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ડંગ",
+     "pos": "ના. પૂ.",
+     "gloss": "ડાંડર, [મધમાખીના જેવી એક જાતની માખી થાય છે અને તે મધના સુકા પૂડા જેવા પૂડામાં રહે છે તે.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 490,
+   "status": "agreed",
+   "headword": "ડંનણ",
+   "pos": "ના. પૂ.",
+   "gloss": "દાતણ. [બહુ વચનમાં રૂપ ફરતું નથી.]",
+   "variants": {
+    "sonnet": {
+     "headword": "ડંનણ",
+     "pos": "ના. પૂ.",
+     "gloss": "દાતણ. [બહુ વચનમાં રૂપ ફરતું નથી.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ડંનણ",
+     "pos": "ના. પૂ.",
+     "gloss": "દાતણ. [બહુ વચનમાં રૂપ ફરતું નથી.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ડંણણુ",
+     "pos": "ના. પૂ.",
+     "gloss": "દાતણ. [બહુ વચનમાં રૂપ ફરતું નથી.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 491,
+   "status": "agreed",
+   "headword": "ડંભ",
+   "pos": "ના. પૂ.",
+   "gloss": "ડાંભ, ટાઢા.",
+   "variants": {
+    "sonnet": {
+     "headword": "ડંભ",
+     "pos": "ના. પૂ.",
+     "gloss": "ડાંભ, ટાઢા.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ડંભ",
+     "pos": "ના. પૂ.",
+     "gloss": "ડાંભ, ટાઢા.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ડંભ",
+     "pos": "ના. પૂ.",
+     "gloss": "ડાંભ, ટાઢા.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 492,
+   "status": "agreed",
+   "headword": "ઢક",
+   "pos": "ના. પૂ.",
+   "gloss": "ઢાંકણું, ઢાંકણી [ઢાંકવાનું] ઢકણ ઢાંકણું.",
+   "variants": {
+    "sonnet": {
+     "headword": "ઢક",
+     "pos": "ના. પૂ.",
+     "gloss": "ઢાંકણું, ઢાંકણી [ઢાંકવાનું] ઢકણ ઢાંકણું.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ઢક",
+     "pos": "ના. પૂ.",
+     "gloss": "ઢાંકણું, ઢાંકણી [ઢાંકવાનું] ઢકણ ઢાંકણું.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ઢક",
+     "pos": "ના. પૂ.",
+     "gloss": "ઢાંકણું, ઢાંકણી [ઢાંકવાનું] ઢકણ ઢાંકણું.",
+     "uncertain": false
+    }
+   }
+  }
+ ]
+}

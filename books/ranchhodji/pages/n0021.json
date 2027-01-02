@@ -1,0 +1,515 @@
+{
+ "leaf": 21,
+ "printed_page": "૧૫",
+ "printed_pages": {
+  "sonnet": "૬૫",
+  "helium": "૬૫",
+  "flash": "૬૫"
+ },
+ "entries": [
+  {
+   "id": 278,
+   "status": "agreed",
+   "headword": "ગાલ",
+   "pos": "ના, સ્ત્રી.",
+   "gloss": "વાત, ગોષ્ટી.",
+   "variants": {
+    "sonnet": {
+     "headword": "ગાલ",
+     "pos": "ના, સ્ત્રી.",
+     "gloss": "વાત, ગોષ્ટી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ગાલ",
+     "pos": "ના, સ્ત્રી.",
+     "gloss": "વાત, ગોષ્ટી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ગાલ",
+     "pos": "ના, સ્ત્રી.",
+     "gloss": "વાત, ગોષ્ટી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 279,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "ગોંઞો",
+     "pos": "ના પૂ.",
+     "gloss": "નાનો રોટલો, ચાંનકી. [એને ગીંગલો પણ કહે છે.]",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "ગીંબો",
+     "pos": "ના. પૂ.",
+     "gloss": "નાનો રોટલો, ચાંનકી. [એને ગીંગલો પણ કહે છે.]",
+     "uncertain": true
+    },
+    "flash": {
+     "headword": "ગીંગો",
+     "pos": "ના. પૂ.",
+     "gloss": "નાનો રોટલો, ચાંકકી. [એને ગીંગલો પણ કહે છે.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 280,
+   "status": "agreed",
+   "headword": "ગિધર",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "નસની આંટી. ગિધરૂ નસની આંટીઓ. [કોલેરા થાય છે ત્યારે પગમાં નસનાં ગોઠલાં વળે છે તે]",
+   "variants": {
+    "sonnet": {
+     "headword": "ગિધર",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "નસની આંટી. ગિધરૂ નસની આંટીઓ. [કોલેરા થાય છે ત્યારે પગમાં નસનાં ગોઠલાં વળે છે તે]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ગિધર",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "નસની આંટી. ગિધરૂ નસની આંટીઓ. [કોલેરા થાય છે ત્યારે પગમાં નસનાં ગોઠલાં વળે છે તે]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ગિધર",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "નસની આંટી. ગિધરૂ નસની આંટીઓ. [કોલેરા થાય છે ત્યારે પગમાં નસનાં ગોઠલાં વળે છે તે]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 281,
+   "status": "agreed",
+   "headword": "ગિધિ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "બકરી. ગિધો બકરો.",
+   "variants": {
+    "sonnet": {
+     "headword": "ગિધિ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "બકરી. ગિધો બકરો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ગિધિ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "બકરી. ગિધો બકરો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ગિધિ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "બકરી. ગિધો બકરો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 282,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "ગિન",
+     "pos": "ક્રિ.",
+     "gloss": "લે. ગિનો લો. ગિનાં લઉ. ગિનાંતો લઉંછું ગિંધોસ લઈશ. ગિડો લીધો. ગિંડી લીધી. ગિનણુ લેવા.",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "ગિન",
+     "pos": "ક્રિ.",
+     "gloss": "લે. ગિનો લો. ગિનાં લઉં. ગિનાંતો લઉંછું ગિંધોસ લઇશ. ગિડો લીધો. ગિંડી લીધી. ગિનણ લેવા.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ગિન",
+     "pos": "ક્રિ.",
+     "gloss": "લે. ગિનો લો. ગિનાં લઉં. ગિનાં તો લઉં છું ગિંધોસ લઈશ. ગિડો લીધો. ગિંડી લીધી. ગિનણ લેવા.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 283,
+   "status": "agreed",
+   "headword": "ગુઈ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ગાંડ, ગુદા.",
+   "variants": {
+    "sonnet": {
+     "headword": "ગુઈ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ગાંડ, ગુદા.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ગુઈ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ગાંડ, ગુદા.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ગુઈ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ગાંડ, ગુદા.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 284,
+   "status": "agreed",
+   "headword": "ગુંગો",
+   "pos": "ના. પૂ.",
+   "gloss": "મુંગો, ગુંગી, મૂગી.",
+   "variants": {
+    "sonnet": {
+     "headword": "ગુંગો",
+     "pos": "ના. પૂ.",
+     "gloss": "મુંગો, ગુંગી, મૂગી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ગુંગો",
+     "pos": "ના. પૂ.",
+     "gloss": "મુંગો, ગુંગી, મૂગી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ગુંગો",
+     "pos": "ના. પૂ.",
+     "gloss": "મુંગો, ગુંગી, મૂંગી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 285,
+   "status": "agreed",
+   "headword": "ગુડ",
+   "pos": "ના. પૂ.",
+   "gloss": "ગોળ, [સુદ્ધ સંસ્કૃત શબ્દછે.]",
+   "variants": {
+    "sonnet": {
+     "headword": "ગુડ",
+     "pos": "ના. પૂ.",
+     "gloss": "ગોળ, [સુદ્ધ સંસ્કૃત શબ્દછે.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ગુડ",
+     "pos": "ના. પૂ.",
+     "gloss": "ગોળ, [સુદ્ધ સંસ્કૃત શબ્દછે.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ગુડ",
+     "pos": "ના. પૂ.",
+     "gloss": "ગોળ, [શુદ્ધ સંસ્કૃત શબ્દ છે.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 286,
+   "status": "agreed",
+   "headword": "ગુંજરો",
+   "pos": "ના. પૂ.",
+   "gloss": "કુંડાળું, [ગુંચડા ઊપરથી]",
+   "variants": {
+    "sonnet": {
+     "headword": "ગુંજરો",
+     "pos": "ના. પૂ.",
+     "gloss": "કુંડાળું, [ગુંચડા ઊપરથી]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ગુંજરો",
+     "pos": "ના. પૂ.",
+     "gloss": "કુંડાળું, [ગુંચડા ઊપરથી]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ગુંજરો",
+     "pos": "ના. પૂ.",
+     "gloss": "કુંડાળું, [ગુંચડા ઉપરથી]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 287,
+   "status": "agreed",
+   "headword": "ગુડાવાળ",
+   "pos": "વિ.",
+   "gloss": "કાણ, લૌકિક.",
+   "variants": {
+    "sonnet": {
+     "headword": "ગુડાવાળ",
+     "pos": "વિ.",
+     "gloss": "કાણ, લૌકિક.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ગુડાવાળ",
+     "pos": "વિ.",
+     "gloss": "કાણ, લૌકિક.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ગુડાવાળ",
+     "pos": "વિ.",
+     "gloss": "કાણ, લૌકિક.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 288,
+   "status": "agreed",
+   "headword": "ગુડીઓ",
+   "pos": "ના. પૂ.",
+   "gloss": "ઢીંચણીયું [કેટલાક લોકો જમતી વખત ગુડા નીચે લાકડાનું “ઢીંચણીયું” મૂકેછે તે.",
+   "variants": {
+    "sonnet": {
+     "headword": "ગુડીઓ",
+     "pos": "ના. પૂ.",
+     "gloss": "ઢીંચણીયું [કેટલાક લોકો જમતી વખત ગુડા નીચે લાકડાનું “ઢીંચણીયું” મૂકેછે તે.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ગુડીઓ",
+     "pos": "ના. પૂ.",
+     "gloss": "ઢીંચણીયું [કેટલાક લોકો જમતી વખત ગુડા નીચે લાકડાનું “ઢીંચણીયું” મૂકેછે તે.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ગુડીઓ",
+     "pos": "ના. પૂ.",
+     "gloss": "ઢીંચણીયું [કેટલાક લોકો જમતી વખત ગુડા નીચે લાકડાનું \"ઢીંચણીયુ\" મૂકે છે તે.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 289,
+   "status": "agreed",
+   "headword": "ગુડો",
+   "pos": "ના. પૂ.",
+   "gloss": "ઢીંચણ.",
+   "variants": {
+    "sonnet": {
+     "headword": "ગુડો",
+     "pos": "ના. પૂ.",
+     "gloss": "ઢીંચણ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ગુડો",
+     "pos": "ના. પૂ.",
+     "gloss": "ઢીંચણ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ગુડો",
+     "pos": "ના. પૂ.",
+     "gloss": "ઢીંચણ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 290,
+   "status": "agreed",
+   "headword": "ગુન્દ",
+   "pos": "ના. પૂ.",
+   "gloss": "ઢગલો.",
+   "variants": {
+    "sonnet": {
+     "headword": "ગુન્દ",
+     "pos": "ના. પૂ.",
+     "gloss": "ઢગલો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ગુન્દ",
+     "pos": "ના. પૂ.",
+     "gloss": "ઢગલો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ગુન્દ",
+     "pos": "ના. પૂ.",
+     "gloss": "ઢગલો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 291,
+   "status": "agreed",
+   "headword": "ગુરનાર",
+   "pos": "ના. પૂ.",
+   "gloss": "નાહર, [એક હિંસારી જંગલી જનાવર]",
+   "variants": {
+    "sonnet": {
+     "headword": "ગુરનાર",
+     "pos": "ના. પૂ.",
+     "gloss": "નાહર, [એક હિંસારી જંગલી જનાવર]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ગુરનાર",
+     "pos": "ના. પૂ.",
+     "gloss": "નાહર, [એક હિંસારી જંગલી જનાવર]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ગુરનાર",
+     "pos": "ના. પૂ.",
+     "gloss": "નાહર, [એક હિંસારી જંગલી જનાવર]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 292,
+   "status": "agreed",
+   "headword": "ગેંણું",
+   "pos": "ના પૂ",
+   "gloss": "ગરણું, પાણીગળવાનું લૂગડું.",
+   "variants": {
+    "sonnet": {
+     "headword": "ગેંણું",
+     "pos": "ના પૂ",
+     "gloss": "ગરણું, પાણીગળવાનું લૂગડું.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ગેંણું",
+     "pos": "ના પૂ",
+     "gloss": "ગરણું, પાણીગળવાનું લૂગડું.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ગૅણું",
+     "pos": "ના પૂ",
+     "gloss": "ગરણું, પાણીગળવાનું લૂગડું.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 293,
+   "status": "agreed",
+   "headword": "ગેનારે",
+   "pos": "ક્રિ.",
+   "gloss": "ગણકારે, ગેનાર, ગણકાર.",
+   "variants": {
+    "sonnet": {
+     "headword": "ગેનારે",
+     "pos": "ક્રિ.",
+     "gloss": "ગણકારે, ગેનાર, ગણકાર.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ગેનારે",
+     "pos": "ક્રિ.",
+     "gloss": "ગણકારે, ગેનાર, ગણકાર.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ગેનારે",
+     "pos": "ક્રિ.",
+     "gloss": "ગણકારે, ગેનાર, ગણકાર.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 294,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "ગોં",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ગાય, ગોંયું, ગાયો.",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "ગેં।",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ગાય, ગેંયું, ગાયો.",
+     "uncertain": true
+    },
+    "flash": {
+     "headword": "ગૈં",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ગાય, ગૈંચ્યું, ગાયો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 295,
+   "status": "agreed",
+   "headword": "ગોઈતર",
+   "pos": "ના. પૂ.",
+   "gloss": "ગૌમૂત્ર, ગાયનું મુત્ર.",
+   "variants": {
+    "sonnet": {
+     "headword": "ગોઈતર",
+     "pos": "ના. પૂ.",
+     "gloss": "ગૌમૂત્ર, ગાયનું મુત્ર.",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "ગોઈતર",
+     "pos": "ના. પૂ.",
+     "gloss": "ગૌમૂત્ર, ગાયનું મુત્ર.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ગોઈતર",
+     "pos": "ના. પૂ.",
+     "gloss": "ગૌમૂત્ર, ગાયનું મુત્ર.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 296,
+   "status": "agreed",
+   "headword": "ગોએ",
+   "pos": "ક્રિ.",
+   "gloss": "મસળે, [આટામાં પાણી નાંખી મસળવું તે]",
+   "variants": {
+    "sonnet": {
+     "headword": "ગોએ",
+     "pos": "ક્રિ.",
+     "gloss": "મસળે, [આટામાં પાણી નાંખી મસળવું તે]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ગોએ",
+     "pos": "ક્રિ.",
+     "gloss": "મસળે, [આટામાં પાણી નાંખી મસળવું તે]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ગોએ",
+     "pos": "ક્રિ.",
+     "gloss": "મસળે, [આટામાં પાણી નાંખી મસળવું તે]",
+     "uncertain": false
+    }
+   }
+  }
+ ]
+}

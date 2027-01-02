@@ -1,0 +1,509 @@
+{
+ "leaf": 32,
+ "printed_page": "૨૬",
+ "printed_pages": {
+  "sonnet": "૨૬",
+  "helium": "૨૬",
+  "flash": "૨૬"
+ },
+ "entries": [
+  {
+   "id": 493,
+   "status": "agreed",
+   "headword": "ઢક",
+   "pos": "ક્રિ.",
+   "gloss": "ઢાંક્ય. ઢકિયાંતો ઢાંકુંછું. ઢકિયાં ઢાંકું. ઢકને ઢાંકો.",
+   "variants": {
+    "sonnet": {
+     "headword": "ઢક",
+     "pos": "ક્રિ.",
+     "gloss": "ઢાંક્ય. ઢકિયાંતો ઢાંકુંછું. ઢકિયાં ઢાંકું. ઢકને ઢાંકો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ઢક",
+     "pos": "ક્રિ.",
+     "gloss": "ઢાંક્ય. ઢકિયાંતો ઢાંકુંછું. ઢકિયાં ઢાંકું. ઢકને ઢાંકો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ઢક",
+     "pos": "ક્રિ.",
+     "gloss": "ઢાંક્ય. ઢકિયાંતો ઢાંકું છું. ઢકિયાં ઢાંક્યું. ઢકને ઢાંકો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 494,
+   "status": "agreed",
+   "headword": "ઢગો",
+   "pos": "ના. પૂ.",
+   "gloss": "બળદ. ઢગા. બળદો.",
+   "variants": {
+    "sonnet": {
+     "headword": "ઢગો",
+     "pos": "ના. પૂ.",
+     "gloss": "બળદ. ઢગા. બળદો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ઢગો",
+     "pos": "ના. પૂ.",
+     "gloss": "બળદ. ઢગા. બળદો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ઢગો",
+     "pos": "ના. પૂ.",
+     "gloss": "બળદ. ઢગા. બળદો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 495,
+   "status": "agreed",
+   "headword": "ઢલ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ઢાલ. બીજે રૂપે ઢાળ. [ખેતરના ધાન્યનો ક્યાસ કરવો તે.]",
+   "variants": {
+    "sonnet": {
+     "headword": "ઢલ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ઢાલ. બીજે રૂપે ઢાળ. [ખેતરના ધાન્યનો ક્યાસ કરવો તે.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ઢલ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ઢાલ. બીજે રૂપે ઢાળ. [ખેતરના ધાન્યનો ક્યાસ કરવો તે.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ઢલ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ઢાલ. બીજે રૂપે ઢાળ. [ખેતરના ધાન્યનો ક્યાસ કરવો તે.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 496,
+   "status": "agreed",
+   "headword": "ઢિગ",
+   "pos": "ના. પૂ.",
+   "gloss": "ઢગલો, ઢગલા. ઢિગી. ઢગલી.",
+   "variants": {
+    "sonnet": {
+     "headword": "ઢિગ",
+     "pos": "ના. પૂ.",
+     "gloss": "ઢગલો, ઢગલા. ઢિગી. ઢગલી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ઢિગ",
+     "pos": "ના. પૂ.",
+     "gloss": "ઢગલો, ઢગલા. ઢિગી. ઢગલી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ઢિગ",
+     "pos": "ના. પૂ.",
+     "gloss": "ઢગલો, ઢગલા. ઢિગી. ઢગલી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 497,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "ઢોંગલી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "છીનાળ. ઢીંગલો છીનાળવો, વ્યભિચારી.",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "ઢીંગલો",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "છીનાળ. ઢીંગલો છીનાળવો, વ્યભિચારી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ઢોંગલી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "છીનાળ. ઢોંગલો છીનાળવો, વ્યભિચારી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 498,
+   "status": "agreed",
+   "headword": "ઢુક",
+   "pos": "ના. પૂ.",
+   "gloss": "ઘુંટ, ઘુંટડો, ઘુંટડા.",
+   "variants": {
+    "sonnet": {
+     "headword": "ઢુક",
+     "pos": "ના. પૂ.",
+     "gloss": "ઘુંટ, ઘુંટડો, ઘુંટડા.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ઢુક",
+     "pos": "ના. પૂ.",
+     "gloss": "ઘુંટ, ઘુંટડો, ઘુંટડા.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ડુક",
+     "pos": "ના. પૂ.",
+     "gloss": "ઘુંટ, ઘુંટડો, ઘુંટડા.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 499,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "ઢુર",
+     "pos": "ક્રિ",
+     "gloss": "પેસ. ગર્ય. ઢુરિયાંતો. પેસુંછું. ઢુરિયાં [અથવા ઢુરાં] પેસું. ઢુર્યો પેઠો. ઢુરો પેસો. ઢુરી પેસી. ઢુરને પેસીરા ઢૂરે પેઠી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ઢુર",
+     "pos": "ક્રિ",
+     "gloss": "પેસ. ગર્ય. ઢુરિયાંતો. પેસુંછું. ઢુરિયાં [અથવા ઢુરાં] પેસું. ઢુર્યો પેઠો. ઢુરો પેસો. ઢુરી પેસી. ઢુરને પેસીશ ઢૂર પેઠી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ડુર",
+     "pos": "ક્રિ",
+     "gloss": "પેસ. ગર્વ. ડુરિયાંતો. પેસું છું. ડુરિયાં [અથવા ડુરાં] પેઠું. ડુર્યો પેઠો. ડુરો પેસો. ડુરી પેસી. ડુરને પેસીશ ડૂરે પેઠી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 500,
+   "status": "agreed",
+   "headword": "ઢેકો",
+   "pos": "ના. પૂ.",
+   "gloss": "નિતંબ, કુલો. ઢેકા કુલા.",
+   "variants": {
+    "sonnet": {
+     "headword": "ઢેકો",
+     "pos": "ના. પૂ.",
+     "gloss": "નિતંબ, કુલો. ઢેકા કુલા.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ઢેકો",
+     "pos": "ના. પૂ.",
+     "gloss": "નિતંબ, કુલો. ઢેકા કુલા.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ઢેકો",
+     "pos": "ના. પૂ.",
+     "gloss": "નિતંબ, કુલો. ઢેકા કુલા.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 501,
+   "status": "agreed",
+   "headword": "ઢેરી",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "દડી, શીવવાના દોરાની કોકડી.",
+   "variants": {
+    "sonnet": {
+     "headword": "ઢેરી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "દડી, શીવવાના દોરાની કોકડી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ઢેરી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "દડી, શીવવાના દોરાની કોકડી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ઢેરી",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "દડી, સીવવાના દોરાની કોકડી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 502,
+   "status": "agreed",
+   "headword": "ઢોઈ",
+   "pos": "કૃ.",
+   "gloss": "રોકી.",
+   "variants": {
+    "sonnet": {
+     "headword": "ઢોઈ",
+     "pos": "કૃ.",
+     "gloss": "રોકી.",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "ઢોઈ",
+     "pos": "કૃ.",
+     "gloss": "રોકી.",
+     "uncertain": true
+    },
+    "flash": {
+     "headword": "ઢોઈ",
+     "pos": "કૃ.",
+     "gloss": "રોકી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 503,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "ઢંઢ",
+     "pos": "ના. પૂ.",
+     "gloss": "પાણીનો ભરેલો ખાડો, ખાબોચિઉં.",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "ઢંઢ",
+     "pos": "ના. પૂ.",
+     "gloss": "પાણીનો ભરેલો ખાડો, ખાઓચિઊં.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ઢંઢ",
+     "pos": "ના. પૂ.",
+     "gloss": "પાણીનો ભરેલો ખાડો, ખાબોચિયું.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 504,
+   "status": "agreed",
+   "headword": "ત",
+   "pos": "અ.",
+   "gloss": "તો.",
+   "variants": {
+    "sonnet": {
+     "headword": "ત",
+     "pos": "અ.",
+     "gloss": "તો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "ત",
+     "pos": "અ.",
+     "gloss": "તો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "ત",
+     "pos": "અ.",
+     "gloss": "તો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 505,
+   "status": "agreed",
+   "headword": "તક",
+   "pos": "ના. સ્ત્રી",
+   "gloss": "વખત, વેળા.",
+   "variants": {
+    "sonnet": {
+     "headword": "તક",
+     "pos": "ના. સ્ત્રી",
+     "gloss": "વખત, વેળા.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "તક",
+     "pos": "ના. સ્ત્રી",
+     "gloss": "વખત, વેળા.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "તક",
+     "pos": "ના. સ્ત્રી",
+     "gloss": "વખત, વેળા.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 506,
+   "status": "agreed",
+   "headword": "તક્કડ",
+   "pos": "ના સ્ત્રી.",
+   "gloss": "ઉતાવળ. તકડો ઉતાવળો. તકડી ઉતાવળી.",
+   "variants": {
+    "sonnet": {
+     "headword": "તક્કડ",
+     "pos": "ના સ્ત્રી.",
+     "gloss": "ઉતાવળ. તકડો ઉતાવળો. તકડી ઉતાવળી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "તક્કડ",
+     "pos": "ના સ્ત્રી.",
+     "gloss": "ઉતાવળ. તકડો ઉતાવળો. તકડી ઉતાવળી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "તકડ",
+     "pos": "ના સ્ત્રી.",
+     "gloss": "ઉતાવળ. તકડો ઉતાવળો. તકડી ઉતાવળી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 507,
+   "status": "agreed",
+   "headword": "તગદ.",
+   "pos": "વિ.",
+   "gloss": "અગાઉથી, ઉબલેક.",
+   "variants": {
+    "sonnet": {
+     "headword": "તગદ.",
+     "pos": "વિ.",
+     "gloss": "અગાઉથી, ઉબલેક.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "તગદ.",
+     "pos": "વિ.",
+     "gloss": "અગાઉથી, ઉભલેક.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "તગદ.",
+     "pos": "વિ.",
+     "gloss": "અગાઉથી, ઉબલેક.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 508,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "તડે",
+     "pos": "અ.",
+     "gloss": "ત્યારે.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "તંડે",
+     "pos": "અ.",
+     "gloss": "ત્યારે.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "તંડે",
+     "pos": "અ.",
+     "gloss": "ત્યારે.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 509,
+   "status": "agreed",
+   "headword": "તપ",
+   "pos": "ના પૂ.",
+   "gloss": "તાપ, તડકો.",
+   "variants": {
+    "sonnet": {
+     "headword": "તપ",
+     "pos": "ના પૂ.",
+     "gloss": "તાપ, તડકો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "તપ",
+     "pos": "ના પૂ.",
+     "gloss": "તાપ, તડકો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "તપ",
+     "pos": "ના પૂ.",
+     "gloss": "તાપ, તડકો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 510,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "તરપોતો.",
+     "pos": "ના. પૂ.",
+     "gloss": "ત્રણ ફાળિઆનો સાથે શીવેલો તરફાળ. તરપોતી ત્રણપોતી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "તરપોતો.",
+     "pos": "ના. પૂ.",
+     "gloss": "ત્રણ ફાળિઆનો સાથે શીવેલો તફાળ. તરપોતી ત્રણપાતી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "તરપોતો.",
+     "pos": "ના. પૂ.",
+     "gloss": "ત્રણ ફાળીઓનો સાથે શીવેલો તગફાળ. તરપોતી ત્રણપાતી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 511,
+   "status": "agreed",
+   "headword": "તરક",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ત્રાક, [રેંટીઆની ]",
+   "variants": {
+    "sonnet": {
+     "headword": "તરક",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ત્રાક, [રેંટીઆની ]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "તરક",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ત્રાક, [રેંટીઆની ]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "તરક",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ત્રાક, [રેંટીઆની]",
+     "uncertain": false
+    }
+   }
+  }
+ ]
+}

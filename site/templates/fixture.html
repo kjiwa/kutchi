@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}Design Fixture{% endblock %}
+{% block main %}
+<h1 class="page-title">Design Fixture</h1>
+<p>Real entries chosen because each strains a page in one way. A link to any other entry leads nowhere here.</p>
+<ul class="cases">
+{% for case in cases %}
+<li><a href="{{ case.href }}">{{ case.name }}</a></li>
+{% endfor %}
+</ul>
+{% endblock %}

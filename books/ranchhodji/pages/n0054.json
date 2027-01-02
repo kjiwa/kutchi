@@ -1,0 +1,536 @@
+{
+ "leaf": 54,
+ "printed_page": "૪૮",
+ "printed_pages": {
+  "sonnet": "૪૮",
+  "helium": "૪૮",
+  "flash": "૪૯"
+ },
+ "entries": [
+  {
+   "id": 921,
+   "status": "agreed",
+   "headword": "રત્તો",
+   "pos": "વિ. પૂ.",
+   "gloss": "રાતો. રત્તી, રાતી.",
+   "variants": {
+    "sonnet": {
+     "headword": "રત્તો",
+     "pos": "વિ. પૂ.",
+     "gloss": "રાતો. રત્તી, રાતી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "રત્તો",
+     "pos": "વિ. પૂ.",
+     "gloss": "રાતો. રત્તી, રાતી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "રત્તો",
+     "pos": "વિ. પૂ.",
+     "gloss": "રાતો. રત્તી, રાતી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 922,
+   "status": "agreed",
+   "headword": "રત્તડ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "રાતી, જૂવાર.",
+   "variants": {
+    "sonnet": {
+     "headword": "રત્તડ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "રાતી, જૂવાર.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "રત્તડ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "રાતી, જૂવાર.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "રત્તડ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "રાતી, જુવાર.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 923,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "રધ",
+     "pos": "ક્રિ.",
+     "gloss": "રાંધ્ય. રધાં, રાધ્યું. રદયો, રાંધ્યો. રધીઆંતો, રાંધું છું.રધિયાં, રાંધું. રધને,રાંધીશ.બીજો પૂ. ૧ વચન. રધી, રાંધી. રધજ, રાંધજે.",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "રધ",
+     "pos": "ક્રિ.",
+     "gloss": "રાંધ્ય. રધાં, રાધ્યું. રદ્યો, રાંધ્યા. રધીઆંતો, રાંધું છું. રધિયાં, રાંધું. રધને, રાંધીરા. સ્ત્રીને પૂ. ૧ વચન. રધી, રાંધી. રધજ, રાંધજે.",
+     "uncertain": true
+    },
+    "flash": {
+     "headword": "રધ",
+     "pos": "ક્રિ.",
+     "gloss": "રાંધ્ય. રધાં, રાંધ્યું. રધ્યો, રાંધ્યો. રધીઆંતો, રાંધુંછું. રધિયાં, રાંધ્યું. રધને, રાંધીશ. બાન્ને પૂ. ૧ વચન. રધી, રાંધી. રધજ, રાંધજે.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 924,
+   "status": "agreed",
+   "headword": "રન્ન",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "રાંડ.",
+   "variants": {
+    "sonnet": {
+     "headword": "રન્ન",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "રાંડ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "રજ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "રાંડ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "રન્ન",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "રાંડ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 925,
+   "status": "agreed",
+   "headword": "રન્યો",
+   "pos": "ક્રિ.",
+   "gloss": "રાંડ્યો. રનઈ, રાંડી.",
+   "variants": {
+    "sonnet": {
+     "headword": "રન્યો",
+     "pos": "ક્રિ.",
+     "gloss": "રાંડ્યો. રનઈ, રાંડી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "રન્યો",
+     "pos": "ક્રિ.",
+     "gloss": "રાંડ્યો. રનઈ, રાંડી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "રન્યો",
+     "pos": "ક્રિ.",
+     "gloss": "રાંડ્યો. રનઈ, રાંડી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 926,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "રબ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "રાબ, ઘેશ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "રબ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "રાબ, ઘેરા.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "રખ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "રાખ, ઘેરા.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 927,
+   "status": "agreed",
+   "headword": "રસ્યો",
+   "pos": "ક્રિ.",
+   "gloss": "આવ્યો, પુગ્યો, પોહોંચ્યો.",
+   "variants": {
+    "sonnet": {
+     "headword": "રસ્યો",
+     "pos": "ક્રિ.",
+     "gloss": "આવ્યો, પુગ્યો, પોહોંચ્યો.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "રસ્યો",
+     "pos": "ક્રિ.",
+     "gloss": "આવ્યો, પુગ્યો, પોહોંચ્યો.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "રસ્યો",
+     "pos": "ક્રિ.",
+     "gloss": "આવ્યો, પુગ્યો, પહોચ્યો.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 928,
+   "status": "agreed",
+   "headword": "રસો",
+   "pos": "ના. પૂ.",
+   "gloss": "દોર, દોરડું. રસા, દોરડી. દોરી.",
+   "variants": {
+    "sonnet": {
+     "headword": "રસો",
+     "pos": "ના. પૂ.",
+     "gloss": "દોર, દોરડું. રસા, દોરડી. દોરી.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "રસો",
+     "pos": "ના. પૂ.",
+     "gloss": "દોર, દોરડું. રસા, દોરડી. દોરી.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "રસો",
+     "pos": "ના. પૂ.",
+     "gloss": "દોર, દોરડું. રસા, દોરડી. દોરી.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 929,
+   "status": "agreed",
+   "headword": "રાં",
+   "pos": "ક્રિ.",
+   "gloss": "રહું. રેને, રહીશ. બી. પુ. ૧ વચન.",
+   "variants": {
+    "sonnet": {
+     "headword": "રાં",
+     "pos": "ક્રિ.",
+     "gloss": "રહું. રેને, રહીશ. બી. પુ. ૧ વચન.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "રાં",
+     "pos": "ક્રિ.",
+     "gloss": "રહું. રેને, રહીરા. સ્ત્રી. પુ. ૧ વચન.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "રાં",
+     "pos": "ક્રિ.",
+     "gloss": "રહું. રેને, રહીશ. બી. પુ. ૧ વચન.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 930,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "રાગો",
+     "pos": "ના. પુ.",
+     "gloss": "લીપણુ, ગાર. રાગ્ય, લીપ્ય. રાગિઆંતો, તથા રાગિઆંતી,લીંપુછું. રાગીઆં,લીંપુ [રાગી, લીંપી.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "રાગો",
+     "pos": "ના. પુ.",
+     "gloss": "લીપણ, ગાર. રાગ્ય, લીપ્ય. રાગિયાંતો, તથા રાગિયાંતી, લીંપુછું. રાગીઆં, લીંપુ [રાગી, લીંપી.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "રાગો",
+     "pos": "ના. પુ.",
+     "gloss": "લીંપણ, ગાર. રાગ્ય, લીંપ્ય. રાગિઆંતો, તથા રાગિઆંતી, લીંપુંછું. રાગીઆં, લીંપુ [રાગી, લીંપી.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 931,
+   "status": "agreed",
+   "headword": "રાંધ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "રમત, ખેલ.",
+   "variants": {
+    "sonnet": {
+     "headword": "રાંધ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "રમત, ખેલ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "રાંધ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "રમત, ખેલ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "રાંધ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "રમત, ખેલ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 932,
+   "status": "agreed",
+   "headword": "રાંધીકો",
+   "pos": "ના. પુ.",
+   "gloss": "રમકડું. રાંધીકા, રમકડાં.",
+   "variants": {
+    "sonnet": {
+     "headword": "રાંધીકો",
+     "pos": "ના. પુ.",
+     "gloss": "રમકડું. રાંધીકા, રમકડાં.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "રાંધીકો",
+     "pos": "ના. પુ.",
+     "gloss": "રમકડું. રાંધીકા, રમકડાં.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "રાંધીકો",
+     "pos": "ના. પુ.",
+     "gloss": "રમકડું. રાંધીકા, રમકડાં.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 933,
+   "status": "agreed",
+   "headword": "રાંધિયાર",
+   "pos": "વિ.",
+   "gloss": "રમત કરનાર, ખેલ કરનાર.",
+   "variants": {
+    "sonnet": {
+     "headword": "રાંધિયાર",
+     "pos": "વિ.",
+     "gloss": "રમત કરનાર, ખેલ કરનાર.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "રાંધિયાર",
+     "pos": "વિ.",
+     "gloss": "રમત કરનાર, ખેલ કરનાર.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "રાંધિયાર",
+     "pos": "વિ.",
+     "gloss": "રમત કરનાર, ખેલ કરનાર.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 934,
+   "status": "agreed",
+   "headword": "રાસ",
+   "pos": "વિ.",
+   "gloss": "દુરસ્ત, સમું.",
+   "variants": {
+    "sonnet": {
+     "headword": "રાસ",
+     "pos": "વિ.",
+     "gloss": "દુરસ્ત, સમું.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "રાસ",
+     "pos": "વિ.",
+     "gloss": "દુરસ્ત, સમું.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "રાસ",
+     "pos": "વિ.",
+     "gloss": "દુરસ્ત, સમું.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 935,
+   "status": "agreed",
+   "headword": "રિઢ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ઘેટી, રિઢયું, ઘેટીઓ.",
+   "variants": {
+    "sonnet": {
+     "headword": "રિઢ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ઘેટી, રિઢયું, ઘેટીઓ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "રિઢ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ઘેટી, રિઢ્યું, ઘેટીઓ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "રિઢ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "ઘેટી, રિઢયું, ઘેટીઓ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 936,
+   "status": "agreed",
+   "headword": "રૂંગ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "વધારો, [હરકાંઇ માલ લેવો તેમાં તોલ અથવા ગણત્રી ઉપરાંત વધારે લેવું તે.]",
+   "variants": {
+    "sonnet": {
+     "headword": "રૂંગ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "વધારો, [હરકાંઇ માલ લેવો તેમાં તોલ અથવા ગણત્રી ઉપરાંત વધારે લેવું તે.]",
+     "uncertain": true
+    },
+    "helium": {
+     "headword": "રૂંગ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "વધારો, [હરકાંઇ માલ લેવો તેમાં તોલ અથવા ગણત્રી ઉપરાંત વધારે લેવું તે.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "રુંગ",
+     "pos": "ના. સ્ત્રી.",
+     "gloss": "વધારો, [હરકાંઇ માલ લેવો તેમાં તોલ અથવા ગણત્રી ઉપરાંત વધારે લેવું તે.]",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 937,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "રૂંગારો",
+     "pos": "ના. પૂ.",
+     "gloss": "પોકાર, રોણું. રૂંગો, રોણું. રુંગા, રોણાં.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "રૂંગારો",
+     "pos": "ના. પૂ.",
+     "gloss": "પોકાર, રેણું. રૂંગો, રેણું. રૂંગા, રેણાં.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "રુંગારો",
+     "pos": "ના. પૂ.",
+     "gloss": "પોકાર, રોણું. રુંગો, રોણું. રુંગા, રોણાં.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 938,
+   "status": "agreed",
+   "headword": "રેચ",
+   "pos": "ના. પૂ.",
+   "gloss": "ભેજ, ભીનાશ.",
+   "variants": {
+    "sonnet": {
+     "headword": "રેચ",
+     "pos": "ના. પૂ.",
+     "gloss": "ભેજ, ભીનાશ.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "રેચ",
+     "pos": "ના. પૂ.",
+     "gloss": "ભેજ, ભીનાશ.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "રેચ",
+     "pos": "ના. પૂ.",
+     "gloss": "ભેજ, ભીનાશ.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 939,
+   "status": "disputed",
+   "variants": {
+    "sonnet": {
+     "headword": "રેજો",
+     "pos": "અ.",
+     "gloss": "છૂટક. રેજેંરેજે, છૂટક છૂટક.",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "રેજો",
+     "pos": "અ.",
+     "gloss": "છુટક. રેજે રેજે. છુટક છુટક.",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "રેજો",
+     "pos": "અ.",
+     "gloss": "છુટક. રેજેં રેજેં, છુટક છુટક.",
+     "uncertain": false
+    }
+   }
+  },
+  {
+   "id": 940,
+   "status": "agreed",
+   "headword": "રેણ્યું",
+   "pos": "ના, સ્ત્રી.",
+   "gloss": "રાણ્યો, રાયણના ફળ. (આ શબ્દ એક વચનમાં બોલાતો નથી.]",
+   "variants": {
+    "sonnet": {
+     "headword": "રેણ્યું",
+     "pos": "ના, સ્ત્રી.",
+     "gloss": "રાણ્યો, રાયણના ફળ. (આ શબ્દ એક વચનમાં બોલાતો નથી.]",
+     "uncertain": false
+    },
+    "helium": {
+     "headword": "રેણ્યું",
+     "pos": "ના, સ્ત્રી.",
+     "gloss": "રાણ્યો, રાયણના ફળ. (આ શબ્દ એક વચનમાં બોલાતો નથી.]",
+     "uncertain": false
+    },
+    "flash": {
+     "headword": "રેણ્યું",
+     "pos": "ના, સ્ત્રી.",
+     "gloss": "રાયણો, રાયણના ફળ. [આ શબ્દ એક વચનમાં બોલાતો નથી.]",
+     "uncertain": false
+    }
+   }
+  }
+ ]
+}

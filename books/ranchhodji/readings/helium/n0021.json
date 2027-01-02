@@ -1,0 +1,125 @@
+{
+ "leaf": 21,
+ "model": "openrouter:google/gemini-helium",
+ "reasoning": "low",
+ "printed_page": "૬૫",
+ "entries": [
+  {
+   "headword": "ગાલ",
+   "pos": "ના, સ્ત્રી.",
+   "gloss": "વાત, ગોષ્ટી.",
+   "uncertain": false
+  },
+  {
+   "headword": "ગીંબો",
+   "pos": "ના. પૂ.",
+   "gloss": "નાનો રોટલો, ચાંનકી. [એને ગીંગલો પણ કહે છે.]",
+   "uncertain": true
+  },
+  {
+   "headword": "ગિધર",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "નસની આંટી. ગિધરૂ નસની આંટીઓ. [કોલેરા થાય છે ત્યારે પગમાં નસનાં ગોઠલાં વળે છે તે]",
+   "uncertain": false
+  },
+  {
+   "headword": "ગિધિ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "બકરી. ગિધો બકરો.",
+   "uncertain": false
+  },
+  {
+   "headword": "ગિન",
+   "pos": "ક્રિ.",
+   "gloss": "લે. ગિનો લો. ગિનાં લઉં. ગિનાંતો લઉંછું ગિંધોસ લઇશ. ગિડો લીધો. ગિંડી લીધી. ગિનણ લેવા.",
+   "uncertain": false
+  },
+  {
+   "headword": "ગુઈ",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ગાંડ, ગુદા.",
+   "uncertain": false
+  },
+  {
+   "headword": "ગુંગો",
+   "pos": "ના. પૂ.",
+   "gloss": "મુંગો, ગુંગી, મૂગી.",
+   "uncertain": false
+  },
+  {
+   "headword": "ગુડ",
+   "pos": "ના. પૂ.",
+   "gloss": "ગોળ, [સુદ્ધ સંસ્કૃત શબ્દછે.]",
+   "uncertain": false
+  },
+  {
+   "headword": "ગુંજરો",
+   "pos": "ના. પૂ.",
+   "gloss": "કુંડાળું, [ગુંચડા ઊપરથી]",
+   "uncertain": false
+  },
+  {
+   "headword": "ગુડાવાળ",
+   "pos": "વિ.",
+   "gloss": "કાણ, લૌકિક.",
+   "uncertain": false
+  },
+  {
+   "headword": "ગુડીઓ",
+   "pos": "ના. પૂ.",
+   "gloss": "ઢીંચણીયું [કેટલાક લોકો જમતી વખત ગુડા નીચે લાકડાનું “ઢીંચણીયું” મૂકેછે તે.",
+   "uncertain": false
+  },
+  {
+   "headword": "ગુડો",
+   "pos": "ના. પૂ.",
+   "gloss": "ઢીંચણ.",
+   "uncertain": false
+  },
+  {
+   "headword": "ગુન્દ",
+   "pos": "ના. પૂ.",
+   "gloss": "ઢગલો.",
+   "uncertain": false
+  },
+  {
+   "headword": "ગુરનાર",
+   "pos": "ના. પૂ.",
+   "gloss": "નાહર, [એક હિંસારી જંગલી જનાવર]",
+   "uncertain": false
+  },
+  {
+   "headword": "ગેંણું",
+   "pos": "ના પૂ",
+   "gloss": "ગરણું, પાણીગળવાનું લૂગડું.",
+   "uncertain": false
+  },
+  {
+   "headword": "ગેનારે",
+   "pos": "ક્રિ.",
+   "gloss": "ગણકારે, ગેનાર, ગણકાર.",
+   "uncertain": false
+  },
+  {
+   "headword": "ગેં।",
+   "pos": "ના. સ્ત્રી.",
+   "gloss": "ગાય, ગેંયું, ગાયો.",
+   "uncertain": true
+  },
+  {
+   "headword": "ગોઈતર",
+   "pos": "ના. પૂ.",
+   "gloss": "ગૌમૂત્ર, ગાયનું મુત્ર.",
+   "uncertain": false
+  },
+  {
+   "headword": "ગોએ",
+   "pos": "ક્રિ.",
+   "gloss": "મસળે, [આટામાં પાણી નાંખી મસળવું તે]",
+   "uncertain": false
+  }
+ ],
+ "input_tokens": 2283,
+ "output_tokens": 2982,
+ "cost_usd": 0.0257895
+}
