@@ -58,7 +58,8 @@ A book of words is a new directory under `books/`; the pages, the search and the
    `fetch` is only for an archive.org item.
 3. Write `books/<name>/about.toml` with the keys of `books/ranchhodji/about.toml`, starting from `last_id = 0`,
    `withdrawn = []` and `repeats = {}`. The site shows the book only where `publish = true`.
-4. Give the entries their ids with `uv run python -m kosh.ids`, then their English with `uv run python -m kosh.english`.
+4. Give the entries their ids with `uv run python -m kosh.ids`, then their English with `uv run python -m kosh.english`
+   and their words with `uv run python -m kosh.lexicon ids`.
    A book whose `gloss_language` is `English` needs none: its words are taken to be in Latin letters.
 5. Run `make check` and `make site`.
 

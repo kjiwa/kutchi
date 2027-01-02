@@ -56,6 +56,18 @@ class LexiconTest(unittest.TestCase):
     def test_each_one_word_meaning_of_a_definition_is_an_equivalent(self):
         self.assertEqual(lexicon.equivalents("બાપ. [મોટાભાઇને પણ કહેછે] ઘણું મોટું, પિતા; ૧"), ["બાપ", "પિતા"])
 
+    def test_a_word_type_mark_is_no_equivalent(self):
+        marks = {"ન. પૂ": "", "સ્ત્રી": ""}
+        self.assertEqual(lexicon.equivalents("માતા, ન. અમૃત", marks), ["માતા", "અમૃત"])
+        self.assertEqual(lexicon.equivalents("બૈરી, સ્ત્રી.", marks), ["બૈરી", "સ્ત્રી"])
+
+    def test_headwords_joined_by_or_are_two_forms(self):
+        self.assertEqual(lexicon.forms_of("ગનુ અથવા ગનો"), ["ગનુ", "ગનો"])
+
+    def test_a_ruling_on_no_entry_stops_the_build(self):
+        rulings = [(("first", 1), ("first", 9), "apart")]
+        self.assertEqual(lexicon.unheld(rulings, lexicon.claims([self.first])), [("first", 9)])
+
     def test_a_headword_gives_each_of_its_forms(self):
         self.assertEqual(lexicon.forms_of("પછોટી, અથવા પીછોટી."), ["પછોટી", "પીછોટી"])
 

@@ -34,8 +34,8 @@ Form = namedtuple("Form", "language script text basis")
 Claim = namedtuple("Claim", "book entry status pos forms keys senses")
 Word = namedtuple("Word", "id claims")
 
-BETWEEN_FORMS = re.compile("[:,;]")
-OR = re.compile(r"^અથવા\s*")
+# Punctuation, and the words for "or" and "that is", between the forms of a headword.
+BETWEEN_FORMS = re.compile(r"[:,;]|(?<!\S)(?:અથવા|યાને)(?!\S)")
 ASIDES = re.compile(r"\([^()]*\)|\[[^\[\]]*\]")
 BETWEEN_MEANINGS = re.compile("[,;.]")
 
@@ -46,13 +46,24 @@ def ref(claim):
 
 def forms_of(headword):
     """The forms a headword gives."""
-    parts = (OR.sub("", part.strip()).strip(" .") for part in BETWEEN_FORMS.split(headword))
+    parts = (part.strip(" .") for part in BETWEEN_FORMS.split(headword))
     return [part for part in parts if part]
 
 
-def equivalents(definition):
+def without_marks(definition, word_types):
+    """A definition without the word-type mark that opens a sense, as ન. in "માતા, ન. અમૃત". A mark that nothing follows
+    is a word of the definition."""
+    marks = {part for mark in word_types for part in GUJARATI_WORD.findall(mark)}
+    if not marks:
+        return definition
+    longest_first = "|".join(sorted(marks, key=len, reverse=True))
+    return re.sub(rf"(?<![\u0a80-\u0aff])(?:{longest_first})\.\s*(?=[^\s.,;])", "", definition)
+
+
+def equivalents(definition, word_types=()):
     """The Gujarati words a definition gives as the whole of a meaning."""
-    parts = (part.strip(" .:!?\"'-") for part in BETWEEN_MEANINGS.split(ASIDES.sub("", definition)))
+    plain = without_marks(ASIDES.sub("", definition), word_types)
+    parts = (part.strip(" .:!?\"'-") for part in BETWEEN_MEANINGS.split(plain))
     return [part for part in dict.fromkeys(parts) if GUJARATI_WORD.fullmatch(part) and not part.isdigit()]
 
 
@@ -64,7 +75,7 @@ def claim(book, entry, english):
     meaning = entry.gloss if book.in_english else english.get(str(entry.id), {}).get("meaning", "")
     gujarati = "" if book.in_english else entry.gloss
     forms = [Form("kfr", script(each), each, "printed") for each in forms_of(entry.headword)]
-    forms += [Form("gu", "Gujr", each, "printed") for each in equivalents(gujarati)]
+    forms += [Form("gu", "Gujr", each, "printed") for each in equivalents(gujarati, book.word_types)]
     if meaning:
         forms.append(Form("en", "Latn", meaning, "printed" if book.in_english else "meaning"))
     keys = {key(form) for headword in headwords(entry) for form in forms_of(headword)} - {""}
@@ -133,13 +144,18 @@ def identified(groups, recorded, published):
     """Each group as a word with its id: the lowest one recorded for its claims that no other word has, else the next.
     `published` are the keys of the books whose words may be given a recorded id."""
 
-    def lowest(group):
-        return min((recorded[ref(each)] for each in group if ref(each) in recorded), default=UNPUBLISHED)
+    def held_ids(group):
+        return {recorded[ref(each)] for each in group if ref(each) in recorded}
+
+    def choice(group):
+        # A group with one recorded id takes it before a group that could take another.
+        ids = held_ids(group)
+        return (len(ids) or UNPUBLISHED, min(ids, default=0))
 
     taken, found = set(), []
     last, unpublished = max(recorded.values(), default=0), UNPUBLISHED
-    for group in sorted(groups, key=lowest):
-        held = {recorded[ref(each)] for each in group if ref(each) in recorded} - taken
+    for group in sorted(groups, key=choice):
+        held = held_ids(group) - taken
         if held:
             number = min(held)
         elif any(each.book in published for each in group):
@@ -163,11 +179,21 @@ def recorded_ids(directory=LEXICON):
 
 
 def read_rulings(directories):
-    return [
+    found = [
         ((row["book"], int(row["entry"])), (row["other_book"], int(row["other_entry"])), row["ruling"])
         for directory in directories
         for row in table(directory / "rulings.tsv")
     ]
+    for each in found:
+        if each[2] not in ("same", "apart"):
+            raise SystemExit(f"a ruling is same or apart: {each}")
+    return found
+
+
+def unheld(rulings, all_claims):
+    """The entries the rulings name that no book has."""
+    held = {ref(each) for each in all_claims}
+    return sorted({entry for first, second, _ in rulings for entry in (first, second)} - held)
 
 
 def lexicon(books, published_only=False):
@@ -175,6 +201,8 @@ def lexicon(books, published_only=False):
     chosen = [book for book in books if book.publish] if published_only else list(books)
     rulings = read_rulings([LEXICON] if published_only else [LEXICON, PRIVATE_LEXICON])
     found = claims(chosen)
+    if missing := unheld(rulings, found):
+        raise SystemExit(f"rulings name entries that no book has: {missing}")
     groups, refused = words(found, links(found), rulings)
     return chosen, identified(groups, recorded_ids(), {book.key for book in books if book.publish}), refused
 

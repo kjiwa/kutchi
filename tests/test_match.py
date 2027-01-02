@@ -31,6 +31,14 @@ class KeyTest(unittest.TestCase):
     def test_remarks_are_not_meaning(self):
         self.assertEqual(meaning_words("they came (f)"), {"came"})
 
+    def test_a_meaning_of_common_words_alone_keeps_them(self):
+        self.assertEqual(meaning_words("One"), {"one"})
+        self.assertEqual(meaning_words("not as"), {"not", "as"})
+        self.assertEqual(meaning_words("not good"), {"good"})
+
+    def test_punctuation_is_not_part_of_a_spelling(self):
+        self.assertEqual(key("હલાં ?"), key("હલાં"))
+
     def test_every_reading_finds_the_entry(self):
         held = Held("b", entry("અમા", ["ચૉક"]), "")
         self.assertEqual(by_key([held]), {key("અમા"): [held], key("ચૉક"): [held]})

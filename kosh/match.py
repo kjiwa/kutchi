@@ -13,7 +13,7 @@ ASIDE = re.compile(r"\([^()]*\)")
 # Remarks on the form of a word, and words too common to say what one means.
 NOT_MEANING = set(
     "a an and are be for from he her him his in is it may of on one or she some that the their them they this to "
-    "was who will with you imp obl kind type".split()
+    "was who will with you as at by not imp obl kind type".split()
 )
 # Dotted r, the flap, is written with the letter for the retroflex d in Gujarati script.
 FLAP = ("r\u0323", "d\u0323")
@@ -34,7 +34,7 @@ def key(form):
     text = unicodedata.normalize("NFD", ASIDE.sub("", form).lower()).replace(*FLAP)
     if not GUJARATI.search(text):
         text = re.sub(r"c(h?)", lambda found: "chh" if found.group(1) else "ch", text)
-    return re.sub(r"[\s\-~]", "", comparable(unicodedata.normalize("NFC", text)))
+    return re.sub(r"[\s\-~?!.]", "", comparable(unicodedata.normalize("NFC", text)))
 
 
 def keys(headword):
@@ -43,8 +43,11 @@ def keys(headword):
 
 
 def meaning_words(text):
+    """The words that say what is meant. Where a meaning has only common words, as "one" or "they", those are it."""
     found = re.findall("[a-z]+", ASIDE.sub(" ", text.lower()))
-    return {word.removesuffix("s") for word in found if word not in NOT_MEANING and len(word) > 1}
+    stems = [(word, word if word in NOT_MEANING else word.removesuffix("s")) for word in found if len(word) > 1]
+    telling = {stem for _, stem in stems if stem not in NOT_MEANING}
+    return telling or {stem for _, stem in stems}
 
 
 def gloss_words(text):
