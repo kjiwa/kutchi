@@ -20,8 +20,9 @@ English is machine-made. Nobody who reads Gujarati has checked it or the reading
 - `../kutchi-private/books/`: a private repository checked out beside this one, laid out as `books/`, for the books
   that may not be published. It is read where it is there, and nothing here needs it. Dulerai Karani's *Sankshipta
   Kutchi-Gujrati Shabda Kosh* (1982) is one: it is in copyright, so the site does not show it.
-- `kosh/`: the books and their entries, the entry ids, the Latin spelling, the word types, the OpenRouter client, and
-  `english.py`, which has one model put each Gujarati definition into English.
+- `kosh/`: the books and their entries, the entry ids, the Latin spelling, the word types, the OpenRouter client,
+  `match.py`, which judges whether two sources' words are the same word, and `english.py`, which has one model put each
+  Gujarati definition into English.
 - `site/`: the site.
   - `build.py` makes each kind of page from `templates/`; `exports.py` writes the data files, the search index, the
     sitemap and the icon.
