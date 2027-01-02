@@ -66,6 +66,15 @@ class LexiconTest(unittest.TestCase):
         self.assertEqual(lexicon.equivalents("માતા, ન. અમૃત", marks), ["માતા", "અમૃત"])
         self.assertEqual(lexicon.equivalents("બૈરી, સ્ત્રી.", marks), ["બૈરી", "સ્ત્રી"])
 
+    def test_an_ending_by_itself_is_no_form(self):
+        self.assertEqual(lexicon.forms_of("Pē-thī, -nū̃"), ["Pē-thī"])
+        self.assertEqual(lexicon.forms_of("-nū̃"), ["-nū̃"])
+
+    def test_brackets_in_a_cell_give_each_form_printed(self):
+        self.assertEqual(lexicon.cell_forms("Bāp(ō)nō"), ["Bāpnō", "Bāpōnō"])
+        self.assertEqual(lexicon.cell_forms("Ṭē(ṭrē)"), ["Ṭē", "ṭrē"])
+        self.assertEqual(lexicon.cell_forms("Bbakarᵃ, (fem.) bbakiriū̃"), ["Bbakarᵃ", "bbakiriū̃"])
+
     def test_headwords_joined_by_or_are_two_forms(self):
         self.assertEqual(lexicon.forms_of("ગનુ અથવા ગનો"), ["ગનુ", "ગનો"])
 

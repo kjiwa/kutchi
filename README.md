@@ -48,7 +48,7 @@ make check
 ```
 
 `make check` lints, checks the format and runs the tests; the tests of the search need [Node](https://nodejs.org/).
-`uv run variorum check books/ranchhodji`, or `books/grierson` or `books/jobanputra`, lists what still needs a person.
+`uv run variorum check books/ranchhodji`, or on another directory of `books/`, lists what still needs a person.
 
 ## Adding a Source
 

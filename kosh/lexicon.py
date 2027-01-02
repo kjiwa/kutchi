@@ -38,6 +38,9 @@ Word = namedtuple("Word", "id claims")
 BETWEEN_FORMS = re.compile(r"[:,;]|(?<!\S)(?:or|અથવા|યાને)(?!\S)")
 ASIDES = re.compile(r"\([^()]*\)|\[[^\[\]]*\]")
 BETWEEN_MEANINGS = re.compile("[,;.]")
+# A letter in brackets on a word, and a longer run of letters there.
+ENDING = re.compile(r"(?<=\S)\((\w)\)")
+ADDED_WORD = re.compile(r"(?<=\S)\(([^()\s.]{2,})\)")
 # A headword of more forms than this lists different words, as the numbers from one to ten, and is joined to none.
 MOST_FORMS = 5
 
@@ -47,9 +50,22 @@ def ref(claim):
 
 
 def forms_of(headword):
-    """The forms a headword gives."""
-    parts = (part.strip(" .") for part in BETWEEN_FORMS.split(headword))
-    return [part for part in parts if part]
+    """The forms a headword gives. An ending printed by itself, as -thī, is not one where a word stands with it."""
+    parts = [part for part in (part.strip(" .") for part in BETWEEN_FORMS.split(headword)) if part]
+    return [part for part in parts if not part.startswith("-")] or parts
+
+
+def cell_forms(text):
+    """The forms a column's cell gives: a letter in brackets on a word is one it may end in, more letters there are
+    another word, and a remark in brackets apart from a word is left out."""
+    text = ADDED_WORD.sub(r", \1", text)
+    both = (ENDING.sub("", text), ENDING.sub(r"\1", text))
+    return list(dict.fromkeys(form for each in both for form in forms_of(ASIDES.sub("", each))))
+
+
+def spelled(form):
+    """The key of a form. No book of the word list yet writes phonemic letters."""
+    return key(form, phonemic=False)
 
 
 def without_marks(definition, word_types):
@@ -80,7 +96,7 @@ def claim(book, entry, english):
     forms += [Form("gu", "Gujr", each, "printed") for each in equivalents(gujarati, book.word_types)]
     if meaning:
         forms.append(Form("en", "Latn", meaning, "printed" if book.in_english else "meaning"))
-    keys = {key(form) for headword in headwords(entry) for form in forms_of(headword)} - {""}
+    keys = {spelled(form) for headword in headwords(entry) for form in forms_of(headword)} - {""}
     pos = wordtypes.word_type(book, entry.pos) if entry.pos else ()
     kinds = ", ".join(english_kind for _, english_kind in pos if english_kind)
     senses = meaning_words(meaning) | gloss_words(gujarati)
@@ -110,7 +126,7 @@ def column_claims(columns, all_claims):
             parent = number_of.get((column.of, rows.get(number)))
             if parent is None:
                 continue
-            forms = tuple(Form(column.language, script(each), each, "printed") for each in forms_of(ASIDES.sub("", cell.text)))
+            forms = tuple(Form(column.language, script(each), each, "printed") for each in cell_forms(cell.text))
             pairs.append((parent, len(all_claims) + len(found)))
             found.append(Claim(column.key, number, cell.status, "", forms, frozenset(), frozenset()))
     return found, pairs
@@ -245,7 +261,7 @@ def lexicon(books, published_only=False, columns=COLUMNS):
 def closeness(word, language):
     """How unlike the word's nearest printed forms in Kutchi and in a language are, from 0 for the same spelling."""
     printed = [form for each in word.claims for form in each.forms if form.basis == "printed"]
-    kutchi, other = ({key(form.text) for form in printed if form.language == each} - {""} for each in ("kfr", language))
+    kutchi, other = ({spelled(form.text) for form in printed if form.language == each} - {""} for each in ("kfr", language))
     return round(min(apart(a, b) for a in kutchi for b in other), 3) if kutchi and other else ""
 
 
@@ -292,11 +308,11 @@ def gives(form, wanted, senses):
     """Whether a form is what was asked for: by its spelling, or in English by its words."""
     if form.language == "en":
         return bool(senses) and senses <= meaning_words(form.text)
-    return key(form.text) == wanted
+    return spelled(form.text) == wanted
 
 
 def find(found, query):
-    wanted, senses = key(query), meaning_words(query)
+    wanted, senses = spelled(query), meaning_words(query)
     return [word for word in found if wanted and any(gives(form, wanted, senses) for each in word.claims for form in each.forms)]
 
 
