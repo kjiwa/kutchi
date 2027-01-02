@@ -8,6 +8,8 @@ FIELDS = ("headword", "pos", "gloss")
 DIGITS = str.maketrans("૦૧૨૩૪૫૬૭૮૯", "0123456789")
 
 Entry = namedtuple("Entry", "book id leaf number printed_page status headword pos gloss others asked answered")
+# What `entries` reads of a book, for pages that are not one of the books.
+Pages = namedtuple("Pages", "key directory repeats")
 
 
 def tidy(text):

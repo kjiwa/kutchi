@@ -13,7 +13,9 @@ Book = namedtuple(
     "Book",
     "key directory author cited_as title title_english year publisher place rights source publish page_images repeats last_id "
     "withdrawn "
-    "scan_note rights_note word_types_note word_types in_english",
+    "scan_note rights_note word_types_note word_types in_english role dialect",
+    # What an about.toml need not say: a book of Kutchi words, whose dialect it does not name.
+    defaults=("kutchi", ""),
 )
 
 
