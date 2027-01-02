@@ -22,7 +22,8 @@ English is machine-made. Nobody who reads Gujarati has checked it or the reading
   Kutchi-Gujrati Shabda Kosh* (1982) is one: it is in copyright, so the site does not show it.
 - `kosh/`: the books and their entries, the entry ids, the Latin spelling, the word types, the OpenRouter client,
   `match.py`, which judges whether two sources' words are the same word, and `english.py`, which has one model put each
-  Gujarati definition into English.
+  Gujarati definition into English. `lexicon.py` makes one word list of the books.
+- `lexicon/`: the word list's ids (`words.tsv`) and a person's rulings on it (`rulings.tsv`).
 - `site/`: the site.
   - `build.py` makes each kind of page from `templates/`; `exports.py` writes the data files, the search index, the
     sitemap and the icon.
@@ -88,6 +89,26 @@ Run `uv run python -m kosh.english --missing` after the pages change and their e
 entries have no English yet, and `uv run python -m kosh.english` with `OPENROUTER_API_KEY` set translates them. A file
 of English is from one model; `--out` tries another in a directory of its own. The site is not built while an entry's
 definition has no English.
+
+## Lexicon
+
+Entries of two books are one word where a spelling and a word of meaning agree, in English or in Gujarati. A word's
+support is the books that give it.
+
+```sh
+uv run python -m kosh.lexicon build out --published
+uv run python -m kosh.lexicon find father
+```
+
+`build` writes `sources.csv`, `words.csv` (word type and how unlike the Kutchi and the Gujarati or Sindhi spellings
+are) and `forms.csv`, one row a form an entry gives. Its `basis` is `printed` for what the book prints, `meaning` for
+the English made of a Gujarati definition, and `generated` for a Latin spelling made by rule. Without `--published`
+the books of `../kutchi-private` are read too.
+
+A line of `lexicon/rulings.tsv` joins two entries (`same`) or keeps them apart (`apart`); a ruling that names a book
+that may not be published is kept in `../kutchi-private/lexicon/`. After pages change, `uv run python -m kosh.lexicon
+ids` records the id of each new entry's word. An id is never given again; where two words become one, the lower id is
+kept and the other leads to it.
 
 ## Site
 

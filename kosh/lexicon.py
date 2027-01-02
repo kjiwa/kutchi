@@ -1,0 +1,311 @@
+"""One word list from every book: the entries judged the same word, with what each gives for it.
+
+uv run python -m kosh.lexicon build OUT [--published]
+uv run python -m kosh.lexicon find WORD [--published]
+uv run python -m kosh.lexicon ids
+"""
+
+import argparse
+import csv
+import re
+import shutil
+import sys
+import textwrap
+from collections import defaultdict, namedtuple
+from itertools import combinations
+from pathlib import Path
+
+from kosh import wordtypes
+from kosh.books import BOOKS, ROOT
+from kosh.english import meanings
+from kosh.entries import entries
+from kosh.latin import GUJARATI, headword_spelling
+from kosh.match import GUJARATI_WORD, apart, gloss_words, headwords, key, meaning_words
+
+# The word ids and the rulings kept by hand. Rulings that name a book that may not be published are kept with it.
+LEXICON = ROOT / "lexicon"
+PRIVATE_LEXICON = ROOT.parent / "kutchi-private" / "lexicon"
+# A word no published book has is numbered from here, so that it takes no id from one that has.
+UNPUBLISHED = 100000
+ID_COLUMNS = ("word_id", "book", "entry")
+
+Form = namedtuple("Form", "language script text basis")
+# One entry of one book; `keys` and `senses` are what it is matched on.
+Claim = namedtuple("Claim", "book entry status pos forms keys senses")
+Word = namedtuple("Word", "id claims")
+
+BETWEEN_FORMS = re.compile("[:,;]")
+OR = re.compile(r"^અથવા\s*")
+ASIDES = re.compile(r"\([^()]*\)|\[[^\[\]]*\]")
+BETWEEN_MEANINGS = re.compile("[,;.]")
+
+
+def ref(claim):
+    return (claim.book, claim.entry)
+
+
+def forms_of(headword):
+    """The forms a headword gives."""
+    parts = (OR.sub("", part.strip()).strip(" .") for part in BETWEEN_FORMS.split(headword))
+    return [part for part in parts if part]
+
+
+def equivalents(definition):
+    """The Gujarati words a definition gives as the whole of a meaning."""
+    parts = (part.strip(" .:!?\"'-") for part in BETWEEN_MEANINGS.split(ASIDES.sub("", definition)))
+    return [part for part in dict.fromkeys(parts) if GUJARATI_WORD.fullmatch(part) and not part.isdigit()]
+
+
+def script(text):
+    return "Gujr" if GUJARATI.search(text) else "Latn"
+
+
+def claim(book, entry, english):
+    meaning = entry.gloss if book.in_english else english.get(str(entry.id), {}).get("meaning", "")
+    gujarati = "" if book.in_english else entry.gloss
+    forms = [Form("kfr", script(each), each, "printed") for each in forms_of(entry.headword)]
+    forms += [Form("gu", "Gujr", each, "printed") for each in equivalents(gujarati)]
+    if meaning:
+        forms.append(Form("en", "Latn", meaning, "printed" if book.in_english else "meaning"))
+    keys = {key(form) for headword in headwords(entry) for form in forms_of(headword)} - {""}
+    pos = wordtypes.word_type(book, entry.pos) if entry.pos else ()
+    kinds = ", ".join(english_kind for _, english_kind in pos if english_kind)
+    senses = meaning_words(meaning) | gloss_words(gujarati)
+    return Claim(book.key, entry.id, entry.status, kinds, tuple(forms), frozenset(keys), frozenset(senses))
+
+
+def claims(books):
+    found = []
+    for book in books:
+        english = {} if book.in_english else meanings(book)
+        found += [claim(book, entry, english) for entry in entries(book)]
+    return found
+
+
+def links(all_claims):
+    """Pairs of claims from two books with a spelling and a word of meaning in common. Entries of one book are homonyms
+    until a ruling or another book's entry says otherwise."""
+    spelled = defaultdict(list)
+    for number, each in enumerate(all_claims):
+        for found in each.keys:
+            spelled[found].append(number)
+    pairs = set()
+    for group in spelled.values():
+        for a, b in combinations(group, 2):
+            first, second = all_claims[a], all_claims[b]
+            if first.book != second.book and first.senses & second.senses:
+                pairs.add((a, b))
+    return sorted(pairs)
+
+
+def words(all_claims, pairs, rulings=()):
+    """The claims in groups, one a word, and the joins that a ruling refused. `rulings` are (ref, ref, "same"|"apart")."""
+    number_of = {ref(each): number for number, each in enumerate(all_claims)}
+    held = [(number_of[a], number_of[b], verdict) for a, b, verdict in rulings if a in number_of and b in number_of]
+    apart_pairs = [(a, b) for a, b, verdict in held if verdict == "apart"]
+    parent = list(range(len(all_claims)))
+
+    def root(node):
+        while parent[node] != node:
+            parent[node] = parent[parent[node]]
+            node = parent[node]
+        return node
+
+    refused = []
+    for a, b in [(a, b) for a, b, verdict in held if verdict == "same"] + pairs:
+        joined = {root(a), root(b)}
+        if len(joined) == 2 and any({root(x), root(y)} == joined for x, y in apart_pairs):
+            refused.append((ref(all_claims[a]), ref(all_claims[b])))
+        else:
+            parent[root(a)] = root(b)
+    groups = defaultdict(list)
+    for number, each in enumerate(all_claims):
+        groups[root(number)].append(each)
+    return sorted(groups.values(), key=lambda group: number_of[ref(group[0])]), refused
+
+
+def bridged(group):
+    """Whether a word holds two entries of one book, which another book's entry has joined."""
+    return len({each.book for each in group}) < len(group)
+
+
+def identified(groups, recorded, published):
+    """Each group as a word with its id: the lowest one recorded for its claims that no other word has, else the next.
+    `published` are the keys of the books whose words may be given a recorded id."""
+
+    def lowest(group):
+        return min((recorded[ref(each)] for each in group if ref(each) in recorded), default=UNPUBLISHED)
+
+    taken, found = set(), []
+    last, unpublished = max(recorded.values(), default=0), UNPUBLISHED
+    for group in sorted(groups, key=lowest):
+        held = {recorded[ref(each)] for each in group if ref(each) in recorded} - taken
+        if held:
+            number = min(held)
+        elif any(each.book in published for each in group):
+            last = number = last + 1
+        else:
+            unpublished = number = unpublished + 1
+        taken.add(number)
+        found.append(Word(number, tuple(group)))
+    return sorted(found)
+
+
+def table(path):
+    if not path.exists():
+        return []
+    with open(path, encoding="utf-8", newline="") as handle:
+        return list(csv.DictReader(handle, delimiter="\t"))
+
+
+def recorded_ids(directory=LEXICON):
+    return {(row["book"], int(row["entry"])): int(row["word_id"]) for row in table(directory / "words.tsv")}
+
+
+def read_rulings(directories):
+    return [
+        ((row["book"], int(row["entry"])), (row["other_book"], int(row["other_entry"])), row["ruling"])
+        for directory in directories
+        for row in table(directory / "rulings.tsv")
+    ]
+
+
+def lexicon(books, published_only=False):
+    """The books the word list is read from, its words, and the joins refused."""
+    chosen = [book for book in books if book.publish] if published_only else list(books)
+    rulings = read_rulings([LEXICON] if published_only else [LEXICON, PRIVATE_LEXICON])
+    found = claims(chosen)
+    groups, refused = words(found, links(found), rulings)
+    return chosen, identified(groups, recorded_ids(), {book.key for book in books if book.publish}), refused
+
+
+def closeness(word, language):
+    """How unlike the word's nearest printed forms in Kutchi and in a language are, from 0 for the same spelling."""
+    printed = [form for each in word.claims for form in each.forms if form.basis == "printed"]
+    kutchi, other = ({key(form.text) for form in printed if form.language == each} - {""} for each in ("kfr", language))
+    return round(min(apart(a, b) for a in kutchi for b in other), 3) if kutchi and other else ""
+
+
+def form_rows(word):
+    """The word's rows of forms.csv: every claim, and the Latin spelling made of each one in Gujarati script."""
+    for each in word.claims:
+        for form in each.forms:
+            yield (word.id, *form, each.book, each.entry, each.status)
+            if form.script == "Gujr":
+                latin = headword_spelling(form.text)
+                yield (word.id, form.language, "Latn", latin, "generated", each.book, each.entry, each.status)
+
+
+def write_table(path, columns, rows, delimiter=","):
+    with open(path, "w", encoding="utf-8", newline="") as handle:
+        writer = csv.writer(handle, delimiter=delimiter, lineterminator="\n")
+        writer.writerow(columns)
+        writer.writerows(rows)
+
+
+def write(found, books, out):
+    out.mkdir(parents=True, exist_ok=True)
+    write_table(
+        out / "sources.csv",
+        ("id", "citation", "year", "role", "dialect", "rights"),
+        [(book.key, f"{book.author}, {book.title}", book.year, book.role, book.dialect, book.rights) for book in books],
+    )
+    write_table(
+        out / "words.csv",
+        ("word_id", "pos", "gujarati_distance", "sindhi_distance"),
+        [
+            (word.id, next((each.pos for each in word.claims if each.pos), ""), closeness(word, "gu"), closeness(word, "sd"))
+            for word in found
+        ],
+    )
+    write_table(
+        out / "forms.csv",
+        ("word_id", "language", "script", "form", "basis", "source", "entry", "status"),
+        [row for word in found for row in form_rows(word)],
+    )
+
+
+def gives(form, wanted, senses):
+    """Whether a form is what was asked for: by its spelling, or in English by its words."""
+    if form.language == "en":
+        return bool(senses) and senses <= meaning_words(form.text)
+    return key(form.text) == wanted
+
+
+def find(found, query):
+    wanted, senses = key(query), meaning_words(query)
+    return [word for word in found if wanted and any(gives(form, wanted, senses) for each in word.claims for form in each.forms)]
+
+
+def shown(word, width):
+    """A word as `find` prints it: each form once, with the entries that give it."""
+    sources = defaultdict(list)
+    for each in word.claims:
+        for form in each.forms:
+            marked = " (disputed)" if each.status == "disputed" else ""
+            sources[form].append(f"{each.book} {each.entry}{marked}")
+    out = [f"word {word.id}"]
+    for form, given in sorted(sources.items(), key=lambda item: ("kfr gu sd en".split().index(item[0].language), item[0])):
+        latin = f" [{headword_spelling(form.text)}]" if form.script == "Gujr" else ""
+        basis = "" if form.basis == "printed" else f" ({form.basis})"
+        line = f"{form.language:3} {form.text}{latin}{basis}: {', '.join(given)}"
+        out += textwrap.wrap(line, width, initial_indent="  ", subsequent_indent="      ")
+    return "\n".join(out)
+
+
+def record(found, published, directory=LEXICON):
+    """Write the id of every published entry's word. An entry keeps the id it was first given, which is how an id that
+    two words have since merged under still leads to the word, unless another word now has that id."""
+    recorded = recorded_ids(directory)
+    assigned = {word.id for word in found}
+    for word in found:
+        for each in word.claims:
+            held = recorded.get(ref(each))
+            if each.book in published and (held is None or (held != word.id and held in assigned)):
+                recorded[ref(each)] = word.id
+    directory.mkdir(exist_ok=True)
+    rows = sorted((number, *entry) for entry, number in recorded.items())
+    write_table(directory / "words.tsv", ID_COLUMNS, rows, delimiter="\t")
+
+
+def report_joins(found, refused):
+    for word in found:
+        if bridged(word.claims):
+            held = ", ".join(f"{each.book} {each.entry}" for each in word.claims)
+            print(f"word {word.id} holds two entries of one book: {held}", file=sys.stderr)
+    for a, b in refused:
+        print(f"not joined, by a ruling: {a[0]} {a[1]} and {b[0]} {b[1]}", file=sys.stderr)
+
+
+def arguments():
+    parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    commands = parser.add_subparsers(dest="command", required=True)
+    build = commands.add_parser("build")
+    build.add_argument("out", type=Path)
+    lookup = commands.add_parser("find")
+    lookup.add_argument("word")
+    for each in (build, lookup):
+        each.add_argument("--published", action="store_true", help="from the books that may be published")
+    commands.add_parser("ids")
+    return parser.parse_args()
+
+
+def main():
+    args = arguments()
+    if args.command == "ids":
+        _, found, _ = lexicon(BOOKS, published_only=True)
+        record(found, {book.key for book in BOOKS if book.publish})
+        return
+    books, found, refused = lexicon(BOOKS, args.published)
+    if args.command == "find":
+        width = shutil.get_terminal_size().columns
+        print("\n".join(shown(word, width) for word in find(found, args.word)) or "not found")
+        return
+    write(found, books, args.out)
+    report_joins(found, refused)
+    shared = sum(len({each.book for each in word.claims}) > 1 for word in found)
+    print(f"{len(found)} words from {len(books)} books; {shared} in two or more")
+
+
+if __name__ == "__main__":
+    main()
